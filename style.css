@@ -370,3 +370,15 @@ a.ow-tag:hover { background: var(--ow-red, #e11d2e); color: #fff !important; bor
   .ow-contact-img > .ow-cimg-pic, .ow-contact-img > .ow-cimg-logo { position: absolute; z-index: 0; }
   .ow-contact-img > .ow-cimg-logo { z-index: 1; }
 }
+
+/* lightbox thumbnail strip */
+.ow-lb.ow-lb-has-t { padding-bottom: 96px; box-sizing: border-box; }
+.ow-lb.ow-lb-has-t .ow-lb-c { bottom: 100px; }
+.ow-lb-t { position: absolute; bottom: 12px; left: 0; right: 0; height: 72px; display: flex; gap: 8px; align-items: center; overflow-x: auto; overflow-y: hidden; padding: 6px 12px; box-sizing: border-box; background: rgba(0,0,0,.35); scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+.ow-lb-t::-webkit-scrollbar { display: none; }
+.ow-lb-t[hidden] { display: none; }
+.ow-lb-t img { flex: 0 0 auto; height: 58px; width: auto; max-width: none; max-height: none; aspect-ratio: auto; border-radius: 6px; border: 2px solid transparent; opacity: .5; cursor: pointer; object-fit: cover; }
+.ow-lb-t img:first-child { margin-inline-start: auto; } .ow-lb-t img:last-child { margin-inline-end: auto; }
+.ow-lb-t img:hover { opacity: .85; }
+.ow-lb-t img.on { opacity: 1; border-color: #fff; }
+@media (max-width: 767px) { .ow-lb.ow-lb-has-t { padding-bottom: 72px; } .ow-lb.ow-lb-has-t .ow-lb-c { bottom: 76px; } .ow-lb-t { height: 54px; bottom: 8px; padding: 4px 8px; gap: 6px; } .ow-lb-t img { height: 42px; } }
