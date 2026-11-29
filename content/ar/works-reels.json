@@ -7,10 +7,10 @@
           "youtube": "https://youtu.be/7SuqQtZCX-M?si=JUXNZnaeQO4ZooGY",
           "facebook": "",
           "drive": "",
-          "url": "",
           "title": "بث مباشر بطولة العالم للسباحة بالزعانف العلمين 2025",
           "description": "",
-          "date": "2026-11-27"
+          "date": "2026-11-27",
+          "url": ""
         }
       ]
     },
@@ -18,13 +18,13 @@
       "name": "ريلز مؤتمرات",
       "videos": [
         {
-          "youtube": "https://youtu.be/7SuqQtZCX-M?si=JUXNZnaeQO4ZooGY",
-          "facebook": "",
+          "youtube": "",
+          "facebook": "https://www.facebook.com/share/r/1CShDJCXEL/",
           "drive": "",
-          "url": "",
-          "title": "بث مباشر بطولة العالم للسباحة بالزعانف العلمين 2025",
+          "title": "هيئة الرعاية الصحية",
           "description": "",
-          "date": "2026-11-27"
+          "date": "2026-11-29",
+          "url": ""
         }
       ]
     }
