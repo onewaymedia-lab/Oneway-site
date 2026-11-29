@@ -4,13 +4,21 @@
       "name": "Live streaming",
       "videos": [
         {
-          "youtube": "https://youtu.be/7SuqQtZCX-M?si=JUXNZnaeQO4ZooGY",
+          "youtube": "https://youtu.be/mAvwF3OT4EA?si=fnOHxpWRQ7GT6QoD",
           "facebook": "",
           "drive": "",
-          "url": "",
-          "title": "بث مباشر بطولة العالم للسباحة بالزعانف العلمين 2025",
+          "title": "بث مباشر بطولة العلمين على On Sport",
           "description": "",
-          "date": "2026-11-27"
+          "date": "2026-11-27",
+          "url": ""
+        },
+        {
+          "youtube": "https://youtu.be/mAvwF3OT4EA?si=fnOHxpWRQ7GT6QoD",
+          "facebook": "",
+          "drive": "",
+          "title": "تصوير فيديو وبث مباشر تحت الماء",
+          "description": "",
+          "date": "2026-11-29"
         }
       ]
     }
