@@ -1,0 +1,32 @@
+{
+  "sections": [
+    {
+      "name": "Video",
+      "videos": [
+        {
+          "youtube": "",
+          "facebook": "https://www.facebook.com/share/v/19VKZ7YSMY/",
+          "drive": "",
+          "url": "",
+          "title": "مسرحية مين ميحبش أنور - نادي الزهور",
+          "description": "",
+          "date": "2026-11-27"
+        }
+      ]
+    },
+    {
+      "name": "Conferences",
+      "videos": [
+        {
+          "youtube": "",
+          "facebook": "",
+          "drive": "https://drive.google.com/file/d/1nXrAS6wIJuuwqkJHKGksXnnSebRnRiez/view?usp=drivesdk",
+          "url": "",
+          "title": "Connect Splunk Event",
+          "description": "",
+          "date": "2026-11-27"
+        }
+      ]
+    }
+  ]
+}
