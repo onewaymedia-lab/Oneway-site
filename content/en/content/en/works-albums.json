@@ -1,0 +1,23 @@
+{
+  "sections": [
+    {
+      "name": "Portraits",
+      "photos": [
+        {
+          "image": "/uploads/340274.jpg"
+        },
+        {
+          "image": "/uploads/340280.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Products",
+      "photos": []
+    },
+    {
+      "name": "Events",
+      "photos": []
+    }
+  ]
+}
