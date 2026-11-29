@@ -414,3 +414,47 @@ a.ow-tag:hover { background: var(--ow-red, #e11d2e); color: #fff !important; bor
 .ow-vwrap.ow-fs .ow-fsbtn { top: max(12px, env(safe-area-inset-top)); right: 12px; width: 40px; height: 40px; }
 .ow-vwrap.ow-fs .ow-fsbtn svg { transform: rotate(45deg); }
 html.ow-fs-lock, html.ow-fs-lock body { overflow: hidden; }
+
+@media (min-width: 768px) { .ow-steps { grid-template-columns: 1fr 1fr; gap: 14px 28px; } }
+
+/* carousels: many videos */
+.ow-car { position: relative; }
+.ow-car .ow-arr, .ow-car .ow-more { display: none; }
+.ow-arr, .ow-more { position: absolute; z-index: 4; width: 42px; height: 42px; padding: 0; border: 2px solid rgba(255,255,255,.85); border-radius: 50%; background: rgba(0,0,0,.6); color: #fff; align-items: center; justify-content: center; cursor: pointer; box-shadow: 0 2px 8px rgba(0,0,0,.5); }
+.ow-arr:hover, .ow-more:hover { background: #e11d2e; border-color: #e11d2e; }
+.ow-arr-l { left: 6px; } .ow-arr-r { right: 6px; }
+.ow-car.ow-many::before, .ow-car.ow-many::after { content: none; }
+@media (min-width: 768px) {
+  .ow-car.ow-many:not(.ow-car-r) > .ow-vgrid { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; gap: 12px; margin-bottom: 14px; }
+  .ow-car.ow-many:not(.ow-car-r) > .ow-vgrid::-webkit-scrollbar { display: none; }
+  .ow-car.ow-many:not(.ow-car-r) > .ow-vgrid > .ow-yt { flex: 0 0 calc((100% - 12px) / 2); scroll-snap-align: start; }
+  .ow-car.ow-many:not(.ow-car-r)::before, .ow-car.ow-many:not(.ow-car-r)::after { content: ''; position: absolute; top: 0; bottom: 14px; width: 56px; z-index: 3; pointer-events: none; opacity: 0; transition: opacity .2s; }
+  .ow-car.ow-many:not(.ow-car-r)::before { left: 0; background: linear-gradient(to right, rgba(20,20,20,.9), transparent); }
+  .ow-car.ow-many:not(.ow-car-r)::after { right: 0; background: linear-gradient(to left, rgba(20,20,20,.9), transparent); }
+  .ow-car.ow-many.ow-sl:not(.ow-car-r)::before, .ow-car.ow-many.ow-sr:not(.ow-car-r)::after { opacity: 1; }
+  .ow-car.ow-many:not(.ow-car-r).ow-sl .ow-arr-l, .ow-car.ow-many:not(.ow-car-r).ow-sr .ow-arr-r { display: flex; top: 80px; }
+}
+@media (min-width: 960px) { .ow-car.ow-many:not(.ow-car-r) > .ow-vgrid > .ow-yt { flex-basis: calc((100% - 24px) / 3); } }
+@media (max-width: 767px) {
+  .ow-car.ow-many:not(.ow-car-r):not(.ow-open) > .ow-vgrid > .ow-yt:nth-child(n+4) { display: none; }
+  .ow-car.ow-many:not(.ow-car-r):not(.ow-open)::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 110px; z-index: 3; pointer-events: none; background: linear-gradient(to top, rgba(20,20,20,.95), transparent); }
+  .ow-car.ow-many:not(.ow-car-r):not(.ow-open) .ow-more { display: flex; left: 50%; margin-left: -21px; bottom: 14px; }
+  .ow-car.ow-car-r > .ow-vgrid { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; gap: 12px; margin-bottom: 14px; }
+  .ow-car.ow-car-r > .ow-vgrid::-webkit-scrollbar { display: none; }
+  .ow-car.ow-car-r > .ow-vgrid > .ow-yt { flex: 0 0 calc((100% - 12px) / 2); scroll-snap-align: start; }
+  .ow-car.ow-car-r::before, .ow-car.ow-car-r::after { content: ''; position: absolute; top: 0; bottom: 14px; width: 40px; z-index: 3; pointer-events: none; opacity: 0; transition: opacity .2s; }
+  .ow-car.ow-car-r::before { left: 0; background: linear-gradient(to right, rgba(20,20,20,.9), transparent); }
+  .ow-car.ow-car-r::after { right: 0; background: linear-gradient(to left, rgba(20,20,20,.9), transparent); }
+  .ow-car.ow-car-r.ow-sl::before, .ow-car.ow-car-r.ow-sr::after { opacity: 1; }
+  .ow-car.ow-car-r.ow-sl .ow-arr-l, .ow-car.ow-car-r.ow-sr .ow-arr-r { display: flex; top: 120px; }
+}
+@media (min-width: 768px) {
+  .ow-car.ow-r4 > .ow-vgrid { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; gap: 12px; margin-bottom: 14px; }
+  .ow-car.ow-r4 > .ow-vgrid::-webkit-scrollbar { display: none; }
+  .ow-car.ow-r4 > .ow-vgrid > .ow-yt { flex: 0 0 calc((100% - 36px) / 4); scroll-snap-align: start; }
+  .ow-car.ow-r4::before, .ow-car.ow-r4::after { content: ''; position: absolute; top: 0; bottom: 14px; width: 56px; z-index: 3; pointer-events: none; opacity: 0; transition: opacity .2s; }
+  .ow-car.ow-r4::before { left: 0; background: linear-gradient(to right, rgba(20,20,20,.9), transparent); }
+  .ow-car.ow-r4::after { right: 0; background: linear-gradient(to left, rgba(20,20,20,.9), transparent); }
+  .ow-car.ow-r4.ow-sl::before, .ow-car.ow-r4.ow-sr::after { opacity: 1; }
+  .ow-car.ow-r4.ow-sl .ow-arr-l, .ow-car.ow-r4.ow-sr .ow-arr-r { display: flex; top: 200px; }
+}
