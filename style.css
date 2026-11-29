@@ -395,3 +395,9 @@ a.ow-tag:hover { background: var(--ow-red, #e11d2e); color: #fff !important; bor
 .ow-pin::after { content: ''; position: absolute; left: 50%; top: 50%; width: 8px; height: 8px; margin: -4px 0 0 -4px; background: #fff; border-radius: 50%; }
 @media (min-width: 960px) { .ow-contact-map { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 40px; } .ow-map { min-height: 380px; } }
 .ow-pinl { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -64px); background: rgba(10,10,10,.92); color: #fff; border: 1px solid #444; border-radius: 999px; padding: 3px 12px; font-size: 14px; font-weight: 700; white-space: nowrap; pointer-events: none; box-shadow: 0 2px 8px rgba(0,0,0,.6); }
+@media (max-width: 959px) {
+  .ow-card.ow-svc { display: grid; grid-template-columns: auto 1fr; column-gap: 14px; row-gap: 12px; align-items: center; }
+  .ow-card.ow-svc .ow-icon { margin: 0; width: 48px; height: 48px; grid-column: 1; grid-row: 1; }
+  .ow-card.ow-svc h3 { margin: 0; grid-column: 2; grid-row: 1; }
+  .ow-card.ow-svc p { grid-column: 1 / -1; grid-row: 2; margin: 0; }
+}
