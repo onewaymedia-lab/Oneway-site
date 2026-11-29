@@ -385,3 +385,13 @@ a.ow-tag:hover { background: var(--ow-red, #e11d2e); color: #fff !important; bor
 
 /* services: 4 cards in one row on desktop */
 @media (min-width: 960px) { .ow-grid:has(> .ow-svc) { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; } }
+
+/* home contact block with embedded dark map */
+.ow-contact-map { display: grid; grid-template-columns: minmax(0, 1fr); gap: 24px; align-items: stretch; }
+.ow-contact-map .ow-cm-info { display: flex; flex-direction: column; gap: 16px; align-items: flex-start; min-width: 0; }
+.ow-map { position: relative; border-radius: 16px; overflow: hidden; border: 1px solid #2a2a2a; min-height: 280px; background: #111; }
+.ow-map iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; display: block; filter: grayscale(.6) invert(.92) contrast(.9); }
+.ow-pin { position: absolute; left: 50%; top: 50%; width: 26px; height: 26px; margin: -26px 0 0 -13px; background: #e11d2e; border: 3px solid #fff; border-radius: 50% 50% 50% 0; transform: rotate(-45deg); box-shadow: 0 3px 10px rgba(0,0,0,.6); pointer-events: none; }
+.ow-pin::after { content: ''; position: absolute; left: 50%; top: 50%; width: 8px; height: 8px; margin: -4px 0 0 -4px; background: #fff; border-radius: 50%; }
+@media (min-width: 960px) { .ow-contact-map { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 40px; } .ow-map { min-height: 380px; } }
+.ow-pinl { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -64px); background: rgba(10,10,10,.92); color: #fff; border: 1px solid #444; border-radius: 999px; padding: 3px 12px; font-size: 14px; font-weight: 700; white-space: nowrap; pointer-events: none; box-shadow: 0 2px 8px rgba(0,0,0,.6); }
