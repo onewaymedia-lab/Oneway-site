@@ -36,7 +36,7 @@
         "video production",
         "tips"
       ],
-      "draft": true,
+      "draft": false,
       "cover": "/uploads/event-photography-tips.jpg",
       "coverAlt": "Tips for better conference and event photos",
       "description": "Simple tips for better conference and event photos: a shot list, lighting, agreeing with your photographer before the day, and delivery.",
