@@ -329,9 +329,9 @@ a.ow-tag:hover { background: var(--ow-red, #e11d2e); color: #fff !important; bor
     -webkit-mask-image: linear-gradient(to right, #000 50%, transparent 100%); mask-image: linear-gradient(to right, #000 50%, transparent 100%); -webkit-mask-composite: source-over; mask-composite: add; }
   .ow-hero > .ow-hero-logo { position: absolute; z-index: 1; left: 4vw; bottom: 34px; width: 210px; height: auto; filter: drop-shadow(0 2px 8px #000); pointer-events: none; }
   .ow-about-has-img { padding-inline: 0; overflow: hidden; min-height: 420px; display: flex; flex-direction: column; justify-content: center; }
-  .ow-about-has-img > h2, .ow-about-has-img > .ow-about { width: 22vw; margin-inline: 28vw auto; box-sizing: border-box; }
+  .ow-about-has-img > h2, .ow-about-has-img > .ow-about { position: relative; z-index: 2; width: 34vw; max-width: 34vw; margin-inline: 8vw auto; box-sizing: border-box; }
   .ow-about-pic { position: absolute; top: 0; bottom: 0; left: 0; width: 58%; height: 100%; object-fit: cover; pointer-events: none; -webkit-mask-image: linear-gradient(to right, #000 45%, transparent 100%); mask-image: linear-gradient(to right, #000 45%, transparent 100%); }
-  .ow-about-logo { position: absolute; left: 42vw; top: 100px; width: 220px; height: auto; z-index: 1; filter: drop-shadow(0 2px 8px #000); pointer-events: none; }
+  .ow-about-logo { position: absolute; left: 38vw; top: 50%; transform: translateY(-50%); width: 200px; height: auto; z-index: 1; filter: drop-shadow(0 2px 8px #000); pointer-events: none; }
 }
 @media (max-width: 719px) { .ow-hero > .ow-hero-logo, .ow-about-pic, .ow-about-logo { display: none; } }
 @media (max-width: 719px) { .ow-hero-img { width: 100%; height: 70%; bottom: auto; opacity: .35;
@@ -382,3 +382,6 @@ a.ow-tag:hover { background: var(--ow-red, #e11d2e); color: #fff !important; bor
 .ow-lb-t img:hover { opacity: .85; }
 .ow-lb-t img.on { opacity: 1; border-color: #fff; }
 @media (max-width: 767px) { .ow-lb.ow-lb-has-t { padding-bottom: 72px; } .ow-lb.ow-lb-has-t .ow-lb-c { bottom: 76px; } .ow-lb-t { height: 54px; bottom: 8px; padding: 4px 8px; gap: 6px; } .ow-lb-t img { height: 42px; } }
+
+/* services: 4 cards in one row on desktop */
+@media (min-width: 960px) { .ow-grid:has(> .ow-svc) { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; } }
