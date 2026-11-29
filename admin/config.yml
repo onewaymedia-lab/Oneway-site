@@ -576,7 +576,7 @@ collections:
         time_format: false
         date_format: YYYY-MM-DD
         i18n: duplicate
-      - label: الوسوم (وسم أو اتنين لكل مقال، بيظهروا جنب التاريخ)
+      - label: الوسوم (ضيف أي عدد من الوسوم لكل مقال، بيظهروا جنب التاريخ)
         name: tags
         widget: list
         required: false
