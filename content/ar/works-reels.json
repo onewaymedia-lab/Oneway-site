@@ -11,20 +11,27 @@
           "description": "",
           "date": "2026-11-27",
           "url": ""
-        }
-      ]
-    },
-    {
-      "name": "ريلز مؤتمرات",
-      "videos": [
+        },
         {
           "youtube": "https://youtube.com/shorts/G_Gl6mqn7To?si=EEZOh7DNmkZCAG63",
           "facebook": "",
           "drive": "",
           "title": "هيئة الرعاية الصحية",
           "description": "",
-          "date": "2026-11-29",
-          "url": ""
+          "date": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "name": "ريلز طبي",
+      "videos": [
+        {
+          "youtube": "https://youtube.com/shorts/cZZdVZY4B6I?si=FkhSa8TahdnFboIR",
+          "facebook": "",
+          "drive": "",
+          "title": "ريلز طبي BTL",
+          "description": "",
+          "date": ""
         }
       ]
     }
