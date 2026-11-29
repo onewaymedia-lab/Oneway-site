@@ -140,7 +140,7 @@ const mergeEn = (a, e, p = '') => {
   DATA.en.d = merged; DATA.en.faqs = merged.faq;
 }
 // tags: normalized per article; slug keeps Arabic letters, dashes for spaces
-const artTags = (a) => (Array.isArray(a.tags) ? a.tags : []).map((t) => String(t || '').trim()).filter(Boolean).slice(0, 2);
+const artTags = (a) => (Array.isArray(a.tags) ? a.tags : []).map((t) => String(t || '').trim()).filter(Boolean);
 const tslug = (t) => t.replace(/\s+/g, '-').replace(/[\/\\?#%&]/g, '');
 const tagMapOf = (list) => { const m = new Map(); for (const a of list) for (const tg of artTags(a)) { if (!m.has(tg)) m.set(tg, []); m.get(tg).push(a); } return m; };
 // which paths (without language prefix) exist per language
