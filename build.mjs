@@ -13,7 +13,7 @@ const S = {
     brand: 'ون واي ميديا', bizName: 'ون واي ميديا (OneWay Media)', city: '6 أكتوبر', region: 'الجيزة',
     home: 'الرئيسية', about: 'من نحن', articles: 'المقالات', contact: 'تواصل معنا', faq: 'الأسئلة الشائعة', privacy: 'سياسة الخصوصية',
     waBtn: 'ابعت رسالة على واتساب', askPkg: 'اسأل عن الباقة', askPrice: 'تواصل معانا لمعرفة السعر', seeWork: 'شوف شغلنا', allArticles: 'كل المقالات', allFaq: 'كل الأسئلة',
-    phone: 'التليفون', whatsapp: 'واتساب', address: 'العنوان', email: 'الإيميل', openMap: 'افتح الخريطة', map: 'الخريطة',
+    phone: 'التليفون', whatsapp: 'واتساب', address: 'العنوان', email: 'الإيميل', openMap: 'افتح اللوكيشن', map: 'اللوكيشن',
     talkWa: 'كلمنا على واتساب', ready: 'جاهزين نرد عليك.', readyWa: 'جاهزين نرد عليك على واتساب.',
     addYt: 'ضيف لينك يوتيوب من اللوحة', watchFb: 'شاهد على فيسبوك', viewShot: 'مشاهدة', watchDr: 'شاهد على جوجل درايف', revDef: 'رأي عميل', photoHere: 'مكان الصور', defVideo: 'فيديو من ون واي ميديا', ytTitle: 'فيديو', lbOpen: 'كبّر الصورة', lbClose: 'اقفل', lbNext: 'الصورة اللي بعدها', lbPrev: 'الصورة اللي قبلها', lbOf: 'من', menu: 'القائمة', mServices: 'خدماتنا', mWork: 'من شغلنا', mPackages: 'الباقات', workAlt: ' - ون واي ميديا',
     artTitle: 'مقالات ونصايح', artHead: 'مقالات ونصايح عن البث المباشر والتصوير | ون واي ميديا',
@@ -29,7 +29,7 @@ const S = {
     brand: 'OneWay Media', bizName: 'OneWay Media', city: '6th of October City', region: 'Giza',
     home: 'Home', about: 'About us', articles: 'Articles', contact: 'Contact us', faq: 'FAQ', privacy: 'Privacy Policy',
     waBtn: 'Message us on WhatsApp', askPkg: 'Ask about this package', askPrice: 'Message us for the price', seeWork: 'See our work', allArticles: 'All articles', allFaq: 'All questions',
-    phone: 'Phone', whatsapp: 'WhatsApp', address: 'Address', email: 'Email', openMap: 'Open the map', map: 'Map',
+    phone: 'Phone', whatsapp: 'WhatsApp', address: 'Address', email: 'Email', openMap: 'Open location', map: 'Location',
     talkWa: 'Talk to us on WhatsApp', ready: "We're ready to reply.", readyWa: "We're ready to reply on WhatsApp.",
     addYt: 'Add a YouTube link from the dashboard', watchFb: 'Watch on Facebook', viewShot: 'View', watchDr: 'Watch on Google Drive', revDef: 'Client feedback', photoHere: 'Photos go here', defVideo: 'Video by OneWay Media', ytTitle: 'Video', lbOpen: 'Enlarge photo', lbClose: 'Close', lbNext: 'Next photo', lbPrev: 'Previous photo', lbOf: 'of', menu: 'Menu', mServices: 'Services', mWork: 'Our work', mPackages: 'Packages', workAlt: ' - OneWay Media',
     artTitle: 'Articles and tips', artHead: 'Articles and Tips on Live Streaming and Photography | OneWay Media',
@@ -121,7 +121,7 @@ for (const lang of LANGS) {
 }
 // Arabic is the single source for entry. English only overrides prose; shared data always comes from Arabic,
 // and empty English prose falls back to the Arabic text so no blanks appear.
-const SHARED = [/^hero\.eyebrow$/, /^hero\.image$/, /^about\.image$/, /^works\.\d+\.(photos|videos|type)$/, /^services\.\d+\.icon$/, /^videos\.\d+\.(url|youtube|facebook|drive)$/, /^packages\.\d+\.(price|hot)$/, /^clients$/, /^sections\./, /^socials\.\d+\.url$/, /^settings\.(articlesContactImage|whatsapp|phone|email|map|siteUrl)$/, /^logo\.image$/, /^favicon$/, /^seo\.shareImage$/];
+const SHARED = [/^hero\.eyebrow$/, /^hero\.image$/, /^about\.image$/, /^works\.\d+\.(photos|videos|type)$/, /^services\.\d+\.icon$/, /^videos\.\d+\.(url|youtube|facebook|drive)$/, /^packages\.\d+\.(price|hot)$/, /^clients$/, /^sections\./, /^socials\.\d+\.url$/, /^settings\.(articlesContactImage|mapCoords|whatsapp|phone|email|map|siteUrl)$/, /^logo\.image$/, /^favicon$/, /^seo\.shareImage$/];
 const isShared = (p) => SHARED.some((r) => r.test(p));
 const mergeEn = (a, e, p = '') => {
   if (isShared(p)) return a;
@@ -306,7 +306,7 @@ ${ldList.map((x) => `<script type="application/ld+json">${JSON.stringify(x).repl
 <div class="ow" dir="${s.dir}" lang="${lang}">
   ${topbar(p)}
   <main class="ow-page${cls ? ' ' + cls : ''}">${inner}</main>
-  ${(() => { const ci = d.settings.articlesContactImage; if (!(p || '').startsWith('/articles') || !ci || !fileOk(ci)) return `<section class="ow-sec ow-alt ow-contact"><h2>${s.talkWa}</h2><p>${s.ready}</p>${btn(s.waBtn)}</section>`; return `<section class="ow-sec ow-alt ow-contact ow-contact-img"><img class="ow-cimg-pic" src="${esc(ci)}" alt="" loading="lazy" decoding="async" aria-hidden="true">${logoOk ? `<img class="ow-cimg-logo" src="${esc(d.logo.image)}" alt="" aria-hidden="true">` : ''}<h2>${s.talkWa}</h2><p>${s.ready}</p>${btn(s.waBtn)}</section>`; })()}
+  ${(() => { if (/^\/(faq|about|privacy)(\/|$)/.test(p || '')) { const fci = d.settings.articlesContactImage; const fimg = fci && fileOk(fci); return `<section class="ow-sec ow-alt ow-contact${fimg ? ' ow-contact-img' : ''}">${fimg ? `<img class="ow-cimg-pic" src="${esc(fci)}" alt="" loading="lazy" decoding="async" aria-hidden="true">${logoOk ? `<img class="ow-cimg-logo" src="${esc(d.logo.image)}" alt="" aria-hidden="true">` : ''}` : ''}<h2>${s.talkWa}</h2><p>${s.ready}</p>${btn(s.waBtn)}<dl><dt>${s.phone}</dt><dd dir="ltr"><a href="tel:+${esc(d.settings.whatsapp)}">${esc(d.settings.phone)}</a></dd><dt>${s.address}</dt><dd>${esc(d.settings.address)}</dd><dt>${s.email}</dt><dd dir="ltr">${esc(d.settings.email)}</dd></dl><div class="ow-social"><a ${ext(d.settings.map)}>${SOCIAL_ICONS.map}<span>${s.map}</span></a>${d.socials.map((x) => socialLink(x, ext)).join('')}</div></section>`; } const ci = d.settings.articlesContactImage; if (!/^\/(articles|tags|contact)(\/|$)/.test(p || '') || !ci || !fileOk(ci)) return `<section class="ow-sec ow-alt ow-contact"><h2>${s.talkWa}</h2><p>${s.ready}</p>${btn(s.waBtn)}</section>`; return `<section class="ow-sec ow-alt ow-contact ow-contact-img"><img class="ow-cimg-pic" src="${esc(ci)}" alt="" loading="lazy" decoding="async" aria-hidden="true">${logoOk ? `<img class="ow-cimg-logo" src="${esc(d.logo.image)}" alt="" aria-hidden="true">` : ''}<h2>${s.talkWa}</h2><p>${s.ready}</p>${btn(s.waBtn)}</section>`; })()}
   ${footerHtml(p)}
 </div>
 ${menuJs}
@@ -332,9 +332,9 @@ ${menuJs}
   ${articlesSec}
   ${faqs.length ? sec('', 'faq', t.faq, faqHtml + `<p><a class="ow-link" href="${url('/faq/')}">${s.allFaq}</a></p>`) : ''}
   ${(() => { const ai = d.about.image && fileOk(d.about.image); return sec('ow-alt' + (ai ? ' ow-about-has-img' : ''), 'about', t.about, (ai ? `<img class="ow-about-pic" src="${esc(d.about.image)}" alt="" loading="lazy" decoding="async" aria-hidden="true">${logoOk ? `<img class="ow-about-logo" src="${esc(d.logo.image)}" alt="" aria-hidden="true">` : ''}` : '') + `<p class="ow-about">${esc(d.about.text)}</p>`); })()}
-  ${on('contact') ? `<section class="ow-sec ow-contact" id="contact"><h2>${esc(t.contact)}</h2><p>${s.readyWa}</p>${btn(s.waBtn)}
+  ${on('contact') ? (() => { const mc = String(d.settings.mapCoords || '').replace(/\s/g, ''); const mapOk = /^-?\d{1,3}(\.\d+)?,-?\d{1,3}(\.\d+)?$/.test(mc); const info = `<h2>${esc(t.contact)}</h2><p>${s.readyWa}</p>${btn(s.waBtn)}
     <dl><dt>${s.phone}</dt><dd dir="ltr"><a href="tel:+${esc(d.settings.whatsapp)}">${esc(d.settings.phone)}</a></dd><dt>${s.address}</dt><dd>${esc(d.settings.address)}</dd><dt>${s.email}</dt><dd dir="ltr">${esc(d.settings.email)}</dd></dl>
-    <div class="ow-social"><a ${ext(d.settings.map)}>${SOCIAL_ICONS.map}<span>${s.map}</span></a>${d.socials.map((x) => socialLink(x, ext)).join('')}</div></section>` : ''}
+    <div class="ow-social"><a ${ext(d.settings.map)}>${SOCIAL_ICONS.map}<span>${s.map}</span></a>${d.socials.map((x) => socialLink(x, ext)).join('')}</div>`; return mapOk ? `<section class="ow-sec ow-contact ow-contact-map" id="contact"><div class="ow-cm-info">${info}</div><div class="ow-map"><iframe src="https://maps.google.com/maps?q=${mc}&z=17&output=embed" title="${esc(s.map)}" loading="lazy" referrerpolicy="no-referrer-when-downgrade" sandbox="allow-scripts allow-same-origin"></iframe><span class="ow-pin" aria-hidden="true"></span><span class="ow-pinl" aria-hidden="true">${esc(s.brand)}</span></div></section>` : `<section class="ow-sec ow-contact" id="contact">${info}</section>`; })() : ''}
   </main>
   ${footerHtml('/')}<a class="ow-float" ${ext(wa)}>${s.floatWa}</a>
 </div>
