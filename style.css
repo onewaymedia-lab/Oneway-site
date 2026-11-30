@@ -597,3 +597,7 @@ html[data-theme="light"] #packages .ow-card.ow-hot{border-color:#e4e4e7}
 .ow-fsoc a{width:42px;height:42px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;color:#fff;text-decoration:none}
 .ow-fsoc a svg{width:21px;height:21px}
 .ow-fsoc a:hover{transform:translateY(-2px);filter:brightness(1.12)}
+.ow-clients .ow-marquee{overflow-x:auto;overflow-y:hidden;scrollbar-width:none;-webkit-overflow-scrolling:touch;cursor:grab}
+.ow-clients .ow-marquee::-webkit-scrollbar{display:none}
+.ow-clients .ow-marquee.ow-drag{cursor:grabbing;user-select:none}
+.ow-clients .ow-track{animation:none;will-change:auto}
