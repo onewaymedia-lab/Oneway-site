@@ -75,6 +75,18 @@
   {
    "name": "Cisco",
    "logo": "/uploads/client-cisco.png"
+  },
+  {
+   "name": "Egy Bull",
+   "logo": "/uploads/client-egybull.png"
+  },
+  {
+   "name": "Adults Swimming Academy",
+   "logo": "/uploads/client-asa.png"
+  },
+  {
+   "name": "NTRA الجهاز القومي لتنظيم الاتصالات",
+   "logo": "/uploads/client-ntra.png"
   }
  ]
 }
