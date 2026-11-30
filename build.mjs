@@ -143,11 +143,43 @@ const mergeEn = (a, e, p = '') => {
 const artTags = (a) => (Array.isArray(a.tags) ? a.tags : []).map((t) => String(t || '').trim()).filter(Boolean);
 const tslug = (t) => t.replace(/\s+/g, '-').replace(/[\/\\?#%&]/g, '');
 const tagMapOf = (list) => { const m = new Map(); for (const a of list) for (const tg of artTags(a)) { if (!m.has(tg)) m.set(tg, []); m.get(tg).push(a); } return m; };
+// ---------- events section (Arabic only): paths ----------
+const EV_SEC = { x: ['exhibitions', 'معارض ومؤتمرات'], s: ['championships', 'البطولات الرياضية'] };
+const evOf = (d) => { const e = d && d.events; if (!e || !Array.isArray(e.items)) return null; const groups = (d.eventGroups || []).filter((g) => g && g.id && g.slug); const items = e.items.filter((i) => i && i.slug && i.name && groups.some((g) => g.id === i.group)); return items.length ? { groups, items } : null; };
+const evPaths = (ev) => { const out = ['/events/', '/events/exhibitions/', '/events/championships/']; for (const g of ev.groups) { if (ev.items.filter((i) => i.group === g.id).length >= 3) out.push(`/events/${EV_SEC[g.kind][0]}/${g.slug}/`); } for (const i of ev.items) out.push(`/events/${i.slug}/`); return out; };
 // which paths (without language prefix) exist per language
+
+// Internal keyword links: first occurrence of each phrase per page, only in body paragraphs/list items of article and event pages (never headings, links, buttons).
+const autoLink = (html, rel, items) => {
+  if (!items.length || !(rel.startsWith('articles/') || rel.startsWith('events/')) || rel === 'articles/index.html' || /^articles\/tags/.test(rel)) return html;
+  const self = '/' + rel.replace(/index\.html$/, '');
+  const list = items.filter((i) => i && i.phrase && i.target && i.target !== self).sort((a, b) => b.phrase.length - a.phrase.length);
+  if (!list.length) return html;
+  const esc2 = (t) => t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  const re = new RegExp(list.map((i) => esc2(i.phrase)).join('|'), 'g');
+  const map = new Map(list.map((i) => [i.phrase, i.target]));
+  const used = new Set();
+  const SKIP = new Set(['a', 'h1', 'h2', 'h3', 'h4', 'h5', 'h6', 'button', 'script', 'style', 'svg', 'nav', 'header', 'footer', 'aside', 'title', 'head', 'label', 'figcaption']);
+  const OK = new Set(['p', 'li', 'span']);
+  const VOID = new Set(['br', 'img', 'hr', 'input', 'meta', 'link', 'source', 'path']);
+  const stack = [];
+  return html.split(/(<[^>]+>)/).map((tok) => {
+    if (tok[0] === '<') {
+      const m = tok.match(/^<(\/?)([a-zA-Z0-9]+)([^>]*)>/); if (!m) return tok;
+      const n = m[2].toLowerCase();
+      if (VOID.has(n) || /\/>$/.test(tok)) return tok;
+      if (m[1]) { const k = stack.lastIndexOf(n); if (k >= 0) stack.length = k; } else stack.push(n);
+      return tok;
+    }
+    if (!tok.trim() || stack.some((n) => SKIP.has(n)) || !stack.some((n) => OK.has(n))) return tok;
+    if (stack.includes('div') && false) return tok;
+    return tok.replace(re, (ph) => { if (used.has(ph)) return ph; used.add(ph); return `<a class="ow-al" href="${map.get(ph)}">${ph}</a>`; });
+  }).join('');
+};
 const PATHS = {};
 for (const lang of LANGS) {
   const x = DATA[lang];
-  PATHS[lang] = new Set(['/', ...x.pages.map((p) => `/${p.slug}/`), '/articles/', ...(x.faqs.length ? ['/faq/'] : []), ...x.articles.map((a) => `/articles/${a.slug}/`), ...[...tagMapOf(x.articles).keys()].map((tg) => `/tags/${encodeURIComponent(tslug(tg))}/`)]);
+  PATHS[lang] = new Set(['/', ...x.pages.map((p) => `/${p.slug}/`), '/articles/', ...(x.faqs.length ? ['/faq/'] : []), ...x.articles.map((a) => `/articles/${a.slug}/`), ...[...tagMapOf(x.articles).keys()].map((tg) => `/tags/${encodeURIComponent(tslug(tg))}/`), ...(lang === 'ar' && evOf(x.d) ? evPaths(evOf(x.d)) : [])]);
 }
 const alternates = (p) => LANGS.filter((l) => PATHS[l].has(p));
 const hreflangTags = (p) => {
@@ -173,7 +205,16 @@ function buildLang(lang) {
   const other = s.switchLang;
   const { d, articles, pages, faqs } = DATA[lang];
   const outDir = path.join('dist', P);
-  const w = (rel, content) => { const f = path.join(outDir, rel); fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, content); };
+  const extLinks = (html) => html.replace(/<a\s[^>]*>/gi, (tag) => {
+    const m = tag.match(/\shref="(https?:\/\/[^"]*)"/i); if (!m) return tag;
+    let host = ''; try { host = new URL(m[1]).host; } catch { return tag; }
+    let own = ''; try { own = new URL(SITE).host; } catch {}
+    if (host === own) return tag;
+    const nf = /\srel="[^"]*nofollow/i.test(tag);
+    const t = tag.replace(/\s(target|rel)="[^"]*"/gi, '');
+    return t.slice(0, -1) + ` target="_blank" rel="nofollow noopener noreferrer">`;
+  });
+  const w = (rel, content) => { const f = path.join(outDir, rel); fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, (typeof content === 'string' && rel.endsWith('.html')) ? extLinks(lang === 'ar' ? autoLink(content, rel, (DATA.ar.d.autolinks || [])) : content) : content); };
   const url = (p) => P + p;
   const switchHref = (p) => (PATHS[other].has(p) ? PFX[other] + p : PFX[other] + '/');
   const switcher = (p) => `<a class="ow-lang" href="${switchHref(p)}" hreflang="${other}" lang="${other}">${s.switchLabel}</a>`;
@@ -269,7 +310,7 @@ function buildLang(lang) {
   })() : '';
   const faqHtml = faqs.map((f) => `<details class="ow-faq"><summary>${esc(f.q)}</summary><p>${esc(f.a)}</p></details>`).join('');
 
-  const head2 = ({ ttl, dsc, p, type = 'website', image = '', ldList = [] }) => `<!doctype html>
+  const head2 = ({ ttl, dsc, p, type = 'website', image = '', ldList = [], noindex = false }) => `<!doctype html>
 <html lang="${lang}" dir="${s.dir}">
 <head>
 <meta charset="utf-8">
@@ -277,6 +318,7 @@ function buildLang(lang) {
 <title>${esc(ttl)}</title>
 <meta name="description" content="${esc(dsc)}">
 <link rel="canonical" href="${SITE}${url(p)}">
+${noindex ? '<meta name="robots" content="noindex,follow">' : ''}
 ${hreflangTags(p)}
 ${d.favicon ? `<link rel="icon" href="${esc(d.favicon)}">` : ''}
 <meta property="og:type" content="${type}">
@@ -293,20 +335,26 @@ ${ldList.map((x) => `<script type="application/ld+json">${JSON.stringify(x).repl
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap">
 <link rel="stylesheet" href="/style.css">
+<script>try{if(localStorage.getItem('ow-theme')==='light')document.documentElement.setAttribute('data-theme','light')}catch(e){}</script>
 </head>`;
-  const footerHtml = (p) => `<footer class="ow-foot"><nav class="ow-fnav"><a href="${url('/about/')}">${s.about}</a><a href="${url('/articles/')}">${s.articles}</a>${faqs.length ? `<a href="${url('/faq/')}">${s.faq}</a>` : ''}<a href="${url('/contact/')}">${s.contact}</a><a href="${url('/privacy/')}">${s.privacy}</a>${switcher(p)}</nav>© ${esc(s.brand)} 2026</footer>`;
+  const footerHtml = (p) => `<footer class="ow-foot"><nav class="ow-fnav"><a href="${url('/about/')}">${s.about}</a><a href="${url('/articles/')}">${s.articles}</a>${faqs.length ? `<a href="${url('/faq/')}">${s.faq}</a>` : ''}${(lang === 'ar' && evOf(d)) ? `<a href="${url('/events/')}">فعاليات مصر</a>` : ''}<a href="${url('/contact/')}">${s.contact}</a><a href="${url('/privacy/')}">${s.privacy}</a>${switcher(p)}</nav>© ${esc(s.brand)} 2026</footer>`;
+  const ICO = { home: '<path d="M3 11l9-8 9 8M5 10v10h5v-6h4v6h5V10"/>', services: '<rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/>', work: '<rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10 9.5v5l4.5-2.5z"/>', packages: '<path d="M20 12l-8 8-9-9V3h8z"/><circle cx="7.5" cy="7.5" r="1.2"/>', clients: '<circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.6-3.6 3.2-5.5 6.5-5.5s5.9 1.9 6.5 5.5M16 4.8a3.5 3.5 0 010 6.4M18.5 14.8c1.7.7 2.8 2.4 3 5.2"/>', articles: '<path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5M9 13h7M9 17h7"/>', faq: '<circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 114 2c-.9.6-1.5 1.1-1.5 2.3M12 17.2v.1"/>', about: '<circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.1"/>', events: '<rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/>', contact: '<path d="M21 12a8 8 0 01-11.6 7.1L4 20l1-4.6A8 8 0 1121 12z"/>' };
+  const SUB = lang === 'ar' ? { home: 'ابدأ من هنا', services: 'بنعمل إيه بالظبط', work: 'فيديوهات وصور من شغلنا', packages: 'اختار اللي يناسب حدثك', clients: 'شركات اشتغلنا معاها', articles: 'نصايح وأخبار', faq: 'إجابات سريعة', about: 'تعرّف علينا', contact: 'كلمنا على واتساب', events: 'معارض وبطولات في مصر' } : { home: 'Start here', services: 'What we do', work: 'Videos and photos from our work', packages: 'Pick what fits your event', clients: 'Companies we have worked with', articles: 'Tips and news', faq: 'Quick answers', about: 'Get to know us', contact: 'Message us on WhatsApp' };
+  const THEME_L = lang === 'ar' ? ['تبديل بين الوضع الفاتح والداكن'] : ['Switch between light and dark mode'];
   const topbar = (p) => {
-    const L = (href, label) => `<a href="${href}">${esc(label)}</a>`;
-    const items = [L(url('/'), s.home), on('services') ? L(url('/') + '#services', s.mServices) : '', on('work') ? L(url('/') + '#work', s.mWork) : '', on('packages') ? L(url('/') + '#packages', s.mPackages) : '', (on('clients') && d.clients && d.clients.length ? L(url('/') + '#clients', s.mClients || t.clients) : ''), on('articles') ? L(url('/articles/'), s.articles) : '', on('faq') && faqs.length ? L(url('/faq/'), s.faq) : '', on('about') ? L(url('/about/'), s.about) : '', on('contact') ? L(url('/contact/'), s.contact) : ''].filter(Boolean).join('');
-    return `<header class="ow-top"><a href="${url('/')}" class="ow-brand">${logo}</a><div class="ow-topr">${switcher(p)}<details class="ow-menu"><summary aria-label="${s.menu}"><span class="ow-burger" aria-hidden="true"></span><span class="ow-menutxt">${s.menu}</span></summary><nav aria-label="${s.menu}">${items}</nav></details></div></header>`;
+    const L = (href, label, k) => `<a href="${href}"><span class="ow-mi" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">${ICO[k]}</svg></span><span class="ow-mt"><b>${esc(label)}</b><small>${esc(SUB[k])}</small></span></a>`;
+    const items = [L(url('/'), s.home, 'home'), on('services') ? L(url('/') + '#services', s.mServices, 'services') : '', on('work') ? L(url('/') + '#work', s.mWork, 'work') : '', on('packages') ? L(url('/') + '#packages', s.mPackages, 'packages') : '', (on('clients') && d.clients && d.clients.length ? L(url('/') + '#clients', s.mClients || t.clients, 'clients') : ''), on('articles') ? L(url('/articles/'), s.articles, 'articles') : '', on('faq') && faqs.length ? L(url('/faq/'), s.faq, 'faq') : '', (lang === 'ar' && evOf(d)) ? L(url('/events/'), 'فعاليات مصر', 'events') : '', on('about') ? L(url('/about/'), s.about, 'about') : '', on('contact') ? L(url('/contact/'), s.contact, 'contact') : ''].filter(Boolean).join('');
+    const themeBtn = `<button type="button" class="ow-theme" aria-label="${THEME_L[0]}"><svg class="ow-t-moon" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 019.5 4 8.5 8.5 0 1020 14.5z"/></svg><svg class="ow-t-sun" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>`;
+    return `<header class="ow-top"><a href="${url('/')}" class="ow-brand">${logo}</a><div class="ow-topr">${switcher(p)}${themeBtn}<details class="ow-menu"><summary aria-label="${s.menu}"><span class="ow-burger" aria-hidden="true"></span><span class="ow-menutxt">${s.menu}</span></summary><nav aria-label="${s.menu}">${items}</nav></details></div></header>`;
   };
-  const menuJs = `<script>(function(){var m=document.querySelector('.ow-menu');if(!m)return;m.addEventListener('click',function(e){if(e.target.closest('nav a'))m.open=false});document.addEventListener('click',function(e){if(m.open&&!m.contains(e.target))m.open=false});document.addEventListener('keydown',function(e){if(e.key==='Escape'&&m.open){m.open=false;m.querySelector('summary').focus()}})})();</script>`
+  const menuJs = `<script>(function(){var h=document.documentElement,t=document.querySelector('.ow-theme');if(!t)return;t.addEventListener('click',function(){var l=h.getAttribute('data-theme')==='light';if(l)h.removeAttribute('data-theme');else h.setAttribute('data-theme','light');try{localStorage.setItem('ow-theme',l?'dark':'light')}catch(e){}})})();</script><script>(function(){var m=document.querySelector('.ow-menu');if(!m)return;m.addEventListener('click',function(e){if(e.target.closest('nav a'))m.open=false});document.addEventListener('click',function(e){if(m.open&&!m.contains(e.target))m.open=false});document.addEventListener('keydown',function(e){if(e.key==='Escape'&&m.open){m.open=false;m.querySelector('summary').focus()}})})();</script>`
     + `<script>(function(){var b=document.createElement('button');b.type='button';b.className='ow-top-btn';b.setAttribute('aria-label','${s.toTop}');b.innerHTML='<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg>';document.body.appendChild(b);function u(){b.classList.toggle('ow-show',(window.pageYOffset||document.documentElement.scrollTop)>500)}window.addEventListener('scroll',u,{passive:true});u();b.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'})});})();</script>`;
   const shell = (inner, p, cls = '') => `<body>
 <div class="ow" dir="${s.dir}" lang="${lang}">
   ${topbar(p)}
   <main class="ow-page${cls ? ' ' + cls : ''}">${inner}</main>
-  ${(() => { if (/^\/(faq|about|privacy)(\/|$)/.test(p || '')) { const fci = d.settings.articlesContactImage; const fimg = fci && fileOk(fci); return `<section class="ow-sec ow-alt ow-contact${fimg ? ' ow-contact-img' : ''}">${fimg ? `<img class="ow-cimg-pic" src="${esc(fci)}" alt="" loading="lazy" decoding="async" aria-hidden="true">${logoOk ? `<img class="ow-cimg-logo" src="${esc(d.logo.image)}" alt="" aria-hidden="true">` : ''}` : ''}<h2>${s.talkWa}</h2><p>${s.ready}</p>${btn(s.waBtn)}<dl><dt>${s.phone}</dt><dd dir="ltr"><a href="tel:+${esc(d.settings.whatsapp)}">${esc(d.settings.phone)}</a></dd><dt>${s.address}</dt><dd>${esc(d.settings.address)}</dd><dt>${s.email}</dt><dd dir="ltr">${esc(d.settings.email)}</dd></dl><div class="ow-social"><a ${ext(d.settings.map)}>${SOCIAL_ICONS.map}<span>${s.map}</span></a>${d.socials.map((x) => socialLink(x, ext)).join('')}</div></section>`; } const ci = d.settings.articlesContactImage; if (!/^\/(articles|tags|contact)(\/|$)/.test(p || '') || !ci || !fileOk(ci)) return `<section class="ow-sec ow-alt ow-contact"><h2>${s.talkWa}</h2><p>${s.ready}</p>${btn(s.waBtn)}</section>`; return `<section class="ow-sec ow-alt ow-contact ow-contact-img"><img class="ow-cimg-pic" src="${esc(ci)}" alt="" loading="lazy" decoding="async" aria-hidden="true">${logoOk ? `<img class="ow-cimg-logo" src="${esc(d.logo.image)}" alt="" aria-hidden="true">` : ''}<h2>${s.talkWa}</h2><p>${s.ready}</p>${btn(s.waBtn)}</section>`; })()}
+  ${(() => { if (/^\/events(\/|$)/.test(p || '')) return ''; if (/^\/(faq|about|privacy)(\/|$)/.test(p || '')) { const fci = d.settings.articlesContactImage; const fimg = fci && fileOk(fci); return `<section class="ow-sec ow-alt ow-contact${fimg ? ' ow-contact-img' : ''}">${fimg ? `<img class="ow-cimg-pic" src="${esc(fci)}" alt="" loading="lazy" decoding="async" aria-hidden="true"><img class="ow-cimg-pic ow-cp" src="/uploads/contact-light.jpg" alt="" loading="lazy" decoding="async" aria-hidden="true">${logoOk ? `<img class="ow-cimg-logo" src="${esc(d.logo.image)}" alt="" aria-hidden="true"><img class="ow-cimg-logo ow-cl" src="/uploads/logo-light.png" alt="" aria-hidden="true">` : ''}` : ''}<h2>${s.talkWa}</h2><p>${s.ready}</p>${btn(s.waBtn)}<dl><dt>${s.phone}</dt><dd dir="ltr"><a href="tel:+${esc(d.settings.whatsapp)}">${esc(d.settings.phone)}</a></dd><dt>${s.address}</dt><dd>${esc(d.settings.address)}</dd><dt>${s.email}</dt><dd dir="ltr">${esc(d.settings.email)}</dd></dl><div class="ow-social"><a ${ext(d.settings.map)}>${SOCIAL_ICONS.map}<span>${s.map}</span></a>${d.socials.map((x) => socialLink(x, ext)).join('')}</div></section>`; } const ci = d.settings.articlesContactImage; if (!/^\/(articles|tags|contact)(\/|$)/.test(p || '') || !ci || !fileOk(ci)) return `<section class="ow-sec ow-alt ow-contact"><h2>${s.talkWa}</h2><p>${s.ready}</p>${btn(s.waBtn)}</section>`; return `<section class="ow-sec ow-alt ow-contact ow-contact-img"><img class="ow-cimg-pic" src="${esc(ci)}" alt="" loading="lazy" decoding="async" aria-hidden="true"><img class="ow-cimg-pic ow-cp" src="/uploads/contact-light.jpg" alt="" loading="lazy" decoding="async" aria-hidden="true">${logoOk ? `<img class="ow-cimg-logo" src="${esc(d.logo.image)}" alt="" aria-hidden="true"><img class="ow-cimg-logo ow-cl" src="/uploads/logo-light.png" alt="" aria-hidden="true">` : ''}<h2>${s.talkWa}</h2><p>${s.ready}</p>${btn(s.waBtn)}</section>`; })()}
+  ${(()=>`<section class="ow-band"><h2>${lang==='ar'?'فكرتك تستاهل تتصوّر صح':'Your idea deserves to be shot right'}</h2><p>${lang==='ar'?'احجز دلوقتي تصويرك مع ون واي ميديا':'Book your shoot with OneWay Media'}</p><div class="ow-band-b"><a class="ow-btn" ${ext(wa)}>${lang==='ar'?'احجز دلوقتي':'Book now'}</a></div></section>`)()}
   ${footerHtml(p)}${/^\/articles\/[^/]+\/?$/.test(p || '') ? `<a class="ow-float" ${ext(wa)}>${s.floatWa}</a>` : ''}
 </div>
 ${menuJs}
@@ -320,7 +368,7 @@ ${menuJs}
 <body>
 <div class="ow" dir="${s.dir}" lang="${lang}">
   ${topbar('/')}
-  <header class="ow-hero${d.hero.image ? ' ow-hero-has-img' : ''}">${d.hero.image ? `<img class="ow-hero-img" src="${esc(d.hero.image)}" alt="" loading="eager" decoding="async" aria-hidden="true">${logoOk ? `<img class="ow-hero-logo" src="${esc(d.logo.image)}" alt="" aria-hidden="true">` : ''}` : ''}${(() => { const e = d.hero.eyebrow === undefined ? 'OneWay Media Production' : String(d.hero.eyebrow || '').trim(); if (!e) return ''; const w = e.split(/\s+/); return `<div class="ow-eyebrow" dir="ltr" lang="en"><span>${esc(w[0])}</span>${w[1] ? ` <span class="ow-er">${esc(w[1])}</span>` : ''}${w.length > 2 ? ` <span class="ow-ew">${esc(w.slice(2).join(' '))}</span>` : ''}</div>`; })()}<h1>${(() => { const bd = '<span class="ow-live"><i aria-hidden="true"></i>LIVE</span>'; const t = esc(d.hero.title); return t.includes('{live}') ? t.replace(/\{live\}/g, bd) : t.replace(/(^|\s)(و?نبث|stream)(?=\s|$)/i, (m, sp, w) => sp + bd + ' ' + w); })()}</h1><p>${esc(d.hero.text)}</p><div class="ow-cta">${btn(d.hero.button)}<a class="ow-btn2" href="#work">${s.seeWork}</a></div></header>
+  <header class="ow-hero${d.hero.image ? ' ow-hero-has-img' : ''}"><picture class="ow-hero-light" aria-hidden="true"><source media="(min-width:720px)" srcset="/uploads/hero-light-desktop.jpg"><img src="/uploads/hero-light-mobile.jpg" alt="" loading="eager" decoding="async"></picture>${d.hero.image ? `<img class="ow-hero-img" src="${esc(d.hero.image)}" alt="" loading="eager" decoding="async" aria-hidden="true">${logoOk ? `<img class="ow-hero-logo" src="${esc(d.logo.image)}" alt="" aria-hidden="true">` : ''}` : ''}${(() => { const e = d.hero.eyebrow === undefined ? 'OneWay Media Production' : String(d.hero.eyebrow || '').trim(); if (!e) return ''; const w = e.split(/\s+/); return `<div class="ow-eyebrow" dir="ltr" lang="en"><span>${esc(w[0])}</span>${w[1] ? ` <span class="ow-er">${esc(w[1])}</span>` : ''}${w.length > 2 ? ` <span class="ow-ew">${esc(w.slice(2).join(' '))}</span>` : ''}</div>`; })()}<h1>${(() => { const bd = '<span class="ow-live"><i aria-hidden="true"></i>LIVE</span>'; const t = esc(d.hero.title); return t.includes('{live}') ? t.replace(/\{live\}/g, bd) : t.replace(/(^|\s)(و?نبث|stream)(?=\s|$)/i, (m, sp, w) => sp + bd + ' ' + w); })()}</h1><p>${esc(d.hero.text)}</p><div class="ow-cta">${btn(d.hero.button)}<a class="ow-btn2" href="#work">${s.seeWork}</a></div></header>
   <main>
   ${sec('', 'services', t.services, `<div class="ow-grid">${d.services.map((x) => `<div class="ow-card ow-svc"><span class="ow-icon">${ICONS[x.icon] || ICONS.video}</span><h3>${esc(x.name)}</h3><p>${esc(x.text)}</p></div>`).join('')}</div>`)}
   ${sec('ow-alt', 'work', t.work, works)}
@@ -336,6 +384,7 @@ ${menuJs}
     <dl><dt>${s.phone}</dt><dd dir="ltr"><a href="tel:+${esc(d.settings.whatsapp)}">${esc(d.settings.phone)}</a></dd><dt>${s.address}</dt><dd>${esc(d.settings.address)}</dd><dt>${s.email}</dt><dd dir="ltr">${esc(d.settings.email)}</dd></dl>
     <div class="ow-social"><a ${ext(d.settings.map)}>${SOCIAL_ICONS.map}<span>${s.map}</span></a>${d.socials.map((x) => socialLink(x, ext)).join('')}</div>`; return mapOk ? `<section class="ow-sec ow-contact ow-contact-map" id="contact"><div class="ow-cm-info">${info}</div><div class="ow-map"><iframe src="https://maps.google.com/maps?q=${mc}&z=17&output=embed" title="${esc(s.map)}" loading="lazy" referrerpolicy="no-referrer-when-downgrade" sandbox="allow-scripts allow-same-origin"></iframe><span class="ow-pin" aria-hidden="true"></span><span class="ow-pinl" aria-hidden="true">${esc(s.brand)}</span></div></section>` : `<section class="ow-sec ow-contact" id="contact">${info}</section>`; })() : ''}
   </main>
+  ${(()=>`<section class="ow-band"><h2>${lang==='ar'?'فكرتك تستاهل تتصوّر صح':'Your idea deserves to be shot right'}</h2><p>${lang==='ar'?'احجز دلوقتي تصويرك مع ون واي ميديا':'Book your shoot with OneWay Media'}</p><div class="ow-band-b"><a class="ow-btn" ${ext(wa)}>${lang==='ar'?'احجز دلوقتي':'Book now'}</a></div></section>`)()}
   ${footerHtml('/')}<a class="ow-float" ${ext(wa)}>${s.floatWa}</a>
 </div>
 ${(d.works.some((w)=>(w.photos||[]).length) || d.reviews.some((r)=>r.image)) ? `<script>(function(){var rtl=document.documentElement.dir==='rtl'||document.querySelector('.ow').dir==='rtl';var L=${JSON.stringify({c:s.lbClose,n:s.lbNext,p:s.lbPrev,o:s.lbOf})};var g=[],i=0,box,im,ct,th,last,x0=null,tk=null;
@@ -353,8 +402,7 @@ function close(){box.hidden=true;document.documentElement.classList.remove('ow-l
 document.addEventListener('click',function(e){var t=e.target;if(t.matches&&t.matches('img[data-lb]'))open(t);else if(t.closest&&t.closest('.ow-shotv')){var f=t.closest('.ow-shot'),m=f&&f.querySelector('img[data-lb]');if(m)open(m)}else if(t.closest&&t.closest('.ow-album')){var f2=t.closest('.ow-album'),m2=f2&&f2.querySelector('img[data-lb]');if(m2)open(m2)}});
 document.addEventListener('keydown',function(e){var t=e.target;if((e.key==='Enter'||e.key===' ')&&t.matches&&t.matches('img[data-lb]')){e.preventDefault();open(t)}});})();</script>
 ` : ''}
-<script>document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('.ow-ytlink');if(!a)return;e.preventDefault();var f=document.createElement('iframe');f.src=a.dataset.dr?'https://drive.google.com/file/d/'+a.dataset.dr+'/preview':a.dataset.fb?'https://www.facebook.com/plugins/video.php?href='+a.dataset.fb+'&show_text=false&autoplay=true':'https://www.youtube-nocookie.com/embed/'+a.dataset.yt+'?autoplay=1&rel=0&modestbranding=1&playsinline=1&iv_load_policy=3';f.setAttribute('sandbox','allow-scripts allow-same-origin allow-presentation');f.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen';f.setAttribute('allowfullscreen','');f.referrerPolicy='strict-origin-when-cross-origin';f.title='${s.ytTitle}';f.className='ow-ytframe'+(a.dataset.dr?' ow-drframe':'');document.querySelectorAll('.ow-vwrap').forEach(function(w){if(w._orig){w.replaceWith(w._orig);}});var w=document.createElement('div');w.className='ow-vwrap';w._orig=a;var fb=document.createElement('button');fb.type='button';fb.className='ow-fsbtn';fb.setAttribute('aria-label','${s.dir === 'rtl' ? 'ملء الشاشة' : 'Fullscreen'}');fb.innerHTML='<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>';w.appendChild(f);w.appendChild(fb);a.replaceWith(w);});(function(){var de=document.documentElement;function off(){var w=document.querySelector('.ow-vwrap.ow-fs');if(w){w.classList.remove('ow-fs');}de.classList.remove('ow-fs-lock');if(document.fullscreenElement&&document.exitFullscreen){document.exitFullscreen().catch(function(){});}}document.addEventListener('click',function(e){var bt=e.target.closest&&e.target.closest('.ow-fsbtn');if(!bt)return;var w=bt.parentNode;if(w.classList.contains('ow-fs')){off();return;}w.classList.add('ow-fs');de.classList.add('ow-fs-lock'
-);if(w.requestFullscreen){w.requestFullscreen().catch(function(){});}});document.addEventListener('fullscreenchange',function(){if(!document.fullscreenElement){var w=document.querySelector('.ow-vwrap.ow-fs');if(w){w.classList.remove('ow-fs');de.classList.remove('ow-fs-lock');}}});document.addEventListener('keydown',function(e){if(e.key==='Escape')off();});})();</script>
+<script>document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('.ow-ytlink');if(!a)return;e.preventDefault();var f=document.createElement('iframe');f.src=a.dataset.dr?'https://drive.google.com/file/d/'+a.dataset.dr+'/preview':a.dataset.fb?'https://www.facebook.com/plugins/video.php?href='+a.dataset.fb+'&show_text=false&autoplay=true':'https://www.youtube-nocookie.com/embed/'+a.dataset.yt+'?autoplay=1&rel=0&modestbranding=1&playsinline=1&iv_load_policy=3';f.setAttribute('sandbox','allow-scripts allow-same-origin allow-presentation');f.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen';f.setAttribute('allowfullscreen','');f.referrerPolicy='strict-origin-when-cross-origin';f.title='${s.ytTitle}';f.className='ow-ytframe'+(a.dataset.dr?' ow-drframe':'');document.querySelectorAll('.ow-vwrap').forEach(function(w){if(w._orig){w.replaceWith(w._orig);}});var w=document.createElement('div');w.className='ow-vwrap';w._orig=a;var fb=document.createElement('button');fb.type='button';fb.className='ow-fsbtn';fb.setAttribute('aria-label','${s.dir === 'rtl' ? 'ملء الشاشة' : 'Fullscreen'}');fb.innerHTML='<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>';w.appendChild(f);w.appendChild(fb);a.replaceWith(w);});(function(){var de=document.documentElement;function off(){var w=document.querySelector('.ow-vwrap.ow-fs');if(w){w.classList.remove('ow-fs');}de.classList.remove('ow-fs-lock');if(document.fullscreenElement&&document.exitFullscreen){document.exitFullscreen().catch(function(){});}}document.addEventListener('click',function(e){var bt=e.target.closest&&e.target.closest('.ow-fsbtn');if(!bt)return;var w=bt.parentNode;if(w.classList.contains('ow-fs')){off();return;}w.classList.add('ow-fs');de.classList.add('ow-fs-lock');if(w.requestFullscreen){w.requestFullscreen().catch(function(){});}});document.addEventListener('fullscreenchange',function(){if(!document.fullscreenElement){var w=document.querySelector('.ow-vwrap.ow-fs');if(w){w.classList.remove('ow-fs');de.classList.remove('ow-fs-lock');}}});document.addEventListener('keydown',function(e){if(e.key==='Escape')off();});})();</script>
 <script>(function(){var rtl='${s.dir}'==='rtl';var T=${s.dir === 'rtl' ? "['السابق','التالي','عرض الباقي']" : "['Previous','Next','Show more']"};var P='<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="';var ic={l:P+'M15 5l-7 7 7 7"/></svg>',r:P+'M9 5l7 7-7 7"/></svg>',d:P+'M5 9l7 7 7-7"/></svg>'};var cars=[];document.querySelectorAll('.ow-vgrid').forEach(function(g){var rl=g.classList.contains('ow-vgrid-reels');var n=g.children.length;if(n<=(rl?2:3))return;var c=document.createElement('div');c.className='ow-car ow-many'+(rl?' ow-car-r':'')+(rl&&n>4?' ow-r4':'');g.parentNode.insertBefore(c,g);c.appendChild(g);function mk(cls,lab,svg){var b=document.createElement('button');b.type='button';b.className=cls;b.setAttribute('aria-label',lab);b.innerHTML=svg;c.appendChild(b);return b;}var bl=mk('ow-arr ow-arr-l',T[0],ic.l),br=mk('ow-arr ow-arr-r',T[1],ic.r),bm=mk('ow-more',T[2],ic.d);function st(){var m=g.scrollWidth-g.clientWidth;var pl=rtl?g.scrollLeft+m:g.scrollLeft;c.classList.toggle('ow-sl',pl>2);c.classList.toggle('ow-sr',pl<m-2);}bl.onclick=function(){g.scrollBy({left:-g.clientWidth*0.8,behavior:'smooth'});};br.onclick=function(){g.scrollBy({left:g.clientWidth*0.8,behavior:'smooth'});};bm.onclick=function(){c.classList.add('ow-open');};g.addEventListener('scroll',st,{passive:true});cars.push(st);st();});window.addEventListener('resize',function(){cars.forEach(function(f){f();});});window.addEventListener('load',function(){cars.forEach(function(f){f();});});})();</script>
 ${menuJs}
 </body>
@@ -411,6 +459,54 @@ ${menuJs}
     const real = faqs.filter((f) => !/[\[\]]/.test(f.q + f.a));
     const fl = real.length ? [{ '@context': 'https://schema.org', '@type': 'FAQPage', inLanguage: lang, mainEntity: real.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) }] : [];
     w('faq/index.html', head2({ ttl: s.faqHead, dsc: s.faqDesc, p: '/faq/', ldList: [...fl, crumbs([[s.home, '/'], [s.faq, '/faq/']])] }) + shell(`<h1>${s.faq}</h1>${faqHtml}`, '/faq/'));
+  }
+
+  // ----- events section (Arabic only) -----
+  if (lang === 'ar' && evOf(d)) {
+    const ev = evOf(d);
+    const gOf = (id) => ev.groups.find((g) => g.id === id);
+    const byGroup = (id) => ev.items.filter((i) => i.group === id);
+    const AM = ['يناير', 'فبراير', 'مارس', 'أبريل', 'مايو', 'يونيو', 'يوليو', 'أغسطس', 'سبتمبر', 'أكتوبر', 'نوفمبر', 'ديسمبر'];
+    const lv = (x) => { const m = String(x || '').match(/^(\d{4})-(\d{2})-(\d{2})/); return m ? `${+m[3]} ${AM[+m[2] - 1]} ${m[1]}` : String(x || ''); };
+    const TYPE = { trade: 'معرض تجاري', public: 'معرض للجمهور', champ: 'بطولة' };
+    const wrapEv = (inner) => `<div class="ev">${inner}</div>`;
+    const crumbHtml = (items) => `<p class="ow-crumb">${items.map(([n, u], i) => (i < items.length - 1 ? `<a href="${url(u)}">${esc(n)}</a>` : esc(n))).join(' / ')}</p>`;
+    const evCard = (i) => `<a class="ev-card" href="${url(`/events/${i.slug}/`)}"><b>${esc(i.name)}</b><small>${esc(i.dates)}</small></a>`;
+    const secName = (k) => EV_SEC[k][1];
+    const evPage = (p, ttl, dsc, crumbItems, inner, { noindex = false, ld2 = [] } = {}) => w(`${p.replace(/^\//, '')}index.html`, head2({ ttl, dsc, p, noindex, ldList: [{ '@context': 'https://schema.org', '@type': 'WebPage', name: ttl, description: dsc, url: SITE + url(p), inLanguage: 'ar-EG' }, crumbs(crumbItems), ...ld2] }) + shell(wrapEv(crumbHtml(crumbItems) + inner), p, 'ow-wide'));
+    const HOME = ['الرئيسية', '/'], EVH = ['فعاليات مصر', '/events/'];
+    const cntX = ev.items.filter((i) => i.kind === 'x').length, cntS = ev.items.filter((i) => i.kind === 's').length;
+    // main page
+    evPage('/events/', 'فعاليات مصر | ' + s.brand, 'معارض ومؤتمرات وبطولات رياضية في مصر بمواعيدها ومصادرها.', [HOME, EVH], `<div class="ev-eb">${esc(s.brand)}</div><h1>فعاليات مصر</h1><p class="ev-sum">معارض ومؤتمرات وبطولات رياضية في مصر، بمواعيدها ومصادرها، ومعاها إزاي ون واي ميديا يقدر يغطيها تصويرًا وبثًا مباشرًا.</p><div class="ev-list"><a class="ev-card" href="${url('/events/exhibitions/')}"><b>معارض ومؤتمرات</b><small>${cntX} فعالية</small></a><a class="ev-card" href="${url('/events/championships/')}"><b>البطولات الرياضية</b><small>${cntS} فعالية</small></a></div>`);
+    // section pages
+    for (const k of ['x', 's']) {
+      const [sl, sn] = EV_SEC[k];
+      const gl = ev.groups.filter((g) => g.kind === k).map((g) => { const n = byGroup(g.id).length; return `<a class="ev-card" href="${url(`/events/${sl}/${g.slug}/`)}"><b>${esc(g.name)}</b><small>${n} فعالية</small></a>`; }).join('');
+      evPage(`/events/${sl}/`, `${sn} في مصر | ${s.brand}`, `${sn} في مصر: مواعيد وأماكن ومنظمين، بمصادرها.`, [HOME, EVH, [sn, `/events/${sl}/`]], `<div class="ev-eb">فعاليات مصر</div><h1>${esc(sn)} في مصر</h1><h2>المجموعات</h2><div class="ev-list">${gl}</div>`);
+    }
+    // group pages (noindex under 3 events; no link to them is needed, they stay reachable from the section page)
+    for (const g of ev.groups) {
+      const rows = byGroup(g.id), [sl, sn] = EV_SEC[g.kind];
+      evPage(`/events/${sl}/${g.slug}/`, `${g.desc} | ${s.brand}`, g.desc, [HOME, EVH, [sn, `/events/${sl}/`], [g.name, `/events/${sl}/${g.slug}/`]], `<div class="ev-eb">${esc(sn)}</div><h1>${esc(g.desc)}</h1><p class="ev-sum">ون واي ميديا شركة تغطية مستقلة. دي الفعاليات اللي قدرنا نتأكد من مواعيدها من مصادر منشورة، وكل صفحة فيها المصدر.</p><h2>الفعاليات (${rows.length})</h2><div class="ev-list">${rows.map(evCard).join('')}</div>`, { noindex: rows.length < 3 });
+    }
+    // event pages
+    for (const i of ev.items) {
+      const g = gOf(i.group), [sl, sn] = EV_SEC[g.kind], ex = g.kind === 'x', p = `/events/${i.slug}/`;
+      const venue = i.venue || 'لم نتأكد من المكان بعد، راجع المصدر';
+      const facts = [['التاريخ', esc(i.dates)], ['المكان', esc(venue)], ...(i.org ? [['المنظم', esc(i.org)]] : []), ['النوع', esc(TYPE[i.type] || '')], ['المجموعة', `<a href="${url(`/events/${sl}/${g.slug}/`)}">${esc(g.name)}</a>`]];
+      const h1 = ex ? `تصوير ${i.name}` : `تصوير وبث مباشر: ${i.name}`;
+      const ttl = `${h1} | ${s.brand}`;
+      const dsc = ex ? `تصوير وتغطية ${i.name} (${i.name_en}): التاريخ، المكان، المنظم، وإزاي ون واي ميديا يقدر يغطي مشاركتك.` : `تصوير وبث مباشر لـ${i.name} (${i.name_en}): التاريخ، المكان، المنظم، وإزاي ون واي ميديا يقدر يغطي البطولة.`;
+      const sum = ex ? `فريق ون واي ميديا يقدر يغطي مشاركتك في ${i.name} بالصور والفيديو ومقاطع ريلز، ويقدر يسلمك محتوى جاهز للنشر.` : `فريق ون واي ميديا يقدر يقدم تصوير وبث مباشر ومقاطع ريلز لـ${i.name} للأندية والاتحادات والرعاة.`;
+      const cov = ex ? [['تصوير الجناح والمنتجات (إن وجدت)', 'صور احترافية للجناح وللمنتجات لو موجودة'], ['فيديو الجناح', 'لقطات وفيديو تعريفي قصير'], ['مقاطع ريلز', 'تصوير بالموبايل وتسليم سريع'], ['لقطات الزوار والعملاء', 'تغطية اللقاءات في الجناح'], ['فيديو ختامي', 'فيديو نهائي بعد انتهاء المعرض'], ['تسليم سريع', 'محتوى جاهز للنشر خلال أيام المعرض']] : [['تصوير وبث مباشر', 'نقل المنافسات بكاميرات متعددة'], ['تصوير المنافسات', 'صور ولقطات اللحظات الحاسمة'], ['مقاطع ريلز بعد كل جولة', 'مقاطع قصيرة جاهزة للنشر'], ['لقطات الفائزين والمتسابقين', 'مقابلات ولقطات منصة التتويج'], ['ملخص يومي', 'فيديو ملخص نهاية كل يوم'], ['فيديو ختامي', 'فيديو نهائي للبطولة']];
+      const aboutGen = `${i.name} (${i.name_en}) ${ex ? (i.type === 'public' ? 'معرض للجمهور' : 'معرض تجاري') : 'بطولة'}${i.org ? `${ex ? '، ينظمه' : '، ينظمها'} ${i.org}` : ''}، وموعده: ${i.dates}.`;
+      const about = i.about && String(i.about).trim() ? i.about : aboutGen;
+      const q = [[`إمتى ${i.name}؟`, i.dates], [`أين يقام ${i.name}؟`, venue], [`هل ون واي ميديا هي منظمة ${i.name}؟`, 'لا، إحنا فريق تصوير مستقل يقدر يغطي مشاركتك، وما عندناش علاقة تنظيمية بالفعالية.'], [`هل يقدر فريق ون واي ميديا يغطي مشاركتي في ${i.name}؟`, 'يقدر، ابعتلنا أيام حضورك على واتساب ونأكد لك التغطية.']];
+      const cta = ex ? `عندك جناح في ${i.name}؟ ابعتلنا أيام حضورك ورقم جناحك، ونأكد لك التغطية على واتساب` : 'ناد أو اتحاد أو راعي؟ كلمنا نحدد معاك خطة التصوير والبث المباشر';
+      const heroSrc = i.image && fileOk(i.image) ? i.image : (ex ? '/uploads/events-hero-exhibitions.jpg' : '/uploads/events-hero-championships.jpg'); const img = heroSrc && fileOk(heroSrc) ? `<div class="ev-hero"><img src="${esc(heroSrc)}" alt="" loading="eager" decoding="async"></div>` : '';
+      const inner = `${img}<div class="ev-eb">${esc(sn)} · ${esc(g.name)}</div><h1>${esc(h1)}</h1><div class="ev-en" dir="ltr">${esc(i.name_en)}</div><p class="ev-sum">${esc(sum)}</p><div class="ev-facts">${facts.map(([k, v]) => `<div class="ev-f"><b>${k}</b>${v}</div>`).join('')}</div>${i.last_verified ? `<div class="ev-ver">آخر مراجعة للبيانات: ${esc(lv(i.last_verified))}</div>` : ''}<div class="ev-ver"><b>المصدر:</b> <a href="${esc(i.source_url)}" rel="nofollow noopener noreferrer" target="_blank">${esc(i.source_label)}</a></div>${i.note ? `<div class="ev-ver ev-flag">تنبيه: ${esc(i.note)}</div>` : ''}<h2>نبذة</h2><p>${esc(about)}</p><h2>${ex ? 'إزاي نقدر نغطي جناحك' : 'إزاي نقدر نغطي البطولة'}</h2><div class="ev-cov">${cov.map(([a, b]) => `<div class="ev-c"><b>${esc(a)}</b>${esc(b)}</div>`).join('')}</div><div class="ev-cta"><p>${esc(cta)}</p>${btn(s.waBtn)}</div><p class="ev-disc">فريق ون واي ميديا شركة تغطية إعلامية مستقلة، وليس منظم الفعالية ولا شريكاً رسمياً لها.</p><h2>أسئلة سريعة</h2><div class="ev-faq">${q.map(([a, b]) => `<div><b>${esc(a)}</b><br><span>${esc(b)}</span></div>`).join('')}</div>`;
+      evPage(p, ttl, dsc, [HOME, EVH, [sn, `/events/${sl}/`], [g.name, `/events/${sl}/${g.slug}/`], [i.name, p]], inner);
+    }
   }
 
   // ----- tag archive pages -----

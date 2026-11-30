@@ -1,0 +1,36 @@
+{
+ "autolinks": [
+  {
+   "phrase": "تصوير وبث مباشر",
+   "target": "/#services"
+  },
+  {
+   "phrase": "بث مباشر",
+   "target": "/#services"
+  },
+  {
+   "phrase": "تصوير فيديو",
+   "target": "/#services"
+  },
+  {
+   "phrase": "تصوير فوتوغرافي",
+   "target": "/#services"
+  },
+  {
+   "phrase": "مقاطع ريلز",
+   "target": "/#work"
+  },
+  {
+   "phrase": "فيديو ختامي",
+   "target": "/#work"
+  },
+  {
+   "phrase": "فيديو نهائي",
+   "target": "/#work"
+  },
+  {
+   "phrase": "الباقات",
+   "target": "/#packages"
+  }
+ ]
+}

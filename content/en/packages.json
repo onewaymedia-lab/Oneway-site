@@ -1,50 +1,94 @@
 {
   "packages": [
     {
-      "name": "[Package 1 name]",
-      "price": "[Price]",
-      "hot": false,
-      "items": [
-        {
-          "text": "[Detail 1]"
-        },
-        {
-          "text": "[Detail 2]"
-        },
-        {
-          "text": "[Detail 3]"
-        }
-      ]
-    },
-    {
-      "name": "[Package 2 name]",
-      "price": "[Price]",
+      "name": "Conferences & tournaments coverage",
+      "price": "",
       "hot": true,
       "items": [
         {
-          "text": "[Detail 1]"
+          "text": "Multiple cameras, from two up to what the event needs"
         },
         {
-          "text": "[Detail 2]"
+          "text": "Speaker-name and logo graphics"
         },
         {
-          "text": "[Detail 3]"
+          "text": "Live streaming if you want it"
+        },
+        {
+          "text": "Full recording and a summary video ready to publish"
+        },
+        {
+          "text": "Same-day editing and delivery on request, with an editor on site"
         }
       ]
     },
     {
-      "name": "[Package 3 name]",
-      "price": "[Price]",
+      "name": "Live streaming",
+      "price": "",
       "hot": false,
       "items": [
         {
-          "text": "[Detail 1]"
+          "text": "On YouTube, Facebook or any platform you choose"
         },
         {
-          "text": "[Detail 2]"
+          "text": "From one camera up to the number you ask for"
         },
         {
-          "text": "[Detail 3]"
+          "text": "A director switching between cameras when there is more than one"
+        },
+        {
+          "text": "Clean audio"
+        },
+        {
+          "text": "A team following the stream live"
+        }
+      ]
+    },
+    {
+      "name": "Video & reels",
+      "price": "",
+      "hot": false,
+      "items": [
+        {
+          "text": "Corporate videos, medical content and reels for major events"
+        },
+        {
+          "text": "From the idea to the final edit"
+        },
+        {
+          "text": "Ready to post on social media"
+        }
+      ]
+    },
+    {
+      "name": "Photography",
+      "price": "",
+      "hot": false,
+      "items": [
+        {
+          "text": "Conferences, tournaments, events, portraits and products"
+        },
+        {
+          "text": "Photo editing and retouching"
+        },
+        {
+          "text": "Delivery on an agreed date, or the same day on request with an editor on site"
+        }
+      ]
+    },
+    {
+      "name": "Podcast production",
+      "price": "",
+      "hot": false,
+      "items": [
+        {
+          "text": "Multiple cameras depending on the show"
+        },
+        {
+          "text": "Clean audio"
+        },
+        {
+          "text": "Edit ready to publish"
         }
       ]
     }

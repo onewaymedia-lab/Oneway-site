@@ -634,6 +634,56 @@ collections:
         name: a
         widget: text
         i18n: true
+- name: autolinks
+  label: 🔗 روابط الكلمات المفتاحية
+  icon: link
+  description: أي كلمة هنا بتتحول لرابط داخلي أوتوماتيك (أول مرة بس في كل صفحة) في المقالات وصفحات الفعاليات
+  files:
+  - name: autolinks
+    label: 🔗 الكلمات والروابط
+    file: content/ar/autolinks.json
+    fields:
+    - label: الكلمات
+      name: autolinks
+      widget: list
+      summary: '{{fields.phrase}} ← {{fields.target}}'
+      fields:
+      - {label: الكلمة أو العبارة (زي ما بتتكتب في النص), name: phrase, widget: string}
+      - {label: الرابط الداخلي (مثال /#services أو /#packages), name: target, widget: string}
+- name: events
+  label: 📅 فعاليات مصر
+  icon: event
+  description: المعارض والبطولات في صفحات فعاليات مصر. التاريخ والمصدر وآخر مراجعة
+  files:
+  - name: events
+    label: 📅 الفعاليات
+    file: content/ar/events.json
+    fields:
+    - label: الفعاليات
+      name: events
+      widget: object
+      fields:
+      - label: القائمة
+        name: items
+        widget: list
+        summary: '{{fields.name}} - {{fields.dates}}'
+        fields:
+        - {label: الرابط (إنجليزي بشرطات), name: slug, widget: string}
+        - {label: الاسم بالعربي, name: name, widget: string}
+        - {label: الاسم بالإنجليزي, name: name_en, widget: string, required: false}
+        - {label: النوع (x معرض / s بطولة), name: kind, widget: select, options: [x, s]}
+        - {label: المجموعة, name: group, widget: select, options: [g-industry, g-build, g-health, g-tech, g-food, s-racket, s-combat, s-endure, s-power, s-mind]}
+        - {label: نوع الفعالية, name: type, widget: select, options: [trade, public, champ]}
+        - {label: التاريخ (نص يظهر للزائر), name: dates, widget: string}
+        - {label: حالة التاريخ, name: date_status, widget: select, options: [confirmed, tbd, postponed, past, pending_check]}
+        - {label: المكان, name: venue, widget: string, required: false}
+        - {label: المنظم, name: org, widget: string, required: false}
+        - {label: اسم المصدر, name: source_label, widget: string}
+        - {label: رابط المصدر, name: source_url, widget: string}
+        - {label: آخر مراجعة (YYYY-MM-DD), name: last_verified, widget: string}
+        - {label: تنبيه للمراجعة (مؤقت), name: note, widget: string, required: false}
+        - {label: نبذة (نص الفقرة), name: about, widget: text, required: false}
+        - {label: صورة أعلى الصفحة, name: image, widget: image, required: false}
 - name: about
   label: 👥 من نحن
   icon: groups
