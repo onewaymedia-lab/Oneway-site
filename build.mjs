@@ -485,7 +485,7 @@ ${menuJs}
     for (const k of ['x', 's']) {
       const [sl, sn] = EV_SEC[k];
       const gl = ev.groups.filter((g) => g.kind === k).map((g) => { const n = byGroup(g.id).length; return `<a class="ev-card" href="${url(`/events/${sl}/${g.slug}/`)}"><b>${esc(g.name)}</b><small>${n} فعالية</small></a>`; }).join('');
-      evPage(`/events/${sl}/`, `${sn} في مصر | ${s.brand}`, `${sn} في مصر: مواعيد وأماكن ومنظمين، بمصادرها.`, [HOME, EVH, [sn, `/events/${sl}/`]], `<div class="ev-eb">فعاليات مصر</div><h1>${esc(sn)} في مصر</h1><h2>المجموعات</h2><div class="ev-list">${gl}</div>`);
+      evPage(`/events/${sl}/`, `${sn} في مصر | ${s.brand}`, `${sn} في مصر: مواعيد وأماكن ومنظمين، بمصادرها.`, [HOME, EVH, [sn, `/events/${sl}/`]], `<h1>${esc(sn)} في مصر</h1><h2>المجموعات</h2><div class="ev-list">${gl}</div>`);
     }
     // group pages (noindex under 3 events; no link to them is needed, they stay reachable from the section page)
     for (const g of ev.groups) {
