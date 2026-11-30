@@ -420,6 +420,7 @@ collections:
       - label: صور الألبوم (أول صورة هي الغلاف)
         name: photos
         widget: list
+        required: false
         i18n: duplicate
         minimize_collapsed: true
         fields:
