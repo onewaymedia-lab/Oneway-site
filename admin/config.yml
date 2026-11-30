@@ -672,7 +672,7 @@ collections:
         - {label: الاسم بالعربي, name: name, widget: string}
         - {label: الاسم بالإنجليزي, name: name_en, widget: string, required: false}
         - {label: النوع (x معرض / s بطولة), name: kind, widget: select, options: [x, s]}
-        - {label: المجموعة, name: group, widget: select, options: [g-industry, g-build, g-health, g-tech, g-food, s-racket, s-combat, s-endure, s-power, s-mind]}
+        - {label: المجموعة, name: group, widget: select, options: [g-industry, g-build, g-health, g-tech, g-food, g-agri, s-racket, s-combat, s-endure, s-power, s-mind]}
         - {label: نوع الفعالية, name: type, widget: select, options: [trade, public, champ]}
         - {label: التاريخ (نص يظهر للزائر), name: dates, widget: string}
         - {label: حالة التاريخ, name: date_status, widget: select, options: [confirmed, tbd, postponed, past, pending_check]}
