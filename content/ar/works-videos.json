@@ -7,10 +7,12 @@
           "youtube": "",
           "facebook": "https://www.facebook.com/share/v/19VKZ7YSMY/",
           "drive": "",
-          "url": "",
           "title": "مسرحية مين ميحبش أنور - نادي الزهور",
+          "badge": "فيديو مسرحية",
+          "badge_en": "",
           "description": "",
-          "date": "2026-11-27"
+          "date": "2026-11-27",
+          "url": ""
         }
       ]
     },
@@ -21,10 +23,12 @@
           "youtube": "",
           "facebook": "",
           "drive": "https://drive.google.com/file/d/1nXrAS6wIJuuwqkJHKGksXnnSebRnRiez/view?usp=drivesdk",
-          "url": "",
           "title": "Connect Splunk Event",
+          "badge": "فيديو مؤتمر",
+          "badge_en": "",
           "description": "",
-          "date": "2026-11-27"
+          "date": "2026-11-27",
+          "url": ""
         }
       ]
     }
