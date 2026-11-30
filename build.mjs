@@ -490,7 +490,7 @@ ${menuJs}
     // group pages (noindex under 3 events; no link to them is needed, they stay reachable from the section page)
     for (const g of ev.groups) {
       const rows = byGroup(g.id), [sl, sn] = EV_SEC[g.kind];
-      evPage(`/events/${sl}/${g.slug}/`, `${g.desc} | ${s.brand}`, g.desc, [HOME, EVH, [sn, `/events/${sl}/`], [g.name, `/events/${sl}/${g.slug}/`]], `<div class="ev-eb">${esc(sn)}</div><h1>${esc(g.desc)}</h1><p class="ev-sum">ون واي ميديا شركة تغطية مستقلة. دي الفعاليات اللي قدرنا نتأكد من مواعيدها من مصادر منشورة، وكل صفحة فيها المصدر.</p><h2>الفعاليات (${rows.length})</h2><div class="ev-list">${rows.map(evCard).join('')}</div>`, { noindex: rows.length < 3 });
+      evPage(`/events/${sl}/${g.slug}/`, `${g.desc} | ${s.brand}`, g.desc, [HOME, EVH, [sn, `/events/${sl}/`], [g.name, `/events/${sl}/${g.slug}/`]], `<h1>${esc(g.desc)}</h1><p class="ev-sum">ون واي ميديا شركة تغطية مستقلة. دي الفعاليات اللي قدرنا نتأكد من مواعيدها من مصادر منشورة، وكل صفحة فيها المصدر.</p><h2>الفعاليات (${rows.length})</h2><div class="ev-list">${rows.map(evCard).join('')}</div>`, { noindex: rows.length < 3 });
     }
     // event pages
     for (const i of ev.items) {
