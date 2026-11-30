@@ -22,7 +22,13 @@
         "venue_en": "Egypt International Exhibition Center (EIEC), New Cairo",
         "org_en": "IFP Group, Konzept and Messe Düsseldorf",
         "source_label_en": "Official exhibition website",
-        "about_en": "An international exhibition specialized in food and beverages for Africa and the Middle East. The 2026 edition is the 11th, and it runs at the same time as interpack MEA."
+        "about_en": "An international exhibition specialized in food and beverages for Africa and the Middle East. The 2026 edition is the 11th, and it runs at the same time as interpack MEA.",
+        "tags": [
+          "معرض تجاري"
+        ],
+        "tags_en": [
+          "Trade Exhibition"
+        ]
       },
       {
         "slug": "cairo-book-fair",
@@ -45,7 +51,13 @@
         "venue_en": "Egypt International Exhibition Center (EIEC), New Cairo",
         "org_en": "General Egyptian Book Organization",
         "source_label_en": "Official website of the organization",
-        "about_en": "The book fair is organized by the General Egyptian Book Organization and brings publishers and readers together in one place. The 2027 edition is the 58th, and the guest of honor is Qatar."
+        "about_en": "The book fair is organized by the General Egyptian Book Organization and brings publishers and readers together in one place. The 2027 edition is the 58th, and the guest of honor is Qatar.",
+        "tags": [
+          "معرض جمهور"
+        ],
+        "tags_en": [
+          "Public Exhibition"
+        ]
       },
       {
         "slug": "egypes",
@@ -68,7 +80,15 @@
         "venue_en": "Egypt International Exhibition Center (EIEC), New Cairo",
         "org_en": "dmg events",
         "source_label_en": "Official website",
-        "about_en": "A three-day energy exhibition and conference that brings together industry leaders and decision makers. According to the official website, 55 oil, gas, engineering and services companies are taking part."
+        "about_en": "A three-day energy exhibition and conference that brings together industry leaders and decision makers. According to the official website, 55 oil, gas, engineering and services companies are taking part.",
+        "tags": [
+          "معرض تجاري",
+          "مؤتمر"
+        ],
+        "tags_en": [
+          "Trade Exhibition",
+          "Conference"
+        ]
       },
       {
         "slug": "big5-construct-egypt",
@@ -91,7 +111,13 @@
         "venue_en": "Egypt International Exhibition Center (EIEC), New Cairo",
         "org_en": "dmg events",
         "source_label_en": "Official website",
-        "about_en": "A construction and infrastructure event that the organizer describes as the most influential in Egypt. According to the organizer, the 2026 edition (the 8th) welcomed more than 19,000 visitors and more than 268 exhibitors from more than 20 countries."
+        "about_en": "A construction and infrastructure event that the organizer describes as the most influential in Egypt. According to the organizer, the 2026 edition (the 8th) welcomed more than 19,000 visitors and more than 268 exhibitors from more than 20 countries.",
+        "tags": [
+          "معرض تجاري"
+        ],
+        "tags_en": [
+          "Trade Exhibition"
+        ]
       },
       {
         "slug": "pharmaconex",
@@ -114,7 +140,13 @@
         "venue_en": "Egypt International Exhibition Center (EIEC), New Cairo",
         "org_en": "Informa",
         "source_label_en": "Official website",
-        "about_en": "Africa's pharmaceutical manufacturing exhibition, according to the organizer (Informa). It covers nine product sectors, including active pharmaceutical ingredients, under one roof."
+        "about_en": "Africa's pharmaceutical manufacturing exhibition, according to the organizer (Informa). It covers nine product sectors, including active pharmaceutical ingredients, under one roof.",
+        "tags": [
+          "معرض تجاري"
+        ],
+        "tags_en": [
+          "Trade Exhibition"
+        ]
       },
       {
         "slug": "cairo-ict",
@@ -137,7 +169,15 @@
         "venue_en": "Egypt International Exhibition Center (EIEC), New Cairo",
         "org_en": "Tradefairs International",
         "source_label_en": "Official website",
-        "about_en": "The information and communications technology exhibition and conference for the Middle East and Africa. The 2026 edition (the 30th) used the theme \"AI in Action\" and, according to the organizer, drew more than 184,000 visitors over four days."
+        "about_en": "The information and communications technology exhibition and conference for the Middle East and Africa. The 2026 edition (the 30th) used the theme \"AI in Action\" and, according to the organizer, drew more than 184,000 visitors over four days.",
+        "tags": [
+          "معرض تجاري",
+          "مؤتمر"
+        ],
+        "tags_en": [
+          "Trade Exhibition",
+          "Conference"
+        ]
       },
       {
         "slug": "egypt-energy",
@@ -159,7 +199,13 @@
         "dates_en": "15 – 17 November 2027",
         "venue_en": "Egypt International Exhibition Center (EIEC), New Cairo",
         "source_label_en": "Official website",
-        "about_en": "The main energy exhibition in North Africa, according to its website, now in its 35th year. It shows generators, energy storage, cables, power transmission and distribution, and solar panels."
+        "about_en": "The main energy exhibition in North Africa, according to its website, now in its 35th year. It shows generators, energy storage, cables, power transmission and distribution, and solar panels.",
+        "tags": [
+          "معرض تجاري"
+        ],
+        "tags_en": [
+          "Trade Exhibition"
+        ]
       },
       {
         "slug": "print-2-pack",
@@ -181,7 +227,13 @@
         "dates_en": "11 – 13 September 2027",
         "venue_en": "Egypt International Exhibition Center (EIEC), Halls 1, 2 and 3",
         "source_label_en": "Official website",
-        "about_en": "An international exhibition for printing, packaging and plastics. The organizer says it brings companies and industry leaders together in three halls at the Egypt International Exhibition Center."
+        "about_en": "An international exhibition for printing, packaging and plastics. The organizer says it brings companies and industry leaders together in three halls at the Egypt International Exhibition Center.",
+        "tags": [
+          "معرض تجاري"
+        ],
+        "tags_en": [
+          "Trade Exhibition"
+        ]
       },
       {
         "slug": "cafex-hotelier",
@@ -204,7 +256,13 @@
         "venue_en": "Egypt International Exhibition Center (EIEC), Halls 3 and 4",
         "org_en": "Events Middle East",
         "source_label_en": "Official website",
-        "about_en": "An exhibition for cafés, restaurants, bakeries and hospitality. Caféx started in 2014 and Hotelier in 2019, and the two now run together over 20,000 square meters."
+        "about_en": "An exhibition for cafés, restaurants, bakeries and hospitality. Caféx started in 2014 and Hotelier in 2019, and the two now run together over 20,000 square meters.",
+        "tags": [
+          "معرض تجاري"
+        ],
+        "tags_en": [
+          "Trade Exhibition"
+        ]
       },
       {
         "slug": "cairo-fashiontex",
@@ -227,7 +285,13 @@
         "venue_en": "Cairo International Convention Center (CICC), Nasr City",
         "org_en": "Pyramids Group",
         "source_label_en": "Official website",
-        "about_en": "A B2B exhibition for fashion, textiles, ready-made garments, fabrics and yarn. It started in 1993 and is held twice a year. It is UFI-approved and under the patronage of the Ministry of Industry."
+        "about_en": "A B2B exhibition for fashion, textiles, ready-made garments, fabrics and yarn. It started in 1993 and is held twice a year. It is UFI-approved and under the patronage of the Ministry of Industry.",
+        "tags": [
+          "معرض تجاري"
+        ],
+        "tags_en": [
+          "Trade Exhibition"
+        ]
       },
       {
         "slug": "autotech-egypt",
@@ -249,7 +313,13 @@
         "dates_en": "8 – 10 October 2027",
         "venue_en": "Egypt International Exhibition Center (EIEC), New Cairo",
         "source_label_en": "Official website",
-        "about_en": "An event for the automotive sector and after-sales services. The official website says it is for discovering products and building supplier relationships. Our detailed information about it is limited for now."
+        "about_en": "An event for the automotive sector and after-sales services. The official website says it is for discovering products and building supplier relationships. Our detailed information about it is limited for now.",
+        "tags": [
+          "معرض تجاري"
+        ],
+        "tags_en": [
+          "Trade Exhibition"
+        ]
       },
       {
         "slug": "automorrow-egypt",
@@ -271,7 +341,13 @@
         "dates_en": "1 – 4 April 2027",
         "venue_en": "Cairo International Convention Center (CICC), Nasr City",
         "source_label_en": "Official website",
-        "about_en": "Egypt's international motor show. The 2027 edition is the second, with five halls and 20,000 square meters. According to the official website, the 2026 edition drew 102,438 visitors over four days."
+        "about_en": "Egypt's international motor show. The 2027 edition is the second, with five halls and 20,000 square meters. According to the official website, the 2026 edition drew 102,438 visitors over four days.",
+        "tags": [
+          "معرض جمهور"
+        ],
+        "tags_en": [
+          "Public Exhibition"
+        ]
       },
       {
         "slug": "ceramica-market",
@@ -294,7 +370,13 @@
         "venue_en": "Egypt International Exhibition Center (EIEC), New Cairo",
         "org_en": "GreenLand",
         "source_label_en": "Official organizer website",
-        "about_en": "A direct-sales exhibition for ceramics, porcelain and sanitary ware. The organizer (GreenLand) says the last edition, held together with HOMEX, drew more than 150,000 visitors."
+        "about_en": "A direct-sales exhibition for ceramics, porcelain and sanitary ware. The organizer (GreenLand) says the last edition, held together with HOMEX, drew more than 150,000 visitors.",
+        "tags": [
+          "معرض تجاري"
+        ],
+        "tags_en": [
+          "Trade Exhibition"
+        ]
       },
       {
         "slug": "homex",
@@ -317,7 +399,13 @@
         "venue_en": "Egypt International Exhibition Center (EIEC), New Cairo",
         "org_en": "GreenLand",
         "source_label_en": "Official organizer website",
-        "about_en": "A home furnishing exhibition that runs together with Ceramica Market under the same organizer. Our information about it is limited, and the next edition has not been set yet."
+        "about_en": "A home furnishing exhibition that runs together with Ceramica Market under the same organizer. Our information about it is limited, and the next edition has not been set yet.",
+        "tags": [
+          "معرض تجاري"
+        ],
+        "tags_en": [
+          "Trade Exhibition"
+        ]
       },
       {
         "slug": "stone-africa",
@@ -340,7 +428,13 @@
         "venue_en": "Egypt International Exhibition Center (EIEC), Hall 5",
         "org_en": "Vision Fairs",
         "source_label_en": "Al Masar 24 news (12 November 2026)",
-        "about_en": "An exhibition for marble and granite. The second edition in 2026 attracted 200 international buyers from 40 countries, and the organizer is targeting 18,000 square meters in 2027 (press sources)."
+        "about_en": "An exhibition for marble and granite. The second edition in 2026 attracted 200 international buyers from 40 countries, and the organizer is targeting 18,000 square meters in 2027 (press sources).",
+        "tags": [
+          "معرض تجاري"
+        ],
+        "tags_en": [
+          "Trade Exhibition"
+        ]
       },
       {
         "slug": "egypt-projects",
@@ -361,7 +455,13 @@
         "about": "معرض للبناء والتشطيبات، والمنظم بيوصفه بأنه الأول في مصر في المجال ده. الدورة العاشرة، ومعلوماتنا التفصيلية عنه محدودة حاليًا.",
         "dates_en": "18 – 20 September 2027",
         "source_label_en": "Organizer post on LinkedIn",
-        "about_en": "A construction and finishing exhibition that the organizer describes as the first of its kind in Egypt. This is the 10th edition, and our detailed information about it is limited for now."
+        "about_en": "A construction and finishing exhibition that the organizer describes as the first of its kind in Egypt. This is the 10th edition, and our detailed information about it is limited for now.",
+        "tags": [
+          "معرض تجاري"
+        ],
+        "tags_en": [
+          "Trade Exhibition"
+        ]
       },
       {
         "slug": "the-design-show",
@@ -384,7 +484,13 @@
         "venue_en": "Egypt International Exhibition Center (EIEC), New Cairo",
         "org_en": "ICEC",
         "source_label_en": "Official website",
-        "about_en": "An exhibition for interior and exterior design, furniture and finishing. The official website describes it as a platform to showcase finishing materials and design solutions and to connect manufacturers with buyers."
+        "about_en": "An exhibition for interior and exterior design, furniture and finishing. The official website describes it as a platform to showcase finishing materials and design solutions and to connect manufacturers with buyers.",
+        "tags": [
+          "معرض تجاري"
+        ],
+        "tags_en": [
+          "Trade Exhibition"
+        ]
       },
       {
         "slug": "cityscape-egypt",
@@ -406,7 +512,13 @@
         "dates_en": "29 September – 2 October 2027 (according to bayut.eg); the organizer's website only says September 2027",
         "org_en": "Informa",
         "source_label_en": "Organizer website",
-        "about_en": "A real estate exhibition from the Cityscape series, which is held in Saudi Arabia, Egypt, Qatar and elsewhere. Our information about the 2027 Egypt edition is limited, and its date is still being confirmed."
+        "about_en": "A real estate exhibition from the Cityscape series, which is held in Saudi Arabia, Egypt, Qatar and elsewhere. Our information about the 2027 Egypt edition is limited, and its date is still being confirmed.",
+        "tags": [
+          "معرض تجاري"
+        ],
+        "tags_en": [
+          "Trade Exhibition"
+        ]
       },
       {
         "slug": "idex-egypt",
@@ -429,7 +541,13 @@
         "venue_en": "Egypt International Exhibition Center (EIEC), New Cairo",
         "org_en": "Eventova",
         "source_label_en": "Official website",
-        "about_en": "A dental exhibition organized by Eventova. Its official website only opens from its app, so our information about it is very limited for now."
+        "about_en": "A dental exhibition organized by Eventova. Its official website only opens from its app, so our information about it is very limited for now.",
+        "tags": [
+          "معرض تجاري"
+        ],
+        "tags_en": [
+          "Trade Exhibition"
+        ]
       },
       {
         "slug": "africa-health-excon",
@@ -452,7 +570,15 @@
         "venue_en": "Egypt International Exhibition Center (EIEC), New Cairo",
         "org_en": "Unified Procurement Authority (UPA) in partnership with Informa",
         "source_label_en": "Event post on LinkedIn (21 September 2026)",
-        "about_en": "A healthcare exhibition and conference in Africa. The 2027 edition is the sixth, organized by the Unified Procurement Authority in partnership with Informa."
+        "about_en": "A healthcare exhibition and conference in Africa. The 2027 edition is the sixth, organized by the Unified Procurement Authority in partnership with Informa.",
+        "tags": [
+          "معرض تجاري",
+          "مؤتمر"
+        ],
+        "tags_en": [
+          "Trade Exhibition",
+          "Conference"
+        ]
       },
       {
         "slug": "edex",
@@ -474,7 +600,13 @@
         "dates_en": "6 – 9 December 2027",
         "venue_en": "Egypt International Exhibition Center (EIEC), New Cairo",
         "source_label_en": "Official website",
-        "about_en": "Egypt's leading defense exhibition for land, sea and air forces. The 2027 edition is the fifth. The website says it covers Africa and the Middle East and shows the latest technologies and equipment."
+        "about_en": "Egypt's leading defense exhibition for land, sea and air forces. The 2027 edition is the fifth. The website says it covers Africa and the Middle East and shows the latest technologies and equipment.",
+        "tags": [
+          "معرض تجاري"
+        ],
+        "tags_en": [
+          "Trade Exhibition"
+        ]
       },
       {
         "slug": "hvac-r-egypt",
@@ -497,7 +629,13 @@
         "venue_en": "Egypt International Exhibition Center (EIEC), New Cairo",
         "org_en": "Cairo Expo",
         "source_label_en": "Official website",
-        "about_en": "An air conditioning and refrigeration exhibition organized by Cairo Expo, an Egyptian exhibition organizing company. Our information about its content is limited for now."
+        "about_en": "An air conditioning and refrigeration exhibition organized by Cairo Expo, an Egyptian exhibition organizing company. Our information about its content is limited for now.",
+        "tags": [
+          "معرض تجاري"
+        ],
+        "tags_en": [
+          "Trade Exhibition"
+        ]
       },
       {
         "slug": "afroplast",
@@ -520,7 +658,13 @@
         "venue_en": "Egypt International Exhibition Center (EIEC), New Cairo",
         "org_en": "Vision Fairs",
         "source_label_en": "eventschecker.com calendar",
-        "about_en": "A plastics and petrochemicals exhibition organized by Vision Fairs. Our information comes from an aggregator calendar only, so it needs review before publishing."
+        "about_en": "A plastics and petrochemicals exhibition organized by Vision Fairs. Our information comes from an aggregator calendar only, so it needs review before publishing.",
+        "tags": [
+          "معرض تجاري"
+        ],
+        "tags_en": [
+          "Trade Exhibition"
+        ]
       },
       {
         "slug": "egy-beauty-africa",
@@ -543,7 +687,13 @@
         "venue_en": "Egypt International Exhibition Center (EIEC), New Cairo",
         "org_en": "Universal Exhibitions",
         "source_label_en": "eventschecker.com calendar",
-        "about_en": "A beauty exhibition organized by Universal Exhibitions. Our information comes from an aggregator calendar only, so it needs review before publishing."
+        "about_en": "A beauty exhibition organized by Universal Exhibitions. Our information comes from an aggregator calendar only, so it needs review before publishing.",
+        "tags": [
+          "معرض تجاري"
+        ],
+        "tags_en": [
+          "Trade Exhibition"
+        ]
       },
       {
         "slug": "chess-zone-4-1",
@@ -566,7 +716,13 @@
         "venue_en": "Cairo",
         "org_en": "Egyptian Chess Federation and the African Chess Confederation",
         "source_label_en": "African Chess Confederation 2027 calendar",
-        "about_en": "The Zone 4.1 championship in Africa. It awards FIDE titles and qualification for the Chess World Cup. According to the Egyptian federation, Egypt won the right to host it."
+        "about_en": "The Zone 4.1 championship in Africa. It awards FIDE titles and qualification for the Chess World Cup. According to the Egyptian federation, Egypt won the right to host it.",
+        "tags": [
+          "بطولة"
+        ],
+        "tags_en": [
+          "Championship"
+        ]
       },
       {
         "slug": "chess-africa-region-a",
@@ -589,7 +745,13 @@
         "venue_en": "Cairo",
         "org_en": "African Chess Confederation",
         "source_label_en": "African Chess Confederation 2027 calendar",
-        "about_en": "The African chess championship (Region A) in Cairo. Our information comes from the African Chess Confederation calendar only."
+        "about_en": "The African chess championship (Region A) in Cairo. Our information comes from the African Chess Confederation calendar only.",
+        "tags": [
+          "بطولة"
+        ],
+        "tags_en": [
+          "Championship"
+        ]
       },
       {
         "slug": "golf-egyptian-open",
@@ -612,7 +774,13 @@
         "venue_en": "Madinaty Golf Club, Cairo",
         "org_en": "Egyptian Golf Federation and MENA Golf Tour",
         "source_label_en": "MENA Golf Tour website",
-        "about_en": "The Egyptian Open golf championship, which closes the Egypt Golf Series 2026, with a prize fund of 200,000 dollars. The federation president says it is more than a hundred years old."
+        "about_en": "The Egyptian Open golf championship, which closes the Egypt Golf Series 2026, with a prize fund of 200,000 dollars. The federation president says it is more than a hundred years old.",
+        "tags": [
+          "بطولة"
+        ],
+        "tags_en": [
+          "Championship"
+        ]
       },
       {
         "slug": "equestrian-somabay-csi2",
@@ -635,7 +803,13 @@
         "venue_en": "Somabay, near Hurghada",
         "org_en": "Egyptian Equestrian Federation",
         "source_label_en": "Ten Furlongs magazine (14 September 2026)",
-        "about_en": "A CSI2* show jumping qualifier for the World Cup in Somabay, part of the 2026-2027 FEI Arab League. It is organized by the Egyptian Equestrian Federation."
+        "about_en": "A CSI2* show jumping qualifier for the World Cup in Somabay, part of the 2026-2027 FEI Arab League. It is organized by the Egyptian Equestrian Federation.",
+        "tags": [
+          "بطولة"
+        ],
+        "tags_en": [
+          "Championship"
+        ]
       },
       {
         "slug": "croquet-egypt",
@@ -657,7 +831,13 @@
         "dates_en": "Dates not announced yet",
         "org_en": "Egyptian Croquet Federation",
         "source_label_en": "2026 World Championship: WCF website",
-        "about_en": "Egypt hosted the 2026 Golf Croquet World Championship (80 players from 18 countries). No upcoming championship has been announced for now, and this page will be updated as soon as a new event is announced."
+        "about_en": "Egypt hosted the 2026 Golf Croquet World Championship (80 players from 18 countries). No upcoming championship has been announced for now, and this page will be updated as soon as a new event is announced.",
+        "tags": [
+          "بطولة"
+        ],
+        "tags_en": [
+          "Championship"
+        ]
       },
       {
         "slug": "badminton-egypt-international",
@@ -680,7 +860,13 @@
         "venue_en": "Cairo Stadium Indoor Hall",
         "org_en": "Egyptian Badminton Federation (BWF series)",
         "source_label_en": "BWF website",
-        "about_en": "A BWF International Series championship with a 10,000 dollar prize fund that counts toward the world rankings. It is held at the Cairo Stadium Indoor Hall."
+        "about_en": "A BWF International Series championship with a 10,000 dollar prize fund that counts toward the world rankings. It is held at the Cairo Stadium Indoor Hall.",
+        "tags": [
+          "بطولة"
+        ],
+        "tags_en": [
+          "Championship"
+        ]
       },
       {
         "slug": "wtt-youth-contender-cairo",
@@ -703,7 +889,13 @@
         "venue_en": "Cairo",
         "org_en": "Egyptian Table Tennis Federation (according to the calendar)",
         "source_label_en": "ITTF 2027 calendar",
-        "about_en": "A WTT youth event in Cairo. Our information comes from a secondary calendar and needs confirmation from the international federation."
+        "about_en": "A WTT youth event in Cairo. Our information comes from a secondary calendar and needs confirmation from the international federation.",
+        "tags": [
+          "بطولة"
+        ],
+        "tags_en": [
+          "Championship"
+        ]
       },
       {
         "slug": "el-gouna-squash-open",
@@ -726,7 +918,13 @@
         "venue_en": "El Gouna",
         "org_en": "PSA World Tour",
         "source_label_en": "PSA World Tour",
-        "about_en": "A professional championship on the PSA squash tour in El Gouna. Our information is limited, and filming permission needs confirmation."
+        "about_en": "A professional championship on the PSA squash tour in El Gouna. Our information is limited, and filming permission needs confirmation.",
+        "tags": [
+          "بطولة"
+        ],
+        "tags_en": [
+          "Championship"
+        ]
       },
       {
         "slug": "egyptian-junior-open-squash",
@@ -748,7 +946,13 @@
         "dates_en": "Dates not announced yet (provisional dates)",
         "org_en": "Egyptian Squash Federation (according to the European federation)",
         "source_label_en": "Squash Europe",
-        "about_en": "The Egyptian Junior Open squash championship. Squash Europe lists its dates as provisional, and they are not confirmed yet."
+        "about_en": "The Egyptian Junior Open squash championship. Squash Europe lists its dates as provisional, and they are not confirmed yet.",
+        "tags": [
+          "بطولة"
+        ],
+        "tags_en": [
+          "Championship"
+        ]
       },
       {
         "slug": "fip-africa-padel-cup",
@@ -771,7 +975,13 @@
         "venue_en": "Egypt",
         "org_en": "International Padel Federation (FIP)",
         "source_label_en": "FIP website (17 April 2026)",
-        "about_en": "The Africa Padel Cup 2027. The International Padel Federation announced that Egypt will host it after its president met the minister of sport. The date has not been set yet."
+        "about_en": "The Africa Padel Cup 2027. The International Padel Federation announced that Egypt will host it after its president met the minister of sport. The date has not been set yet.",
+        "tags": [
+          "بطولة"
+        ],
+        "tags_en": [
+          "Championship"
+        ]
       },
       {
         "slug": "fie-cairo-world-cup-junior",
@@ -794,7 +1004,13 @@
         "venue_en": "Cairo",
         "org_en": "International Fencing Federation (FIE)",
         "source_label_en": "FIE website",
-        "about_en": "A fencing World Cup in Cairo for junior épée, part of the International Fencing Federation (FIE) calendar."
+        "about_en": "A fencing World Cup in Cairo for junior épée, part of the International Fencing Federation (FIE) calendar.",
+        "tags": [
+          "بطولة"
+        ],
+        "tags_en": [
+          "Championship"
+        ]
       },
       {
         "slug": "african-open-judo-sharm",
@@ -817,7 +1033,13 @@
         "venue_en": "Sharm El Sheikh",
         "org_en": "African Judo Union and the Egyptian federation",
         "source_label_en": "Tahya Misr news (23 October 2026)",
-        "about_en": "The African Open judo championship (formerly called the World Cup), held in Egypt for the first time. It has a day for cadets, a day for juniors, a day for seniors, and a day for kata and veterans."
+        "about_en": "The African Open judo championship (formerly called the World Cup), held in Egypt for the first time. It has a day for cadets, a day for juniors, a day for seniors, and a day for kata and veterans.",
+        "tags": [
+          "بطولة"
+        ],
+        "tags_en": [
+          "Championship"
+        ]
       },
       {
         "slug": "arab-open-karate-clubs",
@@ -840,7 +1062,13 @@
         "venue_en": "Cairo International Stadium Indoor Hall",
         "org_en": "Egyptian Karate Federation and the Arab federation",
         "source_label_en": "Egyptian Gazette (2 November 2026)",
-        "about_en": "An Arab championship for karate clubs and academies, organized by the Egyptian and Arab federations at the Cairo International Stadium Indoor Hall. Our source is a single news report."
+        "about_en": "An Arab championship for karate clubs and academies, organized by the Egyptian and Arab federations at the Cairo International Stadium Indoor Hall. Our source is a single news report.",
+        "tags": [
+          "بطولة"
+        ],
+        "tags_en": [
+          "Championship"
+        ]
       },
       {
         "slug": "africa-triathlon-cup-el-galala",
@@ -863,7 +1091,13 @@
         "venue_en": "El Galala",
         "org_en": "World Triathlon",
         "source_label_en": "World Triathlon website",
-        "about_en": "The Africa Triathlon Cup in El Galala, including the junior and para championships, according to the World Triathlon website."
+        "about_en": "The Africa Triathlon Cup in El Galala, including the junior and para championships, according to the World Triathlon website.",
+        "tags": [
+          "بطولة"
+        ],
+        "tags_en": [
+          "Championship"
+        ]
       },
       {
         "slug": "african-track-cycling-championships",
@@ -886,7 +1120,13 @@
         "venue_en": "Cairo",
         "org_en": "African Cycling Confederation (CAC)",
         "source_label_en": "CAC website",
-        "about_en": "The African track cycling championships in Cairo, with 11 races according to the African Cycling Confederation."
+        "about_en": "The African track cycling championships in Cairo, with 11 races according to the African Cycling Confederation.",
+        "tags": [
+          "بطولة"
+        ],
+        "tags_en": [
+          "Championship"
+        ]
       },
       {
         "slug": "african-para-track-cycling",
@@ -909,7 +1149,13 @@
         "venue_en": "Cairo International Velodrome",
         "org_en": "African Cycling Confederation (CAC)",
         "source_label_en": "para-athletes.com calendar",
-        "about_en": "The African para track cycling championships at the Cairo International Velodrome, with a road championship before it (22 to 23 January). Our source is an aggregator calendar."
+        "about_en": "The African para track cycling championships at the Cairo International Velodrome, with a road championship before it (22 to 23 January). Our source is an aggregator calendar.",
+        "tags": [
+          "بطولة"
+        ],
+        "tags_en": [
+          "Championship"
+        ]
       },
       {
         "slug": "aida-world-cup-sharm",
@@ -932,7 +1178,13 @@
         "venue_en": "Sharm Club Hotel, Sharm El Sheikh",
         "org_en": "AIDA (registered organizer: Alice Cattaneo)",
         "source_label_en": "AIDA website",
-        "about_en": "A freediving World Cup without equipment (a depth competition down to 150 meters) held at Sharm Club Hotel, with 4 disciplines according to the AIDA website."
+        "about_en": "A freediving World Cup without equipment (a depth competition down to 150 meters) held at Sharm Club Hotel, with 4 disciplines according to the AIDA website.",
+        "tags": [
+          "بطولة"
+        ],
+        "tags_en": [
+          "Championship"
+        ]
       },
       {
         "slug": "wpc-awpc-powerlifting",
@@ -955,7 +1207,13 @@
         "venue_en": "Pyramids Park Resort, Giza",
         "org_en": "WPC Egypt",
         "source_label_en": "WPC website",
-        "about_en": "A powerlifting championship by WPC and AWPC at Pyramids Park Resort in Giza. Our information is limited and needs review with the organizer."
+        "about_en": "A powerlifting championship by WPC and AWPC at Pyramids Park Resort in Giza. Our information is limited and needs review with the organizer.",
+        "tags": [
+          "بطولة"
+        ],
+        "tags_en": [
+          "Championship"
+        ]
       },
       {
         "slug": "world-junior-artistic-gymnastics",
@@ -978,7 +1236,13 @@
         "venue_en": "Sharm El Sheikh",
         "org_en": "International Gymnastics Federation (FIG) and the Egyptian federation",
         "source_label_en": "Ministry of Youth and Sports (18 May 2026)",
-        "about_en": "The World Junior Artistic Gymnastics Championships in Sharm El Sheikh. The International Gymnastics Federation and the Egyptian federation signed the contract in May 2026, and the date has not been set yet."
+        "about_en": "The World Junior Artistic Gymnastics Championships in Sharm El Sheikh. The International Gymnastics Federation and the Egyptian federation signed the contract in May 2026, and the date has not been set yet.",
+        "tags": [
+          "بطولة"
+        ],
+        "tags_en": [
+          "Championship"
+        ]
       },
       {
         "slug": "uipm-pentathlon-world-cup-cairo",
@@ -1001,7 +1265,13 @@
         "venue_en": "Cairo",
         "org_en": "Union Internationale de Pentathlon Moderne (UIPM)",
         "source_label_en": "UIPM website",
-        "about_en": "A modern pentathlon World Cup in Cairo, part of the UIPM calendar. The website currently shows only one day."
+        "about_en": "A modern pentathlon World Cup in Cairo, part of the UIPM calendar. The website currently shows only one day.",
+        "tags": [
+          "بطولة"
+        ],
+        "tags_en": [
+          "Championship"
+        ]
       },
       {
         "slug": "uipm-obstacle-laser-run-cairo",
@@ -1024,7 +1294,13 @@
         "venue_en": "Cairo",
         "org_en": "Union Internationale de Pentathlon Moderne (UIPM)",
         "source_label_en": "UIPM website",
-        "about_en": "The Obstacle Laser Run World Championships in Cairo. The event title at UIPM still says \"TBD\", so the details need confirmation."
+        "about_en": "The Obstacle Laser Run World Championships in Cairo. The event title at UIPM still says \"TBD\", so the details need confirmation.",
+        "tags": [
+          "بطولة"
+        ],
+        "tags_en": [
+          "Championship"
+        ]
       },
       {
         "slug": "agri-expo",
@@ -1047,7 +1323,15 @@
         "venue_en": "Cairo International Convention Center (CICC), Nasr City",
         "org_en": "Cairo Expo for Marketing and Exhibition Organizing, and the International Marketing Company",
         "source_label_en": "Official exhibition and organizer website",
-        "about_en": "A specialized exhibition and conference for agricultural supplies, from mechanization, irrigation and seeds to fertilizers, crop protection and greenhouses. It brings together farm owners, suppliers, distributors and specialists to discover farming solutions and connect with companies."
+        "about_en": "A specialized exhibition and conference for agricultural supplies, from mechanization, irrigation and seeds to fertilizers, crop protection and greenhouses. It brings together farm owners, suppliers, distributors and specialists to discover farming solutions and connect with companies.",
+        "tags": [
+          "معرض تجاري",
+          "مؤتمر"
+        ],
+        "tags_en": [
+          "Trade Exhibition",
+          "Conference"
+        ]
       },
       {
         "slug": "sahara-expo",
@@ -1070,7 +1354,13 @@
         "venue_en": "Egypt International Exhibition Center (EIEC), New Cairo",
         "org_en": "Informa Markets",
         "source_label_en": "Sahara Expo official website",
-        "about_en": "An agricultural exhibition that brings together companies, specialists, investors and farm owners. It shows crop management, irrigation and agricultural technology solutions, and opens a way to connect with suppliers and experts in the sector."
+        "about_en": "An agricultural exhibition that brings together companies, specialists, investors and farm owners. It shows crop management, irrigation and agricultural technology solutions, and opens a way to connect with suppliers and experts in the sector.",
+        "tags": [
+          "معرض تجاري"
+        ],
+        "tags_en": [
+          "Trade Exhibition"
+        ]
       },
       {
         "slug": "agrena",
@@ -1093,7 +1383,13 @@
         "venue_en": "Cairo International Convention Center (CICC), Nasr City (venue needs confirmation)",
         "org_en": "Cruse",
         "source_label_en": "AGRENA official website",
-        "about_en": "An exhibition specialized in poultry, livestock and fish management and production. It shows technologies, products and services for companies and workers in these sectors, and helps them find suppliers and available solutions."
+        "about_en": "An exhibition specialized in poultry, livestock and fish management and production. It shows technologies, products and services for companies and workers in these sectors, and helps them find suppliers and available solutions.",
+        "tags": [
+          "معرض تجاري"
+        ],
+        "tags_en": [
+          "Trade Exhibition"
+        ]
       },
       {
         "slug": "alamein-agric-expo",
@@ -1115,7 +1411,13 @@
         "dates_en": "Dates not announced yet",
         "venue_en": "Convention and Exhibition Center, New Alamein",
         "source_label_en": "Alamein Agric Expo official website",
-        "about_en": "An agriculture and livestock exhibition focused on agricultural technology and on linking scientific research to practice and investment. The accompanying conference discusses smart farming, irrigation, water and soil salinity, and agricultural development on the North-West Coast."
+        "about_en": "An agriculture and livestock exhibition focused on agricultural technology and on linking scientific research to practice and investment. The accompanying conference discusses smart farming, irrigation, water and soil salinity, and agricultural development on the North-West Coast.",
+        "tags": [
+          "معرض تجاري"
+        ],
+        "tags_en": [
+          "Trade Exhibition"
+        ]
       },
       {
         "slug": "africa-event-show",
@@ -1137,7 +1439,13 @@
         "dates_en": "3 – 4 December 2026",
         "venue_en": "Cairo International Convention Center (CICC), Nasr City",
         "source_label_en": "Official exhibition file (PDF)",
-        "about_en": "An exhibition for the whole events industry: event organizers, marketing, advertising, public relations, production houses, venues, hospitality and event technology, in one place for two days. The organizer says it is the first and only exhibition specialized in the entire events sector in Africa. Target visitors are companies, government bodies, real estate, tourism, hotels, retail, media, banks and telecom."
+        "about_en": "An exhibition for the whole events industry: event organizers, marketing, advertising, public relations, production houses, venues, hospitality and event technology, in one place for two days. The organizer says it is the first and only exhibition specialized in the entire events sector in Africa. Target visitors are companies, government bodies, real estate, tourism, hotels, retail, media, banks and telecom.",
+        "tags": [
+          "معرض تجاري"
+        ],
+        "tags_en": [
+          "Trade Exhibition"
+        ]
       },
       {
         "slug": "cairo-inter-leather",
@@ -1160,7 +1468,13 @@
         "venue_en": "Cairo International Convention Center (CICC), Nasr City",
         "org_en": "Pyramids Group",
         "source_label_en": "Official exhibition website",
-        "about_en": "The Cairo international exhibition for leather and footwear, now in its 21st edition. It brings together manufacturers, exporters, and suppliers of leather materials and technology with buyers and specialists from Egypt and abroad. The organizer says it is the only exhibition in Egypt specialized in all leather industries. It is organized by Pyramids International Group. According to the organizer, the last edition had 250 participants and 26,000 visitors (official exhibition website)."
+        "about_en": "The Cairo international exhibition for leather and footwear, now in its 21st edition. It brings together manufacturers, exporters, and suppliers of leather materials and technology with buyers and specialists from Egypt and abroad. The organizer says it is the only exhibition in Egypt specialized in all leather industries. It is organized by Pyramids International Group. According to the organizer, the last edition had 250 participants and 26,000 visitors (official exhibition website).",
+        "tags": [
+          "معرض تجاري"
+        ],
+        "tags_en": [
+          "Trade Exhibition"
+        ]
       },
       {
         "slug": "fresh-africa",
@@ -1183,7 +1497,13 @@
         "venue_en": "Egypt International Exhibition Center (EIEC), New Cairo",
         "org_en": "IFP Group",
         "source_label_en": "Official exhibition website",
-        "about_en": "A B2B exhibition for fresh fruit and vegetables, now in its 6th edition. It connects farmers, exporters, importers, retailers and distributors. It runs on the same days and in the same center as Food Africa and interpack MEA, so a visitor can see all three in one visit."
+        "about_en": "A B2B exhibition for fresh fruit and vegetables, now in its 6th edition. It connects farmers, exporters, importers, retailers and distributors. It runs on the same days and in the same center as Food Africa and interpack MEA, so a visitor can see all three in one visit.",
+        "tags": [
+          "معرض تجاري"
+        ],
+        "tags_en": [
+          "Trade Exhibition"
+        ]
       },
       {
         "slug": "lift-city-expo",
@@ -1206,7 +1526,15 @@
         "venue_en": "Egypt International Exhibition Center (EIEC), New Cairo",
         "org_en": "ACT",
         "source_label_en": "Official exhibition website",
-        "about_en": "The 8th edition of an international exhibition and conference for elevators, escalators and their technologies and accessories. It is organized by ACT and targets manufacturers, suppliers, distributors and vertical transport specialists in Egypt and the region."
+        "about_en": "The 8th edition of an international exhibition and conference for elevators, escalators and their technologies and accessories. It is organized by ACT and targets manufacturers, suppliers, distributors and vertical transport specialists in Egypt and the region.",
+        "tags": [
+          "معرض تجاري",
+          "مؤتمر"
+        ],
+        "tags_en": [
+          "Trade Exhibition",
+          "Conference"
+        ]
       }
     ]
   }

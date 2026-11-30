@@ -688,6 +688,16 @@ collections:
         - {label: 'English: المكان (Venue)', name: venue_en, widget: string, required: false}
         - {label: 'English: المنظم (Organizer)', name: org_en, widget: string, required: false}
         - {label: 'English: اسم المصدر (Source label)', name: source_label_en, widget: string, required: false}
+        - label: الوسوم (خاصة بالفعاليات، مستقلة عن وسوم المقالات)
+          name: tags
+          widget: list
+          required: false
+          field: {label: الوسم, name: tag, widget: string}
+        - label: 'English: الوسوم (نفس العدد ونفس الترتيب بتوع العربي)'
+          name: tags_en
+          widget: list
+          required: false
+          field: {label: Tag, name: tag, widget: string}
         - {label: 'English: نبذة (About)، لازم تتملى مع التاريخ علشان الفعالية تظهر بالإنجليزي', name: about_en, widget: text, required: false}
 - name: about
   label: 👥 من نحن

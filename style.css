@@ -622,3 +622,4 @@ html[lang="en"] .ev-hcrumb { right: auto; left: 14px; }
 @media (max-width: 719px) { html[lang="en"] .ev-hcrumb { right: auto; left: 10px; } }
 .ow-fnav a.ow-lang, html[data-theme="light"] .ow-fnav a.ow-lang { color: #fff; }
 .ow-menu summary, html[data-theme="light"] .ow-menu summary, .ow-menu summary .ow-menutxt, .ow-lang, html[data-theme="light"] .ow-lang, html[data-theme="light"] .ow-lang:hover { color: #fff; }
+.ev-tags { margin: 12px 0 16px; }
