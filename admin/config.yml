@@ -681,7 +681,7 @@ collections:
         - {label: اسم المصدر, name: source_label, widget: string}
         - {label: رابط المصدر, name: source_url, widget: string}
         - {label: آخر مراجعة (YYYY-MM-DD), name: last_verified, widget: string}
-        - {label: تنبيه للمراجعة (مؤقت), name: note, widget: string, required: false}
+        - {label: ملاحظة داخلية للفريق (لا تظهر للزوار), name: note, widget: string, required: false}
         - {label: نبذة (نص الفقرة), name: about, widget: text, required: false}
         - {label: صورة أعلى الصفحة, name: image, widget: image, required: false}
 - name: about

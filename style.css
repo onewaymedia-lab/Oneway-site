@@ -577,3 +577,22 @@ html[data-theme="light"] .ev-facts { border-color: #e4e4e7; }
 .ev { max-width: 1000px; margin: 0 auto; }
 .ev a:not(.ev-card):not(.ow-btn) { color: var(--ow-gold); } html[data-theme="light"] .ev a:not(.ev-card):not(.ow-btn) { color: #c4121f; }
 .ow-al, .ow-article a.ow-al, .ev a.ow-al { color: #ff5a67; text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; font-weight: 600; } html[data-theme="light"] .ow-article a.ow-al, html[data-theme="light"] .ev a.ow-al, html[data-theme="light"] .ow-al { color: #c4121f; }
+html[data-theme="light"] .ow-logo-i img:not([src^="data:image/svg"]) { filter: brightness(0); opacity:.8 }
+.ow-clients .ow-logo-i{border:0;background:transparent;flex:0 0 190px;height:84px}
+@media(max-width:600px){.ow-clients .ow-logo-i{flex:0 0 130px;height:64px}}
+/* packages: black buttons with red frame, red frame follows hover/touch */
+#packages .ow-card .ow-btn{background:#000;color:#fff!important;border:2px solid #e31b23}
+#packages .ow-card .ow-btn:hover,#packages .ow-card .ow-btn:active{background:#e31b23}
+#packages .ow-card.ow-hot{border-color:#2a2a2a}
+html[data-theme="light"] #packages .ow-card.ow-hot{border-color:#e4e4e7}
+#packages .ow-card{transition:border-color .15s}
+#packages .ow-card:hover,#packages .ow-card:active,#packages .ow-card:focus-within,html[data-theme="light"] #packages .ow-card:hover,html[data-theme="light"] #packages .ow-card:active,html[data-theme="light"] #packages .ow-card:focus-within{border-color:#e31b23}
+/* event pages, mobile: shorter cover, title right under it */
+@media (max-width: 719px){.ev-hero{height:120px;margin-bottom:0}.ev-hero:after{height:70%}.ev-eb{margin-top:-6px}}
+.ow-clients .ow-logo-i{flex:0 0 auto;height:100px;padding:0 24px}
+.ow-clients .ow-logo-i img{height:100%;width:auto;max-width:none;object-fit:contain}
+@media(max-width:600px){.ow-clients .ow-logo-i{flex:0 0 auto;height:76px;padding:0 16px}}
+.ow-fsoc{display:flex;justify-content:center;gap:12px;margin:6px 0 14px}
+.ow-fsoc a{width:42px;height:42px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;color:#fff;text-decoration:none}
+.ow-fsoc a svg{width:21px;height:21px}
+.ow-fsoc a:hover{transform:translateY(-2px);filter:brightness(1.12)}
