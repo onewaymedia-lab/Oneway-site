@@ -256,7 +256,7 @@ function buildLang(lang) {
   const driveOf = (v) => drId(v.drive) || drId(v.url);
   const drView = (id) => `https://drive.google.com/file/d/${id}/view`;
   const drLink = (id) => `<a class="ow-fblink ow-drl" href="${drView(id)}" target="_blank" rel="noopener noreferrer">${SOCIAL_ICONS.link}<span>${s.watchDr}</span></a>`;
-  const ytCard = (v) => {
+  const ytCard0 = (v) => {
     const id = ytId(v.youtube) || ytId(v.url);
     const fu = fbOf(v);
     const dr = driveOf(v);
@@ -294,7 +294,10 @@ function buildLang(lang) {
   const vidsHead = lang === 'ar' ? 'خدمة تصوير الفيديو' : 'Videography service';
   const reelsHead = lang === 'ar' ? 'خدمة تصوير الريلز' : 'Reels shooting service';
   const picsHead = lang === 'ar' ? 'خدمة التصوير الفوتوغرافي' : 'Photography service';
-  const vidCards = (list) => list.flatMap((x) => x.videos || []).map(ytCard).filter(Boolean).join('');
+  // VIDEO_BADGE_PREVIEW: type badge in the top corner of every video card. Text comes from the per-video badge (AR) / badge_en (EN) admin field; falls back to a type default.
+  const badgeDef = { live: lang === 'ar' ? 'بث مباشر' : 'Live streaming', videos: lang === 'ar' ? 'فيديو' : 'Video', reels: lang === 'ar' ? 'ريلز' : 'Reel' };
+  const ytCard = (v, kind) => { const h = ytCard0(v); if (!h) return h; const b = String((lang === 'en' ? (v.badge_en || v.badge) : v.badge) || '').trim() || badgeDef[kind] || ''; return b ? h.replace('<div class="ow-yt">', `<div class="ow-yt"><span class="ow-vbadge">${esc(b)}</span>`) : h; };
+  const vidCards = (list) => list.flatMap((x) => (x.videos || []).map((v) => [v, x.type || 'videos'])).map(([v, k]) => ytCard(v, k)).filter(Boolean).join('');
   const liveCards = vidCards(d.works.filter((x) => x.type === 'live'));
   const normCards = vidCards(d.works.filter((x) => x.type === 'videos' || !x.type));
   const reelsCards = vidCards(d.works.filter((x) => x.type === 'reels'));

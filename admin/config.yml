@@ -219,6 +219,16 @@ collections:
           widget: string
           required: false
           i18n: duplicate
+        - label: 'التاج اللي بيظهر في ركن الفيديو (اختياري، زي "ريلز طبي" أو "فيديو مؤتمر" أو "بث مباشر")'
+          name: badge
+          widget: string
+          required: false
+          i18n: duplicate
+        - label: التاج بالإنجليزي (اختياري، لو فاضي بيظهر نفس التاج العربي في النسخة الإنجليزية)
+          name: badge_en
+          widget: string
+          required: false
+          i18n: duplicate
         - label: وصف قصير (اختياري)
           name: description
           widget: string
@@ -279,6 +289,16 @@ collections:
           widget: string
           required: false
           i18n: duplicate
+        - label: 'التاج اللي بيظهر في ركن الفيديو (اختياري، زي "ريلز طبي" أو "فيديو مؤتمر" أو "بث مباشر")'
+          name: badge
+          widget: string
+          required: false
+          i18n: duplicate
+        - label: التاج بالإنجليزي (اختياري، لو فاضي بيظهر نفس التاج العربي في النسخة الإنجليزية)
+          name: badge_en
+          widget: string
+          required: false
+          i18n: duplicate
         - label: وصف قصير (اختياري)
           name: description
           widget: string
@@ -336,6 +356,16 @@ collections:
           i18n: duplicate
         - label: عنوان الفيديو (اختياري)
           name: title
+          widget: string
+          required: false
+          i18n: duplicate
+        - label: 'التاج اللي بيظهر في ركن الفيديو (اختياري، زي "ريلز طبي" أو "فيديو مؤتمر" أو "بث مباشر")'
+          name: badge
+          widget: string
+          required: false
+          i18n: duplicate
+        - label: التاج بالإنجليزي (اختياري، لو فاضي بيظهر نفس التاج العربي في النسخة الإنجليزية)
+          name: badge_en
           widget: string
           required: false
           i18n: duplicate

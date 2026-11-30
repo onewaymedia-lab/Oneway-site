@@ -638,3 +638,6 @@ html[data-theme="light"] .ow-crumb a { color: #e11d2e !important; text-shadow: n
 .ow-ring-hint{text-align:center;color:var(--ow-mute);font-size:14px;margin-top:2px;position:relative;z-index:1}
 .ow-ring-hint span{color:#e11d2e;margin:0 6px;font-size:18px}
 @media(max-width:719px){.ow-ring3d{--rw:170px}}
+
+/* VIDEO_BADGE_PREVIEW: type badge in the top corner of video cards (black chip, red frame, white text). */
+.ow-vgrid .ow-yt{position:relative}.ow-vbadge{position:absolute;z-index:2;top:10px;inset-inline-start:10px;background:#000;color:#fff;border:1px solid #e11d2e;border-radius:30px;padding:3px 11px;font-size:12px;font-weight:700;line-height:1.6;pointer-events:none;max-width:calc(100% - 20px);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
