@@ -305,11 +305,13 @@ function buildLang(lang) {
   const albumSrc = d.works.filter((x) => x.type === 'photos' || (!x.type && (x.photos || []).length));
   const hasPh = (x) => (x.photos || []).some((p) => p && String(p.image || '').trim());
   const ringAlbums = albumSrc.filter(hasPh);
-  const albums = albumSrc.filter((x) => !hasPh(x)).map(albumCard).filter(Boolean);
-  const ringItems = []; ringAlbums.forEach((x, k) => (x.photos || []).filter((p) => p && String(p.image || '').trim()).forEach((p) => ringItems.push({ k, src: p.image, name: x.name })));
-  const ringSlides = []; while (ringItems.length && (ringSlides.length < 10)) { const it = ringItems[ringSlides.length % ringItems.length]; ringSlides.push({ ...it, dup: ringSlides.length >= ringItems.length }); }
-  const ringHint = lang === 'ar' ? 'اسحب لتلف الصور' : 'Drag to rotate the photos';
-  const ringHtml = ringSlides.length ? `<div class="ow-ring3d" data-ring tabindex="0" role="group" aria-label="${esc(ringHint)}"><div class="ow-ring-stage"><div class="ow-ring-spin">${ringSlides.map((p) => `<button type="button" class="ow-ring-s" data-a="${p.k}"${p.dup ? ' aria-hidden="true" tabindex="-1" data-dup="1"' : ''} aria-label="${esc(p.name)}"><img loading="lazy" decoding="async" draggable="false" src="${esc(p.src)}" alt=""></button>`).join('')}</div></div><div class="ow-ring-hint"><span aria-hidden="true">&#8249;</span> ${esc(ringHint)} <span aria-hidden="true">&#8250;</span></div></div><div class="ow-ring-src" hidden>${ringAlbums.map(albumCard).join('')}</div>` : '';
+  const ringHint = lang === 'ar' ? 'اسحب لتحريك الصور' : 'Drag to move the photos';
+  const ringCell = (x) => { const items = (x.photos || []).filter((p) => p && String(p.image || '').trim()); const sl = []; while (sl.length < 10) { sl.push({ src: items[sl.length % items.length].image, dup: sl.length >= items.length }); } const nm = String(x.name || '').trim();
+    return `<div class="ow-ringcell"><div class="ow-ring3d" data-ring tabindex="0" role="group" aria-label="${esc(nm || ringHint)}"><div class="ow-ring-stage"><div class="ow-ring-spin">${sl.map((p) => `<button type="button" class="ow-ring-s" data-a="0"${p.dup ? ' aria-hidden="true" tabindex="-1" data-dup="1"' : ''} aria-label="${esc(nm)}"><img loading="lazy" decoding="async" draggable="false" src="${esc(p.src)}" alt=""></button>`).join('')}</div></div>${nm ? `<div class="ow-ring-name">${esc(nm)}</div>` : ''}<div class="ow-ring-hint"><span aria-hidden="true">&#8249;</span> ${esc(ringHint)} <span aria-hidden="true">&#8250;</span></div></div><div class="ow-ring-src" hidden>${albumCard(x)}</div></div>`; };
+  const ringGrid = albumSrc.filter(hasPh).map(ringCell).join('');
+  const phGrid = albumSrc.filter((x) => !hasPh(x)).map(albumCard).filter(Boolean).join('');
+  const ringHtml = (ringGrid ? `<div class="ow-ringgrid">${ringGrid}</div>` : '') + (phGrid ? `<div class="ow-ringgrid ow-ringgrid-ph">${phGrid}</div>` : '');
+  const albums = [];
   const works =
     (liveCards ? `<h3 class="ow-big">${liveHead}</h3><div class="ow-vgrid ow-vgrid-live">${liveCards}</div>` : '') +
     (normCards ? `<h3 class="ow-big">${vidsHead}</h3><div class="ow-vgrid">${normCards}</div>` : '') +

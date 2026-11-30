@@ -629,15 +629,28 @@ html[data-theme="light"] .ow-crumb a { color: #e11d2e !important; text-shadow: n
 /* PHOTO_RING_PREVIEW: draggable 3D photo ring. Remove this block and the build.mjs PHOTO_RING_PREVIEW code to revert. */
 .ow-ring3d{--rw:240px;position:relative;margin:6px 0 26px;outline:none}
 .ow-ring3d:focus-visible .ow-ring-stage{outline:2px solid #e11d2e;outline-offset:4px;border-radius:14px}
-.ow-ring-stage{perspective:1100px;height:calc(var(--rw)*.75 + 70px);overflow:hidden;position:relative;touch-action:pan-y;cursor:grab;user-select:none;-webkit-user-select:none}
+.ow-ring-stage{perspective:1100px;height:calc(var(--rw)*.75 + 18px);overflow:hidden;position:relative;touch-action:pan-y;cursor:grab;user-select:none;-webkit-user-select:none}
 .ow-ring-stage.is-drag{cursor:grabbing}
 .ow-ring-spin{position:absolute;left:50%;top:50%;width:0;height:0;transform-style:preserve-3d}
 .ow-ring-s{position:absolute;width:var(--rw);height:calc(var(--rw)*.75);left:calc(var(--rw)/-2);top:calc(var(--rw)*-.375);padding:0;border:1px solid rgba(128,128,128,.35);border-radius:14px;overflow:hidden;background:#000;cursor:pointer;backface-visibility:hidden;-webkit-backface-visibility:hidden}
 .ow-ring-s img{width:100%;height:100%;object-fit:cover;display:block;pointer-events:none;-webkit-user-drag:none}
 .ow-ring3d:after{content:"";position:absolute;left:12%;right:12%;bottom:22px;height:26px;background:radial-gradient(ellipse at center,rgba(225,29,46,.28),transparent 70%);pointer-events:none}
+.ow-ring-name{text-align:center;color:var(--ow-ink);font-weight:800;font-size:20px;margin-top:0;line-height:1.3;position:relative;z-index:1}
+.ow-ringgrid{display:grid;grid-template-columns:1fr;gap:10px 18px;margin:6px 0 20px}
+@media(min-width:768px){.ow-ringgrid{grid-template-columns:1fr 1fr}.ow-ringgrid .ow-ring3d{--rw:210px}}
+.ow-ringcell{min-width:0}
+.ow-ringcell .ow-ring3d{margin:0 0 10px}
 .ow-ring-hint{text-align:center;color:var(--ow-mute);font-size:14px;margin-top:2px;position:relative;z-index:1}
 .ow-ring-hint span{color:#e11d2e;margin:0 6px;font-size:18px}
 @media(max-width:719px){.ow-ring3d{--rw:170px}}
 
 /* VIDEO_BADGE_PREVIEW: type badge in the top corner of video cards (black chip, red frame, white text). */
 .ow-vgrid .ow-yt{position:relative}.ow-vbadge{position:absolute;z-index:2;top:10px;inset-inline-start:10px;background:#000;color:#fff;border:1px solid #e11d2e;border-radius:30px;padding:3px 11px;font-size:12px;font-weight:700;line-height:1.6;pointer-events:none;max-width:calc(100% - 20px);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ow-ringgrid .ow-album-empty{grid-column:auto}
+.ow-ringgrid .ow-album-empty .ow-cat{display:none}
+.ow-ringgrid .ow-tiles3{grid-template-columns:1fr}
+.ow-ringgrid .ow-tiles3 .ow-tile:nth-child(n+2){display:none}
+.ow-ringgrid .ow-tiles3 .ow-tile:first-child{aspect-ratio:16/8}
+@media(max-width:719px){.ow-vbadge{font-size:10px;padding:2px 8px;top:8px;inset-inline-start:8px}}
+.ow-ringcell{justify-self:start;width:100%}
+.ow-ringgrid+.ow-ringgrid{margin-top:0}
