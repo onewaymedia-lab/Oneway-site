@@ -571,6 +571,7 @@ html[data-theme="light"] .ev-facts { border-color: #e4e4e7; }
 .ev-faq span { color: var(--ow-mute); }
 .ev-cta { margin: 30px 0 14px; background: var(--ow-alt); border: 1px solid rgba(225,29,46,.45); border-radius: 14px; padding: 20px; text-align: center; }
 .ev-cta p { font-size: 19px; font-weight: 700; margin: 0 0 12px; max-width: none; }
+.ev-cta-h { color: var(--ow-red, #e11d2e); font-size: 20px; font-weight: 800; margin: 0 0 8px; line-height: 1.5; }
 .ev-disc { color: var(--ow-mute); font-size: 13px; text-align: center; }
 @media (min-width: 720px) { .ev-hero { height: 340px; } .ev h1 { font-size: 38px; } }
 @media (max-width: 640px) { .ev-facts, .ev-cov, .ev-list { grid-template-columns: 1fr; } .ev-cta p { font-size: 17px; } }
