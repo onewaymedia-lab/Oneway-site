@@ -590,9 +590,9 @@ html[data-theme="light"] #packages .ow-card.ow-hot{border-color:#e4e4e7}
 #packages .ow-card:hover,#packages .ow-card:active,#packages .ow-card:focus-within,html[data-theme="light"] #packages .ow-card:hover,html[data-theme="light"] #packages .ow-card:active,html[data-theme="light"] #packages .ow-card:focus-within{border-color:#e31b23}
 /* event pages, mobile: shorter cover, title right under it */
 @media (max-width: 719px){.ev-hero{height:120px;margin-bottom:0}.ev-hero:after{height:70%}.ev-eb{margin-top:-6px}}
-.ow-clients .ow-logo-i{flex:0 0 auto;height:80px;padding:0 20px}
+.ow-clients .ow-logo-i{flex:0 0 auto;height:64px;padding:0 18px}
 .ow-clients .ow-logo-i img{height:100%;width:auto;max-width:none;object-fit:contain}
-@media(max-width:600px){.ow-clients .ow-logo-i{flex:0 0 auto;height:60px;padding:0 12px}}
+@media(max-width:600px){.ow-clients .ow-logo-i{flex:0 0 auto;height:48px;padding:0 10px}}
 .ow-fsoc{display:flex;justify-content:center;gap:12px;margin:6px 0 14px}
 .ow-fsoc a{width:42px;height:42px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;color:#fff;text-decoration:none}
 .ow-fsoc a svg{width:21px;height:21px}
@@ -620,3 +620,5 @@ html[data-theme="light"] #packages .ow-card.ow-hot{border-color:#e4e4e7}
 @media (min-width: 641px) { .ev-facts { position: relative; } .ev-facts:before { content: ""; position: absolute; top: 0; bottom: 0; left: 50%; width: 1px; background: linear-gradient(to bottom, transparent, rgba(255,255,255,.45) 25%, rgba(255,255,255,.45) 75%, transparent); pointer-events: none; } html[data-theme="light"] .ev-facts:before { background: linear-gradient(to bottom, transparent, #c4c4cc 25%, #c4c4cc 75%, transparent); } }
 html[lang="en"] .ev-hcrumb { right: auto; left: 14px; }
 @media (max-width: 719px) { html[lang="en"] .ev-hcrumb { right: auto; left: 10px; } }
+.ow-fnav a.ow-lang, html[data-theme="light"] .ow-fnav a.ow-lang { color: #fff; }
+.ow-menu summary, html[data-theme="light"] .ow-menu summary, .ow-menu summary .ow-menutxt, .ow-lang, html[data-theme="light"] .ow-lang, html[data-theme="light"] .ow-lang:hover { color: #fff; }
