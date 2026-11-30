@@ -105,7 +105,7 @@ for (const lang of LANGS) {
   let anySplit = false;
   for (const [key, ty] of SPLIT_WORKS) {
     const secs = d[key] && Array.isArray(d[key].sections) ? d[key].sections : null;
-    if (secs) { anySplit = true; for (const s of secs) if (s && s.name) mergedWorks.push({ ...s, type: ty }); }
+    if (secs) { anySplit = true; for (const s of secs) if (s && s.name) { const bulk = (Array.isArray(s.photos_bulk) ? s.photos_bulk : []).filter((u) => typeof u === 'string' && u.trim()).map((u) => ({ image: u })); const { photos_bulk, ...rest } = s; mergedWorks.push({ ...rest, ...(bulk.length ? { photos: [...(Array.isArray(s.photos) ? s.photos : []), ...bulk] } : {}), type: ty }); } }
     delete d[key];
   }
   if (anySplit) d.works = mergedWorks;

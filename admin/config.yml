@@ -427,6 +427,12 @@ collections:
           name: image
           widget: image
           i18n: duplicate
+      - label: رفع صور كتير مرة واحدة (اختار كل الصور مع بعض، وهتتضاف بعد الصور اللي فوق)
+        name: photos_bulk
+        widget: image
+        multiple: true
+        required: false
+        i18n: duplicate
 - name: videos
   label: 🎥 برومو وأحدث الأعمال
   icon: videocam
