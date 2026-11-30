@@ -480,7 +480,7 @@ ${menuJs}
     const HOME = ['الرئيسية', '/'], EVH = ['فعاليات مصر', '/events/'];
     const cntX = ev.items.filter((i) => i.kind === 'x').length, cntS = ev.items.filter((i) => i.kind === 's').length;
     // main page
-    evPage('/events/', 'فعاليات مصر | ' + s.brand, 'معارض ومؤتمرات وبطولات رياضية في مصر بمواعيدها ومصادرها.', [HOME, EVH], `<div class="ev-eb">${esc(s.brand)}</div><h1>فعاليات مصر</h1><p class="ev-sum">معارض ومؤتمرات وبطولات رياضية في مصر، بمواعيدها ومصادرها، ومعاها إزاي ون واي ميديا يقدر يغطيها تصويرًا وبثًا مباشرًا.</p><div class="ev-list"><a class="ev-card" href="${url('/events/exhibitions/')}"><b>معارض ومؤتمرات</b><small>${cntX} فعالية</small></a><a class="ev-card" href="${url('/events/championships/')}"><b>البطولات الرياضية</b><small>${cntS} فعالية</small></a></div>`);
+    evPage('/events/', 'فعاليات مصر | ' + s.brand, 'معارض ومؤتمرات وبطولات رياضية في مصر بمواعيدها ومصادرها.', [HOME, EVH], `<h1>فعاليات مصر</h1><p class="ev-sum">معارض ومؤتمرات وبطولات رياضية في مصر، بمواعيدها ومصادرها، ومعاها إزاي ون واي ميديا يقدر يغطيها تصويرًا وبثًا مباشرًا.</p><div class="ev-list"><a class="ev-card ev-card-i" href="${url('/events/exhibitions/')}"><img src="/uploads/events-card-exhibitions.jpg" alt="" width="800" height="600" loading="lazy"><span><b>معارض ومؤتمرات</b><small>${cntX} فعالية</small></span></a><a class="ev-card ev-card-i" href="${url('/events/championships/')}"><img src="/uploads/events-card-championships.jpg" alt="" width="800" height="600" loading="lazy"><span><b>البطولات الرياضية</b><small>${cntS} فعالية</small></span></a></div>`);
     // section pages
     for (const k of ['x', 's']) {
       const [sl, sn] = EV_SEC[k];
