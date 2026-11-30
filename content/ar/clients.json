@@ -87,6 +87,18 @@
   {
    "name": "NTRA الجهاز القومي لتنظيم الاتصالات",
    "logo": "/uploads/client-ntra.png"
+  },
+  {
+   "name": "Ortho House",
+   "logo": "/uploads/client-orthohouse.png"
+  },
+  {
+   "name": "Rozabelle",
+   "logo": "/uploads/client-rozabelle.png"
+  },
+  {
+   "name": "الأكاديمية العربية للعلوم الإدارية والمالية والمصرفية (Arab Academy for Management, Banking and Financial Sciences)",
+   "logo": "/uploads/client-egyptianeducation.png"
   }
  ]
 }
