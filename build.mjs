@@ -260,7 +260,7 @@ function buildLang(lang) {
     const id = ytId(v.youtube) || ytId(v.url);
     const fu = fbOf(v);
     const dr = driveOf(v);
-    const name = v.title || s.defVideo;
+    const name = (lang === 'en' && String(v.title_en || '').trim()) || v.title || s.defVideo;
     if (!id && dr) {
       return `<div class="ow-yt"><a class="ow-ytlink ow-dr" href="${drView(dr)}" data-dr="${dr}" target="_blank" rel="noopener noreferrer"><span class="ow-fbbg">${SOCIAL_ICONS.link}<b>Google Drive</b></span><img class="ow-drthumb" src="https://drive.google.com/thumbnail?id=${dr}&amp;sz=w800" alt="${esc(name)}" loading="lazy" decoding="async" onerror="this.remove()"><span class="ow-ytplay">▶</span></a><p>${esc(name)}</p>${fu ? fbLink(fu) : ''}</div>`;
     }
