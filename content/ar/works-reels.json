@@ -8,6 +8,8 @@
           "facebook": "",
           "drive": "",
           "title": "Connect PS",
+          "badge": "فيديو مؤتمر",
+          "badge_en": "",
           "description": "",
           "date": "2026-11-27",
           "url": ""
@@ -17,6 +19,8 @@
           "facebook": "",
           "drive": "",
           "title": "هيئة الرعاية الصحية",
+          "badge": "ريلز مؤتمر",
+          "badge_en": "",
           "description": "",
           "date": "2026-11-29"
         }
@@ -30,6 +34,8 @@
           "facebook": "",
           "drive": "",
           "title": "ريلز طبي BTL",
+          "badge": "ريلز طبي",
+          "badge_en": "",
           "description": "",
           "date": ""
         }
