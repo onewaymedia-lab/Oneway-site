@@ -5,77 +5,99 @@
    "kind": "x",
    "slug": "industry",
    "name": "الصناعة والطاقة",
-   "desc": "معارض الصناعة والطاقة والتكييف والبلاستيك في مصر"
+   "desc": "معارض الصناعة والطاقة والتكييف والبلاستيك في مصر",
+   "name_en": "Industry and energy",
+   "desc_en": "Industry, energy, air conditioning and plastics exhibitions in Egypt"
   },
   {
    "id": "g-build",
    "kind": "x",
    "slug": "building",
    "name": "البناء والتشطيبات والتصميم",
-   "desc": "معارض البناء والعقارات والسيراميك والتصميم في مصر"
+   "desc": "معارض البناء والعقارات والسيراميك والتصميم في مصر",
+   "name_en": "Construction, finishing and design",
+   "desc_en": "Construction, real estate, ceramics and design exhibitions in Egypt"
   },
   {
    "id": "g-health",
    "kind": "x",
    "slug": "health",
    "name": "الصحة والأدوية",
-   "desc": "معارض الصحة والأدوية وطب الأسنان في مصر"
+   "desc": "معارض الصحة والأدوية وطب الأسنان في مصر",
+   "name_en": "Health and pharmaceuticals",
+   "desc_en": "Health, pharmaceuticals and dental exhibitions in Egypt"
   },
   {
    "id": "g-tech",
    "kind": "x",
    "slug": "tech",
    "name": "التقنية والسيارات والدفاع",
-   "desc": "معارض التقنية والسيارات والدفاع في مصر"
+   "desc": "معارض التقنية والسيارات والدفاع في مصر",
+   "name_en": "Technology, cars and defense",
+   "desc_en": "Technology, automotive and defense exhibitions in Egypt"
   },
   {
    "id": "g-food",
    "kind": "x",
    "slug": "consumer",
    "name": "الأغذية والضيافة والاستهلاك والثقافة",
-   "desc": "معارض الأغذية والضيافة والأزياء والتجميل والكتب في مصر"
+   "desc": "معارض الأغذية والضيافة والأزياء والتجميل والكتب في مصر",
+   "name_en": "Food, hospitality, consumer and culture",
+   "desc_en": "Food, hospitality, fashion, beauty and book exhibitions in Egypt"
   },
   {
    "id": "g-agri",
    "kind": "x",
    "slug": "agriculture",
    "name": "الزراعة والإنتاج الحيواني",
-   "desc": "معارض الزراعة والري والإنتاج الحيواني في مصر"
+   "desc": "معارض الزراعة والري والإنتاج الحيواني في مصر",
+   "name_en": "Agriculture and livestock",
+   "desc_en": "Agriculture, irrigation and livestock exhibitions in Egypt"
   },
   {
    "id": "s-racket",
    "kind": "s",
    "slug": "racket",
    "name": "رياضات المضرب",
-   "desc": "بطولات الريشة الطائرة وتنس الطاولة والإسكواش والبادل في مصر"
+   "desc": "بطولات الريشة الطائرة وتنس الطاولة والإسكواش والبادل في مصر",
+   "name_en": "Racket sports",
+   "desc_en": "Badminton, table tennis, squash and padel championships in Egypt"
   },
   {
    "id": "s-combat",
    "kind": "s",
    "slug": "combat",
    "name": "رياضات القتال والمبارزة",
-   "desc": "بطولات المبارزة والجودو والكاراتيه في مصر"
+   "desc": "بطولات المبارزة والجودو والكاراتيه في مصر",
+   "name_en": "Combat sports and fencing",
+   "desc_en": "Fencing, judo and karate championships in Egypt"
   },
   {
    "id": "s-endure",
    "kind": "s",
    "slug": "endurance",
    "name": "التحمل والدراجات والمياه",
-   "desc": "بطولات الترايثلون والدراجات والغوص الحر في مصر"
+   "desc": "بطولات الترايثلون والدراجات والغوص الحر في مصر",
+   "name_en": "Endurance, cycling and water sports",
+   "desc_en": "Triathlon, cycling and freediving championships in Egypt"
   },
   {
    "id": "s-power",
    "kind": "s",
    "slug": "strength",
    "name": "القوة والجمباز والخماسي الحديث",
-   "desc": "بطولات رفع القوة والجمباز والخماسي الحديث في مصر"
+   "desc": "بطولات رفع القوة والجمباز والخماسي الحديث في مصر",
+   "name_en": "Strength, gymnastics and modern pentathlon",
+   "desc_en": "Powerlifting, gymnastics and modern pentathlon championships in Egypt"
   },
   {
    "id": "s-mind",
    "kind": "s",
    "slug": "mind-games",
    "name": "الشطرنج والجولف والفروسية والكروكيه",
-   "desc": "بطولات الشطرنج والجولف والفروسية والكروكيه في مصر"
+   "desc": "بطولات الشطرنج والجولف والفروسية والكروكيه في مصر",
+   "name_en": "Chess, golf, equestrian and croquet",
+   "desc_en": "Chess, golf, equestrian and croquet championships in Egypt"
   }
  ]
 }

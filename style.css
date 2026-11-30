@@ -618,3 +618,5 @@ html[data-theme="light"] #packages .ow-card.ow-hot{border-color:#e4e4e7}
 .ev-hcrumb a { color: rgba(255,255,255,.92) !important; }
 @media (max-width: 719px) { .ev-hcrumb { font-size: 12px !important; line-height: 1.45; right: 10px; bottom: 6px; max-width: calc(100% - 20px); } }
 @media (min-width: 641px) { .ev-facts { position: relative; } .ev-facts:before { content: ""; position: absolute; top: 0; bottom: 0; left: 50%; width: 1px; background: linear-gradient(to bottom, transparent, rgba(255,255,255,.45) 25%, rgba(255,255,255,.45) 75%, transparent); pointer-events: none; } html[data-theme="light"] .ev-facts:before { background: linear-gradient(to bottom, transparent, #c4c4cc 25%, #c4c4cc 75%, transparent); } }
+html[lang="en"] .ev-hcrumb { right: auto; left: 14px; }
+@media (max-width: 719px) { html[lang="en"] .ev-hcrumb { right: auto; left: 10px; } }
