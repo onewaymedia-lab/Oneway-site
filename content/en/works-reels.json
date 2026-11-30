@@ -9,7 +9,7 @@
           "drive": "",
           "title": "Connect PS",
           "badge": "فيديو مؤتمر",
-          "badge_en": "",
+          "badge_en": "Conference video",
           "description": "",
           "date": "2026-11-27",
           "url": ""
@@ -20,7 +20,7 @@
           "drive": "",
           "title": "هيئة الرعاية الصحية",
           "badge": "ريلز مؤتمر",
-          "badge_en": "",
+          "badge_en": "Conference reel",
           "description": "",
           "date": "2026-11-29"
         }
@@ -35,7 +35,7 @@
           "drive": "",
           "title": "ريلز طبي BTL",
           "badge": "ريلز طبي",
-          "badge_en": "",
+          "badge_en": "Medical reel",
           "description": "",
           "date": ""
         }
