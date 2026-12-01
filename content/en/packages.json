@@ -1,28 +1,6 @@
 {
   "packages": [
     {
-      "name": "Conferences & tournaments coverage",
-      "price": "",
-      "hot": true,
-      "items": [
-        {
-          "text": "Multiple cameras, from two up to what the event needs"
-        },
-        {
-          "text": "Speaker-name and logo graphics"
-        },
-        {
-          "text": "Live streaming if you want it"
-        },
-        {
-          "text": "Full recording and a summary video ready to publish"
-        },
-        {
-          "text": "Same-day editing and delivery on request, with an editor on site"
-        }
-      ]
-    },
-    {
       "name": "Live streaming",
       "price": "",
       "hot": false,
@@ -61,6 +39,22 @@
       ]
     },
     {
+      "name": "Podcast production",
+      "price": "",
+      "hot": false,
+      "items": [
+        {
+          "text": "Multiple cameras depending on the show"
+        },
+        {
+          "text": "Clean audio"
+        },
+        {
+          "text": "Edit ready to publish"
+        }
+      ]
+    },
+    {
       "name": "Photography",
       "price": "",
       "hot": false,
@@ -77,18 +71,24 @@
       ]
     },
     {
-      "name": "Podcast production",
+      "name": "Conferences & tournaments coverage",
       "price": "",
-      "hot": false,
+      "hot": true,
       "items": [
         {
-          "text": "Multiple cameras depending on the show"
+          "text": "Multiple cameras, from two up to what the event needs"
         },
         {
-          "text": "Clean audio"
+          "text": "Speaker-name and logo graphics"
         },
         {
-          "text": "Edit ready to publish"
+          "text": "Live streaming if you want it"
+        },
+        {
+          "text": "Full recording and a summary video ready to publish"
+        },
+        {
+          "text": "Same-day editing and delivery on request, with an editor on site"
         }
       ]
     }
