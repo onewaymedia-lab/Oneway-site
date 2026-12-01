@@ -1,6 +1,23 @@
 {
   "sections": [
     {
+      "name": "مؤتمرات",
+      "videos": [
+        {
+          "youtube": "https://youtu.be/Xt918UAn_V0",
+          "facebook": "",
+          "drive": "",
+          "title": "Connect Splunk Event ICT",
+          "title_en": "",
+          "badge": "فيديو مؤتمر",
+          "badge_en": "Conference video",
+          "description": "",
+          "date": "2026-11-27",
+          "url": ""
+        }
+      ]
+    },
+    {
       "name": "فيديو",
       "videos": [
         {
@@ -14,23 +31,17 @@
           "description": "",
           "date": "2026-11-27",
           "url": ""
-        }
-      ]
-    },
-    {
-      "name": "مؤتمرات",
-      "videos": [
+        },
         {
-          "youtube": "https://youtu.be/Xt918UAn_V0",
+          "youtube": "https://youtu.be/3mKSo2VbNzc",
           "facebook": "",
           "drive": "",
-          "title": "Connect Splunk Event",
+          "title": "المنتخب السعودي للكاراتية",
           "title_en": "",
-          "badge": "فيديو مؤتمر",
-          "badge_en": "Conference video",
+          "badge": "فيديو رياضي",
+          "badge_en": "Sports video",
           "description": "",
-          "date": "2026-11-27",
-          "url": ""
+          "date": ""
         }
       ]
     }
