@@ -426,6 +426,8 @@ html.ow-fs-lock, html.ow-fs-lock body { overflow: hidden; }
 .ow-arr-t, .ow-arr-b { left: 50%; margin-left: -21px; }
 .ow-arr { transition: opacity .25s; }
 .ow-arr.ow-dim { opacity: .3; }
+.ow-vcount { display: none; margin-inline-start: 10px; padding: 2px 11px; font-size: 12.5px; font-weight: 700; line-height: 1.7; color: #fff; background: #000; border: 1.5px solid #e50914; border-radius: 999px; vertical-align: middle; }
+@keyframes owPulse { 0% { box-shadow: 0 0 0 0 rgba(229,9,20,.65); } 70% { box-shadow: 0 0 0 16px rgba(229,9,20,0); } 100% { box-shadow: 0 0 0 0 rgba(229,9,20,0); } }
 .ow-arr-l { left: 6px; } .ow-arr-r { right: 6px; }
 .ow-car.ow-many::before, .ow-car.ow-many::after { content: none; }
 @media (min-width: 768px) {
@@ -445,6 +447,8 @@ html.ow-fs-lock, html.ow-fs-lock body { overflow: hidden; }
   .ow-car.ow-many:not(.ow-car-r) > .ow-vgrid > .ow-yt { margin-bottom: 14px; scroll-snap-align: start; }
   .ow-car.ow-many:not(.ow-car-r) .ow-arr-t { display: flex; top: 8px; }
   .ow-car.ow-many:not(.ow-car-r) .ow-arr-b { display: flex; bottom: 8px; }
+  .ow-car.ow-many:not(.ow-car-r) .ow-arr-b.ow-pulse { animation: owPulse 2s ease-out infinite; border-color: #e50914; }
+  .ow-vcount { display: inline-block; }
   .ow-car.ow-car-r > .ow-vgrid { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; gap: 12px; margin-bottom: 14px; }
   .ow-car.ow-car-r > .ow-vgrid::-webkit-scrollbar { display: none; }
   .ow-car.ow-car-r > .ow-vgrid > .ow-yt { flex: 0 0 calc((100% - 12px) / 2); scroll-snap-align: start; }
