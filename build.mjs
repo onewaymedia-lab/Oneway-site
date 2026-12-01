@@ -3,6 +3,7 @@
 // Plain HTML output so search engines see everything without running JavaScript.
 import fs from 'node:fs';
 import path from 'node:path';
+import crypto from 'node:crypto';
 
 let SITE = 'https://oneway-site.onewaymediaegypt.workers.dev'; // replaced below by the dashboard setting (settings.siteUrl) when it is filled
 const LANGS = ['ar', 'en'];
@@ -215,6 +216,34 @@ fs.rmSync('dist', { recursive: true, force: true });
 fs.mkdirSync('dist', { recursive: true });
 fs.copyFileSync('style.css', 'dist/style.css');
 for (const dir of ['content', 'admin', 'uploads']) if (fs.existsSync(dir)) fs.cpSync(dir, path.join('dist', dir), { recursive: true });
+
+// ---------- lightweight photo thumbnails ----------
+// Sliders, the album ring and the photo marquee show a small webp (520px) so pages stay light;
+// the lightbox always loads the original full-quality file (data-full). Thumbnails are generated
+// here at build time, so dashboard uploads need no extra step. If sharp is not installed, the
+// site still builds: thumbOf falls back to the original image.
+const thumbName = (u) => '/uploads/_th/' + crypto.createHash('md5').update(u).digest('hex').slice(0, 12) + '.webp';
+const photoUrls = new Set();
+for (const w of (DATA.ar.d.works || [])) for (const p of (w.photos || [])) if (p && p.image) photoUrls.add(String(p.image));
+for (const r of (DATA.ar.d.reviews || [])) if (r && r.image) photoUrls.add(String(r.image));
+let sharpMod = null;
+try { sharpMod = (await import('sharp')).default; } catch (e) { console.log('sharp unavailable: photo thumbnails skipped, originals will be used'); }
+const thGenerated = new Set();
+if (sharpMod) {
+  for (const u of photoUrls) {
+    const m = String(u).match(/^\/uploads\/(.+)$/);
+    if (!m) continue;
+    const src = path.join('uploads', decodeURIComponent(m[1]));
+    if (!fs.existsSync(src)) continue;
+    const out = path.join('dist', thumbName(u));
+    fs.mkdirSync(path.dirname(out), { recursive: true });
+    try { await sharpMod(src).rotate().resize({ width: 520, withoutEnlargement: true }).webp({ quality: 78 }).toFile(out); thGenerated.add(u); }
+    catch (e) { console.log('thumb failed: ' + u); }
+  }
+  console.log('photo thumbs: ' + thGenerated.size + ' of ' + photoUrls.size);
+}
+const thumbOf = (u) => { const su = String(u || ''); return thGenerated.has(su) ? thumbName(su) : su; };
+const imgFb = 'onerror="this.onerror=null;if(this.dataset.full)this.src=this.dataset.full"';
 let placeholderCount = 0;
 const sitemapEntries = [];
 const today = new Date().toISOString().slice(0, 10);
@@ -293,7 +322,7 @@ function buildLang(lang) {
   const ytPlayJs = `document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('.ow-ytlink');if(!a)return;e.preventDefault();var f=document.createElement('iframe');f.src=a.dataset.dr?'https://drive.google.com/file/d/'+a.dataset.dr+'/preview':a.dataset.fb?'https://www.facebook.com/plugins/video.php?href='+a.dataset.fb+'&show_text=false&autoplay=true':'https://www.youtube-nocookie.com/embed/'+a.dataset.yt+'?autoplay=1&rel=0&modestbranding=1&playsinline=1&iv_load_policy=3';f.setAttribute('sandbox','allow-scripts allow-same-origin allow-presentation');f.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen';f.setAttribute('allowfullscreen','');f.referrerPolicy='strict-origin-when-cross-origin';f.title='${s.ytTitle}';f.className='ow-ytframe'+(a.dataset.dr?' ow-drframe':'');document.querySelectorAll('.ow-vwrap').forEach(function(w){if(w._orig){w.replaceWith(w._orig);}});var w=document.createElement('div');w.className='ow-vwrap';w._orig=a;var fb=document.createElement('button');fb.type='button';fb.className='ow-fsbtn';fb.setAttribute('aria-label','${s.dir === 'rtl' ? 'ملء الشاشة' : 'Fullscreen'}');fb.innerHTML='<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>';w.appendChild(f);w.appendChild(fb);a.replaceWith(w);});(function(){var de=document.documentElement;function off(){var w=document.querySelector('.ow-vwrap.ow-fs');if(w){w.classList.remove('ow-fs');}de.classList.remove('ow-fs-lock');if(document.fullscreenElement&&document.exitFullscreen){document.exitFullscreen().catch(function(){});}}document.addEventListener('click',function(e){var bt=e.target.closest&&e.target.closest('.ow-fsbtn');if(!bt)return;var w=bt.parentNode;if(w.classList.contains('ow-fs')){off();return;}w.classList.add('ow-fs');de.classList.add('ow-fs-lock');if(w.requestFullscreen){w.requestFullscreen().catch(function(){});}});document.addEventListener('fullscreenchange',function(){if(!document.fullscreenElement){var w=document.querySelector('.ow-vwrap.ow-fs');if(w){w.classList.remove('ow-fs');de.classList.remove('ow-fs-lock');}}});document.addEventListener('keydown',function(e){if(e.key==='Escape')off();});})();`;
   const evVid = (i, cap) => { const dv = DATA.ar.d.eventVideos || {}; const u = String(i.video || '').trim() || String(i.kind === 's' ? dv.champ_video : dv.expo_video || '').trim(); return ytId(u) ? `<div class="ev-vid">${ytCard0({ youtube: u, title: cap, title_en: cap })}</div><script>${ytPlayJs}</script>` : ''; };
   const isPh = (x) => /\((demo|sample)\)|\(تجريبي\)|\[[^\]]*\]/i.test(String(x || ''));
-  const shotItem = (r, dup) => { const cap = (isPh(r.who) || isPh(r.what)) ? '' : [r.who, r.what].map((x) => String(x || '').trim()).filter(Boolean).join(' - '); const alt = cap || t.reviews; return `<figure class="ow-shot" dir="${lang === 'ar' ? 'rtl' : 'ltr'}"><div class="ow-shotbox"><img class="ow-shotimg" ${dup ? 'data-dup="1" aria-hidden="true" alt="" tabindex="-1"' : `role="button" tabindex="0" alt="${esc(alt)}"`} data-lb="1" decoding="async" src="${esc(r.image)}"></div><figcaption><span>${esc(cap || s.revDef)}</span><button class="ow-shotv" type="button"${dup ? ' tabindex="-1" aria-hidden="true"' : ''}>${s.viewShot}</button></figcaption></figure>`; };
+  const shotItem = (r, dup) => { const cap = (isPh(r.who) || isPh(r.what)) ? '' : [r.who, r.what].map((x) => String(x || '').trim()).filter(Boolean).join(' - '); const alt = cap || t.reviews; return `<figure class="ow-shot" dir="${lang === 'ar' ? 'rtl' : 'ltr'}"><div class="ow-shotbox"><img class="ow-shotimg" ${dup ? 'data-dup="1" aria-hidden="true" alt="" tabindex="-1"' : `role="button" tabindex="0" alt="${esc(alt)}"`} data-lb="1" loading="lazy" decoding="async" src="${esc(thumbOf(r.image))}" data-full="${esc(r.image)}" ${imgFb}></div><figcaption><span>${esc(cap || s.revDef)}</span><button class="ow-shotv" type="button"${dup ? ' tabindex="-1" aria-hidden="true"' : ''}>${s.viewShot}</button></figcaption></figure>`; };
   const shots = d.reviews.filter((r) => r.image);
   const textRevs = d.reviews.filter((r) => !r.image && String(r.text || '').trim() && !(shots.length && isPh(r.text)));
   const reviewsBody = (shots.length ? (() => {
@@ -306,9 +335,9 @@ function buildLang(lang) {
   const albumCard = (x) => {
     const ph = (x.photos || []).filter((p) => p && String(p.image || '').trim());
     if (!ph.length) return `<div class="ow-album-empty"><h4 class="ow-cat">${esc(x.name)}</h4><div class="ow-tiles3">${[0, 1, 2].map(() => `<div class="ow-tile"><span>${esc(x.name)}</span><small>${esc(s.photoHere)}</small></div>`).join('')}</div></div>`;
-    const hid = ph.slice(1).map((p) => `<img data-lb="1" hidden alt="" src="${esc(p.image)}">`).join('');
+    const hid = ph.slice(1).map((p) => `<img data-lb="1" hidden alt="" loading="lazy" src="${esc(thumbOf(p.image))}" data-full="${esc(p.image)}" ${imgFb}>`).join('');
     const view = lang === 'ar' ? 'اضغط لعرض الألبوم' : 'Tap to open the album';
-    return `<figure class="ow-album ow-album-${ALBUM_LAYOUT}"><img class="ow-albumcov" role="button" tabindex="0" data-lb="1" loading="lazy" decoding="async" src="${esc(ph[0].image)}" alt="${esc(x.name)}${esc(s.workAlt)}">${hid}<figcaption><b>${esc(x.name)}</b><small>${phWord(ph.length)} · ${view}</small></figcaption></figure>`;
+    return `<figure class="ow-album ow-album-${ALBUM_LAYOUT}"><img class="ow-albumcov" role="button" tabindex="0" data-lb="1" loading="lazy" decoding="async" src="${esc(thumbOf(ph[0].image))}" data-full="${esc(ph[0].image)}" ${imgFb} alt="${esc(x.name)}${esc(s.workAlt)}">${hid}<figcaption><b>${esc(x.name)}</b><small>${phWord(ph.length)} · ${view}</small></figcaption></figure>`;
   };
   const liveHead = lang === 'ar' ? 'خدمة البث المباشر' : 'Live streaming service';
   const vidsHead = lang === 'ar' ? 'خدمة تصوير الفيديو' : 'Videography service';
@@ -327,7 +356,7 @@ function buildLang(lang) {
   const ringAlbums = albumSrc.filter(hasPh);
   const ringHint = lang === 'ar' ? 'اسحب لتحريك الصور' : 'Drag to move the photos';
   const ringCell = (x) => { const items = (x.photos || []).filter((p) => p && String(p.image || '').trim()); const sl = []; while (sl.length < 10) { sl.push({ src: items[sl.length % items.length].image, dup: sl.length >= items.length }); } const nm = String(x.name || '').trim();
-    return `<div class="ow-ringcell"><div class="ow-ring3d" data-ring tabindex="0" role="group" aria-label="${esc(nm || ringHint)}"><div class="ow-ring-stage"><div class="ow-ring-spin">${sl.map((p) => `<button type="button" class="ow-ring-s" data-a="0"${p.dup ? ' aria-hidden="true" tabindex="-1" data-dup="1"' : ''} aria-label="${esc(nm)}"><img loading="lazy" decoding="async" draggable="false" src="${esc(p.src)}" alt=""></button>`).join('')}</div></div>${nm ? `<div class="ow-ring-name">${esc(nm)}</div>` : ''}<div class="ow-ring-hint"><span aria-hidden="true">&#8249;</span> ${esc(ringHint)} <span aria-hidden="true">&#8250;</span></div></div><div class="ow-ring-src" hidden>${albumCard(x)}</div></div>`; };
+    return `<div class="ow-ringcell"><div class="ow-ring3d" data-ring tabindex="0" role="group" aria-label="${esc(nm || ringHint)}"><div class="ow-ring-stage"><div class="ow-ring-spin">${sl.map((p) => `<button type="button" class="ow-ring-s" data-a="0"${p.dup ? ' aria-hidden="true" tabindex="-1" data-dup="1"' : ''} aria-label="${esc(nm)}"><img loading="lazy" decoding="async" draggable="false" src="${esc(thumbOf(p.src))}" data-full="${esc(p.src)}" ${imgFb} alt=""></button>`).join('')}</div></div>${nm ? `<div class="ow-ring-name">${esc(nm)}</div>` : ''}<div class="ow-ring-hint"><span aria-hidden="true">&#8249;</span> ${esc(ringHint)} <span aria-hidden="true">&#8250;</span></div></div><div class="ow-ring-src" hidden>${albumCard(x)}</div></div>`; };
   const ringGrid = albumSrc.filter(hasPh).map(ringCell).join('');
   const phGrid = albumSrc.filter((x) => !hasPh(x)).map(albumCard).filter(Boolean).join('');
   const ringHtml = (ringGrid ? `<div class="ow-ringgrid">${ringGrid}</div>` : '') + (phGrid ? `<div class="ow-ringgrid ow-ringgrid-ph">${phGrid}</div>` : '');
@@ -443,7 +472,7 @@ var a=rtl?['\u203a','\u2039']:['\u2039','\u203a'];p.textContent=a[0];n.textConte
 x.onclick=close;p.onclick=function(e){e.stopPropagation();go(-1)};n.onclick=function(e){e.stopPropagation();go(1)};box.onclick=function(e){if(e.target===box||e.target===im)close()};
 box.addEventListener('touchstart',function(e){x0=e.touches[0].clientX},{passive:true});box.addEventListener('touchend',function(e){if(x0===null)return;var d=e.changedTouches[0].clientX-x0;x0=null;if(Math.abs(d)<40)return;go((d>0)===rtl?1:-1)});
 box.addEventListener('keydown',function(e){if(e.key==='Escape'){close()}else if(e.key==='ArrowLeft'){go(rtl?1:-1)}else if(e.key==='ArrowRight'){go(rtl?-1:1)}else if(e.key==='Tab'){var f=box.querySelectorAll('button:not([hidden])');if(!f.length)return;var a0=f[0],z=f[f.length-1];if(e.shiftKey&&document.activeElement===a0){e.preventDefault();z.focus()}else if(!e.shiftKey&&document.activeElement===z){e.preventDefault();a0.focus()}}});}
-function show(){var e=g[i];im.src=e.currentSrc||e.src;im.alt=e.alt;ct.textContent=(i+1)+' '+L.o+' '+g.length;box.querySelector('.ow-lb-p').hidden=box.querySelector('.ow-lb-n').hidden=g.length<2;th.hidden=g.length<2;box.classList.toggle('ow-lb-has-t',g.length>1);if(tk!==g){tk=g;th.innerHTML='';g.forEach(function(z,k){var m=document.createElement('img');m.src=z.currentSrc||z.src;m.alt='';m.setAttribute('data-k',k);th.appendChild(m)})}[].forEach.call(th.children,function(m,k){m.classList.toggle('on',k===i)});var cur=th.children[i];if(cur&&cur.scrollIntoView)cur.scrollIntoView({block:'nearest',inline:'center'});}
+function show(){var e=g[i];im.src=(e.dataset&&e.dataset.full)||e.currentSrc||e.src;im.alt=e.alt;ct.textContent=(i+1)+' '+L.o+' '+g.length;box.querySelector('.ow-lb-p').hidden=box.querySelector('.ow-lb-n').hidden=g.length<2;th.hidden=g.length<2;box.classList.toggle('ow-lb-has-t',g.length>1);if(tk!==g){tk=g;th.innerHTML='';g.forEach(function(z,k){var m=document.createElement('img');m.src=z.currentSrc||z.src;m.alt='';m.setAttribute('data-k',k);th.appendChild(m)})}[].forEach.call(th.children,function(m,k){m.classList.toggle('on',k===i)});var cur=th.children[i];if(cur&&cur.scrollIntoView)cur.scrollIntoView({block:'nearest',inline:'center'});}
 function go(d){i=(i+d+g.length)%g.length;show()}
 function open(e){if(!box)mk();g=[].slice.call((e.closest('.ow-track')||e.parentNode).querySelectorAll('img[data-lb]:not([data-dup])')).filter(function(z,k,arr){return arr.findIndex(function(y){return y.src===z.src})===k});i=g.findIndex(function(z){return z.src===e.src});if(i<0)i=0;last=e;tk=null;box.hidden=false;show();document.documentElement.classList.add('ow-lbo');box.querySelector('.ow-lb-x').focus()}
 function close(){box.hidden=true;document.documentElement.classList.remove('ow-lbo');im.removeAttribute('src');if(last)last.focus()}
