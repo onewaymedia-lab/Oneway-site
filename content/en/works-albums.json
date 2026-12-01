@@ -2,20 +2,42 @@
   "sections": [
     {
       "name": "Portraits",
-      "photos": [],
-      "photos_bulk": [
-        "/uploads/Daw (48).JPG",
-        "/uploads/Daw (45).JPG",
-        "/uploads/Daw (44).JPG",
-        "/uploads/340274.jpg",
-        "/uploads/Daw (34).JPG",
-        "/uploads/Daw (41).JPG",
-        "/uploads/Daw (55).JPG",
-        "/uploads/Daw (21).JPG",
-        "/uploads/Daw (25).JPG",
-        "/uploads/Daw (39).JPG",
-        "/uploads/Daw (57).JPG"
-      ]
+      "photos": [
+        {
+          "image": "/uploads/Daw (48).JPG"
+        },
+        {
+          "image": "/uploads/Daw (45).JPG"
+        },
+        {
+          "image": "/uploads/Daw (44).JPG"
+        },
+        {
+          "image": "/uploads/340274.jpg"
+        },
+        {
+          "image": "/uploads/Daw (34).JPG"
+        },
+        {
+          "image": "/uploads/Daw (41).JPG"
+        },
+        {
+          "image": "/uploads/Daw (55).JPG"
+        },
+        {
+          "image": "/uploads/Daw (21).JPG"
+        },
+        {
+          "image": "/uploads/Daw (25).JPG"
+        },
+        {
+          "image": "/uploads/Daw (39).JPG"
+        },
+        {
+          "image": "/uploads/Daw (57).JPG"
+        }
+      ],
+      "photos_bulk": []
     },
     {
       "name": "Products",

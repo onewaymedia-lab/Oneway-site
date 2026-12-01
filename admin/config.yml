@@ -428,7 +428,7 @@ collections:
           name: image
           widget: image
           i18n: duplicate
-      - label: رفع صور كتير مرة واحدة (اختار كل الصور مع بعض، وهتتضاف بعد الصور اللي فوق)
+      - label: إضافة صور كتير دفعة واحدة (اختار كل الصور مع بعض، وهتتضاف في آخر الألبوم. للترتيب بالأسهم، شوف قايمة صور الألبوم اللي فوق)
         name: photos_bulk
         widget: image
         multiple: true
