@@ -654,3 +654,24 @@ html[data-theme="light"] .ow-crumb a { color: #e11d2e !important; text-shadow: n
 @media(max-width:719px){.ow-vbadge{font-size:10px;padding:2px 8px;top:8px;inset-inline-start:8px}}
 .ow-ringcell{justify-self:start;width:100%}
 .ow-ringgrid+.ow-ringgrid{margin-top:0}
+
+/* packages slider */
+.ow-pk { position: relative; }
+.ow-pk > .ow-pk-track { display: flex; gap: 16px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; padding: 2px 0 6px; cursor: grab; -webkit-overflow-scrolling: touch; --pl: 0px; --pr: 0px; -webkit-mask-image: linear-gradient(to right, transparent, #000 var(--pl), #000 calc(100% - var(--pr)), transparent); mask-image: linear-gradient(to right, transparent, #000 var(--pl), #000 calc(100% - var(--pr)), transparent); }
+.ow-pk > .ow-pk-track::-webkit-scrollbar { display: none; }
+.ow-pk > .ow-pk-track > .ow-card { flex: 0 0 82%; scroll-snap-align: start; }
+.ow-pk > .ow-pk-track > .ow-card .ow-btn { margin-top: auto; }
+.ow-pk > .ow-pk-track > .ow-card ul { margin-bottom: 8px; }
+.ow-pk > .ow-pk-track.ow-pk-drag { scroll-snap-type: none; cursor: grabbing; user-select: none; }
+.ow-pk.ow-pk-sl > .ow-pk-track { --pl: 72px; } .ow-pk.ow-pk-sr > .ow-pk-track { --pr: 72px; }
+.ow-pk-arr { display: flex; position: absolute; top: 50%; margin-top: -21px; width: 42px; height: 42px; border-radius: 50%; background: #000; color: #fff; border: 2px solid #e31b23; align-items: center; justify-content: center; cursor: pointer; z-index: 3; padding: 0; }
+.ow-pk-arr:hover { background: #e31b23; }
+.ow-pk-l { left: 4px; } .ow-pk-r { right: 4px; }
+.ow-pk-arr:disabled { opacity: .3; cursor: default; } .ow-pk-arr:disabled:hover { background: #000; }
+@media (min-width: 640px) { .ow-pk > .ow-pk-track > .ow-card { flex-basis: calc((100% - 16px) / 2); } }
+@media (min-width: 960px) { .ow-pk > .ow-pk-track > .ow-card { flex-basis: calc((100% - 32px) / 3); } }
+@media (max-width: 639px) { .ow-pk-arr { width: 36px; height: 36px; margin-top: -18px; } .ow-pk-arr svg { width: 18px; height: 18px; } .ow-pk-l { left: 2px; } .ow-pk-r { right: 2px; } .ow-pk.ow-pk-sl > .ow-pk-track { --pl: 40px; } .ow-pk.ow-pk-sr > .ow-pk-track { --pr: 40px; } }
+.ow-pk { padding: 0 52px; }
+.ow-pk.ow-pk-sl > .ow-pk-track { --pl: 40px; } .ow-pk.ow-pk-sr > .ow-pk-track { --pr: 40px; }
+@media (max-width: 639px) { .ow-pk { padding: 0 42px; } .ow-pk.ow-pk-sl > .ow-pk-track { --pl: 24px; } .ow-pk.ow-pk-sr > .ow-pk-track { --pr: 24px; } }
+@media (max-width: 639px) { .ow-pk { margin: 0 -14px; padding: 0 36px; } .ow-pk > .ow-pk-track > .ow-card { flex-basis: 100%; } .ow-pk-arr { width: 32px; height: 32px; margin-top: -16px; } .ow-pk-arr svg { width: 16px; height: 16px; } .ow-pk-l { left: 2px; } .ow-pk-r { right: 2px; } .ow-pk.ow-pk-sl > .ow-pk-track { --pl: 14px; } .ow-pk.ow-pk-sr > .ow-pk-track { --pr: 14px; } }
