@@ -21,10 +21,11 @@
       "name": "مؤتمرات",
       "videos": [
         {
-          "youtube": "",
+          "youtube": "https://youtu.be/Xt918UAn_V0",
           "facebook": "",
-          "drive": "https://drive.google.com/file/d/1nXrAS6wIJuuwqkJHKGksXnnSebRnRiez/view?usp=drivesdk",
+          "drive": "",
           "title": "Connect Splunk Event",
+          "title_en": "",
           "badge": "فيديو مؤتمر",
           "badge_en": "Conference video",
           "description": "",
