@@ -1,23 +1,31 @@
 {
   "sections": [
     {
-      "name": "بورتريه",
-      "photos": [
-        {
-          "image": "/uploads/340274.jpg"
-        },
-        {
-          "image": "/uploads/340280.jpg"
-        }
+      "name": "شركة DMG",
+      "photos": [],
+      "photos_bulk": [
+        "/uploads/Daw (48).JPG",
+        "/uploads/Daw (45).JPG",
+        "/uploads/Daw (44).JPG",
+        "/uploads/340274.jpg",
+        "/uploads/Daw (34).JPG",
+        "/uploads/Daw (41).JPG",
+        "/uploads/Daw (55).JPG",
+        "/uploads/Daw (21).JPG",
+        "/uploads/Daw (25).JPG",
+        "/uploads/Daw (39).JPG",
+        "/uploads/Daw (57).JPG"
       ]
     },
     {
       "name": "منتجات",
-      "photos": []
+      "photos": [],
+      "photos_bulk": []
     },
     {
       "name": "ايفنتات",
-      "photos": []
+      "photos": [],
+      "photos_bulk": []
     }
   ]
 }
