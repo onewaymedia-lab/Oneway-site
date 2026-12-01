@@ -692,3 +692,5 @@ html[data-theme="light"] .ow-crumb a { color: #e11d2e !important; text-shadow: n
 .ev-vid { margin: 18px auto; max-width: 720px; text-align: center; }
 .ev-vid .ow-ytlink { border-radius: 22px; border: 1.5px solid rgba(225,29,46,.55); }
 .ev-vid .ow-ytlink img { border-radius: 20px; }
+.ow-car > .ow-vgrid { cursor: grab; }
+.ow-car > .ow-vgrid.ow-pk-drag { scroll-snap-type: none; cursor: grabbing; user-select: none; }
