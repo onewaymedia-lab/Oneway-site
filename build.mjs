@@ -482,11 +482,11 @@ ${menuJs}
     const shareUrl = `${SITE}${url(p)}`;
     const encU = encodeURIComponent(shareUrl);
     const shareBtns = [
-      ['facebook', `https://www.facebook.com/sharer/sharer.php?u=${encU}`, 'فيسبوك', '#1877f2', ''],
-      ['x', `https://twitter.com/intent/tweet?url=${encU}&text=${encodeURIComponent(a.title)}`, 'إكس', '#000000', ';border:1px solid #444'],
-      ['whatsapp', `https://wa.me/?text=${encodeURIComponent(a.title + ' ' + shareUrl)}`, 'واتساب', '#25d366', ''],
-      ['telegram', `https://t.me/share/url?url=${encU}&text=${encodeURIComponent(a.title)}`, 'تليجرام', '#26a5e4', ''],
-      ['messenger', `fb-messenger://share?link=${encU}`, 'ماسنجر', '#0084ff', ';background:linear-gradient(45deg,#00b2ff,#0068ff)'],
+      ['facebook', `https://www.facebook.com/sharer/sharer.php?u=${encU}`, lang === 'ar' ? 'فيسبوك' : 'Facebook', '#1877f2', ''],
+      ['x', `https://twitter.com/intent/tweet?url=${encU}&text=${encodeURIComponent(a.title)}`, lang === 'ar' ? 'إكس' : 'X', '#000000', ';border:1px solid #444'],
+      ['whatsapp', `https://wa.me/?text=${encodeURIComponent(a.title + ' ' + shareUrl)}`, lang === 'ar' ? 'واتساب' : 'WhatsApp', '#25d366', ''],
+      ['telegram', `https://t.me/share/url?url=${encU}&text=${encodeURIComponent(a.title)}`, lang === 'ar' ? 'تليجرام' : 'Telegram', '#26a5e4', ''],
+      ['messenger', `fb-messenger://share?link=${encU}`, lang === 'ar' ? 'ماسنجر' : 'Messenger', '#0084ff', ';background:linear-gradient(45deg,#00b2ff,#0068ff)'],
     ];
     const shareBox = `<div class="ow-share"><span class="ow-share-t">${s.shareArt}</span><span class="ow-share-row">${shareBtns.map(([ic, u, nm, col, ex]) => `<a class="ow-share-b" href="${u}" target="_blank" rel="noopener" aria-label="${nm}" title="${nm}" style="background:${col}${ex}">${SOCIAL_ICONS[ic]}</a>`).join('')}</span></div>`;
     const artNav = (ai > 0 || ai + 1 < articles.length) ? `<nav class="ow-anavs">${ai + 1 < articles.length ? navCard(articles[ai + 1], s.prevArt, s.dir === 'rtl' ? chevR : chevL, true) : ''}${ai > 0 ? navCard(articles[ai - 1], s.nextArt, s.dir === 'rtl' ? chevL : chevR, false) : ''}</nav>` : '';
