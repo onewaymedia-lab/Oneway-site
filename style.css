@@ -675,3 +675,15 @@ html[data-theme="light"] .ow-crumb a { color: #e11d2e !important; text-shadow: n
 .ow-pk.ow-pk-sl > .ow-pk-track { --pl: 40px; } .ow-pk.ow-pk-sr > .ow-pk-track { --pr: 40px; }
 @media (max-width: 639px) { .ow-pk { padding: 0 42px; } .ow-pk.ow-pk-sl > .ow-pk-track { --pl: 24px; } .ow-pk.ow-pk-sr > .ow-pk-track { --pr: 24px; } }
 @media (max-width: 639px) { .ow-pk { margin: 0 -14px; padding: 0 36px; } .ow-pk > .ow-pk-track > .ow-card { flex-basis: 100%; } .ow-pk-arr { width: 32px; height: 32px; margin-top: -16px; } .ow-pk-arr svg { width: 16px; height: 16px; } .ow-pk-l { left: 2px; } .ow-pk-r { right: 2px; } .ow-pk.ow-pk-sl > .ow-pk-track { --pl: 14px; } .ow-pk.ow-pk-sr > .ow-pk-track { --pr: 14px; } }
+/* event prev/next */
+.ow-enavs { margin: 30px 0 6px; }
+.ow-enav { grid-template-columns: 1fr; align-content: start; }
+.ow-enav .ow-anav-t { display: flex; flex-direction: column; gap: 4px; padding: 12px 14px 14px; }
+.ow-enav .ow-anav-t b { font-size: 15px; line-height: 1.6; }
+.ow-enav .ow-anav-t small { color: var(--ow-mute); font-size: 13px; font-weight: 500; }
+.ow-enav:hover .ow-anav-h { background: #e11d2e; }
+.ow-enav, .ow-enav:hover { text-decoration: none; color: var(--ow-ink); }
+.ow-enav .ow-anav-t, .ow-enav .ow-anav-t b, .ow-enav .ow-anav-t small { text-decoration: none; }
+.ow-enav .ow-anav-t b { color: var(--ow-ink); }
+.ow-enav:hover .ow-anav-t b { color: #e11d2e; }
+@media (max-width: 719px) { .ow-enavs { grid-template-columns: 1fr; } .ow-enavs .ow-enav { grid-column: auto !important; height: auto; } }
