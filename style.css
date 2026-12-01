@@ -440,7 +440,7 @@ html.ow-fs-lock, html.ow-fs-lock body { overflow: hidden; }
 }
 @media (min-width: 960px) { .ow-car.ow-many:not(.ow-car-r) > .ow-vgrid > .ow-yt { flex-basis: calc((100% - 24px) / 3); } }
 @media (max-width: 767px) {
-  .ow-car.ow-many:not(.ow-car-r) > .ow-vgrid { display: block; overflow-y: auto; scrollbar-width: none; scroll-snap-type: y mandatory; }
+  .ow-car.ow-many:not(.ow-car-r) > .ow-vgrid { display: block; overflow-y: hidden; scrollbar-width: none; }
   .ow-car.ow-many:not(.ow-car-r) > .ow-vgrid::-webkit-scrollbar { display: none; }
   .ow-car.ow-many:not(.ow-car-r) > .ow-vgrid > .ow-yt { margin-bottom: 14px; scroll-snap-align: start; }
   .ow-car.ow-many:not(.ow-car-r) .ow-arr-t { display: flex; top: 8px; }
