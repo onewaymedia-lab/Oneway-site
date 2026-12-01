@@ -736,6 +736,7 @@ collections:
         - {label: ملاحظة داخلية للفريق (لا تظهر للزوار), name: note, widget: string, required: false}
         - {label: نبذة (نص الفقرة), name: about, widget: text, required: false}
         - {label: صورة أعلى الصفحة, name: image, widget: image, required: false}
+        - {label: 'لينك فيديو يوتيوب (اختياري، بيظهر بعد معلومات الفعالية)', name: video, widget: string, required: false}
         - {label: 'English: التاريخ (Dates)', name: dates_en, widget: string, required: false}
         - {label: 'English: المكان (Venue)', name: venue_en, widget: string, required: false}
         - {label: 'English: المنظم (Organizer)', name: org_en, widget: string, required: false}
