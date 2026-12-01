@@ -687,3 +687,4 @@ html[data-theme="light"] .ow-crumb a { color: #e11d2e !important; text-shadow: n
 .ow-enav .ow-anav-t b { color: var(--ow-ink); }
 .ow-enav:hover .ow-anav-t b { color: #e11d2e; }
 @media (max-width: 719px) { .ow-enavs { grid-template-columns: 1fr; } .ow-enavs .ow-enav { grid-column: auto !important; height: auto; } }
+@media (max-width: 639px) { #packages .ow-card, #packages .ow-card.ow-hot, html[data-theme="light"] #packages .ow-card, html[data-theme="light"] #packages .ow-card.ow-hot { border-color: #e31b23; } }
