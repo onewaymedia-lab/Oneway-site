@@ -85,6 +85,19 @@ const md = (src) => {
   return out.join('\n');
 };
 const ytId = (u) => { const m = String(u || '').match(/(?:youtu\.be\/|youtube\.com\/(?:watch\?(?:.*&)?v=|shorts\/|embed\/|live\/))([\w-]{11})/); return m ? m[1] : ''; };
+// uploadDate for VideoObject: valid ISO 8601 with a timezone offset (Africa/Cairo when the source has none). Returns '' when invalid.
+const isoUpload = (raw) => {
+  const m = /^(\d{4})-(\d{2})-(\d{2})(?:[T ](\d{2}):(\d{2})(?::(\d{2}))?(?:\.\d+)?)?\s*(Z|[+-]\d{2}:?\d{2})?$/.exec(String(raw || '').trim());
+  if (!m) return '';
+  const [, y, mo, d, hh = '00', mi = '00', ss = '00', tz] = m;
+  const t = new Date(Date.UTC(+y, +mo - 1, +d, +hh, +mi, +ss));
+  if (t.getUTCFullYear() !== +y || t.getUTCMonth() !== +mo - 1 || t.getUTCDate() !== +d || +hh > 23 || +mi > 59 || +ss > 59) return '';
+  let off = tz && tz !== 'Z' ? (tz.length === 5 ? tz.slice(0, 3) + ':' + tz.slice(3) : tz) : tz === 'Z' ? 'Z' : '';
+  if (!off) {
+    try { const p = new Intl.DateTimeFormat('en-US', { timeZone: 'Africa/Cairo', timeZoneName: 'longOffset' }).formatToParts(new Date(Date.UTC(+y, +mo - 1, +d, 12))).find((x) => x.type === 'timeZoneName'); const g = /GMT([+-])(\d{1,2})(?::(\d{2}))?/.exec(p ? p.value : ''); off = g ? `${g[1]}${g[2].padStart(2, '0')}:${g[3] || '00'}` : '+02:00'; } catch (e) { off = '+02:00'; }
+  }
+  return `${y}-${mo}-${d}T${hh}:${mi}:${ss}${off}`;
+};
 const artDate = (a) => String(a.date || '').slice(0, 10);
 const readJson = (f) => JSON.parse(fs.readFileSync(f, 'utf8'));
 
@@ -269,7 +282,7 @@ function buildLang(lang) {
     }
     if (!id) return '';
     const thumb = `https://i.ytimg.com/vi/${id}/hqdefault.jpg`;
-    if (v.date) videoLd.push({ '@context': 'https://schema.org', '@type': 'VideoObject', name, description: v.description || name, thumbnailUrl: thumb, uploadDate: v.date, embedUrl: `https://www.youtube.com/embed/${id}`, contentUrl: `https://www.youtube.com/watch?v=${id}` });
+    if (isoUpload(v.date)) videoLd.push({ '@context': 'https://schema.org', '@type': 'VideoObject', name, description: v.description || name, thumbnailUrl: thumb, uploadDate: isoUpload(v.date), embedUrl: `https://www.youtube.com/embed/${id}`, contentUrl: `https://www.youtube.com/watch?v=${id}` });
     return `<div class="ow-yt"><a class="ow-ytlink" href="https://www.youtube.com/watch?v=${id}" data-yt="${id}" target="_blank" rel="noopener noreferrer"><img src="${thumb}" alt="${esc(name)}" loading="lazy" decoding="async" width="480" height="360"><span class="ow-ytplay">▶</span></a><p>${esc(name)}</p>${fu ? fbLink(fu) : ''}${dr ? drLink(dr) : ''}</div>`;
   };
   const isPh = (x) => /\((demo|sample)\)|\(تجريبي\)|\[[^\]]*\]/i.test(String(x || ''));
