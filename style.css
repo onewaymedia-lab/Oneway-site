@@ -318,7 +318,7 @@ a.ow-tag:hover { background: var(--ow-red, #e11d2e); color: #fff !important; bor
 @media (min-width: 768px) {
   .ow-vgrid:not(.ow-vgrid-reels) { grid-template-columns: repeat(3, 1fr); justify-content: stretch; }
 }
-.ow-vgrid-live .ow-ytlink img:not(.ow-drthumb) { transform: scale(1.27); }
+.ow-vgrid-live .ow-ytlink img.ow-lq:not(.ow-drthumb) { transform: scale(1.27); }
 
 .ow-hero { position: relative; overflow: hidden; }
 .ow-hero > *:not(.ow-hero-img) { position: relative; z-index: 1; }
