@@ -752,6 +752,16 @@ collections:
           required: false
           field: {label: Tag, name: tag, widget: string}
         - {label: 'English: نبذة (About)، لازم تتملى مع التاريخ علشان الفعالية تظهر بالإنجليزي', name: about_en, widget: text, required: false}
+  - name: event-videos
+    label: 🎬 فيديو القسم (بطولات / معارض)
+    file: content/ar/event-videos.json
+    fields:
+    - label: فيديو الأقسام
+      name: eventVideos
+      widget: object
+      fields:
+      - {label: 'فيديو البطولات (لينك يوتيوب، بيظهر تلقائي في كل البطولات)', name: champ_video, widget: string, required: false}
+      - {label: 'فيديو المعارض والمؤتمرات (لينك يوتيوب، بيظهر تلقائي في كل المعارض والمؤتمرات)', name: expo_video, widget: string, required: false}
 - name: about
   label: 👥 من نحن
   icon: groups
