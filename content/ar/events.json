@@ -1593,6 +1593,122 @@
      "Trade Exhibition",
      "Conference"
     ]
+   },
+   {
+    "slug": "africa-poultry-show",
+    "name": "معرض أفريكا بولتري للدواجن والثروة الحيوانية",
+    "name_en": "Africa Poultry & Livestock Show Fair",
+    "kind": "x",
+    "group": "g-agri",
+    "type": "trade",
+    "dates": "12 – 14 ديسمبر 2026",
+    "date_status": "confirmed",
+    "venue": "مركز القاهرة الدولي للمعارض، القاهرة (حسب الموقع الرسمي للمعرض)",
+    "org": "PRO EVENTS لتنظيم المعارض (Atlas Fuar)",
+    "source_label": "الموقع الرسمي للمعرض",
+    "source_url": "https://www.africapoultryshow.com/",
+    "last_verified": "2026-12-02",
+    "note": "موقع المعرض يذكر المكان Cairo International Exhibition Center، بينما موقع المعرض الشقيق (أفريكا أجرو سويل، نفس المنظم ونفس المواعيد) يذكر Cairo International Fairgrounds",
+    "image": "",
+    "about": "معرض دولي لمعدات وتقنيات الدواجن والبيض في أفريقيا. بيجمع منتجي الدواجن والبيض والمستثمرين والموزعين من مصر والشرق الأوسط وأفريقيا مع موردين محليين ودوليين، لعرض الماكينات والمعدات وتقنيات تربية الدواجن الذكية. مواعيد الزيارة من 10 صباحا لـ8 مساء.",
+    "dates_en": "12 – 14 December 2026",
+    "venue_en": "Cairo International Exhibition Center, Cairo (per the official exhibition website)",
+    "org_en": "PRO EVENTS for Exhibitions Organization (Atlas Fuar)",
+    "source_label_en": "Official exhibition website",
+    "about_en": "An international exhibition for poultry and egg equipment and technologies in Africa. It brings together poultry and egg producers, investors and distributors from Egypt, the Middle East and Africa with local and international suppliers, showcasing machinery, equipment and smart poultry farming technologies. Visiting hours 10:00 AM – 8:00 PM.",
+    "tags": [
+     "معرض تجاري"
+    ],
+    "tags_en": [
+     "Trade Exhibition"
+    ]
+   },
+   {
+    "slug": "fruits-veg-packaging",
+    "name": "معرض الفاكهة والخضروات والتعبئة والتغليف",
+    "name_en": "Fruit, Vegetables and Packaging Exhibition",
+    "kind": "x",
+    "group": "g-agri",
+    "type": "trade",
+    "dates": "لم يتم تحديد الميعاد حتى الآن (حسب دليل نيو سول: 12 – 14 ديسمبر 2026)",
+    "date_status": "tbd",
+    "venue": "لم يتم تحديد المكان (حسب دليل نيو سول: مركز القاهرة الدولي للمؤتمرات، مدينة نصر)",
+    "org": "غير مؤكد (دليل نيو سول يذكر Pro Events)",
+    "source_label": "دليل نيو سول للمعارض",
+    "source_url": "https://newsouladv.com/fruits-vegetables-packaging-egypt.html",
+    "last_verified": "2026-12-02",
+    "note": "لم نتمكن من تأكيد المعرض من موقع المنظم الرسمي: موقع Pro Events يعرض معرضين فقط في نفس المواعيد (أجرو سويل وبولتري) ولا يذكر هذا المعرض. البيانات الحالية من دليل نيو سول فقط",
+    "image": "",
+    "about": "حسب دليل نيو سول: معرض دولي متخصص في تجارة الفاكهة والخضروات الطازجة وحلول تعبئتها وتغليفها، بيجمع مصدري ومستوردي المحاصيل الزراعية وشركات التعبئة والتغليف وموردي معدات الفرز والتبريد وشركات النقل والتخزين المبرد.",
+    "dates_en": "Dates not announced yet (per the New Soul guide: 12 – 14 December 2026)",
+    "venue_en": "Venue not confirmed (per the New Soul guide: Cairo International Convention Center, Nasr City)",
+    "org_en": "Unconfirmed (the New Soul guide names Pro Events)",
+    "source_label_en": "New Soul exhibitions guide",
+    "about_en": "Per the New Soul guide: an international exhibition specialized in fresh fruit and vegetable trade and packing and packaging solutions, bringing together crop exporters and importers, packaging companies, sorting and cooling equipment suppliers, and cold-chain transport and storage companies.",
+    "tags": [
+     "معرض تجاري"
+    ],
+    "tags_en": [
+     "Trade Exhibition"
+    ]
+   },
+   {
+    "slug": "egyptian-anesthesia-conf",
+    "name": "المؤتمر الدولي السنوي للتخدير (الجمعية المصرية لأطباء التخدير)",
+    "name_en": "Egyptian Anesthesia International Annual Conference",
+    "kind": "x",
+    "group": "g-health",
+    "type": "trade",
+    "dates": "3 – 4 ديسمبر 2026",
+    "date_status": "confirmed",
+    "venue": "فندق توليب جاردنز، القاهرة الجديدة",
+    "org": "الجمعية المصرية لأطباء التخدير",
+    "source_label": "الموقع الرسمي للجمعية",
+    "source_url": "https://eg-sa.com/?page_id=438",
+    "last_verified": "2026-12-02",
+    "note": "",
+    "image": "",
+    "about": "المؤتمر الدولي السنوي للجمعية المصرية لأطباء التخدير. بيجمع أطباء التخدير والعناية المركزة وعلاج الألم من مصر وخارجها في محاضرات وجلسات علمية وورش عمل في التخصص.",
+    "dates_en": "3 – 4 December 2026",
+    "venue_en": "Tolip Hotel Gardens, New Cairo",
+    "org_en": "Egyptian Society of Anesthesiologists",
+    "source_label_en": "Official society website",
+    "about_en": "The international annual conference of the Egyptian Society of Anesthesiologists. It brings together anesthesiology, intensive care and pain medicine physicians from Egypt and abroad for lectures, scientific sessions and workshops in the specialty.",
+    "tags": [
+     "مؤتمر"
+    ],
+    "tags_en": [
+     "Conference"
+    ]
+   },
+   {
+    "slug": "egh-gastrohep",
+    "name": "مؤتمر EGH للجهاز الهضمي والكبد",
+    "name_en": "EGH 2026 (Egypt GastroHep Congress)",
+    "kind": "x",
+    "group": "g-health",
+    "type": "trade",
+    "dates": "10 – 12 ديسمبر 2026 (جلسات المؤتمر 10 و11، وكورسات مكثفة 12)",
+    "date_status": "confirmed",
+    "venue": "فندق ماريوت القاهرة، الزمالك",
+    "org": "فريق مؤتمر Egypt GastroHep",
+    "source_label": "الموقع الرسمي للمؤتمر",
+    "source_url": "https://egyptgastrohep.com/",
+    "last_verified": "2026-12-02",
+    "note": "لغة المؤتمر: الإنجليزية",
+    "image": "",
+    "about": "مؤتمر متخصص في أمراض الجهاز الهضمي والكبد والمناظير. يومان من الجلسات العلمية مع حالات مناظير حية بتتنقل من مستشفى مصر الدولي لقاعة المؤتمر ومحطات تدريب عملي، واليوم التالت 6 كورسات مكثفة متوازية.",
+    "dates_en": "10 – 12 December 2026 (congress sessions on 10 and 11, crash courses on 12)",
+    "venue_en": "Cairo Marriott Hotel, Zamalek",
+    "org_en": "Egypt GastroHep congress team",
+    "source_label_en": "Official congress website",
+    "about_en": "A congress specialized in gastroenterology, hepatology and endoscopy. Two days of scientific sessions with live endoscopy cases transmitted from Misr International Hospital to the congress hall and hands-on stations, and a third day of six parallel crash courses.",
+    "tags": [
+     "مؤتمر"
+    ],
+    "tags_en": [
+     "Conference"
+    ]
    }
   ]
  }
