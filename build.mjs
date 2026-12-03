@@ -384,6 +384,7 @@ function buildLang(lang) {
 <html lang="${lang}" dir="${s.dir}">
 <head>
 <meta charset="utf-8">
+<script>if(location.protocol==='http:'&&location.hostname.indexOf('onewayeg.com')>-1)location.replace('https://'+location.host+location.pathname+location.search+location.hash)</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(ttl)}</title>
 <meta name="description" content="${esc(dsc)}">
