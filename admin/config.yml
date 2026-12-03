@@ -723,7 +723,7 @@ collections:
         - {label: الرابط (إنجليزي بشرطات), name: slug, widget: string}
         - {label: الاسم بالعربي, name: name, widget: string}
         - {label: الاسم بالإنجليزي, name: name_en, widget: string, required: false}
-        - {label: النوع (x معرض / s بطولة), name: kind, widget: select, options: [x, s]}
+        - {label: النوع (x معرض / s بطولة / g خليج), name: kind, widget: select, options: [x, s, g]}
         - {label: المجموعة, name: group, widget: select, options: [g-industry, g-build, g-health, g-tech, g-food, g-agri, s-racket, s-combat, s-endure, s-power, s-mind]}
         - {label: نوع الفعالية, name: type, widget: select, options: [trade, public, champ]}
         - {label: التاريخ (نص يظهر للزائر), name: dates, widget: string}

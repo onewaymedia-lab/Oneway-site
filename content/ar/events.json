@@ -1946,8 +1946,8 @@
     "slug": "gitex-global-2026",
     "name": "جيتكس دبي 2026 (GITEX GLOBAL)",
     "name_en": "GITEX GLOBAL Dubai 2026",
-    "kind": "x",
-    "group": "g-tech",
+    "kind": "g",
+    "group": "g-gulf",
     "type": "trade",
     "dates": "7 – 11 ديسمبر 2026",
     "date_status": "confirmed",
@@ -1965,11 +1965,11 @@
     "source_label_en": "GITEX GLOBAL official website",
     "about_en": "The 46th edition of GITEX GLOBAL in Dubai, which describes itself as the world's largest tech, AI and startup show. Theme: \"The Global Reset 2027 – Through a New Lens\". It opens with the GITEX Summit on 7 December at Dubai World Trade Centre, followed by the exhibition and conferences on 8 – 11 December at Dubai Exhibition Centre, with Expand North Star for startups and investors on 8 – 10 December.",
     "tags": [
-     "معرض تجاري",
+     "الإمارات",
      "دبي"
     ],
     "tags_en": [
-     "Trade Exhibition",
+     "UAE",
      "Dubai"
     ]
    }

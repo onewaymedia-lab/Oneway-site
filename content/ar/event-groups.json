@@ -98,6 +98,15 @@
    "desc": "بطولات الشطرنج والجولف والفروسية والكروكيه في مصر",
    "name_en": "Chess, golf, equestrian and croquet",
    "desc_en": "Chess, golf, equestrian and croquet championships in Egypt"
+  },
+  {
+   "id": "g-gulf",
+   "kind": "g",
+   "slug": "gulf",
+   "name": "معارض ومؤتمرات الخليج",
+   "desc": "معارض ومؤتمرات الإمارات والسعودية وقطر",
+   "name_en": "Gulf Exhibitions & Conferences",
+   "desc_en": "Exhibitions and conferences in the UAE, Saudi Arabia and Qatar"
   }
  ]
 }
