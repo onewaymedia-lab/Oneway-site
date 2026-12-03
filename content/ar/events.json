@@ -1709,6 +1709,122 @@
     "tags_en": [
      "Conference"
     ]
+   },
+   {
+    "slug": "airtech",
+    "name": "معرض أيرتك للهواء المضغوط وتقنياته (AIRTECH)",
+    "name_en": "AIRTECH 2026",
+    "kind": "x",
+    "group": "g-industry",
+    "type": "trade",
+    "dates": "17 – 20 ديسمبر 2026",
+    "date_status": "confirmed",
+    "venue": "مركز مصر للمعارض الدولية (EIEC)، القاهرة",
+    "org": "الشركة الدولية لتنظيم المعارض (IFG)",
+    "source_label": "الموقع الرسمي للمعرض",
+    "source_url": "https://airtech-eg.com/",
+    "last_verified": "2026-12-03",
+    "note": "",
+    "image": "",
+    "about": "الدورة 26 من المعرض الدولي المتخصص في تقنيات الهواء المضغوط ومعداته ومستلزماته. بيجمع المصنعين والموردين والعملاء في الشرق الأوسط وشمال أفريقيا منذ 2002، وبيشتغل كمنصة إقليمية للتصنيع والتجارة والتواصل في القطاع.",
+    "dates_en": "17 – 20 December 2026",
+    "venue_en": "Egypt International Exhibition Center (EIEC), Cairo",
+    "org_en": "International Fairs Group (IFG)",
+    "source_label_en": "Official exhibition website",
+    "about_en": "The 26th international exhibition specialized in compressed air technologies, equipment and accessories. It has brought together manufacturers, suppliers and customers in the Middle East and North Africa since 2002, serving as a regional manufacturing, trading and networking forum for the sector.",
+    "tags": [
+     "معرض تجاري"
+    ],
+    "tags_en": [
+     "Trade Exhibition"
+    ]
+   },
+   {
+    "slug": "mactech",
+    "name": "معرض ماك تك لتشغيل المعادن وماكينات CNC (MACTECH)",
+    "name_en": "MACTECH Egypt 2026",
+    "kind": "x",
+    "group": "g-industry",
+    "type": "trade",
+    "dates": "17 – 20 ديسمبر 2026",
+    "date_status": "confirmed",
+    "venue": "مركز مصر للمعارض الدولية (EIEC)، القاهرة",
+    "org": "الشركة الدولية لتنظيم المعارض (IFG)",
+    "source_label": "الموقع الرسمي للمعرض",
+    "source_url": "https://mactech-eg.com/",
+    "last_verified": "2026-12-03",
+    "note": "",
+    "image": "",
+    "about": "الدورة 26 من المعرض الدولي لتشغيل المعادن وماكينات CNC والأدوات الصناعية ومعدات اللحام والقطع. من أكبر معارض القطاع في مصر والمنطقة، وبينظم بالتوازي مع معارض صناعية تانية في نفس الميعاد والمكان.",
+    "dates_en": "17 – 20 December 2026",
+    "venue_en": "Egypt International Exhibition Center (EIEC), Cairo",
+    "org_en": "International Fairs Group (IFG)",
+    "source_label_en": "Official exhibition website",
+    "about_en": "The 26th international exhibition for metal working, CNC machinery, industrial tools, and welding and cutting equipment. One of the largest sector exhibitions in Egypt and the region, held in parallel with other industrial exhibitions at the same time and venue.",
+    "tags": [
+     "معرض تجاري"
+    ],
+    "tags_en": [
+     "Trade Exhibition"
+    ]
+   },
+   {
+    "slug": "esbs-bariatric",
+    "name": "المؤتمر السنوي للجمعية المصرية لجراحات السمنة (ESBS)",
+    "name_en": "ESBS Annual Congress (Egyptian Society for Bariatric Surgery)",
+    "kind": "x",
+    "group": "g-health",
+    "type": "conf",
+    "dates": "14 – 16 ديسمبر 2026",
+    "date_status": "confirmed",
+    "venue": "فندق سميراميس إنتركونتيننتال، القاهرة",
+    "org": "الجمعية المصرية لجراحات السمنة (عضو الاتحاد الدولي IFSO)",
+    "source_label": "الموقع الرسمي للجمعية",
+    "source_url": "https://esbs-eg.com/",
+    "last_verified": "2026-12-03",
+    "note": "التاريخ مأخوذ من البانر الرئيسي للموقع؛ رسالة الترحيب في الموقع لسه بتتكلم عن الدورة السابقة (19-21 نوفمبر 2026)",
+    "image": "",
+    "about": "المؤتمر السنوي للجمعية المصرية لجراحات السمنة والتمثيل الغذائي، عضو الاتحاد الدولي لجراحات السمنة IFSO. بيجمع جراحي السمنة من مصر والعالم في برنامج علمي متعدد التخصصات عن أحدث التقنيات الجراحية وإدارة الحالات المعقدة، ومعتمد من AACME.",
+    "dates_en": "14 – 16 December 2026",
+    "venue_en": "Semiramis InterContinental Hotel, Cairo",
+    "org_en": "Egyptian Society for Bariatric Surgery (IFSO member society)",
+    "source_label_en": "Official society website",
+    "about_en": "The annual congress of the Egyptian Society for Bariatric and Metabolic Surgery, an IFSO member society. It brings together bariatric surgeons from Egypt and around the world in a multidisciplinary scientific program on the latest surgical techniques and complex case management, accredited by the AACME.",
+    "tags": [
+     "مؤتمر"
+    ],
+    "tags_en": [
+     "Conference"
+    ]
+   },
+   {
+    "slug": "medical-innovation-summit",
+    "name": "قمة الابتكار الطبي (غرفة الصناعات الدوائية)",
+    "name_en": "Medical Innovation Summit",
+    "kind": "x",
+    "group": "g-health",
+    "type": "conf",
+    "dates": "15 ديسمبر 2026",
+    "date_status": "confirmed",
+    "venue": "فندق دوسيت ثاني ليك فيو، القاهرة",
+    "org": "غرفة صناعة الأدوية ومستحضرات التجميل والمستلزمات الطبية باتحاد الصناعات المصرية",
+    "source_label": "صفحة فعاليات الغرفة الرسمية",
+    "source_url": "https://cpmsi-egypt.com/events/",
+    "last_verified": "2026-12-03",
+    "note": "",
+    "image": "",
+    "about": "مؤتمر بتنظمه غرفة صناعة الأدوية ومستحضرات التجميل والمستلزمات الطبية باتحاد الصناعات المصرية، بيجمع قادة ومتخصصي صناعة الدواء والمستلزمات الطبية في جلسات عن الابتكار وأحدث اتجاهات القطاع وفرص الشراكة.",
+    "dates_en": "15 December 2026",
+    "venue_en": "Dusit Thani LakeView Hotel, Cairo",
+    "org_en": "Chamber of Pharmaceutical, Cosmetics and Medical Supplies Industry, Federation of Egyptian Industries",
+    "source_label_en": "Official chamber events page",
+    "about_en": "A conference organized by the Chamber of Pharmaceutical, Cosmetics and Medical Supplies Industry at the Federation of Egyptian Industries, bringing together leaders and professionals of the pharmaceutical and medical supplies industry in sessions on innovation, the latest sector trends and partnership opportunities.",
+    "tags": [
+     "مؤتمر"
+    ],
+    "tags_en": [
+     "Conference"
+    ]
    }
   ]
  }
