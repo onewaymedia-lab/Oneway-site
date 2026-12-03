@@ -1825,6 +1825,122 @@
     "tags_en": [
      "Conference"
     ]
+   },
+   {
+    "slug": "handling-expo",
+    "name": "معرض هاندلينج لمعدات المناولة والتخزين (HANDLING EXPO)",
+    "name_en": "HANDLING EXPO 2026",
+    "kind": "x",
+    "group": "g-industry",
+    "type": "trade",
+    "dates": "17 – 20 ديسمبر 2026",
+    "date_status": "confirmed",
+    "venue": "مركز مصر للمعارض الدولية (EIEC)، القاهرة",
+    "org": "الشركة الدولية لتنظيم المعارض (IFG)",
+    "source_label": "الموقع الرسمي للمعرض",
+    "source_url": "https://handlingexpo.com/",
+    "last_verified": "2026-12-03",
+    "note": "",
+    "image": "",
+    "about": "الدورة 26 من المعرض الدولي المتخصص في معدات مناولة وتخزين الخامات والمنتجات. بيدي الشركات العاملة في القطاع منصة مباشرة قدام جمهور متخصص من منطقة الشرق الأوسط وشمال أفريقيا، وبينعقد بالتوازي مع معارض صناعية تانية في نفس الميعاد والمكان.",
+    "dates_en": "17 – 20 December 2026",
+    "venue_en": "Egypt International Exhibition Center (EIEC), Cairo",
+    "org_en": "International Fairs Group (IFG)",
+    "source_label_en": "Official exhibition website",
+    "about_en": "The 26th international exhibition specialized in material handling and storage equipment. It gives sector companies a direct platform in front of a specialized audience from the Middle East and North Africa, and is held in parallel with other industrial exhibitions at the same time and venue.",
+    "tags": [
+     "معرض تجاري"
+    ],
+    "tags_en": [
+     "Trade Exhibition"
+    ]
+   },
+   {
+    "slug": "earth-moving-expo",
+    "name": "معرض إيرث موفينج لمعدات نقل التربة (EARTH MOVING EXPO)",
+    "name_en": "Earth Moving Expo 2026",
+    "kind": "x",
+    "group": "g-industry",
+    "type": "trade",
+    "dates": "17 – 20 ديسمبر 2026",
+    "date_status": "confirmed",
+    "venue": "مركز مصر للمعارض الدولية (EIEC)، القاهرة",
+    "org": "الشركة الدولية لتنظيم المعارض (IFG)",
+    "source_label": "الموقع الرسمي للمعرض",
+    "source_url": "https://earthmoving-eg.com/",
+    "last_verified": "2026-12-03",
+    "note": "",
+    "image": "",
+    "about": "الدورة السادسة من المعرض الدولي المتخصص في معدات نقل التربة والمعدات الثقيلة. بيجمع مصنعين وموردي المعدات الثقيلة ومقاولي المشروعات الكبرى من مصر والمنطقة، وبينعقد بالتوازي مع معارض صناعية تانية في نفس الميعاد والمكان.",
+    "dates_en": "17 – 20 December 2026",
+    "venue_en": "Egypt International Exhibition Center (EIEC), Cairo",
+    "org_en": "International Fairs Group (IFG)",
+    "source_label_en": "Official exhibition website",
+    "about_en": "The 6th international exhibition specialized in earth moving and heavy equipment. It brings together heavy equipment manufacturers and suppliers with major project contractors from Egypt and the region, and is held in parallel with other industrial exhibitions at the same time and venue.",
+    "tags": [
+     "معرض تجاري"
+    ],
+    "tags_en": [
+     "Trade Exhibition"
+    ]
+   },
+   {
+    "slug": "dia-africa-access-summit",
+    "name": "قمة DIA أفريقيا لإتاحة الدواء (DIA Africa Access Summit)",
+    "name_en": "DIA Africa Access Summit 2026",
+    "kind": "x",
+    "group": "g-health",
+    "type": "conf",
+    "dates": "انعقدت في موعدها 1 – 2 ديسمبر 2026 (الدورة القادمة: لم يتم تحديد الميعاد حتى الآن)",
+    "date_status": "tbd",
+    "venue": "القاهرة (حسب دليل المؤتمرات الفندقية: هيلتون القاهرة هليوبوليس)",
+    "org": "منظمة DIA بالشراكة مع هيئة الدواء المصرية (EDA)",
+    "source_label": "الموقع الرسمي للقمة (DIA)",
+    "source_url": "https://www.diaglobal.org/Conference-Listing/Meetings/2026/12/Africa-Access-Summit-2026",
+    "last_verified": "2026-12-03",
+    "note": "",
+    "image": "",
+    "about": "قمة بتنظمها منظمة DIA بالشراكة مع هيئة الدواء المصرية، بتجمع قادة الجهات التنظيمية والصناعة ومنظمات الصحة العالمية من كل أفريقيا لمناقشة إتاحة المستحضرات الطبية والابتكار الصحي للمرضى، وتختتم بإعلان \"نداء القاهرة\" بأولويات مشتركة.",
+    "dates_en": "Held on 1 – 2 December 2026 (next edition: dates not announced yet)",
+    "venue_en": "Cairo (per the hotel conferences guide: Hilton Cairo Heliopolis)",
+    "org_en": "DIA, co-hosted by the Egyptian Drug Authority (EDA)",
+    "source_label_en": "Official summit page (DIA)",
+    "about_en": "A summit organized by DIA in partnership with the Egyptian Drug Authority, bringing together regulatory leaders, industry and global health organizations from across Africa to discuss sustainable patient access to medical products and health innovation, concluding with the Cairo Call to Action on shared priorities.",
+    "tags": [
+     "مؤتمر"
+    ],
+    "tags_en": [
+     "Conference"
+    ]
+   },
+   {
+    "slug": "epog27",
+    "name": "مؤتمر EPOG27 لأمراض الحوض والأورام النسائية",
+    "name_en": "EPOG27 (9th Annual Pelvic Pathology and Oncology Group)",
+    "kind": "x",
+    "group": "g-health",
+    "type": "conf",
+    "dates": "4 – 5 فبراير 2027",
+    "date_status": "confirmed",
+    "venue": "فندق جولدن جول، الإسكندرية",
+    "org": "مجموعة EPOG (التنظيم: ECHO Egypt)",
+    "source_label": "الموقع الرسمي للمنظم",
+    "source_url": "https://echosegy.com/events?type_id=upcoming",
+    "last_verified": "2026-12-03",
+    "note": "",
+    "image": "",
+    "about": "الاجتماع السنوي التاسع لمجموعة أمراض الحوض والأورام النسائية (EPOG)، بيجمع متخصصي أمراض النساء والأورام في جلسات علمية على مدار يومين في الإسكندرية.",
+    "dates_en": "4 – 5 February 2027",
+    "venue_en": "Golden Jewel Hotel, Alexandria",
+    "org_en": "EPOG Group (organized by ECHO Egypt)",
+    "source_label_en": "Official organizer website",
+    "about_en": "The 9th annual meeting of the Pelvic Pathology and Oncology Group (EPOG), bringing together gynecology and oncology specialists in scientific sessions over two days in Alexandria.",
+    "tags": [
+     "مؤتمر"
+    ],
+    "tags_en": [
+     "Conference"
+    ]
    }
   ]
  }
