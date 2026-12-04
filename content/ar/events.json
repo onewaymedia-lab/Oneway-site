@@ -2561,6 +2561,161 @@
           "UAE",
           "Dubai"
         ]
+      },
+      {
+        "slug": "world-governments-summit-2027",
+        "name": "القمة العالمية للحكومات 2027 (World Governments Summit)",
+        "name_en": "World Governments Summit 2027",
+        "kind": "g",
+        "group": "g-gulf",
+        "type": "conf",
+        "dates": "1 – 3 فبراير 2027",
+        "date_status": "confirmed",
+        "venue": "دبي، الإمارات",
+        "org": "",
+        "source_label": "الموقع الرسمي للمعرض",
+        "source_url": "https://www.worldgovernmentssummit.org/events/summits/2027",
+        "last_verified": "2026-12-04",
+        "note": "",
+        "image": "",
+        "about": "قمة بتجمع الحكومات والمنظمات الدولية وقادة الفكر والقطاع الخاص. الموقع الرسمي بيحدد موعد دورة 2027 من 1 لـ 3 فبراير في دبي. الدورة السابقة كانت من 3 لـ 5 فبراير 2026 في مدينة جميرا بدبي بشعار «Shaping Future Governments».",
+        "dates_en": "1 – 3 February 2027",
+        "venue_en": "Dubai, UAE",
+        "org_en": "",
+        "source_label_en": "Official exhibition website",
+        "about_en": "A summit that brings together governments, international organizations, thought leaders and the private sector. The official website sets the 2027 edition for 1 – 3 February in Dubai. The previous edition ran 3 – 5 February 2026 at Madinat Jumeirah, Dubai, under the theme \"Shaping Future Governments\".",
+        "tags": [
+          "الإمارات",
+          "دبي"
+        ],
+        "tags_en": [
+          "UAE",
+          "Dubai"
+        ]
+      },
+      {
+        "slug": "dubai-international-boat-show-2027",
+        "name": "معرض دبي الدولي للقوارب 2027 (Dubai International Boat Show)",
+        "name_en": "Dubai International Boat Show 2027",
+        "kind": "g",
+        "group": "g-gulf",
+        "type": "trade",
+        "dates": "3 – 7 نوفمبر 2027",
+        "date_status": "confirmed",
+        "venue": "مرسى دبي (Dubai Harbour)، دبي، الإمارات",
+        "org": "",
+        "source_label": "الموقع الرسمي للمعرض",
+        "source_url": "https://boatshowdubai.com/",
+        "last_verified": "2026-12-04",
+        "note": "",
+        "image": "",
+        "about": "معرض للقوارب واليخوت وأسلوب الحياة الفاخر البحري. الدورة الـ33 في 2027 بتتقام من 3 لـ 7 نوفمبر في Dubai Harbour. الدورة السابقة (الـ32) كانت من 25 لـ 29 نوفمبر 2026 في نفس المكان، ونوفمبر بقى الموعد السنوي الثابت للمعرض.",
+        "dates_en": "3 – 7 November 2027",
+        "venue_en": "Dubai Harbour, Dubai, UAE",
+        "org_en": "",
+        "source_label_en": "Official exhibition website",
+        "about_en": "A boat, yacht and marine luxury lifestyle show. The 33rd edition runs 3 – 7 November 2027 at Dubai Harbour. The previous edition (the 32nd) ran 25 – 29 November 2026 at the same venue, and November is now the show's permanent annual slot.",
+        "tags": [
+          "الإمارات",
+          "دبي"
+        ],
+        "tags_en": [
+          "UAE",
+          "Dubai"
+        ]
+      },
+      {
+        "slug": "automechanika-dubai-2027",
+        "name": "أوتوميكانيكا دبي 2027 (Automechanika Dubai)",
+        "name_en": "Automechanika Dubai 2027",
+        "kind": "g",
+        "group": "g-gulf",
+        "type": "trade",
+        "dates": "9 – 11 نوفمبر 2027",
+        "date_status": "confirmed",
+        "venue": "مركز دبي للمعارض (إكسبو سيتي)، دبي، الإمارات",
+        "org": "Messe Frankfurt Middle East",
+        "source_label": "صفحة الفعالية على موقع مركز دبي للمعارض",
+        "source_url": "https://www.dubaiexhibitioncentre.com/en/whats-on/automechanika-dubai-2027",
+        "last_verified": "2026-12-04",
+        "note": "",
+        "image": "",
+        "about": "معرض قطاع السيارات وما بعد البيع، وبينظمه Messe Frankfurt Middle East. الدورة السابقة كانت من 10 لـ 12 نوفمبر 2026 في مركز دبي للمعارض.",
+        "dates_en": "9 – 11 November 2027",
+        "venue_en": "Dubai Exhibition Centre (Expo City), Dubai, UAE",
+        "org_en": "Messe Frankfurt Middle East",
+        "source_label_en": "Event page on the Dubai Exhibition Centre website",
+        "about_en": "An automotive and aftermarket exhibition organised by Messe Frankfurt Middle East. The previous edition ran 10 – 12 November 2026 at Dubai Exhibition Centre.",
+        "tags": [
+          "الإمارات",
+          "دبي"
+        ],
+        "tags_en": [
+          "UAE",
+          "Dubai"
+        ]
+      },
+      {
+        "slug": "dubai-airshow-2027",
+        "name": "معرض دبي للطيران 2027 (Dubai Airshow)",
+        "name_en": "Dubai Airshow 2027",
+        "kind": "g",
+        "group": "g-gulf",
+        "type": "trade",
+        "dates": "15 – 19 نوفمبر 2027",
+        "date_status": "confirmed",
+        "venue": "مطار دبي ورلد سنترال (DWC)، موقع معرض دبي للطيران، دبي، الإمارات",
+        "org": "",
+        "source_label": "الموقع الرسمي للمعرض",
+        "source_url": "https://www.dubaiairshow.aero/",
+        "last_verified": "2026-12-04",
+        "note": "",
+        "image": "",
+        "about": "معرض للطيران والفضاء والدفاع، وبيتعمل كل سنتين. دورة 2027 هي الدورة رقم 20. الدورة السابقة (الـ19) كانت من 17 لـ 21 نوفمبر 2025 في نفس الموقع.",
+        "dates_en": "15 – 19 November 2027",
+        "venue_en": "Dubai World Central (DWC), Dubai Airshow site, Dubai, UAE",
+        "org_en": "",
+        "source_label_en": "Official exhibition website",
+        "about_en": "An aviation, space and defence show, held every two years. The 2027 edition is the 20th. The previous edition (the 19th) ran 17 – 21 November 2025 at the same site.",
+        "tags": [
+          "الإمارات",
+          "دبي"
+        ],
+        "tags_en": [
+          "UAE",
+          "Dubai"
+        ]
+      },
+      {
+        "slug": "big-5-global-2027",
+        "name": "بيج 5 جلوبال 2027 (Big 5 Global)",
+        "name_en": "Big 5 Global 2027",
+        "kind": "g",
+        "group": "g-gulf",
+        "type": "trade",
+        "dates": "22 – 25 نوفمبر 2027",
+        "date_status": "confirmed",
+        "venue": "مركز دبي للمعارض (إكسبو سيتي)، دبي، الإمارات",
+        "org": "DMG Events",
+        "source_label": "الموقع الرسمي للمعرض",
+        "source_url": "https://www.big5global.com/",
+        "last_verified": "2026-12-04",
+        "note": "",
+        "image": "",
+        "about": "معرض البناء والتطوير العمراني في الشرق الأوسط وأفريقيا وجنوب آسيا. دورة 2027 هي الدورة الـ48 وبتنتقل لمركز دبي للمعارض. الدورة السابقة (الـ47) كانت من 23 لـ 26 نوفمبر 2026 في مركز دبي التجاري العالمي.",
+        "dates_en": "22 – 25 November 2027",
+        "venue_en": "Dubai Exhibition Centre (Expo City), Dubai, UAE",
+        "org_en": "DMG Events",
+        "source_label_en": "Official exhibition website",
+        "about_en": "A construction and urban development show for the Middle East, Africa and South Asia. The 2027 edition is the 48th and moves to Dubai Exhibition Centre. The previous edition (the 47th) ran 23 – 26 November 2026 at Dubai World Trade Centre.",
+        "tags": [
+          "الإمارات",
+          "دبي"
+        ],
+        "tags_en": [
+          "UAE",
+          "Dubai"
+        ]
       }
     ]
   }
