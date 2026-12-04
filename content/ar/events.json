@@ -2251,6 +2251,161 @@
           "UAE",
           "Dubai"
         ]
+      },
+      {
+        "slug": "gulfood-2027",
+        "name": "جلفود 2027 (Gulfood)",
+        "name_en": "Gulfood 2027",
+        "kind": "g",
+        "group": "g-gulf",
+        "type": "trade",
+        "dates": "15 – 19 مارس 2027",
+        "date_status": "confirmed",
+        "venue": "مركز دبي التجاري العالمي (DWTC) ومركز دبي للمعارض (إكسبو سيتي)، دبي، الإمارات",
+        "org": "inD (حسب الموقع الرسمي)",
+        "source_label": "الموقع الرسمي للمعرض",
+        "source_url": "https://www.gulfood.com/",
+        "last_verified": "2026-12-04",
+        "note": "",
+        "image": "",
+        "about": "معرض عالمي لتوريد الأغذية والمشروبات، وبيوصف نفسه بأكبر معرض في العالم في المجال ده. دورة 2027 هي الدورة الـ32، وبتتقام في موقعين: مركز دبي التجاري العالمي ومركز دبي للمعارض. الدخول للمتخصصين فقط، وممنوع دخول أقل من 18 سنة.",
+        "dates_en": "15 – 19 March 2027",
+        "venue_en": "Dubai World Trade Centre (DWTC) and Dubai Exhibition Centre (Expo City), Dubai, UAE",
+        "org_en": "inD (per the official website)",
+        "source_label_en": "Official exhibition website",
+        "about_en": "A global food and beverage sourcing show that describes itself as the world's biggest in its field. The 2027 edition is the 32nd and runs across two venues, Dubai World Trade Centre and Dubai Exhibition Centre. Admission is for trade and business visitors only, and visitors under 18 are not admitted.",
+        "tags": [
+          "الإمارات",
+          "دبي"
+        ],
+        "tags_en": [
+          "UAE",
+          "Dubai"
+        ]
+      },
+      {
+        "slug": "arabplast-2027",
+        "name": "عرب بلاست 2027 (ArabPlast)",
+        "name_en": "ArabPlast 2027",
+        "kind": "g",
+        "group": "g-gulf",
+        "type": "trade",
+        "dates": "24 – 26 مارس 2027",
+        "date_status": "confirmed",
+        "venue": "القاعات 1 – 8 والجناح (Pavilion)، مركز دبي التجاري العالمي (DWTC)، دبي، الإمارات",
+        "org": "",
+        "source_label": "الموقع الرسمي للمعرض",
+        "source_url": "https://www.arabplast.info/",
+        "last_verified": "2026-12-04",
+        "note": "",
+        "image": "",
+        "about": "معرض دولي للبلاستيك وإعادة التدوير والبتروكيماويات والتغليف والمطاط، وبيتعمل كل سنتين. دورة 2027 هي الدورة الدولية الـ18، وبتركز على الابتكار والاستدامة والاقتصاد الدائري. الموقع الرسمي بيذكر في آخر دورة أكتر من 27 ألف زائر مهني من 141 دولة.",
+        "dates_en": "24 – 26 March 2027",
+        "venue_en": "Halls 1 – 8 and the Pavilion, Dubai World Trade Centre (DWTC), Dubai, UAE",
+        "org_en": "",
+        "source_label_en": "Official exhibition website",
+        "about_en": "An international exhibition for plastics, recycling, petrochemicals, packaging and rubber, held every two years. The 2027 show is the 18th international edition and focuses on innovation, sustainability and the circular economy. The official website cites 27,776+ trade visitors from 141 countries.",
+        "tags": [
+          "الإمارات",
+          "دبي"
+        ],
+        "tags_en": [
+          "UAE",
+          "Dubai"
+        ]
+      },
+      {
+        "slug": "arabian-travel-market-2027",
+        "name": "سوق السفر العربي 2027 (Arabian Travel Market)",
+        "name_en": "Arabian Travel Market (ATM) 2027",
+        "kind": "g",
+        "group": "g-gulf",
+        "type": "trade",
+        "dates": "3 – 6 مايو 2027",
+        "date_status": "confirmed",
+        "venue": "مركز دبي التجاري العالمي (DWTC)، دبي، الإمارات",
+        "org": "Reed Exhibitions",
+        "source_label": "صفحة الفعالية على موقع مركز دبي التجاري العالمي",
+        "source_url": "https://www.dwtc.com/en/events/arabian-travel-market-2027/",
+        "last_verified": "2026-12-04",
+        "note": "",
+        "image": "",
+        "about": "معرض للسياحة والسفر في الشرق الأوسط للمتخصصين فقط، وبيذكر الموقع الرسمي إنه بيجمع أكتر من 2000 عارض وأكتر من 40 ألف زائر. الدورة الـ34 في 2027 بشعار «Travel without boundaries».",
+        "dates_en": "3 – 6 May 2027",
+        "venue_en": "Dubai World Trade Centre (DWTC), Dubai, UAE",
+        "org_en": "Reed Exhibitions",
+        "source_label_en": "Event page on the Dubai World Trade Centre website",
+        "about_en": "A travel and tourism trade exhibition for the Middle East, open to trade visitors only. The official website says it brings together more than 2,000 exhibitors and 40,000+ visitors. The 34th edition in 2027 has the theme \"Travel without boundaries\".",
+        "tags": [
+          "الإمارات",
+          "دبي"
+        ],
+        "tags_en": [
+          "UAE",
+          "Dubai"
+        ]
+      },
+      {
+        "slug": "middle-east-energy-2027",
+        "name": "ميدل إيست إنرجي 2027 (Middle East Energy)",
+        "name_en": "Middle East Energy 2027",
+        "kind": "g",
+        "group": "g-gulf",
+        "type": "trade",
+        "dates": "11 – 13 مايو 2027",
+        "date_status": "confirmed",
+        "venue": "مركز دبي للمعارض (إكسبو سيتي)، دبي، الإمارات",
+        "org": "",
+        "source_label": "كتيّب المعرض الرسمي",
+        "source_url": "https://www.middleeast-energy.com/content/dam/markets/emea/middle-east-energy/en/exhibit/dubai-exhibition-centre/mee27-event-brochure-dec.pdf",
+        "last_verified": "2026-12-04",
+        "note": "",
+        "image": "",
+        "about": "معرض لقطاع الكهرباء والطاقة، بقاله أكتر من خمسين سنة. في 2027 بينتقل لمركز دبي للمعارض في إكسبو سيتي، وبيذكر الكتيّب الرسمي مجتمعًا من أكتر من 200 ألف متخصص.",
+        "dates_en": "11 – 13 May 2027",
+        "venue_en": "Dubai Exhibition Centre (Expo City), Dubai, UAE",
+        "org_en": "",
+        "source_label_en": "Official event brochure",
+        "about_en": "An exhibition for the power and energy sector, running for more than five decades. In 2027 it moves to Dubai Exhibition Centre at Expo City, and the official brochure cites a community of more than 200,000 professionals.",
+        "tags": [
+          "الإمارات",
+          "دبي"
+        ],
+        "tags_en": [
+          "UAE",
+          "Dubai"
+        ]
+      },
+      {
+        "slug": "index-dubai-2027",
+        "name": "إنديكس 2027 (INDEX) للتصميم الداخلي",
+        "name_en": "INDEX 2027 (Interior Design)",
+        "kind": "g",
+        "group": "g-gulf",
+        "type": "trade",
+        "dates": "1 – 3 يونيو 2027",
+        "date_status": "confirmed",
+        "venue": "مركز دبي التجاري العالمي (DWTC)، دبي، الإمارات",
+        "org": "",
+        "source_label": "الموقع الرسمي للمعرض",
+        "source_url": "https://www.indexexhibition.com/",
+        "last_verified": "2026-12-04",
+        "note": "",
+        "image": "",
+        "about": "معرض للتصميم الداخلي بقاله 40 سنة، بيربط العلامات العالمية بمصممي الديكور والمعماريين والمطورين والموزعين في المنطقة. الموقع الرسمي بيذكر أكتر من 33 ألف زائر وأكتر من 590 علامة عالمية وأكتر من 100 متحدث. تأجل لـ1 – 3 يونيو 2027 حسب إعلان الجهة المنظمة.",
+        "dates_en": "1 – 3 June 2027",
+        "venue_en": "Dubai World Trade Centre (DWTC), Dubai, UAE",
+        "org_en": "",
+        "source_label_en": "Official exhibition website",
+        "about_en": "An interior design exhibition in its 40th year, connecting global brands with interior designers, architects, developers and distributors in the region. The official website cites 33,000+ visitors, 590+ exhibiting global brands and 100+ speakers. According to the organizer's announcement, it was postponed to 1 – 3 June 2027.",
+        "tags": [
+          "الإمارات",
+          "دبي"
+        ],
+        "tags_en": [
+          "UAE",
+          "Dubai"
+        ]
       }
     ]
   }
