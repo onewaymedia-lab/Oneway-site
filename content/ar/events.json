@@ -2096,6 +2096,161 @@
           "UAE",
           "Dubai"
         ]
+      },
+      {
+        "slug": "intersec-global-2027",
+        "name": "إنترسك جلوبال 2027 (Intersec Global)",
+        "name_en": "Intersec Global 2027",
+        "kind": "g",
+        "group": "g-gulf",
+        "type": "trade",
+        "dates": "12 – 14 يناير 2027",
+        "date_status": "confirmed",
+        "venue": "مركز دبي التجاري العالمي (DWTC)، دبي، الإمارات",
+        "org": "Messe Frankfurt Middle East",
+        "source_label": "صفحة الفعالية على موقع مركز دبي التجاري العالمي",
+        "source_url": "https://www.dwtc.com/en/events/intersec-global-2027/",
+        "last_verified": "2026-12-04",
+        "note": "",
+        "image": "",
+        "about": "معرض للأمن والسلامة والدفاع، للمتخصصين فقط، وبينظمه Messe Frankfurt Middle East. حسب حسابه الرسمي، دورة 2027 فيها خمسة مجالات للمنتجات وأكتر من 200 متحدث من مجتمع الأمن والسلامة والمرونة.",
+        "dates_en": "12 – 14 January 2027",
+        "venue_en": "Dubai World Trade Centre (DWTC), Dubai, UAE",
+        "org_en": "Messe Frankfurt Middle East",
+        "source_label_en": "Event page on the Dubai World Trade Centre website",
+        "about_en": "An exhibition for security, safety and defence, open to trade visitors only and organised by Messe Frankfurt Middle East. According to its official account, the 2027 edition covers five product domains and features more than 200 speakers from the safety, security and resilience community.",
+        "tags": [
+          "الإمارات",
+          "دبي"
+        ],
+        "tags_en": [
+          "UAE",
+          "Dubai"
+        ]
+      },
+      {
+        "slug": "light-intelligent-building-middle-east-2027",
+        "name": "لايت + إنتليجنت بيلدينج الشرق الأوسط 2027 (Light + Intelligent Building Middle East)",
+        "name_en": "Light + Intelligent Building Middle East 2027",
+        "kind": "g",
+        "group": "g-gulf",
+        "type": "trade",
+        "dates": "12 – 14 يناير 2027",
+        "date_status": "confirmed",
+        "venue": "مركز دبي التجاري العالمي (DWTC)، دبي، الإمارات",
+        "org": "Messe Frankfurt Middle East",
+        "source_label": "بيان المنظم الرسمي",
+        "source_url": "https://light-middle-east.ae.messefrankfurt.com/dubai/en/press/2026/2026/110320262.html",
+        "last_verified": "2026-12-04",
+        "note": "",
+        "image": "",
+        "about": "معرض للإضاءة وأتمتة المباني والمنازل الذكية، للمتخصصين فقط. دورة 2027 هي الدورة رقم 20، وحسب بيان المنظم بتجمع المبتكرين العالميين في الإضاءة وأتمتة المباني والمنزل الذكي. ممنوع دخول أقل من 18 سنة.",
+        "dates_en": "12 – 14 January 2027",
+        "venue_en": "Dubai World Trade Centre (DWTC), Dubai, UAE",
+        "org_en": "Messe Frankfurt Middle East",
+        "source_label_en": "Official organizer press release",
+        "about_en": "An exhibition for lighting, building automation and smart home technologies, open to trade visitors only. The 2027 show is the 20th edition, and the organizer's press release says it gathers global innovators in lighting, building automation and smart home. Visitors under 18 are not admitted.",
+        "tags": [
+          "الإمارات",
+          "دبي"
+        ],
+        "tags_en": [
+          "UAE",
+          "Dubai"
+        ]
+      },
+      {
+        "slug": "gulf-print-pack-2027",
+        "name": "جلف برينت آند باك 2027 (Gulf Print & Pack)",
+        "name_en": "Gulf Print & Pack 2027",
+        "kind": "g",
+        "group": "g-gulf",
+        "type": "trade",
+        "dates": "12 – 14 يناير 2027",
+        "date_status": "confirmed",
+        "venue": "قاعات الزعابيل 4 – 6، مركز دبي التجاري العالمي (DWTC)، دبي، الإمارات",
+        "org": "",
+        "source_label": "الموقع الرسمي للمعرض",
+        "source_url": "https://www.gulfprintpack.com/",
+        "last_verified": "2026-12-04",
+        "note": "",
+        "image": "",
+        "about": "معرض تكنولوجيا الطباعة والتغليف، وبيوصف نفسه بأهم معرض في المنطقة للطابعين ومقدمي خدمات الطباعة ومشتري الطباعة. دورة 2027 هي الخامسة عشرة، وبتغطي الطباعة التجارية والليبلز والتغليف واللوحات واللافتات والمنسوجات المطبوعة رقميًا. الموقع الرسمي بيذكر أكتر من 8 آلاف متخصص وأكتر من 250 عارض. (على موقع مركز دبي التجاري العالمي اسمه Gulf Pack & Gulf Print.)",
+        "dates_en": "12 – 14 January 2027",
+        "venue_en": "Za'abeel Halls 4 – 6, Dubai World Trade Centre (DWTC), Dubai, UAE",
+        "org_en": "",
+        "source_label_en": "Official exhibition website",
+        "about_en": "A print and packaging technology trade show that describes itself as the leading one in the region for printers, print service providers and print buyers. The 2027 show is the 15th edition and covers commercial printing, labels, packaging, posters, banners and digitally printed textiles. The official website cites 8,000+ professionals and 250+ exhibitors. (The Dubai World Trade Centre lists it as Gulf Pack & Gulf Print.)",
+        "tags": [
+          "الإمارات",
+          "دبي"
+        ],
+        "tags_en": [
+          "UAE",
+          "Dubai"
+        ]
+      },
+      {
+        "slug": "world-of-coffee-dubai-2027",
+        "name": "وورلد أوف كوفي دبي 2027 (World of Coffee Dubai)",
+        "name_en": "World of Coffee Dubai 2027",
+        "kind": "g",
+        "group": "g-gulf",
+        "type": "trade",
+        "dates": "26 – 28 يناير 2027",
+        "date_status": "confirmed",
+        "venue": "قاعات الزعابيل، مركز دبي التجاري العالمي (DWTC)، دبي، الإمارات",
+        "org": "",
+        "source_label": "الموقع الرسمي للمعرض",
+        "source_url": "https://dubai.worldofcoffee.org/",
+        "last_verified": "2026-12-04",
+        "note": "",
+        "image": "",
+        "about": "معرض القهوة، وفيه قرية للمنتجين وقرية للمحامص ومنطقة بطولات وغرفة تذوق ومحاضرات وجايزة أفضل منتج جديد وجايزة تصميم القهوة، حسب الموقع الرسمي.",
+        "dates_en": "26 – 28 January 2027",
+        "venue_en": "Za'abeel Halls, Dubai World Trade Centre (DWTC), Dubai, UAE",
+        "org_en": "",
+        "source_label_en": "Official exhibition website",
+        "about_en": "A coffee show with a Producer Village, a Roaster Village, a Championship Area, a Cupping Room, lectures, the Best New Product Award and the Coffee Design Award, according to the official website.",
+        "tags": [
+          "الإمارات",
+          "دبي"
+        ],
+        "tags_en": [
+          "UAE",
+          "Dubai"
+        ]
+      },
+      {
+        "slug": "breakbulk-middle-east-2027",
+        "name": "بريك بالك الشرق الأوسط 2027 (Breakbulk Middle East)",
+        "name_en": "Breakbulk Middle East 2027",
+        "kind": "g",
+        "group": "g-gulf",
+        "type": "trade",
+        "dates": "2 – 3 فبراير 2027",
+        "date_status": "confirmed",
+        "venue": "مركز دبي التجاري العالمي (DWTC)، دبي، الإمارات",
+        "org": "",
+        "source_label": "الموقع الرسمي للمعرض",
+        "source_url": "https://middleeast.breakbulk.com/home",
+        "last_verified": "2026-12-04",
+        "note": "",
+        "image": "",
+        "about": "معرض ومؤتمر لمجتمع الشحن العام وبضائع المشاريع في المنطقة. دورة 2027 بشعار «Connecting the Middle East's New Era of Project Opportunity»، وبتتوسع لقاعة 4 فتبقى أكبر بنسبة 21%، وفيها باقة Premium Pass جديدة، حسب الموقع الرسمي.",
+        "dates_en": "2 – 3 February 2027",
+        "venue_en": "Dubai World Trade Centre (DWTC), Dubai, UAE",
+        "org_en": "",
+        "source_label_en": "Official exhibition website",
+        "about_en": "An exhibition and conference for the project cargo and breakbulk community in the region. The 2027 edition has the theme \"Connecting the Middle East's New Era of Project Opportunity\", expands into Hall 4 to be 21% larger, and adds a new Premium Pass, according to the official website.",
+        "tags": [
+          "الإمارات",
+          "دبي"
+        ],
+        "tags_en": [
+          "UAE",
+          "Dubai"
+        ]
       }
     ]
   }
