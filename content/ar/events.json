@@ -2716,6 +2716,64 @@
           "UAE",
           "Dubai"
         ]
+      },
+      {
+        "slug": "perfume-world-expo",
+        "name": "معرض بيرفيوم وورلد إكسبو للعطور ومستحضرات التجميل (Perfume World Expo)",
+        "name_en": "Perfume World Expo 2026",
+        "kind": "x",
+        "group": "g-food",
+        "type": "trade",
+        "dates": "25 ديسمبر 2026 – 2 يناير 2027",
+        "date_status": "confirmed",
+        "venue": "مركز مصر للمعارض الدولية (EIEC)، القاهرة",
+        "org": "",
+        "source_label": "الموقع الرسمي للمعرض (Perfume World Expo)",
+        "source_url": "https://perfumeworldexpo.com/",
+        "last_verified": "2026-12-05",
+        "note": "",
+        "image": "",
+        "about": "معرض تجاري متخصص في صناعة العطور ومستحضرات التجميل، بيقدم نفسه كالحدث التجاري الرائد للعطور في الشرق الأوسط وأفريقيا. تسعة أيام بيجمعوا مصنعي وموزعي العطور تحت سقف واحد، مع حجز أجنحة للشركات وتسجيل للزوار.",
+        "dates_en": "25 December 2026 – 2 January 2027",
+        "venue_en": "Egypt International Exhibition Center (EIEC), Cairo",
+        "org_en": "",
+        "source_label_en": "Official exhibition website (Perfume World Expo)",
+        "about_en": "A trade exhibition specialized in perfumery and cosmetics, presenting itself as the leading perfumery trade event in the Middle East and Africa. Nine days bringing perfume manufacturers and distributors under one roof, with stand booking for companies and visitor registration.",
+        "tags": [
+          "معرض تجاري"
+        ],
+        "tags_en": [
+          "Trade Exhibition"
+        ]
+      },
+      {
+        "slug": "local-manufacturing-deepening",
+        "name": "معرض تعميق التصنيع المحلي (الدورة 4)",
+        "name_en": "Deepening Local Manufacturing Expo 2027 (4th edition)",
+        "kind": "x",
+        "group": "g-industry",
+        "type": "trade",
+        "dates": "2 – 5 يناير 2027",
+        "date_status": "confirmed",
+        "venue": "مركز القاهرة الدولي للمؤتمرات، مدينة نصر، القاهرة",
+        "org": "غرفة الصناعات الهندسية باتحاد الصناعات المصرية، تحت رعاية وزارة الصناعة",
+        "source_label": "تصريحات رئيس غرفة الصناعات الهندسية (موقع صناع مصر)",
+        "source_url": "https://sona3masr.com/107975/",
+        "last_verified": "2026-12-05",
+        "note": "",
+        "image": "",
+        "about": "معرض حكومي بيهدف لتعميق التصنيع المحلي والتكامل الصناعي بين المصنعين وتقليل الفاتورة الاستيرادية لمستلزمات الصناعات الهندسية. الدورة الرابعة بتشهد لأول مرة صالة مخصصة للأجهزة المنزلية والكهربائية تامة الصنع، واستضافة بعثات مشترين من دول عربية وأفريقية.",
+        "dates_en": "2 – 5 January 2027",
+        "venue_en": "Cairo International Convention Center, Nasr City, Cairo",
+        "org_en": "Engineering Industries Chamber, Federation of Egyptian Industries, under the patronage of the Ministry of Industry",
+        "source_label_en": "Statements by the Chairman of the Engineering Industries Chamber (Sona3 Masr)",
+        "about_en": "A government exhibition aimed at deepening local manufacturing, industrial integration between manufacturers, and reducing the import bill for engineering-industry supplies. The 4th edition features, for the first time, a hall dedicated to fully manufactured home and electrical appliances, and hosted buyer missions from Arab and African countries.",
+        "tags": [
+          "معرض تجاري"
+        ],
+        "tags_en": [
+          "Trade Exhibition"
+        ]
       }
     ]
   }
