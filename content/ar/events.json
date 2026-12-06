@@ -3208,6 +3208,180 @@
           "UAE",
           "Dubai"
         ]
+      },
+      {
+        "slug": "egypt-coating-show-2027",
+        "name": "معرض طلاء مصر 2027 (Egypt Coating Show)",
+        "name_en": "Egypt Coating Show 2027",
+        "kind": "x",
+        "group": "g-industry",
+        "type": "trade",
+        "dates": "10 – 12 يناير 2027",
+        "date_status": "confirmed",
+        "venue": "مركز مصر للمعارض الدولية (EIEC)، قاعة 4، القاهرة الجديدة",
+        "org": "",
+        "source_label": "الموقع الرسمي للمعرض",
+        "source_url": "https://www.egyptcoatingsshow.com/",
+        "last_verified": "2026-12-06",
+        "note": "",
+        "image": "",
+        "about": "معرض متخصص في صناعة الطلاء والدهانات: مواد خام ومكوّنات التركيبات ومعدات إنتاج وتقنيات اختبار. كان اسمه قبل كده Middle East Coatings Show Egypt (MECS Egypt). وبيستهدف: المصنّعون وموردو المواد الخام والمشترو والمهندسون والكيميائيون ومتخذو القرار في قطاع الطلاء.",
+        "dates_en": "10 – 12 January 2027",
+        "venue_en": "Egypt International Exhibition Center (EIEC), Hall 4, New Cairo",
+        "org_en": "",
+        "source_label_en": "Official exhibition website",
+        "about_en": "Coatings and paints exhibition: raw materials, formulation ingredients, production equipment and testing technologies. Formerly known as Middle East Coatings Show Egypt (MECS Egypt). Intended for: Manufacturers, raw-material suppliers, buyers, formulators, chemists and decision-makers in coatings.",
+        "tags": [
+          "معرض تجاري"
+        ],
+        "tags_en": [
+          "Trade Exhibition"
+        ]
+      },
+      {
+        "slug": "watrex-expo-2027",
+        "name": "واتريكس إكسبو 2027 (WATREX Expo)",
+        "name_en": "WATREX Expo 2027",
+        "kind": "x",
+        "group": "g-industry",
+        "type": "trade",
+        "dates": "18 – 20 أبريل 2027",
+        "date_status": "secondary",
+        "venue": "مركز مصر للمعارض الدولية (EIEC)، القاهرة الجديدة",
+        "org": "",
+        "source_label": "دليل معارض TradeFairDates",
+        "source_url": "https://www.tradefairdates.com/WATREX-Expo-M675/Cairo.html",
+        "last_verified": "2026-12-06",
+        "note": "",
+        "image": "",
+        "about": "المعرض والمؤتمر الدولي لتقنيات معالجة المياه والصرف الصحي: تحلية، تنقية، معالجة الحمأة والطاقة من المخلفات. التواريخ دي من دليل معارض (TradeFairDates) مش من الموقع الرسمي، لأن الموقع الرسمي لسه بيعرض دورة يونيو 2026 اللي فاتت. وبيستهدف: المهندسون والمستثمرون وشركات المرافق والمحليات ومتخذو القرار.",
+        "dates_en": "18 – 20 April 2027",
+        "venue_en": "Egypt International Exhibition Center (EIEC), New Cairo",
+        "org_en": "",
+        "source_label_en": "TradeFairDates directory",
+        "about_en": "International exhibition and conference for water and wastewater technologies: desalination, purification, sludge treatment and energy from waste. These dates come from the TradeFairDates directory, not the official site, which still shows the June 2026 edition that has already taken place. Intended for: Engineers, investors, utilities, municipalities and policy makers.",
+        "tags": [
+          "معرض تجاري"
+        ],
+        "tags_en": [
+          "Trade Exhibition"
+        ]
+      },
+      {
+        "slug": "seamless-north-africa-2027",
+        "name": "سيملس شمال أفريقيا 2027 (Seamless North Africa)",
+        "name_en": "Seamless North Africa 2027",
+        "kind": "x",
+        "group": "g-tech",
+        "type": "trade",
+        "dates": "20 – 21 يوليو 2027",
+        "date_status": "secondary",
+        "venue": "مركز مصر للمعارض الدولية (EIEC)، القاهرة الجديدة",
+        "org": "Terrapinn",
+        "source_label": "دليل معارض TradeFairDates",
+        "source_url": "https://www.tradefairdates.com/Seamless-North-Africa-M2579/Cairo.html",
+        "last_verified": "2026-12-06",
+        "note": "",
+        "image": "",
+        "about": "معرض ومؤتمر عن مستقبل المدفوعات والفنتك والتجارة الإلكترونية، من سلسلة Seamless (Terrapinn). التواريخ دي من دليل معارض (TradeFairDates) مش من الموقع الرسمي، لأن صفحة Terrapinn الرسمية مفتحتش وقت الفحص. وبيستهدف: البنوك وشركات المدفوعات والفنتك والتجزئة والتجارة الإلكترونية.",
+        "dates_en": "20 – 21 July 2027",
+        "venue_en": "Egypt International Exhibition Center (EIEC), New Cairo",
+        "org_en": "Terrapinn",
+        "source_label_en": "TradeFairDates directory",
+        "about_en": "Trade fair and conference on payments, fintech and e-commerce, part of Terrapinn's Seamless series. These dates come from the TradeFairDates directory, not the official site; the Terrapinn page did not open at the time of checking. Intended for: Banks, payment and fintech companies, retail and e-commerce.",
+        "tags": [
+          "معرض تجاري"
+        ],
+        "tags_en": [
+          "Trade Exhibition"
+        ]
+      },
+      {
+        "slug": "gifa-metec-mea-2027",
+        "name": "جيفا وميتيك الشرق الأوسط أفريقيا 2027 (GIFA & METEC Middle East Africa)",
+        "name_en": "GIFA & METEC Middle East Africa 2027",
+        "kind": "x",
+        "group": "g-industry",
+        "type": "trade",
+        "dates": "4 – 6 سبتمبر 2027",
+        "date_status": "confirmed",
+        "venue": "مركز مصر للمعارض الدولية (EIEC)، القاهرة الجديدة — داخل معرض Metal & Steel Egypt",
+        "org": "Messe Düsseldorf",
+        "source_label": "تأكيد مالك الموقع، 6 ديسمبر 2026",
+        "source_url": "https://www.gifa-mea.com/",
+        "last_verified": "2026-12-06",
+        "note": "",
+        "image": "",
+        "about": "منطقة متخصصة داخل معرض Metal & Steel Egypt بتنظيم Messe Düsseldorf، لتقنيات المسابك والمعادن والتشكيل. بيتقام في مركز مصر للمعارض الدولية (EIEC) جوه معرض Metal & Steel Egypt. التواريخ دي (4 – 6 سبتمبر 2027) اتأكدت من مالك الموقع بتاريخ 6 ديسمبر 2026، مش من الموقع الرسمي للحدث. وبيستهدف: مصانع المسابك والمعادن والسبائك وموردو الماكينات.",
+        "dates_en": "4 – 6 September 2027",
+        "venue_en": "Egypt International Exhibition Center (EIEC), New Cairo — as a special area inside Metal & Steel Egypt",
+        "org_en": "Messe Düsseldorf",
+        "source_label_en": "Confirmed by the site owner, 6 December 2026",
+        "about_en": "A special area inside Metal & Steel Egypt, organised by Messe Düsseldorf, for foundry and metallurgy technologies. It runs at the Egypt International Exhibition Center (EIEC) inside Metal & Steel Egypt. These dates (4 – 6 September 2027) were confirmed by the site owner on 6 December 2026, not taken from the event’s own website. Intended for: Foundries, metal producers and machinery suppliers.",
+        "tags": [
+          "معرض تجاري"
+        ],
+        "tags_en": [
+          "Trade Exhibition"
+        ]
+      },
+      {
+        "slug": "egypt-fasteners-tools-expo-2027",
+        "name": "معرض أدوات وملحقات مصر 2027 (Egypt Fasteners & Tools Expo)",
+        "name_en": "Egypt Fasteners & Tools Expo 2027",
+        "kind": "x",
+        "group": "g-industry",
+        "type": "trade",
+        "dates": "4 – 6 سبتمبر 2027",
+        "date_status": "unconfirmed",
+        "venue": "مركز مصر للمعارض الدولية (EIEC)، القاهرة الجديدة — داخل Metal & Steel Egypt",
+        "org": "",
+        "source_label": "دليل كانتونفير + موقع Metal & Steel",
+        "source_url": "https://ar.cantonfair.net/event/6615-egypt-fasteners-tools-expo",
+        "last_verified": "2026-12-06",
+        "note": "",
+        "image": "",
+        "about": "معرض للمثبتات والأدوات ومستلزمات التصنيع، بيقام مع Metal & Steel Egypt. مفيش موقع رسمي للمعرض، وبيتقام جوه معرض Metal & Steel Egypt في مركز مصر للمعارض الدولية، والتواريخ من دليل معارض ولسه محتاجة تأكيد المنظم. وبيستهدف: مصنّعو ومستوردو المثبتات والأدوات وورش ومصانع التصنيع.",
+        "dates_en": "4 – 6 September 2027",
+        "venue_en": "Egypt International Exhibition Center (EIEC), New Cairo — inside Metal & Steel Egypt",
+        "org_en": "",
+        "source_label_en": "Cantonfair directory + Metal & Steel website",
+        "about_en": "Fasteners, tools and manufacturing supplies show, held with Metal & Steel Egypt. The exhibition has no official website of its own; it runs inside Metal & Steel Egypt at EIEC, and the dates come from a directory and still need the organiser’s confirmation. Intended for: Fastener and tool manufacturers and importers, workshops and factories.",
+        "tags": [
+          "معرض تجاري"
+        ],
+        "tags_en": [
+          "Trade Exhibition"
+        ]
+      },
+      {
+        "slug": "paper-me-egypt-2027",
+        "name": "الشرق الأوسط الورقي 2027 (PAPER-ME Egypt)",
+        "name_en": "PAPER-ME Egypt 2027 (Paper Middle East)",
+        "kind": "x",
+        "group": "g-industry",
+        "type": "trade",
+        "dates": "11 – 13 سبتمبر 2027",
+        "date_status": "confirmed",
+        "venue": "مركز مصر للمعارض الدولية (EIEC)، قاعات 1 و2 و3، القاهرة الجديدة",
+        "org": "",
+        "source_label": "الموقع الرسمي للمعرض",
+        "source_url": "https://www.papermideast.com/",
+        "last_verified": "2026-12-06",
+        "note": "",
+        "image": "",
+        "about": "المعرض الدولي للورق والطباعة والتغليف. وبيستهدف: مصنّعو الورق والتغليف والطباعة والموردون والمشترون.",
+        "dates_en": "11 – 13 September 2027",
+        "venue_en": "Egypt International Exhibition Center (EIEC), Halls 1–3, New Cairo",
+        "org_en": "",
+        "source_label_en": "Official exhibition website",
+        "about_en": "International paper, printing and packaging exhibition. Intended for: Paper, packaging and printing manufacturers, suppliers and buyers.",
+        "tags": [
+          "معرض تجاري"
+        ],
+        "tags_en": [
+          "Trade Exhibition"
+        ]
       }
     ]
   }
