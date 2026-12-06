@@ -2776,6 +2776,68 @@
         ]
       },
       {
+        "slug": "airport-show-2027",
+        "name": "معرض المطارات الدولي 2027 (The Airport Show)",
+        "name_en": "The Airport Show 2027",
+        "kind": "g",
+        "group": "g-gulf",
+        "type": "trade",
+        "dates": "11 – 13 مايو 2027",
+        "date_status": "confirmed",
+        "venue": "مركز دبي التجاري العالمي، دبي",
+        "org": "",
+        "source_label": "الموقع الرسمي للمعرض",
+        "source_url": "https://www.theairportshow.com/",
+        "last_verified": "2026-12-06",
+        "note": "",
+        "image": "",
+        "about": "معرض متخصص في البنية التحتية للمطارات وتشغيلها وأمنها وتجربة المسافر، ويقام معه منتدى قادة المطارات العالمي ومؤتمر المرأة في الطيران الشرق الأوسط. وبيستهدف: مشغلو المطارات، شركات الطيران، شركات الخدمات الأرضية، موردو معدات المطارات، هيئات الطيران المدني.",
+        "dates_en": "11 – 13 May 2027",
+        "venue_en": "Dubai World Trade Centre, Dubai, UAE",
+        "org_en": "",
+        "source_label_en": "Official website",
+        "about_en": "B2B exhibition for airport infrastructure, operations, security and passenger experience; co-located with the Global Airport Leaders' Forum and the Women in Aviation Middle East Conference. Intended for: Airport operators, airlines, ground handlers, airport equipment suppliers and civil aviation authorities.",
+        "tags": [
+          "الإمارات",
+          "دبي"
+        ],
+        "tags_en": [
+          "UAE",
+          "Dubai"
+        ]
+      },
+      {
+        "slug": "propaper-dubai-2027",
+        "name": "معرض بروبيبر دبي للورق والتغليف 2027 (ProPaper Dubai)",
+        "name_en": "ProPaper Dubai 2027",
+        "kind": "g",
+        "group": "g-gulf",
+        "type": "trade",
+        "dates": "12 – 14 أكتوبر 2027",
+        "date_status": "confirmed",
+        "venue": "فستيفال أرينا، مدينة دبي للمهرجانات، دبي",
+        "org": "",
+        "source_label": "الموقع الرسمي للمعرض",
+        "source_url": "https://www.propaperdubai.com/",
+        "last_verified": "2026-12-06",
+        "note": "",
+        "image": "",
+        "about": "معرض تجاري متخصص في سلسلة قيمة الورق والمناديل والتغليف والكرتون والملصقات والطباعة. وبيستهدف: المصنّعون والمحوّلون والموردون والموزّعون ومتخذو القرار في قطاع الورق والتغليف.",
+        "dates_en": "12 – 14 October 2027",
+        "venue_en": "Festival Arena, Dubai Festival City, Dubai, UAE",
+        "org_en": "",
+        "source_label_en": "Official website",
+        "about_en": "Trade exhibition covering the paper, tissue, packaging, corrugation, label and printing value chain. Intended for: Manufacturers, converters, suppliers, distributors and decision-makers in paper and packaging.",
+        "tags": [
+          "الإمارات",
+          "دبي"
+        ],
+        "tags_en": [
+          "UAE",
+          "Dubai"
+        ]
+      },
+      {
         "slug": "sgi-mena-2026",
         "name": "معرض التصوير والطباعة واللافتات الشرق الأوسط 2026 (SGI MENA)",
         "name_en": "SGI MENA (Sign & Graphic Imaging Middle East) 2026",
@@ -2807,6 +2869,192 @@
         ]
       },
       {
+        "slug": "wt-middle-east-2027",
+        "name": "معرض التبغ وصناعة المنتجات البديلة الشرق الأوسط (WT Middle East)",
+        "name_en": "WT Middle East (World Tobacco Middle East)",
+        "kind": "g",
+        "group": "g-gulf",
+        "type": "trade",
+        "dates": "لم يتم تحديد الميعاد الرسمي حتى الآن — آخر دورة 10 – 11 نوفمبر 2026",
+        "date_status": "unconfirmed",
+        "venue": "مركز دبي التجاري العالمي، دبي",
+        "org": "",
+        "source_label": "الموقع الرسمي للمعرض",
+        "source_url": "https://wtprocessandmachinery.com/middle-east",
+        "last_verified": "2026-12-06",
+        "note": "",
+        "image": "",
+        "about": "معرض B2B لصناعة التبغ والنيكوتين: تصنيع وتجهيز وأوراق تبغ ومنتجات الجيل الجديد، ويقام معه World Vape Show وWorld Cigar Show. وبيستهدف: المصنّعون وموردو الماكينات والتجهيزات وتجّار أوراق التبغ وشركات المنتجات البديلة.",
+        "dates_en": "Next edition not announced — last held 10 – 11 November 2026",
+        "venue_en": "Dubai World Trade Centre, Dubai, UAE",
+        "org_en": "",
+        "source_label_en": "Official website",
+        "about_en": "B2B tobacco and nicotine industry show: processing, machinery, leaf tobacco and next-generation products; co-located with World Vape Show and World Cigar Show. Intended for: Manufacturers, machinery and equipment suppliers, leaf tobacco traders and next-generation product companies.",
+        "tags": [
+          "الإمارات",
+          "دبي"
+        ],
+        "tags_en": [
+          "UAE",
+          "Dubai"
+        ]
+      },
+      {
+        "slug": "organic-natural-2027",
+        "name": "معرض المنتجات العضوية والطبيعية في الشرق الأوسط 2027 (Middle East Organic & Natural Products Expo)",
+        "name_en": "Middle East Organic & Natural Products Expo 2027",
+        "kind": "g",
+        "group": "g-gulf",
+        "type": "trade",
+        "dates": "8 – 10 نوفمبر 2027",
+        "date_status": "confirmed",
+        "venue": "مركز دبي التجاري العالمي، دبي",
+        "org": "",
+        "source_label": "الموقع الرسمي للمعرض",
+        "source_url": "https://organicandnatural.com/",
+        "last_verified": "2026-12-06",
+        "note": "",
+        "image": "",
+        "about": "معرض تجاري للمنتجات العضوية والطبيعية والحلال في خمسة قطاعات: الأغذية والمشروبات، الصحة، الجمال، المعيشة، البيئة. وبيستهدف: المنتجون والمصدّرون والمستوردون والموزّعون ومسؤولو الشراء في التجزئة.",
+        "dates_en": "8 – 10 November 2027",
+        "venue_en": "Dubai World Trade Centre, Dubai, UAE",
+        "org_en": "",
+        "source_label_en": "Official website",
+        "about_en": "Trade expo for organic, natural and halal products across food and beverage, health, beauty, living and environment. Intended for: Producers, exporters, importers, distributors and retail procurement heads.",
+        "tags": [
+          "الإمارات",
+          "دبي"
+        ],
+        "tags_en": [
+          "UAE",
+          "Dubai"
+        ]
+      },
+      {
+        "slug": "iatf-2027",
+        "name": "المعرض الدولي للملابس والمنسوجات 2027 (International Apparel & Textile Fair)",
+        "name_en": "International Apparel & Textile Fair (IATF) 2027",
+        "kind": "g",
+        "group": "g-gulf",
+        "type": "trade",
+        "dates": "12 – 14 أبريل 2027",
+        "date_status": "confirmed",
+        "venue": "مركز دبي التجاري العالمي، دبي",
+        "org": "",
+        "source_label": "الموقع الرسمي للمعرض",
+        "source_url": "https://www.internationalapparelandtextilefair.com/",
+        "last_verified": "2026-12-06",
+        "note": "",
+        "image": "",
+        "about": "معرض توريد للأزياء والمنسوجات، الدورة 22، يجمع مصنّعي الأقمشة والملابس مع المشترين في الخليج. وبيستهدف: مصنّعو الأقمشة والملابس، العلامات التجارية، تجّار التجزئة، مسؤولو الشراء.",
+        "dates_en": "12 – 14 April 2027",
+        "venue_en": "Dubai World Trade Centre, Dubai, UAE",
+        "org_en": "",
+        "source_label_en": "Official website",
+        "about_en": "Fashion and textile sourcing fair (22nd edition) bringing fabric and apparel manufacturers together with GCC buyers. Intended for: Fabric and apparel manufacturers, brands, retailers and sourcing buyers.",
+        "tags": [
+          "الإمارات",
+          "دبي"
+        ],
+        "tags_en": [
+          "UAE",
+          "Dubai"
+        ]
+      },
+      {
+        "slug": "world-art-dubai-2027",
+        "name": "وورلد آرت دبي 2027 (World Art Dubai)",
+        "name_en": "World Art Dubai 2027",
+        "kind": "g",
+        "group": "g-gulf",
+        "type": "trade",
+        "dates": "10 – 13 يونيو 2027",
+        "date_status": "confirmed",
+        "venue": "مركز دبي التجاري العالمي، قاعات زعبيل 2 و3، دبي",
+        "org": "",
+        "source_label": "الموقع الرسمي للمعرض",
+        "source_url": "https://worldartdubai.com/",
+        "last_verified": "2026-12-06",
+        "note": "",
+        "image": "",
+        "about": "معرض فني (الدورة العاشرة) بأكثر من 10,000 عمل من أكثر من 300 جاليري وفنان من أكثر من 65 دولة. وبيستهدف: الجاليريهات والفنانون وجامعو الأعمال والزوّار.",
+        "dates_en": "10 – 13 June 2027",
+        "venue_en": "Dubai World Trade Centre, Za'abeel Halls 2 & 3, Dubai, UAE",
+        "org_en": "",
+        "source_label_en": "Official website",
+        "about_en": "Art fair (10th edition) with 10,000+ artworks from 300+ galleries and solo artists across 65+ countries. Intended for: Galleries, artists, collectors and public visitors.",
+        "tags": [
+          "الإمارات",
+          "دبي"
+        ],
+        "tags_en": [
+          "UAE",
+          "Dubai"
+        ]
+      },
+      {
+        "slug": "jewellery-bride-arabia",
+        "name": "معرض المجوهرات والعروس العربية (Jewellery & Bride Arabia)",
+        "name_en": "Jewellery & Bride Arabia",
+        "kind": "g",
+        "group": "g-gulf",
+        "type": "trade",
+        "dates": "لم يتم تحديد الميعاد الرسمي حتى الآن — آخر دورة 3 – 6 ديسمبر 2026",
+        "date_status": "unconfirmed",
+        "venue": "مركز دبي التجاري العالمي، دبي",
+        "org": "",
+        "source_label": "الموقع الرسمي للمعرض",
+        "source_url": "https://jewellerybridearabia.com/",
+        "last_verified": "2026-12-06",
+        "note": "",
+        "image": "",
+        "about": "معرض للمجوهرات والساعات ومستلزمات الأعراس والأزياء. وبيستهدف: تجّار المجوهرات والساعات، مصمّمو الأعراس، والزوّار.",
+        "dates_en": "Next edition not announced — last held 3 – 6 December 2026",
+        "venue_en": "Dubai World Trade Centre, Dubai, UAE",
+        "org_en": "",
+        "source_label_en": "Official website",
+        "about_en": "Jewellery, watch and bridal/wedding show. Intended for: Jewellery and watch trade, bridal businesses and visitors.",
+        "tags": [
+          "الإمارات",
+          "دبي"
+        ],
+        "tags_en": [
+          "UAE",
+          "Dubai"
+        ]
+      },
+      {
+        "slug": "mro-middle-east-2027",
+        "name": "معرض صيانة وإصلاح الطائرات الشرق الأوسط 2027 (MRO Middle East & Aircraft Interiors Middle East)",
+        "name_en": "MRO Middle East & Aircraft Interiors Middle East (AIME) 2027",
+        "kind": "g",
+        "group": "g-gulf",
+        "type": "trade",
+        "dates": "2 – 3 فبراير 2027",
+        "date_status": "confirmed",
+        "venue": "مركز دبي التجاري العالمي، دبي",
+        "org": "",
+        "source_label": "الموقع الرسمي للمعرض",
+        "source_url": "https://mromiddleeast.aviationweek.com/",
+        "last_verified": "2026-12-06",
+        "note": "",
+        "image": "",
+        "about": "معرض ومؤتمر لصيانة وإصلاح وعمرة الطائرات، ويقام معه معرض تصاميم وتجهيزات كابينة الطائرة. وبيستهدف: شركات الطيران، شركات الصيانة والإصلاح، موردو قطع الغيار والتجهيزات.",
+        "dates_en": "2 – 3 February 2027",
+        "venue_en": "Dubai World Trade Centre, Dubai, UAE",
+        "org_en": "",
+        "source_label_en": "Official website",
+        "about_en": "Aviation maintenance, repair and overhaul exhibition and conference, co-located with the aircraft interiors show AIME. Intended for: Airlines, MRO providers, parts and equipment suppliers.",
+        "tags": [
+          "الإمارات",
+          "دبي"
+        ],
+        "tags_en": [
+          "UAE",
+          "Dubai"
+        ]
+      },
+      {
         "slug": "diflex-2026",
         "name": "المعرض الدولي للأحذية والجلود في دبي 2026 (DIFLEX)",
         "name_en": "DIFLEX — Dubai International Footwear & Leather Exhibition 2026",
@@ -2828,6 +3076,130 @@
         "org_en": "",
         "source_label_en": "Official website",
         "about_en": "6th edition of the footwear, bags, luggage, accessories and leather products exhibition and conference. Intended for: Footwear and leather manufacturers and exporters, importers and distributors.",
+        "tags": [
+          "الإمارات",
+          "دبي"
+        ],
+        "tags_en": [
+          "UAE",
+          "Dubai"
+        ]
+      },
+      {
+        "slug": "dubai-woodshow-2027",
+        "name": "معرض دبي الدولي للأخشاب ومعدات الأخشاب 2027 (Dubai WoodShow)",
+        "name_en": "Dubai WoodShow 2027",
+        "kind": "g",
+        "group": "g-gulf",
+        "type": "trade",
+        "dates": "6 – 8 أبريل 2027",
+        "date_status": "confirmed",
+        "venue": "مركز دبي التجاري العالمي، قاعات الشيخ سعيد، دبي",
+        "org": "",
+        "source_label": "الموقع الرسمي للمعرض",
+        "source_url": "https://woodshowglobal.com/dubai",
+        "last_verified": "2026-12-06",
+        "note": "",
+        "image": "",
+        "about": "الدورة 23 من المعرض التجاري المتخصص في الأخشاب وماكينات تصنيع الأخشاب، ويقام معه معرض IFAC Dubai. وبيستهدف: مصنّعو الأخشاب والمستوردون والموزّعون وموردو الماكينات والمهندسون.",
+        "dates_en": "6 – 8 April 2027",
+        "venue_en": "Dubai World Trade Centre, Sheikh Saeed Halls, Dubai, UAE",
+        "org_en": "",
+        "source_label_en": "Official website",
+        "about_en": "23rd edition of the region's dedicated wood and woodworking machinery trade show, held alongside IFAC Dubai. Intended for: Wood manufacturers, importers, distributors, machinery suppliers and specifiers.",
+        "tags": [
+          "الإمارات",
+          "دبي"
+        ],
+        "tags_en": [
+          "UAE",
+          "Dubai"
+        ]
+      },
+      {
+        "slug": "ips-2027",
+        "name": "المعرض الدولي للعقارات 2027 (International Property Show)",
+        "name_en": "International Property Show (IPS) 2027",
+        "kind": "g",
+        "group": "g-gulf",
+        "type": "trade",
+        "dates": "12 – 14 أبريل 2027",
+        "date_status": "confirmed",
+        "venue": "مركز دبي التجاري العالمي، دبي",
+        "org": "",
+        "source_label": "الموقع الرسمي للمعرض",
+        "source_url": "https://ipscongress.com/",
+        "last_verified": "2026-12-06",
+        "note": "",
+        "image": "",
+        "about": "الدورة 23 من منصة استثمار عقاري متوافقة مع رؤية دائرة الأراضي والأملاك في دبي. وبيستهدف: المطوّرون والمستثمرون والمؤسسات المالية وشركات التسويق العقاري.",
+        "dates_en": "12 – 14 April 2027",
+        "venue_en": "Dubai World Trade Centre, Dubai, UAE",
+        "org_en": "",
+        "source_label_en": "Official website",
+        "about_en": "23rd edition of a real estate investment platform aligned with the Dubai Land Department. Intended for: Developers, investors, financial institutions and property marketers.",
+        "tags": [
+          "الإمارات",
+          "دبي"
+        ],
+        "tags_en": [
+          "UAE",
+          "Dubai"
+        ]
+      },
+      {
+        "slug": "cabsat-2027",
+        "name": "معرض كابسات للإعلام والبث 2027 (CABSAT)",
+        "name_en": "CABSAT 2027",
+        "kind": "g",
+        "group": "g-gulf",
+        "type": "trade",
+        "dates": "4 – 6 مايو 2027",
+        "date_status": "confirmed",
+        "venue": "مركز دبي للمعارض، مدينة إكسبو دبي، دبي",
+        "org": "",
+        "source_label": "الموقع الرسمي للمعرض",
+        "source_url": "https://cabsat.com/",
+        "last_verified": "2026-12-06",
+        "note": "",
+        "image": "",
+        "about": "أكبر معرض للإعلام والبث والأقمار الصناعية وأنظمة الصوت والصورة الاحترافية في الشرق الأوسط وأفريقيا وجنوب آسيا. وبيستهدف: قنوات وشركات الإنتاج والبث، مزوّدو التقنيات والاستوديوهات، وشركات الصوت والصورة الاحترافية.",
+        "dates_en": "4 – 6 May 2027",
+        "venue_en": "Dubai Exhibition Centre, Expo City Dubai, Dubai, UAE",
+        "org_en": "",
+        "source_label_en": "Official website",
+        "about_en": "The MEASA region's media, broadcast, satellite and professional AV exhibition. Intended for: Broadcasters, production companies, technology providers, studios and Pro AV integrators.",
+        "tags": [
+          "الإمارات",
+          "دبي"
+        ],
+        "tags_en": [
+          "UAE",
+          "Dubai"
+        ]
+      },
+      {
+        "slug": "forex-expo-dubai-2027",
+        "name": "معرض الفوركس دبي 2027 (The Forex Expo Dubai)",
+        "name_en": "The Forex Expo Dubai 2027",
+        "kind": "g",
+        "group": "g-gulf",
+        "type": "trade",
+        "dates": "12 – 13 أكتوبر 2027",
+        "date_status": "confirmed",
+        "venue": "مركز دبي التجاري العالمي، دبي",
+        "org": "",
+        "source_label": "الموقع الرسمي للمعرض",
+        "source_url": "https://theforexexpo.com/dubai",
+        "last_verified": "2026-12-06",
+        "note": "",
+        "image": "",
+        "about": "الدورة العاشرة من معرض تداول العملات والوسطاء والتقنيات المالية. وبيستهدف: الوسطاء ومزوّدو السيولة والوسطاء المعرفون والمتداولون والمستثمرون.",
+        "dates_en": "12 – 13 October 2027",
+        "venue_en": "Dubai World Trade Centre, Dubai, UAE",
+        "org_en": "",
+        "source_label_en": "Official website",
+        "about_en": "10th edition of the forex trading, brokerage and fintech expo. Intended for: Brokers, liquidity providers, IBs, traders and investors.",
         "tags": [
           "الإمارات",
           "دبي"
