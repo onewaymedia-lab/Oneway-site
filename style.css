@@ -713,3 +713,12 @@ html[data-theme="light"] .ow-crumb a { color: #e11d2e !important; text-shadow: n
 .ow-fcol a{min-height:0;padding:3px 0;line-height:1.5}
 .ow-fcol .ow-lang{margin-top:8px;padding:6px 14px}
 @media (max-width:640px){.ow-fcol a{padding:2px 0;line-height:1.4}.ow-fcol .ow-lang{margin-top:6px}}
+
+/* also-search block: short search phrases, each linking to the page it belongs to */
+.ow-alsos { margin: 26px 0 0; background: var(--ow-alt); border: 1px solid rgba(225,29,46,.35); border-radius: 12px; padding: 14px; }
+.ow-alsos-h { margin: 0; font-size: 16px; }
+.ow-pills { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin-top: 8px; }
+.ow-pills a { border: 1px solid rgba(225,29,46,.55); color: #fff; border-radius: 999px; padding: 3px 14px; font-size: 14px; text-decoration: none; line-height: 1.7; text-align: center; }
+.ow-pills a:hover, .ow-pills a:focus-visible { background: #e11d2e; border-color: #e11d2e; color: #fff; }
+.ow-pills bdi { unicode-bidi: isolate; }
+@media (max-width: 640px) { .ow-pills { grid-template-columns: 1fr; } .ow-pills a { padding: 8px 14px; } }
