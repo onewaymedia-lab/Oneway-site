@@ -719,6 +719,6 @@ html[data-theme="light"] .ow-crumb a { color: #e11d2e !important; text-shadow: n
 .ow-alsos-h { margin: 0; font-size: 16px; }
 .ow-pills { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin-top: 8px; }
 .ow-pills a { border: 1px solid rgba(225,29,46,.55); color: #fff; border-radius: 999px; padding: 3px 14px; font-size: 14px; text-decoration: none; line-height: 1.7; text-align: center; }
-.ow-pills a:hover, .ow-pills a:focus-visible { background: #e11d2e; border-color: #e11d2e; color: #fff; }
+.ow-pills a:hover, .ow-pills a:focus-visible { background: #e11d2e !important; border-color: #e11d2e !important; color: #fff !important; }
 .ow-pills bdi { unicode-bidi: isolate; }
 @media (max-width: 640px) { .ow-pills { grid-template-columns: 1fr; } .ow-pills a { padding: 8px 14px; } }
