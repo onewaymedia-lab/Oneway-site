@@ -38,7 +38,7 @@ body { background: #0e0f12; }
 .ow-contact dd { margin: 0; color: var(--ow-ink); overflow-wrap: anywhere; }
 .ow-social { display: flex; flex-wrap: wrap; gap: 10px; }
 .ow-social a { color: var(--ow-ink); border: 1px solid #3a3a3a; border-radius: 999px; padding: 0 18px; min-height: 44px; display: inline-flex; align-items: center; text-decoration: none; }
-.ow-foot { text-align: center; color: var(--ow-mute); padding: 26px 18px 88px; margin-bottom: -72px; font-size: 13px; background: #1b1b20; border-top: 1px solid #33333a; }
+.ow-foot { position: relative; text-align: center; color: var(--ow-mute); padding: 26px 18px 88px; margin-bottom: -72px; font-size: 13px; background: #1b1b20; border-top: 1px solid #33333a; }
 .ow-float { position: sticky; bottom: 14px; margin: 0 auto; width: max-content; display: flex; align-items: center; min-height: 48px; padding: 0 22px; background: var(--ow-wa); color: #fff; font-weight: 700; border-radius: 999px; text-decoration: none; box-shadow: 0 6px 20px rgba(0,0,0,.5); }
 @media (min-width: 768px) {
   .ow-hero { padding: 96px 8vw 80px; } .ow-hero h1 { font-size: 56px; }
@@ -163,6 +163,8 @@ body { background: #0e0f12; }
 .ow-social .ow-si { flex: none; color: var(--ow-gold); }
 .ow-social a:hover .ow-si, .ow-social a:focus-visible .ow-si { color: #fff; }
 .ow-social a:hover { border-color: var(--ow-gold); }
+html[data-theme="light"] .ow-social a:hover, html[data-theme="light"] .ow-social a:focus-visible { background: var(--ow-gold); border-color: var(--ow-gold); color: #fff; }
+html[data-theme="light"] .ow-social a:hover .ow-si, html[data-theme="light"] .ow-social a:focus-visible .ow-si { color: #fff; }
 @media (max-width: 719px) { .ow-hero { padding-bottom: 22px; gap: 14px; } .ow-sec { padding: 30px 22px; } }
 .ow-cta { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
 .ow-btn2 { display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 24px; border: 1.5px solid #5a5a5a; color: #fff; font-weight: 600; font-size: 17px; border-radius: 999px; text-decoration: none; background: transparent; }
@@ -509,6 +511,7 @@ html[data-theme="light"] .ow-side-socialbox { box-shadow: 0 0 0 4px #fff, 0 0 0 
 html[data-theme="light"] .ow-logo-i img[src^="data:image/svg"] { filter: invert(1); }
 html[data-theme="light"] .ow-foot, html[data-theme="light"] .ow-fnav a { color: #52525b; }
 html[data-theme="light"] .ow-foot { background: #eeeef1; border-top-color: #dcdce1; }
+.ow-foot::after { content: ""; position: absolute; inset-inline: 0; top: 100%; height: 72px; background: inherit; pointer-events: none; }
 html[data-theme="light"] .ow-logo-ph { color: #52525b; border-color: #a1a1aa; }
 html[data-theme="light"] .ow-tile { background: repeating-linear-gradient(135deg, #f1f1f3 0 14px, #e9e9ec 14px 28px); border-color: #c4c4cc; }
 
