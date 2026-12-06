@@ -2774,6 +2774,68 @@
         "tags_en": [
           "Trade Exhibition"
         ]
+      },
+      {
+        "slug": "sgi-mena-2026",
+        "name": "معرض التصوير والطباعة واللافتات الشرق الأوسط 2026 (SGI MENA)",
+        "name_en": "SGI MENA (Sign & Graphic Imaging Middle East) 2026",
+        "kind": "g",
+        "group": "g-gulf",
+        "type": "trade",
+        "dates": "7 – 9 ديسمبر 2026",
+        "date_status": "confirmed",
+        "venue": "مركز دبي التجاري العالمي، دبي",
+        "org": "",
+        "source_label": "الموقع الرسمي للمعرض",
+        "source_url": "https://www.signmiddleeast.com/",
+        "last_verified": "2026-12-06",
+        "note": "",
+        "image": "",
+        "about": "معرض B2B للافتات والطباعة الرقمية، اتوسّع ليشمل شاشات LED والعرض الرقمي والصوت الاحترافي والإضاءة. وبيستهدف: مصنّعو وموردو حلول الطباعة واللافتات، ومشترو التجزئة والفعاليات والضيافة والمساحات العامة.",
+        "dates_en": "7 – 9 December 2026",
+        "venue_en": "Dubai World Trade Centre, Dubai, UAE",
+        "org_en": "",
+        "source_label_en": "Official website",
+        "about_en": "B2B exhibition for signage and print, expanded to LED, digital display, professional audio and lighting. Intended for: Print and signage manufacturers and solution providers; buyers from retail, events, hospitality and public spaces.",
+        "tags": [
+          "الإمارات",
+          "دبي"
+        ],
+        "tags_en": [
+          "UAE",
+          "Dubai"
+        ]
+      },
+      {
+        "slug": "diflex-2026",
+        "name": "المعرض الدولي للأحذية والجلود في دبي 2026 (DIFLEX)",
+        "name_en": "DIFLEX — Dubai International Footwear & Leather Exhibition 2026",
+        "kind": "g",
+        "group": "g-gulf",
+        "type": "trade",
+        "dates": "8 – 10 ديسمبر 2026",
+        "date_status": "confirmed",
+        "venue": "فستيفال أرينا، مدينة دبي للمهرجانات، دبي",
+        "org": "",
+        "source_label": "الموقع الرسمي للمعرض",
+        "source_url": "https://www.diflexonline.com/",
+        "last_verified": "2026-12-06",
+        "note": "",
+        "image": "",
+        "about": "الدورة السادسة من معرض ومؤتمر الأحذية والحقائب والشنط والإكسسوارات والمنتجات الجلدية. وبيستهدف: مصنّعو ومصدّرو الأحذية والجلود، والمستوردون والموزّعون.",
+        "dates_en": "8 – 10 December 2026",
+        "venue_en": "Festival Arena, Dubai Festival City, Dubai, UAE",
+        "org_en": "",
+        "source_label_en": "Official website",
+        "about_en": "6th edition of the footwear, bags, luggage, accessories and leather products exhibition and conference. Intended for: Footwear and leather manufacturers and exporters, importers and distributors.",
+        "tags": [
+          "الإمارات",
+          "دبي"
+        ],
+        "tags_en": [
+          "UAE",
+          "Dubai"
+        ]
       }
     ]
   }
