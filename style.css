@@ -740,3 +740,12 @@ html[data-theme="light"] .ow-flogo.ow-fl{display:block}
 .ow-pills a:hover, .ow-pills a:focus-visible { background: #e11d2e !important; border-color: #e11d2e !important; color: #fff !important; }
 .ow-pills bdi { unicode-bidi: isolate; }
 @media (max-width: 640px) { .ow-pills { grid-template-columns: 1fr; } .ow-pills a { padding: 8px 14px; } }
+
+/* LTR (English): mirror the hero and about images so the English home reads like the Arabic one */
+@media (min-width: 720px) {
+  html[dir="ltr"] .ow-hero-has-img .ow-hero-img { left: auto; right: 0; -webkit-mask-image: linear-gradient(to left, #000 50%, transparent 100%); mask-image: linear-gradient(to left, #000 50%, transparent 100%); }
+  html[dir="ltr"] .ow-about-pic { left: auto; right: 0; -webkit-mask-image: linear-gradient(to left, #000 45%, transparent 100%); mask-image: linear-gradient(to left, #000 45%, transparent 100%); }
+  html[dir="ltr"][data-theme="light"] .ow-hero-light img { object-position: right bottom; margin-left: 0; margin-right: -70px; -webkit-mask-image: linear-gradient(to left, #000 0, #000 17%, rgba(0,0,0,.3) 34%, rgba(0,0,0,.3) 90%, transparent 100%); mask-image: linear-gradient(to left, #000 0, #000 17%, rgba(0,0,0,.3) 34%, rgba(0,0,0,.3) 90%, transparent 100%); }
+}
+html[dir="ltr"] .ow-hero > .ow-hero-logo { left: auto; right: 4vw; }
+html[dir="ltr"] .ow-about-logo { left: auto; right: 38vw; }
