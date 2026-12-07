@@ -247,6 +247,46 @@ if (sharpMod) {
   console.log('photo thumbs: ' + thGenerated.size + ' of ' + photoUrls.size);
 }
 const thumbOf = (u) => { const su = String(u || ''); return thGenerated.has(su) ? thumbName(su) : su; };
+// ---------- full-size WebP for every uploaded image ----------
+// Each <img> that points at a local jpg/png is wrapped in a <picture> with a WebP source and the
+// original file as the fallback, so browsers that do not read WebP still get the old image. The
+// WebP is generated here at build time (dashboard uploads need no extra step) and never replaces
+// the original, so every old path keeps working. Width and height come from the real file, and
+// images below the fold get loading="lazy" so the first screen stays light.
+const wpHash = (u) => '/uploads/_wp/' + crypto.createHash('md5').update(u).digest('hex').slice(0, 12) + '.webp';
+const wpInfo = new Map();
+const IMG_EXT = /\.(jpe?g|png)$/i;
+if (sharpMod && fs.existsSync('uploads')) {
+  const files = fs.readdirSync('uploads').filter((f) => IMG_EXT.test(f) && fs.statSync(path.join('uploads', f)).isFile());
+  for (const f of files) {
+    const src = path.join('uploads', f);
+    const out = path.join('dist', wpHash('/uploads/' + f));
+    fs.mkdirSync(path.dirname(out), { recursive: true });
+    try {
+      const q = /\.png$/i.test(f) ? { quality: 88, alphaQuality: 90 } : { quality: 82 };
+      const meta = await sharpMod(src).rotate().resize({ width: 1600, height: 1600, fit: 'inside', withoutEnlargement: true }).webp({ ...q, effort: 5 }).toFile(out);
+      wpInfo.set('/uploads/' + f, { webp: wpHash('/uploads/' + f), w: meta.width, h: meta.height });
+    } catch (e) { console.log('webp failed: ' + f); }
+  }
+  console.log('webp: ' + wpInfo.size + ' of ' + files.length);
+}
+const EAGER_RE = /ow-hero-img|ow-cover|ow-hero-logo|ow-logo\b/;
+const optimizeImages = (html) => {
+  if (!wpInfo.size) return html;
+  return html.split(/(<picture[\s\S]*?<\/picture>)/i).map((seg) => {
+    if (/^<picture/i.test(seg)) return seg;
+    return seg.replace(/<img\b[^>]*>/gi, (tag) => {
+      const m = tag.match(/\ssrc="([^"]+)"/i);
+      const info = m && wpInfo.get(m[1]);
+      if (!info) return tag;
+      let out = tag;
+      if (!/\swidth=/i.test(out) && !/\sheight=/i.test(out)) out = out.replace(/<img/i, `<img width="${info.w}" height="${info.h}"`);
+      if (!/\sloading=/i.test(out)) out = out.replace(/<img/i, `<img loading="${EAGER_RE.test(out) ? 'eager' : 'lazy'}"`);
+      if (!/\sdecoding=/i.test(out)) out = out.replace(/<img/i, '<img decoding="async"');
+      return `<picture class="wp-pic"><source type="image/webp" srcset="${info.webp}">${out}</picture>`;
+    });
+  }).join('');
+};
 const imgFb = 'onerror="this.onerror=null;if(this.dataset.full)this.src=this.dataset.full"';
 let placeholderCount = 0;
 const sitemapEntries = [];
@@ -270,7 +310,7 @@ function buildLang(lang) {
     const t = tag.replace(/\s(target|rel)="[^"]*"/gi, '');
     return t.slice(0, -1) + ` target="_blank" rel="nofollow noopener noreferrer">`;
   });
-  const w = (rel, content) => { const f = path.join(outDir, rel); fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, (typeof content === 'string' && rel.endsWith('.html')) ? extLinks(lang === 'ar' ? autoLink(content, rel, (DATA.ar.d.autolinks || [])) : content) : content); };
+  const w = (rel, content) => { const f = path.join(outDir, rel); fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, (typeof content === 'string' && rel.endsWith('.html')) ? optimizeImages(extLinks(lang === 'ar' ? autoLink(content, rel, (DATA.ar.d.autolinks || [])) : content)) : content); };
   const url = (p) => P + p;
   const switchHref = (p) => (PATHS[other].has(p) ? PFX[other] + p : PFX[other] + '/');
   const switcher = (p) => `<a class="ow-lang" href="${switchHref(p)}" hreflang="${other}" lang="${other}">${s.switchLabel}</a>`;

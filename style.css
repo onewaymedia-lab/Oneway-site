@@ -53,6 +53,7 @@ body { background: #0e0f12; }
 .ow-img { object-fit: cover; width: 100%; border: 0; }
 .ow-tile:only-child { grid-column: 1 / -1; aspect-ratio: 16/6; }
 .ow-brand { display: flex; align-items: center; gap: 10px; }
+.wp-pic { display: contents; }
 .ow-logo { height: 48px; width: auto; display: block; }
 
 .ow-icon { width: 56px; height: 56px; border-radius: 14px; background: #e11d2e; display: flex; align-items: center; justify-content: center; }
