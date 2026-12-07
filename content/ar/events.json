@@ -3498,6 +3498,93 @@
         "tags_en": [
           "Trade Exhibition"
         ]
+      },
+      {
+        "slug": "edugate-cairo-2027",
+        "name": "إديوغيت القاهرة 2027 (EDUGATE Cairo) – الدورة العشرين",
+        "name_en": "EDUGATE Cairo 2027 (20th edition)",
+        "kind": "x",
+        "group": "g-food",
+        "type": "public",
+        "dates": "1 – 3 فبراير 2027",
+        "date_status": "confirmed",
+        "venue": "مركز المنارة للمؤتمرات الدولية، القاهرة",
+        "org": "EDUGATE-EG",
+        "source_label": "صفحة الحدث الرسمية للتسجيل",
+        "source_url": "https://www.eventbrite.com/e/edugate-cairo-20th-edition-international-universities-fair-tickets-2002891200497",
+        "last_verified": "2026-12-07",
+        "note": "",
+        "image": "",
+        "about": "معرض دولي للجامعات والتعليم العالي، بيعرض خيارات الدراسة والجامعات المحلية والدولية للطلبة وأولياء الأمور في مكان واحد، مع ممثلين عن الجامعات للتعريف بالبرامج وشروط القبول والتقديم. الدورة العشرين بتتقام في مركز المنارة للمؤتمرات الدولية بالقاهرة، والدخول بيتطلب تسجيل مسبق.",
+        "dates_en": "1 – 3 February 2027",
+        "venue_en": "Al Manara International Conference Center, Cairo",
+        "org_en": "EDUGATE-EG",
+        "source_label_en": "Official event registration page",
+        "about_en": "An international universities fair presenting local and international study options and universities to students and parents in one place, with university representatives on hand to explain programs, admission requirements and applications. The 20th edition is held at Al Manara International Conference Center in Cairo, and entry requires advance registration.",
+        "tags": [
+          "معرض جمهور"
+        ],
+        "tags_en": [
+          "Public Exhibition"
+        ]
+      },
+      {
+        "slug": "lift-city-expo-egypt-2027",
+        "name": "معرض ليفت سيتي إكسبو مصر 2027 (Lift City Expo Egypt) – الدورة الثامنة",
+        "name_en": "Lift City Expo Egypt 2027 (8th edition)",
+        "kind": "x",
+        "group": "g-build",
+        "type": "trade",
+        "dates": "8 – 10 أبريل 2027",
+        "date_status": "confirmed",
+        "venue": "مركز القاهرة الدولي للمؤتمرات (CICC)، مدينة نصر، القاهرة",
+        "org": "",
+        "source_label": "الموقع الرسمي للمعرض",
+        "source_url": "https://liftcityexpo.com/eg/",
+        "last_verified": "2026-12-07",
+        "note": "",
+        "image": "",
+        "about": "المعرض والمؤتمر الدولي الثامن لمصاعد وسلالم المتحركة وملحقاتها في مصر، وبيجمع الشركات المصنعة والموردين والمهندسين والمقاولين وشركات التركيب والصيانة. المنظمون بيتوقعوا أكتر من 200 عارض و600 علامة تجارية و10 آلاف زائر من أكتر من 20 دولة، والمعرض بيتقام في مركز القاهرة الدولي للمؤتمرات بمدينة نصر.",
+        "dates_en": "8 – 10 April 2027",
+        "venue_en": "Cairo International Convention Center (CICC), Nasr City, Cairo",
+        "org_en": "",
+        "source_label_en": "Official exhibition website",
+        "about_en": "The 8th international exhibition and conference for elevators, escalators and their accessories in Egypt, bringing together manufacturers, suppliers, engineers, contractors and installation and maintenance companies. The organizers expect more than 200 exhibitors, 600 brands and 10,000 visitors from more than 20 countries, at the Cairo International Convention Center in Nasr City.",
+        "tags": [
+          "معرض تجاري"
+        ],
+        "tags_en": [
+          "Trade Exhibition"
+        ]
+      },
+      {
+        "slug": "pedoalex-2027",
+        "name": "مؤتمر بيدو أليكس 2027 (PedoAlex) – الإسكندرية",
+        "name_en": "PedoAlex 2027 (Alexandria Pediatric Congress)",
+        "kind": "x",
+        "group": "g-health",
+        "type": "conf",
+        "dates": "25 – 26 مايو 2027",
+        "date_status": "confirmed",
+        "venue": "فندق توليب، الإسكندرية",
+        "org": "CCG لتنظيم المؤتمرات",
+        "source_label": "صفحة المؤتمر على موقع المنظم",
+        "source_url": "https://ccg-eg.org/events/pedoalex-2027/",
+        "last_verified": "2026-12-07",
+        "note": "",
+        "image": "",
+        "about": "مؤتمر طب الأطفال السنوي في الإسكندرية، وبيجمع أطباء الأطفال من مصر وخارجها لتبادل الخبرات والتركيز على التخصصات الدقيقة في طب الأطفال، ومعرض مصاحب لشركات الأدوية والأجهزة. المؤتمر بيتقام في فندق توليب بالإسكندرية يومي 25 و26 مايو، وبيتلوه ورشة ما بعد المؤتمر في طرابزون بتركيا من 27 لـ 30 مايو.",
+        "dates_en": "25 – 26 May 2027",
+        "venue_en": "Tolip Hotel, Alexandria",
+        "org_en": "CCG for Conferences Organizing",
+        "source_label_en": "Conference page on the organizer's website",
+        "about_en": "The annual pediatrics congress in Alexandria, bringing together pediatricians from Egypt and abroad to exchange experience and focus on pediatric subspecialties, with a parallel exhibition for pharmaceutical and equipment companies. It is held at the Tolip Hotel in Alexandria on 25 and 26 May, followed by a post-congress workshop in Trabzon, Turkey, from 27 to 30 May.",
+        "tags": [
+          "مؤتمر"
+        ],
+        "tags_en": [
+          "Conference"
+        ]
       }
     ]
   }
