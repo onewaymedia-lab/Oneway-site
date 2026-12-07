@@ -72,11 +72,11 @@ const ICONS = {
 };
 const mdInline = (s) => esc(s).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>').replace(/\[([^\]]+)\]\((https?:[^)\s]+)\)/g, '<a href="$2" rel="noopener">$1</a>');
 const md = (src) => {
-  const out = []; let list = [];
+  const out = []; let list = []; let hn = 0;
   const flush = () => { if (list.length) { out.push('<ul>' + list.map((x) => `<li>${mdInline(x)}</li>`).join('') + '</ul>'); list = []; } };
   for (const para of String(src || '').replace(/\r/g, '').split(/\n{2,}/)) {
     for (const line of para.split('\n').filter(Boolean)) {
-      if (/^##\s+/.test(line)) { flush(); out.push(`<h2>${mdInline(line.replace(/^##\s+/, ''))}</h2>`); }
+      if (/^##\s+/.test(line)) { flush(); hn++; out.push(`<h2 id="sec-${hn}">${mdInline(line.replace(/^##\s+/, ''))}</h2>`); }
       else if (/^###\s+/.test(line)) { flush(); out.push(`<h3>${mdInline(line.replace(/^###\s+/, ''))}</h3>`); }
       else if (/^[-*]\s+/.test(line)) list.push(line.replace(/^[-*]\s+/, ''));
       else { flush(); out.push(`<p>${mdInline(line)}</p>`); }
@@ -169,6 +169,7 @@ const evChev = (r) => `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${r 
 const evNavHtml = (arr, k, { url, esc, nm, dt, lp, ln, rtl }) => { const pv = arr[k - 1], nx = arr[k + 1]; if (!pv && !nx) return ''; const card = (x, lab, ch, first, col) => `<a class="ow-anav ow-enav"${col ? ' style="grid-column:2"' : ''} href="${url(`/events/${x.slug}/`)}" title="${esc(nm(x))}"><span class="ow-anav-h">${first ? ch : ''}<span>${lab}</span>${first ? '' : ch}</span><span class="ow-anav-t"><b>${esc(nm(x))}</b><small>${esc(dt(x))}</small></span></a>`; return `<nav class="ow-anavs ow-enavs">${pv ? card(pv, lp, evChev(rtl), true, false) : ''}${nx ? card(nx, ln, evChev(!rtl), false, !pv) : ''}</nav>`; };
 const bdiLatin = (s) => s.replace(/\(([^()]*[A-Za-z][^()]*)\)/g, '<bdi dir="ltr">($1)</bdi>');
 const shortLabel = (s) => s.replace(/\s*\([^()]*[A-Za-z][^()]*\)\s*/g, ' ').replace(/\s+/g, ' ').trim();
+const artSecChips = (a, p) => String(a.body || '').split('\n').filter((l) => /^##\s+/.test(l)).slice(0, 5).map((l, i) => ({ href: `${p}#sec-${i + 1}`, name: l.replace(/^##\s+/, '').replace(/\*\*/g, '').replace(/\[([^\]]+)\]\([^)]*\)/g, '$1') }));
 const alsoSearchHtml = (label, rows, { url, esc }) => { const seen = new Set(); const uniq = rows.filter((r) => (seen.has(r.href) ? false : (seen.add(r.href), true))).slice(0, 5); return uniq.length ? `<section class="ow-alsos"><h3 class="ow-alsos-h">${label}</h3><div class="ow-pills">${uniq.map((r) => `<a href="${url(r.href)}">${bdiLatin(esc(shortLabel(r.name)))}</a>`).join('')}</div></section>` : ''; };
 const evOf = (d) => { const r = evOf0(d); return r ? { groups: r.groups, items: evSorted(r.items) } : r; };
 const evOkEn = (ev) => { const gs = ev.groups.filter((g) => g.name_en && g.desc_en); const its = ev.items.filter((i) => i.about_en && i.dates_en && i.name_en && gs.some((g) => g.id === i.group)); return { gs, its }; };
@@ -535,7 +536,7 @@ ${menuJs}
     const latestHtml = latest.length ? `<div class="ow-side-sec"><h3 class="ow-side-h">${s.latestArt}</h3><div class="ow-side-c">${featHtml}${sideList(rest)}</div></div>` : '';
     const allTags = [...tagMapOf(articles).keys()];
     const tagsBox = allTags.length ? `<div class="ow-side-sec"><h3 class="ow-side-h">${s.tagsTitle}</h3><div class="ow-side-c ow-side-tags">${allTags.map((tg) => `<a class="ow-tag" href="${url(`/tags/${encodeURIComponent(tslug(tg))}/`)}" title="${esc(tg)}">${esc(tg)}</a>`).join('')}</div></div>` : '';
-    w(`articles/${a.slug}/index.html`, head2({ ttl: `${a.title} | ${s.brand}`, dsc: a.description, p, type: 'article', image: a.cover || '', ldList: [ld2, crumbs([[s.home, '/'], [s.articles, '/articles/'], [a.title, p]])] }) + shell(`<div class="ow-artpage"><article class="ow-article"><p class="ow-crumb"><a href="${url('/')}" title="${s.home}">${s.home}</a> / <a href="${url('/articles/')}" title="${s.articles}">${s.articles}</a></p><h1>${esc(a.title)}</h1><p class="ow-meta">${esc(artDate(a))}${tagChips(a) ? ` <span class="ow-tags">${tagChips(a)}</span>` : ''}</p>${a.cover ? `<img class="ow-cover" src="${esc(a.cover)}" alt="${esc(a.coverAlt || a.title)}" width="800" height="450">` : ''}${shareBox}${md(a.body)}${alsoSearchHtml(lang === 'ar' ? 'الناس بتدور على إيه؟' : 'What people search for', ([...artTags(a).slice(0, 2).map((tg) => ({ href: `/tags/${encodeURIComponent(tslug(tg))}/`, name: tg })), { href: '/articles/', name: lang === 'ar' ? 'مقالات عن التصوير' : 'Photography articles' }, { href: '/events/', name: lang === 'ar' ? 'تغطية فعاليات بمصر والخليج' : 'Event coverage in Egypt and the Gulf' }, { href: '/contact/', name: lang === 'ar' ? 'حجز مصور فعاليات' : 'Book a photographer' }]).slice(0, 5), { url, esc })}${artNav}</article><aside class="ow-aside"><div class="ow-side-panel ow-tit-a">${socialBox}${latestHtml}${relatedHtml}${tagsBox}</div></aside></div>`, p, 'ow-wide'));
+    w(`articles/${a.slug}/index.html`, head2({ ttl: `${a.title} | ${s.brand}`, dsc: a.description, p, type: 'article', image: a.cover || '', ldList: [ld2, crumbs([[s.home, '/'], [s.articles, '/articles/'], [a.title, p]])] }) + shell(`<div class="ow-artpage"><article class="ow-article"><p class="ow-crumb"><a href="${url('/')}" title="${s.home}">${s.home}</a> / <a href="${url('/articles/')}" title="${s.articles}">${s.articles}</a></p><h1>${esc(a.title)}</h1><p class="ow-meta">${esc(artDate(a))}${tagChips(a) ? ` <span class="ow-tags">${tagChips(a)}</span>` : ''}</p>${a.cover ? `<img class="ow-cover" src="${esc(a.cover)}" alt="${esc(a.coverAlt || a.title)}" width="800" height="450">` : ''}${shareBox}${md(a.body)}${alsoSearchHtml(lang === 'ar' ? 'الناس بتدور على إيه؟' : 'What people search for', artSecChips(a, p), { url, esc })}${artNav}</article><aside class="ow-aside"><div class="ow-side-panel ow-tit-a">${socialBox}${latestHtml}${relatedHtml}${tagsBox}</div></aside></div>`, p, 'ow-wide'));
   }
 
   // ----- pages -----
