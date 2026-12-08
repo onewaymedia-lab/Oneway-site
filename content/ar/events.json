@@ -3672,6 +3672,35 @@
         "tags_en": [
           "Conference"
         ]
+      },
+      {
+        "slug": "mapc-2027",
+        "name": "مؤتمر الوعي الطبي لطب الأطفال 2027 (MAPC) – الدورة 21",
+        "name_en": "21st Medical Awareness Pediatric Conference (MAPC 2027)",
+        "kind": "x",
+        "group": "g-health",
+        "type": "conf",
+        "dates": "3 – 6 فبراير 2027",
+        "date_status": "confirmed",
+        "venue": "فندق توليب، أسوان",
+        "org": "CCG لتنظيم المؤتمرات",
+        "source_label": "صفحة المؤتمر على موقع المنظم",
+        "source_url": "https://ccg-eg.org/events/mapc21/",
+        "last_verified": "2026-12-08",
+        "note": "",
+        "image": "",
+        "about": "مؤتمر طب الأطفال السنوي في دورته الـ21، على أربعة أيام في فندق توليب بأسوان، والتنظيم لـ CCG. المؤتمر بيجمع أطباء الأطفال لمناقشة أحدث التطورات في التخصص، والبرنامج العلمي كان لسه معلن على موقع المنظم كبرنامج تحت الإعداد وقت المراجعة.",
+        "dates_en": "3 – 6 February 2027",
+        "venue_en": "Tolip Hotel, Aswan",
+        "org_en": "CCG for Conferences Organizing",
+        "source_label_en": "Conference page on the organizer's website",
+        "about_en": "The 21st edition of the annual pediatrics conference, held over four days at the Tolip Hotel in Aswan and organized by CCG. It brings together pediatricians to discuss the latest developments in the specialty; at the time of checking, the organizer listed the scientific program as still being prepared.",
+        "tags": [
+          "مؤتمر"
+        ],
+        "tags_en": [
+          "Conference"
+        ]
       }
     ]
   }
