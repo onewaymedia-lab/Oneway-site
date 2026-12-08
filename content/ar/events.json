@@ -3585,6 +3585,93 @@
         "tags_en": [
           "Conference"
         ]
+      },
+      {
+        "slug": "solar-storage-live-egypt-2027",
+        "name": "معرض سولار آند ستوراج لايف مصر 2027 (Solar & Storage Live Egypt)",
+        "name_en": "Solar & Storage Live Egypt 2027",
+        "kind": "x",
+        "group": "g-industry",
+        "type": "trade",
+        "dates": "18 – 19 أبريل 2027",
+        "date_status": "confirmed",
+        "venue": "مركز مصر للمعارض الدولية (EIEC)، القاهرة الجديدة",
+        "org": "تيرابين (Terrapinn)",
+        "source_label": "الموقع الرسمي للمعرض",
+        "source_url": "https://www.terrapinn.com/exhibition/solar-storage-live-egypt/index.stm",
+        "last_verified": "2026-12-08",
+        "note": "",
+        "image": "",
+        "about": "أكبر معرض للطاقة المتجددة في مصر، بيتقام على يومين في مركز مصر للمعارض الدولية بالقاهرة الجديدة. ومعه مؤتمر عالمي على مسارين بأكثر من 100 متحدث، ومعرض مجاني للزوار بأكثر من 150 عارض وراعي، ومنطقة تواصل وبرنامج للمشترين. المعرض بيتشارك في نفس الموعد مع EV Charge Live Egypt المتخصص في شواحن ومحطات شحن السيارات الكهربائية، والتنظيم من تيرابين.",
+        "dates_en": "18 – 19 April 2027",
+        "venue_en": "Egypt International Exhibition Center (EIEC), New Cairo",
+        "org_en": "Terrapinn",
+        "source_label_en": "Official exhibition website",
+        "about_en": "Egypt's largest renewable energy exhibition, running over two days at the Egypt International Exhibition Center in New Cairo. It hosts a two-track international conference with more than 100 speakers, a free-to-attend exhibition with over 150 exhibitors and sponsors, a networking lounge and a guest buyer programme. It is co-located with EV Charge Live Egypt, dedicated to EV charging, and organized by Terrapinn.",
+        "tags": [
+          "معرض"
+        ],
+        "tags_en": [
+          "Exhibition"
+        ]
+      },
+      {
+        "slug": "petzoo-africa-2027",
+        "name": "معرض بتزو أفريكا 2027 (Petzoo Africa) – الدورة الثانية بالقاهرة",
+        "name_en": "Petzoo Africa 2027 (2nd Cairo edition)",
+        "kind": "x",
+        "group": "g-agri",
+        "type": "trade",
+        "dates": "21 – 23 أبريل 2027",
+        "date_status": "confirmed",
+        "venue": "مركز القاهرة الدولي للمعارض (EECA)، مدينة نصر، القاهرة",
+        "org": "",
+        "source_label": "الموقع الرسمي للمعرض",
+        "source_url": "https://petzooafrica.com/en/",
+        "last_verified": "2026-12-08",
+        "note": "",
+        "image": "",
+        "about": "المعرض المتخصص في صناعة الحيوانات الأليفة في أفريقيا: أكل القطط والكلاب ومستلزمات الرعاية والنظافة والألعاب، وبيجمع مصنّعين ومستوردين وتجار تجزئة من مصر وأفريقيا في مركز القاهرة الدولي للمعارض بمدينة نصر. الدورة دي هي التانية بالقاهرة ضمن سلسلة معارض PETZOO اللي ليها 17 دورة. مواعيد الزيارة: يومي 21 و22 أبريل من 11 الصبح لـ 8 بالليل (اجتماعات B2B)، ويوم 23 أبريل من 11 لـ 7 بالليل.",
+        "dates_en": "21 – 23 April 2027",
+        "venue_en": "Cairo International Exhibition Center (EECA), Nasr City, Cairo",
+        "org_en": "",
+        "source_label_en": "Official exhibition website",
+        "about_en": "The specialized pet industry fair for Africa: cat and dog food, care and hygiene products and toys, bringing manufacturers, importers and retailers from Egypt and across the continent to the Cairo International Exhibition Center in Nasr City. This is the second Cairo edition in the PETZOO exhibition series, which has 17 editions behind it. Visiting hours: 21 and 22 April, 11:00–20:00 (B2B meetings), and 23 April, 11:00–19:00.",
+        "tags": [
+          "معرض"
+        ],
+        "tags_en": [
+          "Exhibition"
+        ]
+      },
+      {
+        "slug": "esls-2027",
+        "name": "المؤتمر الدولي الـ23 لجمعية جراحة المناظير المصرية 2027 (ESLS)",
+        "name_en": "23rd International Congress of the Egyptian Society of Laparoscopic Surgery (ESLS 2027)",
+        "kind": "x",
+        "group": "g-health",
+        "type": "conf",
+        "dates": "28 – 29 يناير 2027",
+        "date_status": "confirmed",
+        "venue": "فندق هيلتون كايرو جراند نايل، القاهرة",
+        "org": "جمعية جراحة المناظير المصرية (ESLS) — التنظيم: CCG لتنظيم المؤتمرات",
+        "source_label": "صفحة المؤتمر على موقع المنظم والموقع الرسمي للمؤتمر",
+        "source_url": "https://ccg-eg.org/events/esls-2027/",
+        "last_verified": "2026-12-08",
+        "note": "",
+        "image": "",
+        "about": "المؤتمر الدولي الـ23 لجمعية جراحة المناظير المصرية، على يومين في فندق هيلتون كايرو جراند نايل بالقاهرة، ومعاه ورش عمل. المؤتمر سنوي وبيجمع جراحي المناظير من مصر وخارجها لتبادل الخبرات وتحديث المعرفة في مجال جراحة المناظير، والتنظيم لـ CCG.",
+        "dates_en": "28 – 29 January 2027",
+        "venue_en": "Hilton Cairo Grand Nile, Cairo",
+        "org_en": "Egyptian Society of Laparoscopic Surgery (ESLS) — organized by CCG",
+        "source_label_en": "Conference page on the organizer's website and the official congress website",
+        "about_en": "The 23rd International Congress of the Egyptian Society of Laparoscopic Surgery, held over two days at the Hilton Cairo Grand Nile in Cairo with accompanying workshops. The annual congress brings together laparoscopic surgeons from Egypt and abroad to exchange experience and update knowledge in laparoscopic surgery, organized by CCG.",
+        "tags": [
+          "مؤتمر"
+        ],
+        "tags_en": [
+          "Conference"
+        ]
       }
     ]
   }
