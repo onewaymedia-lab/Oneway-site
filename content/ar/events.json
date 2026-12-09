@@ -3962,6 +3962,64 @@
         "tags_en": [
           "Conference"
         ]
+      },
+      {
+        "slug": "windoorex-middle-east-2027",
+        "name": "معرض ويندوركس الشرق الأوسط 2027 (WinDoorEx Middle East)",
+        "name_en": "WinDoorEx Middle East 2027",
+        "kind": "x",
+        "group": "g-build",
+        "type": "trade",
+        "dates": "6 – 8 مايو 2027",
+        "date_status": "confirmed",
+        "venue": "مركز مصر للمعارض الدولية (EIEC)، القاهرة الجديدة",
+        "org": "الشركة العربية الألمانية للمعارض والنشر (AGEX)",
+        "source_label": "الموقع الرسمي للمعرض",
+        "source_url": "https://www.windoorex.com/",
+        "last_verified": "2026-12-09",
+        "note": "",
+        "image": "",
+        "about": "المعرض الدولي المتخصص في الزجاج والألومنيوم والقطاعات واليو بي في سي والأبواب والشبابيك والواجهات في الشرق الأوسط. بيجمع المصنّعين والموردين مع المشترين والمقاولين والمطورين والمعماريين والاستشاريين وأصحاب المشروعات، وبيتقام على تلات أيام في مركز مصر للمعارض الدولية بالقاهرة الجديدة. التنظيم من الشركة العربية الألمانية للمعارض والنشر (AGEX)، وبيتقام في نفس الموعد مع معرض Glass & Aluminium Middle East.",
+        "dates_en": "6 – 8 May 2027",
+        "venue_en": "Egypt International Exhibition Center (EIEC), New Cairo",
+        "org_en": "Arabian German for Exhibitions & Publishing (AGEX)",
+        "source_label_en": "Official exhibition website",
+        "about_en": "The international exhibition for glass, aluminium, profiles, uPVC, doors, windows and facades in the Middle East. It connects manufacturers and suppliers with buyers, contractors, developers, architects, consultants and project owners, and runs over three days at the Egypt International Exhibition Center in New Cairo. It is organized by Arabian German for Exhibitions & Publishing (AGEX) and co-located with Glass & Aluminium Middle East.",
+        "tags": [
+          "معرض"
+        ],
+        "tags_en": [
+          "Exhibition"
+        ]
+      },
+      {
+        "slug": "propak-mena-2027",
+        "name": "معرض بروباك الشرق الأوسط وشمال أفريقيا 2027 (ProPak MENA)",
+        "name_en": "ProPak MENA 2027",
+        "kind": "x",
+        "group": "g-industry",
+        "type": "trade",
+        "dates": "1 – 3 يونيو 2027",
+        "date_status": "confirmed",
+        "venue": "مركز مصر للمعارض الدولية (EIEC)، القاهرة الجديدة",
+        "org": "إنفورما ماركتس (Informa Markets)",
+        "source_label": "الموقع الرسمي للمعرض",
+        "source_url": "https://www.propakmena.com/",
+        "last_verified": "2026-12-09",
+        "note": "",
+        "image": "",
+        "about": "معرض متخصص في تكنولوجيا التصنيع والتعبئة والتغليف لقطاع الأغذية والمشروبات في مصر والشرق الأوسط وأفريقيا، وبيتقام على تلات أيام في مركز مصر للمعارض الدولية بالقاهرة الجديدة. بيغطي ماكينات التصنيع وخطوط التعبئة والتغليف ومواد التغليف وحلول الطباعة والملصقات والتكويد. في دورة 2026 جمع أكتر من 17 ألف زائر، وبيتقام في نفس الموعد مع معرض Fi Africa لتغطية سلسلة الأغذية والمشروبات من المكوّنات لحد التغليف. التنظيم من إنفورما ماركتس.",
+        "dates_en": "1 – 3 June 2027",
+        "venue_en": "Egypt International Exhibition Center (EIEC), New Cairo",
+        "org_en": "Informa Markets",
+        "source_label_en": "Official exhibition website",
+        "about_en": "An exhibition for processing and packaging technologies for the food and beverage industry across Egypt, the Middle East and Africa, running over three days at the Egypt International Exhibition Center in New Cairo. It covers processing machinery, packaging lines, packaging materials and printing, labelling and coding solutions. Its 2026 edition drew more than 17,000 attendees, and it is co-located with Fi Africa to cover the food and beverage chain from ingredients to final pack. Organized by Informa Markets.",
+        "tags": [
+          "معرض"
+        ],
+        "tags_en": [
+          "Exhibition"
+        ]
       }
     ]
   }
