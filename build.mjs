@@ -591,8 +591,7 @@ ${menuJs}
       if (!src) return '';
       const ttl = lang === 'ar' ? 'موقع ون واي ميديا على خرائط جوجل' : 'OneWay Media location on Google Maps';
       const h = lang === 'ar' ? 'موقعنا على الخريطة' : 'Our location on the map';
-      const sub = lang === 'ar' ? 'افتح موقع الشركة على خرائط جوجل' : 'Open the company location on Google Maps';
-      return `<h2 class="ow-cmap-h">${esc(h)}</h2><p class="ow-cmap-sub">${esc(sub)}</p><div class="ow-card ow-cmap"><iframe src="${esc(src)}" title="${esc(ttl)}" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>`;
+      return `<h2 class="ow-cmap-h">${esc(h)}</h2><div class="ow-card ow-cmap"><iframe src="${esc(src)}" title="${esc(ttl)}" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>`;
     })() : '';
     w(`${pgd.slug}/index.html`, head2({ ttl: `${pgd.title} | ${s.brand}`, dsc: pgd.description, p, ldList: [crumbs([[s.home, '/'], [pgd.title, p]])] }) + shell(`<article class="ow-article"><h1>${esc(pgd.title)}</h1>${md(pgd.body)}${extra}${cmap}</article>`, p));
   }

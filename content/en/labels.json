@@ -1,3 +1,5 @@
 {
-  "labels": null
+  "labels": {
+    "openMap": "Location"
+  }
 }

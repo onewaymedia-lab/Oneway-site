@@ -87,8 +87,8 @@ body { background: #0e0f12; }
 .ow-bar nav { display: flex; gap: 16px; } .ow-bar nav a { color: var(--ow-ink); text-decoration: none; min-height: 44px; display: inline-flex; align-items: center; }
 .ow-bar .ow-logo { height: 40px; }
 .ow-page { padding: 28px 22px 40px; max-width: 760px; margin: 0 auto; }
-.ow-page h1 { font-size: 30px; line-height: 1.4; margin-bottom: 16px; }
-.ow-page h1::after { content: ""; display: block; width: 44px; height: 3px; background: var(--ow-gold); margin-top: 8px; border-radius: 2px; }
+.ow-page h1, .ow-page .ow-cmap-h { font-size: 30px; line-height: 1.4; margin-bottom: 16px; }
+.ow-page h1::after, .ow-page .ow-cmap-h::after { content: ""; display: block; width: 44px; height: 3px; background: var(--ow-gold); margin-top: 8px; border-radius: 2px; }
 .ow-article h2 { font-size: 22px; margin: 28px 0 8px; color: #fff; }
 .ow-article p, .ow-article li { color: #d6d6d6; font-size: 17px; line-height: 1.9; }
 .ow-article a { color: #ff5a67; }
@@ -105,8 +105,6 @@ body { background: #0e0f12; }
 .ow-cinfo { margin-top: 20px; align-items: flex-start; }
 .ow-cmap { padding: 0; overflow: hidden; margin-top: 16px; }
 .ow-cmap iframe { display: block; width: 100%; height: 330px; border: 0; }
-.ow-cmap-h { font-size: 22px; margin: 28px 0 6px; color: #fff; }
-.ow-cmap-sub { color: var(--ow-mute); font-size: 15px; margin: 0; }
 @media (max-width: 640px) { .ow-cmap iframe { height: 240px; } } .ow-cinfo dl { margin: 0; display: grid; grid-template-columns: auto 1fr; gap: 6px 16px; } .ow-cinfo dt { color: var(--ow-gold); } .ow-cinfo dd { margin: 0; overflow-wrap: anywhere; } .ow-cinfo a { color: inherit; }
 
 .ow-logos{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
