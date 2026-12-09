@@ -105,6 +105,8 @@ body { background: #0e0f12; }
 .ow-cinfo { margin-top: 20px; align-items: flex-start; }
 .ow-cmap { padding: 0; overflow: hidden; margin-top: 16px; }
 .ow-cmap iframe { display: block; width: 100%; height: 330px; border: 0; }
+.ow-cmap-h { font-size: 22px; margin: 28px 0 6px; color: #fff; }
+.ow-cmap-sub { color: var(--ow-mute); font-size: 15px; margin: 0; }
 @media (max-width: 640px) { .ow-cmap iframe { height: 240px; } } .ow-cinfo dl { margin: 0; display: grid; grid-template-columns: auto 1fr; gap: 6px 16px; } .ow-cinfo dt { color: var(--ow-gold); } .ow-cinfo dd { margin: 0; overflow-wrap: anywhere; } .ow-cinfo a { color: inherit; }
 
 .ow-logos{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
