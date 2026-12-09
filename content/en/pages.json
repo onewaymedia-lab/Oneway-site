@@ -9,7 +9,8 @@
       "title": "Contact us",
       "description": "Contact OneWay Media in Cairo, Giza, Nasr City, New Cairo and the New Administrative Capital: WhatsApp, phone, address inside First Mall 1st floor, and a map.",
       "body": "Have a conference, tournament, medical reel, corporate event or ad? Tell us the date, the place and what you need, and we'll reply with a clear plan and offer.\n\nThe fastest way to reach us is **WhatsApp**.",
-      "mapCoords": "29.9592529,30.9339392"
+      "mapCoords": "29.9592529,30.9339392",
+      "mapEmbed": "https://www.google.com/maps/embed?pb=!1m3!3m2!1m1!4s13046335387238691876!3m1!1sen!5m1!1sen"
     },
     "privacy": {
       "title": "Privacy Policy",

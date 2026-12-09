@@ -584,11 +584,13 @@ ${menuJs}
     const p = `/${pgd.slug}/`;
     const extra = pgd.slug === 'contact' ? `<div class="ow-card ow-cinfo">${btn(s.waBtn)}<dl><dt>${s.phone}</dt><dd dir="ltr"><a href="tel:+${esc(d.settings.whatsapp)}">${esc(d.settings.phone)}</a></dd><dt>${s.whatsapp}</dt><dd dir="ltr"><a ${ext(wa)}>${esc(d.settings.phone)}</a></dd><dt>${s.address}</dt><dd>${esc(d.settings.address)}</dd><dt>${s.email}</dt><dd dir="ltr"><a href="mailto:${esc(d.settings.email)}">${esc(d.settings.email)}</a></dd></dl><div class="ow-social"><a ${ext(d.settings.map)}>${SOCIAL_ICONS.map}<span>${s.openMap}</span></a>${d.socials.filter((x) => !x.url.includes('[')).map((x) => socialLink(x, ext)).join('')}</div></div>` : '';
     const cmap = pgd.slug === 'contact' ? (() => {
+      const emb = String(pgd.mapEmbed || '').trim();
       const mc = String(pgd.mapCoords || '').replace(/\s/g, '');
-      if (!/^-?\d{1,3}(\.\d+)?,-?\d{1,3}(\.\d+)?$/.test(mc)) return '';
+      const src = /^https:\/\/www\.google\.com\/maps\/embed\?pb=/.test(emb) ? emb
+        : (/^-?\d{1,3}(\.\d+)?,-?\d{1,3}(\.\d+)?$/.test(mc) ? `https://maps.google.com/maps?q=${encodeURIComponent(mc + '(' + s.brand + ')')}&z=17&hl=${lang}&output=embed` : '');
+      if (!src) return '';
       const ttl = lang === 'ar' ? 'موقع ون واي ميديا على خرائط جوجل' : 'OneWay Media location on Google Maps';
-      const q = encodeURIComponent(mc + '(' + s.brand + ')');
-      return `<div class="ow-card ow-cmap"><iframe src="https://maps.google.com/maps?q=${q}&amp;z=17&amp;hl=${lang}&amp;output=embed" title="${esc(ttl)}" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>`;
+      return `<div class="ow-card ow-cmap"><iframe src="${esc(src)}" title="${esc(ttl)}" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>`;
     })() : '';
     w(`${pgd.slug}/index.html`, head2({ ttl: `${pgd.title} | ${s.brand}`, dsc: pgd.description, p, ldList: [crumbs([[s.home, '/'], [pgd.title, p]])] }) + shell(`<article class="ow-article"><h1>${esc(pgd.title)}</h1>${md(pgd.body)}${extra}${cmap}</article>`, p));
   }
