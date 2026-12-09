@@ -3875,6 +3875,93 @@
         "tags_en": [
           "Conference"
         ]
+      },
+      {
+        "slug": "minia-pediatrics-congress-2027",
+        "name": "مؤتمر مينيا لطب الأطفال 2027 (MPC) – الدورة 11",
+        "name_en": "11th Minia Pediatrics Congress (MPC 2027)",
+        "kind": "x",
+        "group": "g-health",
+        "type": "conf",
+        "dates": "4 – 7 أغسطس 2027",
+        "date_status": "confirmed",
+        "venue": "فندق كونتيننتال، الغردقة",
+        "org": "CCG لتنظيم المؤتمرات",
+        "source_label": "صفحة المؤتمر على موقع المنظم",
+        "source_url": "https://ccg-eg.org/events/mpc11/",
+        "last_verified": "2026-12-09",
+        "note": "",
+        "image": "",
+        "about": "الدورة الـ11 من مؤتمر مينيا لطب الأطفال، على أربعة أيام في فندق كونتيننتال بالغردقة من 4 لـ 7 أغسطس 2027، والتنظيم لـ CCG. المؤتمر بيجمع أطباء الأطفال من مصر وخارجها في جلسات وورش، والبرنامج العلمي كان لسه معلن على موقع المنظم كبرنامج تحت الإعداد وقت المراجعة.",
+        "dates_en": "4 – 7 August 2027",
+        "venue_en": "Continental Hotel, Hurghada",
+        "org_en": "CCG for Conferences Organizing",
+        "source_label_en": "Conference page on the organizer's website",
+        "about_en": "The 11th Minia Pediatrics Congress, held over four days at the Continental Hotel in Hurghada from 4 to 7 August 2027 and organized by CCG. It brings together pediatricians from Egypt and abroad for sessions and workshops; at the time of checking, the organizer listed the scientific program as still being prepared.",
+        "tags": [
+          "مؤتمر"
+        ],
+        "tags_en": [
+          "Conference"
+        ]
+      },
+      {
+        "slug": "pda-manufacturing-excellence-2027",
+        "name": "مؤتمر PDA للتميز في التصنيع الدوائي 2027 (PDA Manufacturing Excellence)",
+        "name_en": "PDA Manufacturing Excellence Conference 2027",
+        "kind": "x",
+        "group": "g-health",
+        "type": "conf",
+        "dates": "1 – 2 يونيو 2027",
+        "date_status": "confirmed",
+        "venue": "فندق هيلتون القاهرة هليوبوليس",
+        "org": "جمعية الأدوية الحقنية (PDA)",
+        "source_label": "الموقع الرسمي للمؤتمر",
+        "source_url": "https://www.pda.org/global-event-calendar/event-detail/pda-manufacturing-excellence-conference-2027",
+        "last_verified": "2026-12-09",
+        "note": "",
+        "image": "",
+        "about": "مؤتمر جمعية الأدوية الحقنية (PDA) للتميز في التصنيع الدوائي، على يومين في فندق هيلتون القاهرة هليوبوليس يومي 1 و2 يونيو 2027، تحت عنوان «النهوض بالتصنيع المعقّم من خلال العلم والتكنولوجيا والجودة والتوافق التنظيمي». المؤتمر بيجمع العاملين في تصنيع المستحضرات الحقنية والأدوية من الشركات والجهات التنظيمية لمناقشة الممارسات والمعايير في التصنيع المعقّم.",
+        "dates_en": "1 – 2 June 2027",
+        "venue_en": "Hilton Cairo Heliopolis, Cairo",
+        "org_en": "Parenteral Drug Association (PDA)",
+        "source_label_en": "Official conference website",
+        "about_en": "The Parenteral Drug Association's Manufacturing Excellence Conference, held over two days at the Hilton Cairo Heliopolis on 1 and 2 June 2027 under the theme \"Advancing Sterile Manufacturing Through Science, Technology, Quality and Regulatory Harmonization\". It brings together sterile manufacturing professionals from industry and regulators to discuss practice and standards in sterile manufacturing.",
+        "tags": [
+          "مؤتمر"
+        ],
+        "tags_en": [
+          "Conference"
+        ]
+      },
+      {
+        "slug": "egscrs-2026",
+        "name": "المؤتمر الدولي الـ27 لجمعية جراحة القرنية وتصحيح الإبصار 2026 (EgSCRS)",
+        "name_en": "27th International Meeting of the Egyptian Society of Cataract and Refractive Surgery (EgSCRS 2026)",
+        "kind": "x",
+        "group": "g-health",
+        "type": "conf",
+        "dates": "انعقدت في موعدها 11 – 13 نوفمبر 2026 (الدورة القادمة: لم يتم تحديد الميعاد حتى الآن)",
+        "date_status": "tbd",
+        "venue": "فندق هيلتون جراند نايل تاور، القاهرة",
+        "org": "الجمعية المصرية لجراحة القرنية وتصحيح الإبصار (EgSCRS) — التنظيم: RM Events",
+        "source_label": "الموقع الرسمي للمؤتمر",
+        "source_url": "https://egscrs-conferences.org/2026-2/",
+        "last_verified": "2026-12-09",
+        "note": "",
+        "image": "",
+        "about": "المؤتمر الدولي الـ27 لجمعية جراحة القرنية وتصحيح الإبصار، انعقد في فندق هيلتون جراند نايل تاور بالقاهرة من 11 لـ 13 نوفمبر 2026. البرنامج ضم ندوات ودورات تعليمية وجلسات أبحاث حرة ومسابقات وفيديوهات جراحية وورش تدريب عملي (wet labs)، وشارك فيه أكتر من 800 مشارك من مصر والشرق الأوسط وأفريقيا في الدورة السابقة. الجمعية أقدم جمعية تخصصية لطب العيون في مصر والشرق الأوسط، وتأسست 1990.",
+        "dates_en": "Was held as scheduled 11 – 13 November 2026 (next edition: not yet announced)",
+        "venue_en": "Hilton Grand Nile Tower, Cairo",
+        "org_en": "Egyptian Society of Cataract and Refractive Surgery (EgSCRS) — organized by RM Events",
+        "source_label_en": "Official conference website",
+        "about_en": "The 27th International Meeting of the Egyptian Society of Cataract and Refractive Surgery, held at the Hilton Grand Nile Tower in Cairo from 11 to 13 November 2026. The program included symposia, instructional courses, free paper sessions, competitions, surgical videos and hands-on wet labs; the previous edition drew more than 800 participants from Egypt, the Middle East and Africa. The society, founded in 1990, is the oldest ophthalmic subspecialty society in Egypt and the Middle East.",
+        "tags": [
+          "مؤتمر"
+        ],
+        "tags_en": [
+          "Conference"
+        ]
       }
     ]
   }
