@@ -107,6 +107,8 @@ body { background: #0e0f12; }
 .ow-cmap iframe { display: block; width: 100%; height: 330px; border: 0; }
 @media (max-width: 640px) { .ow-cmap iframe { height: 240px; } } .ow-cinfo dl { margin: 0; display: grid; grid-template-columns: auto 1fr; gap: 6px 16px; } .ow-cinfo dt { color: var(--ow-gold); } .ow-cinfo dd { margin: 0; overflow-wrap: anywhere; } .ow-cinfo a { color: inherit; }
 
+@media (min-width: 768px) { .ow-cinfo .ow-social { flex-wrap: nowrap; gap: 6px; } .ow-cinfo .ow-social a { padding: 0 12px; gap: 6px; font-size: 15px; white-space: nowrap; } }
+
 .ow-logos{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
 .ow-logo-i{display:flex;align-items:center;justify-content:center;height:70px;padding:12px;border:1px solid #2a2a2a;border-radius:12px;background:#111}
 .ow-logo-i img{max-width:100%;max-height:100%;object-fit:contain;filter:grayscale(1) brightness(0) invert(1);opacity:.7;transition:opacity .2s}
