@@ -102,7 +102,10 @@ body { background: #0e0f12; }
 .ow-bar { flex-wrap: wrap; } .ow-bar nav { flex-wrap: wrap; gap: 4px 14px; }
 .ow-fnav { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 16px; margin-bottom: 10px; }
 .ow-fnav a { color: var(--ow-mute); min-height: 44px; display: inline-flex; align-items: center; }
-.ow-cinfo { margin-top: 20px; align-items: flex-start; } .ow-cinfo dl { margin: 0; display: grid; grid-template-columns: auto 1fr; gap: 6px 16px; } .ow-cinfo dt { color: var(--ow-gold); } .ow-cinfo dd { margin: 0; overflow-wrap: anywhere; } .ow-cinfo a { color: inherit; }
+.ow-cinfo { margin-top: 20px; align-items: flex-start; }
+.ow-cmap { padding: 0; overflow: hidden; margin-top: 16px; }
+.ow-cmap iframe { display: block; width: 100%; height: 330px; border: 0; }
+@media (max-width: 640px) { .ow-cmap iframe { height: 240px; } } .ow-cinfo dl { margin: 0; display: grid; grid-template-columns: auto 1fr; gap: 6px 16px; } .ow-cinfo dt { color: var(--ow-gold); } .ow-cinfo dd { margin: 0; overflow-wrap: anywhere; } .ow-cinfo a { color: inherit; }
 
 .ow-logos{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
 .ow-logo-i{display:flex;align-items:center;justify-content:center;height:70px;padding:12px;border:1px solid #2a2a2a;border-radius:12px;background:#111}
