@@ -8,7 +8,8 @@
     "map": "https://maps.app.goo.gl/R2PFstZAV8oKTw3aA",
     "siteUrl": "",
     "articlesContactImage": "/uploads/contact-studio.jpg",
-    "mapCoords": "29.9592529,30.9339392"
+    "mapCoords": "29.9592529,30.9339392",
+    "mapEmbed": "https://www.google.com/maps/embed?pb=!1m3!3m2!1m1!4s13046335387238691876!3m1!1sen!5m1!1sen"
   },
   "socials": [
     {
