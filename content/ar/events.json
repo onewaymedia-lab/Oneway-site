@@ -4020,6 +4020,151 @@
         "tags_en": [
           "Exhibition"
         ]
+      },
+      {
+        "slug": "global-entrepreneurship-festival-2026",
+        "name": "مهرجان ريادة الأعمال العالمي 2026 – الدورة الثالثة (Global Entrepreneurship Festival)",
+        "name_en": "Global Entrepreneurship Festival 2026 (GEF 2026, 3rd edition)",
+        "kind": "x",
+        "group": "g-food",
+        "type": "conf",
+        "dates": "انعقدت في موعدها 6 – 8 نوفمبر 2026 (الدورة القادمة: 2028، لم يتم تحديد الميعاد حتى الآن)",
+        "date_status": "tbd",
+        "venue": "فندق جي دبليو ماريوت القاهرة، القاهرة الجديدة",
+        "org": "مؤسسة Entrepreneurship Village (مبادرة Africa's Young Entrepreneurs)",
+        "source_label": "الموقع الرسمي للمهرجان",
+        "source_url": "https://www.globalentrepreneurshipfestival.com/",
+        "last_verified": "2026-12-10",
+        "note": "",
+        "image": "",
+        "about": "مهرجان ريادة الأعمال العالمي، انعقدت دورته الثالثة في فندق جي دبليو ماريوت القاهرة بالقاهرة الجديدة من 6 لـ 8 نوفمبر 2026. المهرجان بيجمع مؤسسين ومستثمرين وصناع قرار ومبتكرين من مصر والعالم في القاهرة على مدى تلات أيام، وبرنامجه بيضم جلسات ومحادثات وورش وفرص تواصل واستثمار. المنظم أعلن في حفل الختام إن المهرجان بقى بيتقام كل سنتين بدل كل سنة، والنسخة القادمة في 2028، وباب استضافة النسخة مفتوح لحد 15 فبراير 2027.",
+        "dates_en": "Was held as scheduled 6 – 8 November 2026 (next edition: 2028, dates not yet announced)",
+        "venue_en": "JW Marriott Hotel Cairo, New Cairo",
+        "org_en": "Entrepreneurship Village, an initiative of Africa's Young Entrepreneurs",
+        "source_label_en": "Official festival website",
+        "about_en": "The Global Entrepreneurship Festival held its third edition at the JW Marriott Hotel Cairo in New Cairo from 6 to 8 November 2026. The festival brings together entrepreneurs, investors, policymakers and innovators from Egypt and around the world in Cairo over three days, with sessions, talks, workshops and networking and investment opportunities. At the closing ceremony the organisers announced that the festival is moving from an annual to a biennial event, with the next edition in 2028 and host bids open until 15 February 2027.",
+        "tags": [
+          "مؤتمر"
+        ],
+        "tags_en": [
+          "Conference"
+        ]
+      },
+      {
+        "slug": "alexandria-dental-congress-2026",
+        "name": "المؤتمر الدولي الـ24 لطب الأسنان بجامعة الإسكندرية 2026 (AIDC)",
+        "name_en": "24th Alexandria University International Dental Congress 2026 (AIDC)",
+        "kind": "x",
+        "group": "g-health",
+        "type": "conf",
+        "dates": "انعقدت في موعدها 3 – 6 نوفمبر 2026 (الدورة القادمة: لم يتم تحديد الميعاد حتى الآن)",
+        "date_status": "tbd",
+        "venue": "فندق هيلتون جرين بلازا، الإسكندرية",
+        "org": "جامعة الإسكندرية — المؤتمر الدولي لطب الأسنان (AIDC)",
+        "source_label": "الموقع الرسمي للمؤتمر",
+        "source_url": "https://aidconline.net/",
+        "last_verified": "2026-12-10",
+        "note": "",
+        "image": "",
+        "about": "المؤتمر الدولي لطب الأسنان اللي بتنظمه جامعة الإسكندرية، وانعقدت دورته الـ24 في فندق هيلتون جرين بلازا بالإسكندرية من 3 لـ 6 نوفمبر 2026. المؤتمر بقاله 48 سنة وبقى واحد من أهم تجمعات طب الأسنان في المنطقة، وبيضم برنامج علمي في تخصصات طب الأسنان المختلفة ومعرض تجاري دولي، وبيتعمل بالتعاون مع World Clinical Laser Institute وITI وAcademy of Interdisciplinary Dentistry. الدورة السابقة استقبلت أكتر من 3500 مشارك من مصر والعالم.",
+        "dates_en": "Was held as scheduled 3 – 6 November 2026 (next edition: not yet announced)",
+        "venue_en": "Hilton Green Plaza, Alexandria",
+        "org_en": "Alexandria University International Dental Congress (AIDC)",
+        "source_label_en": "Official congress website",
+        "about_en": "The international dental congress organized by Alexandria University held its 24th edition at the Hilton Green Plaza in Alexandria from 3 to 6 November 2026. The congress marks 48 years of scientific legacy and has become one of the region's most influential dental gatherings, with a scientific programme across the dental specialties and an international trade exhibition, run in collaboration with the World Clinical Laser Institute, ITI and the Academy of Interdisciplinary Dentistry. The previous edition welcomed more than 3,500 participants from Egypt and around the world.",
+        "tags": [
+          "مؤتمر"
+        ],
+        "tags_en": [
+          "Conference"
+        ]
+      },
+      {
+        "slug": "world-cio-200-egypt-2027",
+        "name": "قمة World CIO 200 – نسخة مصر 2027 (World CIO 200 Summit)",
+        "name_en": "World CIO 200 Summit – Egypt 2027",
+        "kind": "x",
+        "group": "g-tech",
+        "type": "conf",
+        "dates": "22 يوليو 2027",
+        "date_status": "confirmed",
+        "venue": "لم يتم تحديد المكان (القاهرة)",
+        "org": "Global CIO Forum",
+        "source_label": "الموقع الرسمي للقمة",
+        "source_url": "https://cio200.globalcioforum.com/roadshow/egypt/",
+        "last_verified": "2026-12-10",
+        "note": "",
+        "image": "",
+        "about": "قمة بتجمع قادة التكنولوجيا والمعلومات (CIOs) في مصر، وبتمثل محطة مصر في جولة World CIO 200 اللي بتنظمها Global CIO Forum وبتغطي أكتر من 60 دولة. نسخة 2027 معلنة على الموقع الرسمي يوم 22 يوليو في القاهرة، والمكان لسه ما اتحددش. القمة مبنية على أربع محاور: الابتكار، والرفاه الرقمي، والقيادة اللي محورها الإنسان، ومجتمعات رقمية أكتر مرونة.",
+        "dates_en": "22 July 2027",
+        "venue_en": "Venue not yet announced (Cairo)",
+        "org_en": "Global CIO Forum",
+        "source_label_en": "Official summit website",
+        "about_en": "A summit bringing together CIOs and technology leaders in Egypt, and the Egypt stop on the World CIO 200 roadshow organized by Global CIO Forum, which connects technology leaders across more than 60 countries. The 2027 edition is announced on the official site for 22 July in Cairo, with the venue not yet announced. The summit is built on four pillars: innovation, digital well-being, human-centric leadership and resilient digital communities.",
+        "tags": [
+          "مؤتمر"
+        ],
+        "tags_en": [
+          "Conference"
+        ]
+      },
+      {
+        "slug": "fi-africa-2027",
+        "name": "معرض Fi أفريقيا 2027 لمكوّنات الأغذية (Fi Africa)",
+        "name_en": "Fi Africa 2027",
+        "kind": "x",
+        "group": "g-food",
+        "type": "trade",
+        "dates": "1 – 3 يونيو 2027",
+        "date_status": "confirmed",
+        "venue": "مركز مصر للمعارض الدولية (EIEC)، القاهرة الجديدة",
+        "org": "إنفورما ماركتس (Informa Markets)",
+        "source_label": "الموقع الرسمي للمعرض",
+        "source_url": "https://www.figlobal.com/africa/",
+        "last_verified": "2026-12-10",
+        "note": "",
+        "image": "",
+        "about": "معرض متخصص في مكوّنات الأغذية والتطوير والتركيبات لأفريقيا، وبيتقام على تلات أيام في مركز مصر للمعارض الدولية بالقاهرة الجديدة من 1 لـ 3 يونيو 2027. بيغطي المكوّنات والتركيبات وتطوير المنتجات الجديدة لقطاع الأغذية والمشروبات، وبيتقام في نفس الموعد مع معرض ProPak MENA لنفس المنظم، فالزائر يقدر يشوف سلسلة تصنيع الأغذية والمشروبات من المكوّنات لحد التغليف في زيارة واحدة. التنظيم من إنفورما ماركتس.",
+        "dates_en": "1 – 3 June 2027",
+        "venue_en": "Egypt International Exhibition Center (EIEC), New Cairo",
+        "org_en": "Informa Markets",
+        "source_label_en": "Official exhibition website",
+        "about_en": "An exhibition focused on food ingredients, formulation and product development for Africa, running over three days at the Egypt International Exhibition Center in New Cairo from 1 to 3 June 2027. It covers ingredients, formulations and new product development for the food and beverage industry, and runs alongside ProPak MENA under the same organizer, so visitors can follow the food and beverage manufacturing chain from ingredients to final pack in one visit. Organized by Informa Markets.",
+        "tags": [
+          "معرض"
+        ],
+        "tags_en": [
+          "Exhibition"
+        ]
+      },
+      {
+        "slug": "technoprint-expo-2027",
+        "name": "معرض تكنوبرنت 2027 للطباعة والتعبئة والتغليف – الدورة 14 (TechnoPrint Expo)",
+        "name_en": "TechnoPrint Expo 2027 (14th edition)",
+        "kind": "x",
+        "group": "g-industry",
+        "type": "trade",
+        "dates": "10 – 12 يونيو 2027",
+        "date_status": "confirmed",
+        "venue": "مركز القاهرة الدولي للمؤتمرات (CICC)، القاعات 1 و2 و3",
+        "org": "الجمعية التعاونية لصناعات الطباعة (TAG)",
+        "source_label": "الموقع الرسمي للمعرض",
+        "source_url": "https://technoprintexpo.com/",
+        "last_verified": "2026-12-10",
+        "note": "",
+        "image": "",
+        "about": "المعرض الدولي الـ14 للطباعة والتعبئة والتغليف والورق والإعلان والملصقات، وبيتقام على تلات أيام في مركز القاهرة الدولي للمؤتمرات في القاعات 1 و2 و3 بمساحة إجمالية 8500 متر مربع، من 10 لـ 12 يونيو 2027. التنظيم من الجمعية التعاونية لصناعات الطباعة (TAG) بعد 13 دورة سابقة.",
+        "dates_en": "10 – 12 June 2027",
+        "venue_en": "Cairo International Convention Center (CICC), Halls 1, 2 and 3",
+        "org_en": "Printing Industries Co-operative Association (TAG)",
+        "source_label_en": "Official exhibition website",
+        "about_en": "The 14th international exhibition for printing, packaging, paper, advertising and labelling, running over three days at the Cairo International Convention Center in Halls 1, 2 and 3 across a gross area of 8,500 square metres, from 10 to 12 June 2027. Organized by the Printing Industries Co-operative Association (TAG) after thirteen previous editions.",
+        "tags": [
+          "معرض"
+        ],
+        "tags_en": [
+          "Exhibition"
+        ]
       }
     ]
   }
