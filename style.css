@@ -312,7 +312,7 @@ a.ow-tag:hover { background: var(--ow-red, #e11d2e); color: #fff !important; bor
 
 @media (min-width: 960px) {
   .ow-page.ow-wide { max-width: none; padding-inline: 4vw; }
-  .ow-page.ow-wide .ow-artpage { grid-template-columns: minmax(0,1fr) minmax(280px,24%); gap: 3.5vw; }
+  .ow-page.ow-wide .ow-artpage { max-width: 1160px; margin-inline: auto; grid-template-columns: minmax(0,1fr) 320px; gap: 3.5vw; }
   .ow-page.ow-wide .ow-article p, .ow-page.ow-wide .ow-article li { max-width: 78ch; }
 }
 .ow-article .ow-anav, .ow-article .ow-anav span { text-decoration: none !important; }
@@ -830,3 +830,33 @@ html[data-theme="light"] .ow-artpage .ow-aside, html[data-theme="light"] .ev-gri
 /* keep only the space the fixed button needs below the last footer line */
 .ow-foot { padding-bottom: 0; }
 .ow-foot::after { height: 65px; }
+
+/* card hover: image zooms inside its frame, card border and title turn red */
+.ow-art-i { display: block; overflow: hidden; border-radius: 10px; }
+.ow-art-i img { display: block; transition: transform .45s cubic-bezier(.2,.7,.2,1); }
+.ow-card.ow-art { transition: border-color .25s ease; }
+.ow-card.ow-art h3 { transition: color .25s ease; }
+.ev-card-im { display: block; overflow: hidden; border-radius: 8px; flex: 0 0 auto; width: 140px; height: 100px; }
+.ev-card-im img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .45s cubic-bezier(.2,.7,.2,1); }
+.ev-card { transition: border-color .25s ease; }
+.ev-card b { transition: color .25s ease; }
+@media (max-width: 640px) { .ev-card-im { width: 110px; height: 82px; } }
+@media (hover: hover) and (pointer: fine) {
+  .ow-card.ow-art:hover { border-color: #e11d2e; }
+  .ow-card.ow-art:hover .ow-art-i img { transform: scale(1.05); }
+  .ow-card.ow-art:hover h3 { color: #ff3b4a; }
+  .ev-card:hover { border-inline-start-color: #e11d2e; }
+  .ev-card:hover b { color: #ff3b4a; }
+  .ev-card.ev-card-i:hover .ev-card-im img { transform: scale(1.05); }
+}
+.ow-card.ow-art:focus-visible { border-color: #e11d2e; outline: none; }
+.ow-card.ow-art:focus-visible .ow-art-i img { transform: scale(1.05); }
+.ow-card.ow-art:focus-visible h3 { color: #ff3b4a; }
+.ev-card:focus-visible { border-inline-start-color: #e11d2e; outline: none; }
+.ev-card:focus-visible b { color: #ff3b4a; }
+html[data-theme="light"] .ow-card.ow-art:hover h3, html[data-theme="light"] .ow-card.ow-art:focus-visible h3 { color: #c4121f; }
+html[data-theme="light"] .ev-card:hover b, html[data-theme="light"] .ev-card:focus-visible b { color: #c4121f; }
+@media (prefers-reduced-motion: reduce) {
+  .ow-art-i img, .ev-card-im img, .ow-card.ow-art, .ev-card { transition: none; }
+  .ow-card.ow-art:hover .ow-art-i img, .ow-card.ow-art:focus-visible .ow-art-i img, .ev-card.ev-card-i:hover .ev-card-im img { transform: none; }
+}
