@@ -288,7 +288,7 @@ a.ow-tag:hover { background: var(--ow-red, #e11d2e); color: #fff !important; bor
 .ow-side-tags { display: flex; flex-wrap: wrap; gap: 8px; }
 @media (min-width: 960px) {
   .ow-artpage { display: grid; grid-template-columns: minmax(0,1fr) 320px; gap: 28px; align-items: start; }
-  .ow-aside { margin-top: 0; position: sticky; top: 84px; }
+  .ow-aside { margin-top: 0; }
 }
 .ow-side-socialbox { background: #000; border: 1.5px solid var(--ow-red, #e11d2e); border-radius: 16px; box-shadow: 0 0 0 4px #141414, 0 0 0 5px #2a2a2a; margin: 4px; }
 .ow-side-socialwrap { margin: 4px; }
@@ -658,7 +658,7 @@ html[data-theme="light"] #packages .ow-card.ow-hot{border-color:#e4e4e7}
 @media (max-width: 999px) { .ev-sb { margin-bottom: 96px; } }
 @media (min-width: 1000px) {
   .ev.ev-grid { display: grid; grid-template-columns: minmax(0,1fr) 320px; gap: 28px; align-items: start; }
-  .ev-sb { position: sticky; top: 84px; margin-top: 0; }
+  .ev-sb { margin-top: 0; }
   .ev.ev-art .ev-sb { position: static; top: auto; }
   .ev-sb-static { position: static !important; margin: 22px 0 0; }
   .ev-sb-h { cursor: default; pointer-events: none; }
@@ -812,3 +812,21 @@ html[dir="ltr"] .ow-about-logo { left: auto; right: 38vw; }
 .ow-article .ow-anav img, .ow-article .ow-anav-n { width: 120px; height: 90px; margin: 0; flex: 0 0 auto; }
 .ow-article .ow-anav-t { flex: 1 1 140px; min-width: 0; padding: 0; }
 @media (max-width: 719px) { .ow-article .ow-anav img, .ow-article .ow-anav-n { width: 96px; height: 72px; } .ow-article .ow-anav-t { flex-basis: 110px; font-size: 13px; } }
+
+/* sidebar: sticky until the main hero image ends, then stops (article + event pages) */
+.sb-stick { display: flex; flex-direction: column; gap: 14px; }
+@media (min-width: 1000px) {
+  .ow-artpage .ow-aside, .ev-grid .ev-sb { position: static; top: auto; align-self: stretch; background: #0e0e10; border: 1px solid #1b1b1f; border-radius: 18px; padding: 10px; }
+  .ow-aside .sb-stick, .ev-sb .sb-stick { position: sticky; top: 84px; }
+}
+html[data-theme="light"] .ow-artpage .ow-aside, html[data-theme="light"] .ev-grid .ev-sb { background: #f6f6f7; border-color: #e4e4e7; }
+
+/* fixed WhatsApp button (all pages) */
+.wa-fab { position: fixed; right: 12px; bottom: 12px; z-index: 2147483000; display: inline-flex; align-items: center; justify-content: center; gap: 10px; width: 172px; height: 54px; background: #20B038; color: #fff; font-family: inherit; font-size: 20px; font-weight: 700; line-height: 1; border-radius: 14px; text-decoration: none; box-shadow: 0 10px 26px rgba(0,0,0,.38); }
+.wa-fab svg { width: 23px; height: 23px; fill: currentColor; flex: 0 0 auto; }
+.wa-fab:hover, .wa-fab:focus-visible { background: #1a9c31; color: #fff; }
+.wa-fab span { white-space: nowrap; }
+@media (max-width: 640px) { .wa-fab { right: 12px; bottom: 12px; width: 148px; height: 46px; font-size: 17px; gap: 9px; border-radius: 12px; } .wa-fab svg { width: 20px; height: 20px; } }
+/* keep only the space the fixed button needs below the last footer line */
+.ow-foot { padding-bottom: 0; }
+.ow-foot::after { height: 65px; }
