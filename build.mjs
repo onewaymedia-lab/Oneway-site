@@ -611,11 +611,83 @@ ${menuJs}
     const AM = ['يناير', 'فبراير', 'مارس', 'أبريل', 'مايو', 'يونيو', 'يوليو', 'أغسطس', 'سبتمبر', 'أكتوبر', 'نوفمبر', 'ديسمبر'];
     const lv = (x) => { const m = String(x || '').match(/^(\d{4})-(\d{2})-(\d{2})/); return m ? `${+m[3]} ${AM[+m[2] - 1]} ${m[1]}` : String(x || ''); };
     const TYPE = { trade: 'معرض تجاري', public: 'معرض للجمهور', champ: 'بطولة', conf: 'مؤتمر' };
-    const wrapEv = (inner) => `<div class="ev">${inner}</div>`;
+    // ----- events sidebar: 3 section boxes (7 each, seeded random) + latest articles -----
+    const SBPERIOD = 'week'; // 'day' | 'week' — length of the window the random order stays fixed for
+    const sbNow = () => new Date(Date.now() + 2 * 3600 * 1000); // Africa/Cairo (UTC+2, no DST since 2015)
+    const sbSeed = (() => {
+      const n = sbNow(), y = n.getUTCFullYear(), m = n.getUTCMonth(), d = n.getUTCDate();
+      if (SBPERIOD !== 'week') return `d${y}-${m + 1}-${d}`;
+      const t = new Date(Date.UTC(y, m, d));
+      t.setUTCDate(t.getUTCDate() - ((t.getUTCDay() + 6) % 7) + 3); // Thursday of this ISO week
+      return `w${t.toISOString().slice(0, 10)}`;
+    })();
+    const sbHash = (str) => { let h = 2166136261 >>> 0; for (let i = 0; i < str.length; i++) { h ^= str.charCodeAt(i); h = Math.imul(h, 16777619) >>> 0; } return h >>> 0; };
+    const sbShuffle = (arr, seed) => {
+      let a = sbHash(seed) >>> 0; const r = () => { a = (a + 0x6D2B79F5) >>> 0; let t = a; t = Math.imul(t ^ (t >>> 15), t | 1); t ^= t + Math.imul(t ^ (t >>> 7), t | 61); return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
+      const o = arr.slice(); for (let i = o.length - 1; i > 0; i--) { const j = Math.floor(r() * (i + 1)); const t = o[i]; o[i] = o[j]; o[j] = t; } return o;
+    };
+    // end of an event from its Arabic dates string; null when the next edition has no announced date
+    const sbClean = (i) => String(i.dates || '').replace(/[（(][^)）]*[)）]/g, ' ').replace(/\s+/g, ' ').trim();
+    const sbEnd = (i) => {
+      const str = sbClean(i);
+      if (/لم يتم تحديد/.test(str)) return null;
+      const re = new RegExp(`(\\d{1,2})\\s*(?:[–-]\\s*(\\d{1,2})\\s*)?(${AM.join('|')})\\s*(\\d{4})`, 'g');
+      let m, last = null;
+      while ((m = re.exec(str))) last = m;
+      if (!last) return null;
+      return Date.UTC(+last[4], AM.indexOf(last[3]), +(last[2] || last[1]));
+    };
+    const sbPool = (kind) => {
+      const n = sbNow(), today = Date.UTC(n.getUTCFullYear(), n.getUTCMonth(), n.getUTCDate());
+      return ev.items.filter((i) => {
+        const k = gOf(i.group).kind === 'g' ? 'gulf' : i.kind === 's' ? 'sport' : 'eg';
+        if (k !== kind) return false;
+        if (k !== 'sport' && i.type === 'conf') return false; // boxes list exhibitions, not conferences or summits
+        const e = sbEnd(i);
+        return e === null || e >= today;
+      });
+    };
+    const sbDates = (i) => {
+      const str = sbClean(i);
+      if (/لم يتم تحديد/.test(str)) return 'لم يتم تحديد الميعاد';
+      const cross = str.match(new RegExp(`(\\d{1,2})\\s*(${AM.join('|')})\\s*[–-]\\s*(\\d{1,2})\\s*(${AM.join('|')})\\s*(\\d{4})`));
+      if (cross) return `${+cross[1]} ${cross[2]} – ${+cross[3]} ${cross[4]} ${cross[5]}`;
+      const re = new RegExp(`(\\d{1,2})\\s*(?:[–-]\\s*(\\d{1,2})\\s*)?(${AM.join('|')})\\s*(\\d{4})`, 'g');
+      const ms = []; let m;
+      while ((m = re.exec(str))) ms.push(m);
+      if (!ms.length) return str.slice(0, 48);
+      const f = ms[0], l = ms[ms.length - 1];
+      const d1 = +f[1], d2 = +(f[2] || f[1]), m1 = f[3], y1 = f[4];
+      const dE = +(l[2] || l[1]), mE = l[3], yE = l[4];
+      if (ms.length === 1) return d1 === d2 ? `${d1} ${m1} ${y1}` : `${d1} – ${d2} ${m1} ${y1}`;
+      if (m1 === mE && y1 === yE) return `${d1} – ${dE} ${mE} ${yE}`;
+      return `${d1} ${m1} – ${dE} ${mE} ${yE}`;
+    };
+    const sbBox = (kind, title, href, label) => {
+      const list = sbShuffle(sbPool(kind), `${sbSeed}-${kind}`).slice(0, 7);
+      const lis = list.map((i) => `<li><div><a href="${url(`/events/${i.slug}/`)}">${esc(i.name)}</a><small>${esc(sbDates(i))}</small></div></li>`).join('');
+      return `<details class="ev-sb-box" open><summary class="ev-sb-h"><h2 class="ev-sb-ht">${esc(title)}</h2></summary><ol class="ev-sb-list">${lis}</ol><a class="ev-sb-more" href="${url(href)}">${esc(label)}</a></details>`;
+    };
+    const sbArts = () => {
+      const list = articles.slice().sort((x, y) => String(y.date || '').slice(0, 10).localeCompare(String(x.date || '').slice(0, 10))).slice(0, 5);
+      const lis = list.map((a) => `<li><div><a href="${url(`/articles/${a.slug}/`)}">${esc(a.title)}</a><small>${esc(String(a.date || '').slice(0, 10))}</small></div></li>`).join('');
+      return `<details class="ev-sb-box" open><summary class="ev-sb-h"><h2 class="ev-sb-ht">أحدث المقالات</h2></summary><ol class="ev-sb-list">${lis}</ol><a class="ev-sb-more" href="${url('/articles/')}">كل المقالات</a></details>`;
+    };
+    const evSidebar = (p) => {
+      const one = (String(p || '').match(/^\/events\/([^/]+)\/$/) || [])[1];
+      const inGulf = /^\/events\/gulf(\/|$)/.test(p || '') || (one && ev.items.some((i) => i.slug === one && gOf(i.group).kind === 'g'));
+      const order = inGulf ? ['gulf', 'eg', 'sport'] : ['eg', 'gulf', 'sport'];
+      const boxes = order.map((k) => k === 'gulf' ? sbBox('gulf', 'أفضل ٧ معارض في الخليج', '/events/gulf/', 'كل معارض الخليج')
+        : k === 'eg' ? sbBox('eg', 'أفضل ٧ معارض في مصر', '/events/exhibitions/', 'كل معارض ومؤتمرات مصر')
+        : sbBox('sport', 'أفضل ٧ بطولات', '/events/championships/', 'كل البطولات')).join('');
+      return `<aside class="ev-sb" aria-label="أفضل الفعاليات">${boxes}${sbArts()}</aside>`;
+    };
+    const sbScript = `<script>(function(){var mq=matchMedia('(min-width:1000px)');function f(){var b=document.querySelectorAll('.ev-sb-box');for(var i=0;i<b.length;i++)b[i].open=mq.matches?true:i===0}f();try{mq.addEventListener('change',f)}catch(e){mq.addListener(f)}})();</script>`;
+    const wrapEv = (inner, p) => `<div class="ev ev-grid"><div class="ev-main">${inner}</div>${evSidebar(p)}${sbScript}</div>`;
     const crumbHtml = (items) => `<p class="ow-crumb">${items.map(([n, u], i) => (i < items.length - 1 ? `<a href="${url(u)}" title="${esc(n)}">${esc(n)}</a>` : esc(n))).join(' / ')}</p>`;
     const evCard = (i) => `<a class="ev-card" href="${url(`/events/${i.slug}/`)}" title="${esc(i.name)}"><b>${esc(i.name)}</b><small>${esc(i.dates)}</small></a>`;
     const secName = (k) => EV_SEC[k][1];
-    const evPage = (p, ttl, dsc, crumbItems, inner, { noindex = false, ld2 = [], heroCrumb = false } = {}) => w(`${p.replace(/^\//, '')}index.html`, head2({ ttl, dsc, p, noindex, ldList: [{ '@context': 'https://schema.org', '@type': 'WebPage', name: ttl, description: dsc, url: SITE + url(p), inLanguage: 'ar-EG' }, crumbs(crumbItems), ...ld2] }) + shell(wrapEv(heroCrumb && inner.startsWith('<div class="ev-hero">') ? inner.replace('</div>', crumbHtml(crumbItems).replace('class="ow-crumb"', 'class="ow-crumb ev-hcrumb"') + '</div>') : crumbHtml(crumbItems) + inner), p, 'ow-wide'));
+    const evPage = (p, ttl, dsc, crumbItems, inner, { noindex = false, ld2 = [], heroCrumb = false } = {}) => w(`${p.replace(/^\//, '')}index.html`, head2({ ttl, dsc, p, noindex, ldList: [{ '@context': 'https://schema.org', '@type': 'WebPage', name: ttl, description: dsc, url: SITE + url(p), inLanguage: 'ar-EG' }, crumbs(crumbItems), ...ld2] }) + shell(wrapEv(heroCrumb && inner.startsWith('<div class="ev-hero">') ? inner.replace('</div>', crumbHtml(crumbItems).replace('class="ow-crumb"', 'class="ow-crumb ev-hcrumb"') + '</div>') : crumbHtml(crumbItems) + inner, p), p, 'ow-wide'));
     const HOME = ['الرئيسية', '/'], EVH = ['الفعاليات', '/events/'];
     const cntX = ev.items.filter((i) => i.kind === 'x' && gOf(i.group).kind !== 'g').length, cntS = ev.items.filter((i) => i.kind === 's').length, cntG = ev.items.filter((i) => gOf(i.group).kind === 'g').length;
     const tagRow = (i) => { const t = evTags(i); return t.length ? `<div class="ow-tags ev-tags">${t.map((x) => `<a class="ow-tag" href="${url(evTagPath(x.slug))}" title="${esc(x.ar)}">${esc(x.ar)}</a>`).join('')}</div>` : ''; };
