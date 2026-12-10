@@ -4165,6 +4165,93 @@
         "tags_en": [
           "Exhibition"
         ]
+      },
+      {
+        "slug": "cardioegypt-2026",
+        "name": "مؤتمر كارديو إيجيبت 2026 – الدورة 53 (CardioEgypt)",
+        "name_en": "CardioEgypt 2026 (53rd edition)",
+        "kind": "x",
+        "group": "g-health",
+        "type": "conf",
+        "dates": "انعقدت في موعدها 10 – 12 فبراير 2026 (الدورة القادمة: 2 – 4 فبراير 2027 حسب الموقع الرسمي، والمكان لم يُعلن بعد)",
+        "date_status": "tbd",
+        "venue": "فندق هيلتون هليوبوليس، القاهرة",
+        "org": "الجمعية المصرية لأمراض القلب (Egyptian Society of Cardiology)",
+        "source_label": "الموقع الرسمي للمؤتمر",
+        "source_url": "https://cardio-egypt.org/",
+        "last_verified": "2026-12-10",
+        "note": "",
+        "image": "",
+        "about": "المؤتمر السنوي الدولي لأمراض القلب اللي بتنظمه الجمعية المصرية لأمراض القلب، وانعقدت دورته الـ53 في فندق هيلتون هليوبوليس بالقاهرة من 10 لـ 12 فبراير 2026 على مدى تلات أيام. المؤتمر بيجمع أطباء القلب من مصر وخارجها في جلسات علمية وورش عمل ومعرض طبي، وموقع المؤتمر الرسمي بيعلن إن النسخة القادمة هتكون 2 – 4 فبراير 2027، والمكان لسه ما اتحددش.",
+        "dates_en": "Was held as scheduled 10 – 12 February 2026 (next edition: 2 – 4 February 2027 per the official website, venue not yet announced)",
+        "venue_en": "Hilton Heliopolis Hotel, Cairo",
+        "org_en": "Egyptian Society of Cardiology",
+        "source_label_en": "Official conference website",
+        "about_en": "The annual international cardiology congress of the Egyptian Society of Cardiology held its 53rd edition at the Hilton Heliopolis Hotel in Cairo from 10 to 12 February 2026 over three days. The congress brings together cardiologists from Egypt and abroad for scientific sessions, workshops and a medical exhibition, and the official conference website announces the next edition for 2 – 4 February 2027, with the venue not yet announced.",
+        "tags": [
+          "مؤتمر"
+        ],
+        "tags_en": [
+          "Conference"
+        ]
+      },
+      {
+        "slug": "egypt-infrastructure-expo-2027",
+        "name": "معرض مصر للبنية التحتية 2027 (Egypt Infrastructure Expo)",
+        "name_en": "Egypt Infrastructure Expo 2027",
+        "kind": "x",
+        "group": "g-build",
+        "type": "trade",
+        "dates": "14 – 16 يونيو 2027",
+        "date_status": "confirmed",
+        "venue": "مركز مصر للمعارض الدولية (EIEC)، القاهرة الجديدة",
+        "org": "دي إم جي إيفنتس (dmg events)",
+        "source_label": "الموقع الرسمي للمعرض",
+        "source_url": "https://www.egyptinfrastructureexpo.com/",
+        "last_verified": "2026-12-10",
+        "note": "",
+        "image": "",
+        "about": "معرض متخصص في البنية التحتية والمرافق ومشروعات البناء، وبيتقام على تلات أيام في مركز مصر للمعارض الدولية بالقاهرة الجديدة من 14 لـ 16 يونيو 2027. الدورة التالتة منه انعقدت برعاية دولة رئيس مجلس الوزراء الدكتور مصطفى مدبولي وبمشاركة الهيئة الهندسية للقوات المسلحة ووزارة الإسكان والمرافق والمجتمعات العمرانية، وجمعت أكتر من 60 علامة محلية ودولية في 6 قطاعات، وحضرها أكتر من 20 ألف متخصص، واتعملت في نفس الموعد مع الدورة السابعة من معرض Big 5 Construct Egypt. التنظيم من dmg events.",
+        "dates_en": "14 – 16 June 2027",
+        "venue_en": "Egypt International Exhibition Center (EIEC), New Cairo",
+        "org_en": "dmg events",
+        "source_label_en": "Official exhibition website",
+        "about_en": "An exhibition dedicated to infrastructure, utilities and construction projects, running over three days at the Egypt International Exhibition Center in New Cairo from 14 to 16 June 2027. Its third edition was held under the patronage of Prime Minister Dr Mostafa Madbouly, with the support of the Egyptian Armed Forces Engineering Authority and the Ministry of Housing, Utilities and Urban Communities; it brought together more than 60 local and international brands across 6 sectors, drew more than 20,000 industry professionals, and ran alongside the 7th edition of Big 5 Construct Egypt. Organized by dmg events.",
+        "tags": [
+          "معرض"
+        ],
+        "tags_en": [
+          "Exhibition"
+        ]
+      },
+      {
+        "slug": "metal-steel-egypt-2027",
+        "name": "معرض ميتال آند ستيل مصر 2027 – الدورة 15 (Metal & Steel)",
+        "name_en": "Metal & Steel Egypt 2027 (15th edition)",
+        "kind": "x",
+        "group": "g-industry",
+        "type": "trade",
+        "dates": "4 – 6 سبتمبر 2027",
+        "date_status": "confirmed",
+        "venue": "مركز مصر للمعارض الدولية (EIEC)، القاهرة الجديدة",
+        "org": "Arabian German Exhibitions (AGEX)",
+        "source_label": "الموقع الرسمي للمعرض",
+        "source_url": "https://www.metalsteelegy.com/",
+        "last_verified": "2026-12-10",
+        "note": "",
+        "image": "",
+        "about": "المعرض المتخصص في الصلب وتشكيل المعادن والمواسير والأسلاك والكابلات والأعمال المعدنية في الشرق الأوسط وشمال أفريقيا، وبيتقام على تلات أيام في مركز مصر للمعارض الدولية بالقاهرة الجديدة من 4 لـ 6 سبتمبر 2027 في دورته الـ15. بيتقام في نفس الموعد مع معارض Tube وWire وMETEC وGIFA، فبيجمع سلسلة قيمة المعادن الثقيلة في مكان واحد. التنظيم من Arabian German Exhibitions.",
+        "dates_en": "4 – 6 September 2027",
+        "venue_en": "Egypt International Exhibition Center (EIEC), New Cairo",
+        "org_en": "Arabian German Exhibitions (AGEX)",
+        "source_label_en": "Official exhibition website",
+        "about_en": "An exhibition for steel, steel fabrication, tube, wire, cable and metal works across the Middle East and North Africa, running over three days at the Egypt International Exhibition Center in New Cairo from 4 to 6 September 2027 in its 15th edition. It runs alongside Tube, Wire, METEC and GIFA, bringing the heavy metals value chain together in one place. Organized by Arabian German Exhibitions.",
+        "tags": [
+          "معرض"
+        ],
+        "tags_en": [
+          "Exhibition"
+        ]
       }
     ]
   }
