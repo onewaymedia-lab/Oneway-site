@@ -327,6 +327,7 @@ function buildLang(lang) {
   const desc = seo.description || d.hero.text;
   const share = abs(seo.shareImage || '');
   const realSocials = d.socials.filter((x) => x.url && !/[\[\]]/.test(x.url));
+  const SIDEBAR_SCRIPT = `<script>(function(){var mq=matchMedia('(min-width:1000px)');function f(){var b=document.querySelectorAll('.ev-sb-box:not(.ev-sb-soc-box)');for(var i=0;i<b.length;i++)b[i].open=mq.matches?true:i===0}f();try{mq.addEventListener('change',f)}catch(e){mq.addListener(f)}})();(function(){var a=document.querySelector('.ow-aside')||document.querySelector('.ev-sb');if(!a)return;var r=a.querySelector('.sb-range'),s=a.querySelector('.sb-stick');if(!r||!s)return;var hero=document.querySelector('.ow-cover')||document.querySelector('.ev-hero');function fit(){if(window.innerWidth<1000){r.style.height='';return}var at=a.getBoundingClientRect().top+window.pageYOffset;var hb=hero?hero.getBoundingClientRect().bottom+window.pageYOffset:at;var d=Math.max(0,Math.round(hb-at));r.style.height=(d+s.offsetHeight)+'px'}fit();window.addEventListener('load',fit);window.addEventListener('resize',fit);if(window.ResizeObserver&&hero){try{new ResizeObserver(fit).observe(hero)}catch(e){}}})();</script>`;
   const logoOk = fileOk(d.logo && d.logo.image);
   const logo = logoOk ? `<img class="ow-logo" src="${esc(d.logo.image)}" alt="${esc(d.logo.alt || s.logoAlt)}" height="56">` : `<span class="ow-wordmark">${esc(s.brand)}</span>`;
 
@@ -491,6 +492,7 @@ ${menuJs}
 `;
   const crumbs = (items) => ({ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: items.map((x, i) => ({ '@type': 'ListItem', position: i + 1, name: x[0], item: SITE + url(x[1]) })) });
 
+  let sideBar = null;
   // ----- home -----
   const home = `${head2({ ttl: title, dsc: desc, p: '/', image: seo.shareImage || '', ldList: [ld, ...videoLd] }).replace('</head>', '</head>')}
 <body>
@@ -742,6 +744,7 @@ ${menuJs}
       if (path === '/events/') sbUpcoming(8).forEach((i) => out.add(i.slug));
       return out;
     };
+    const socialSbBox = realSocials.length ? `<details class="ev-sb-box ev-sb-soc-box" open><summary class="ev-sb-h"><h2 class="ev-sb-ht">${s.followUs}</h2></summary><div class="ow-side-social ev-sb-soc">${realSocials.map((x) => { const ic = iconFor(x.url); return `<a class="ow-side-soc" ${ext(x.url)}><span class="ow-side-ic" style="background:${BRAND[ic] || BRAND.link}${ic === 'x' ? ';border:1px solid #555' : ''}">${SOCIAL_ICONS[ic]}</span><span>${esc(x.name)}</span></a>`; }).join('')}</div></details>` : '';
     const sbBox = (kind, title, href, label, excl, per = 7) => {
       const list = sbShuffle(sbPool(kind).filter((i) => !excl.has(i.slug)), `${sbSeed}-${kind}`).slice(0, per);
       if (!list.length) return '';
@@ -763,15 +766,18 @@ ${menuJs}
         : k === 'eg' ? sbBox('eg', `أفضل ${arNum(per)} معارض في مصر`, '/events/exhibitions/', 'كل معارض ومؤتمرات مصر', excl, per)
         : sbBox('sport', `أفضل ${arNum(per)} بطولات`, '/events/championships/', 'كل البطولات', excl, per)).join('');
       const arts = opts.articles === false ? '' : sbArts(per);
-      return `<aside class="ev-sb" aria-label="أفضل الفعاليات"><div class="sb-range"><div class="sb-stick">${opts.articles === 'first' ? arts + boxes : boxes + arts}</div></div></aside>`;
+      const soc = opts.social === false ? '' : socialSbBox;
+      return `<aside class="ev-sb" aria-label="أفضل الفعاليات"><div class="sb-range"><div class="sb-stick">${soc}${opts.articles === 'first' ? arts + boxes : boxes + arts}</div></div></aside>`;
     };
-    const sbScript = `<script>(function(){var mq=matchMedia('(min-width:1000px)');function f(){var b=document.querySelectorAll('.ev-sb-box');for(var i=0;i<b.length;i++)b[i].open=mq.matches?true:i===0}f();try{mq.addEventListener('change',f)}catch(e){mq.addListener(f)}})();(function(){var a=document.querySelector('.ow-aside')||document.querySelector('.ev-sb');if(!a)return;var r=a.querySelector('.sb-range'),s=a.querySelector('.sb-stick');if(!r||!s)return;var hero=document.querySelector('.ow-cover')||document.querySelector('.ev-hero');function fit(){if(window.innerWidth<1000){r.style.height='';return}var at=a.getBoundingClientRect().top+window.pageYOffset;var hb=hero?hero.getBoundingClientRect().bottom+window.pageYOffset:at;var d=Math.max(0,Math.round(hb-at));r.style.height=(d+s.offsetHeight)+'px'}fit();window.addEventListener('load',fit);window.addEventListener('resize',fit);if(window.ResizeObserver&&hero){try{new ResizeObserver(fit).observe(hero)}catch(e){}}})();</script>`;
+    const sbScript = SIDEBAR_SCRIPT;
+    sideBar = (p, o) => evSidebar(p, o) + sbScript;
+    sideBar = (p, o) => evSidebar(p, o) + sbScript;
     const wrapEv = (inner, p) => `<div class="ev ev-grid"><div class="ev-main">${inner}</div>${evSidebar(p)}${sbScript}</div>`;
     // article pages: three event boxes of 5 under "أحدث المقالات"
     for (const a of articles) {
       const f = path.join(outDir, `articles/${a.slug}/index.html`);
       if (!fs.existsSync(f)) continue;
-      const boxes = evSidebar(`/articles/${a.slug}/`, { articles: false, per: 7 }).replace('<aside class="ev-sb"', '<div class="ev-sb ev-sb-static"').replace('</aside>', '</div>') + sbScript;
+      const boxes = evSidebar(`/articles/${a.slug}/`, { articles: false, per: 7, social: false }).replace('<aside class="ev-sb"', '<div class="ev-sb ev-sb-static"').replace('</aside>', '</div>') + sbScript;
       fs.writeFileSync(f, fs.readFileSync(f, 'utf8').replace('<span data-evside="1"></span>', boxes));
     }
     // /articles/ gets the three event boxes (no "latest articles" box on that page)
@@ -865,6 +871,16 @@ ${menuJs}
     const crumbHtml = (list) => `<p class="ow-crumb">${list.map(([n, u], k) => (k < list.length - 1 ? `<a href="${url(u)}" title="${esc(n)}">${esc(n)}</a>` : esc(n))).join(' / ')}</p>`;
     const evPage = (p, ttl, dsc, crumbItems, inner, { noindex = false, heroCrumb = false } = {}) => w(`${p.replace(/^\//, '')}index.html`, head2({ ttl, dsc, p, noindex, ldList: [{ '@context': 'https://schema.org', '@type': 'WebPage', name: ttl, description: dsc, url: SITE + url(p), inLanguage: 'en' }, crumbs(crumbItems)] }) + shell(`<div class="ev">${heroCrumb && inner.startsWith('<div class="ev-hero">') ? inner.replace('</div>', crumbHtml(crumbItems).replace('class="ow-crumb"', 'class="ow-crumb ev-hcrumb"') + '</div>') : crumbHtml(crumbItems) + inner}</div>`, p, 'ow-wide'));
     const card = (i) => `<a class="ev-card" href="${url(`/events/${i.slug}/`)}" title="${esc(i.name_en)}"><b>${esc(i.name_en)}</b><small>${esc(i.dates_en)}</small></a>`;
+    const sbEnBox = (kind, title, href, label, per = 7) => {
+      const pool = its.filter((i) => kind === 'gulf' ? gOf(i.group).kind === 'g' : kind === 'sport' ? i.kind === 's' : (i.kind === 'x' && gOf(i.group).kind !== 'g'));
+      const list = pool.slice(0, per);
+      if (!list.length) return '';
+      const lis = list.map((i) => `<li><div><a href="${url(`/events/${i.slug}/`)}" title="${esc(i.name_en)}">${esc(i.name_en)}</a><small>${esc(i.dates_en)}</small></div></li>`).join('');
+      return `<details class="ev-sb-box" open><summary class="ev-sb-h"><h2 class="ev-sb-ht">${esc(title)}</h2></summary><ol class="ev-sb-list">${lis}</ol><a class="ev-sb-more" href="${url(href)}" title="${esc(label)}">${esc(label)}</a></details>`;
+    };
+    const sbEnSocial = realSocials.length ? `<details class="ev-sb-box ev-sb-soc-box" open><summary class="ev-sb-h"><h2 class="ev-sb-ht">Follow us</h2></summary><div class="ow-side-social ev-sb-soc">${realSocials.map((x) => { const ic = iconFor(x.url); return `<a class="ow-side-soc" ${ext(x.url)}><span class="ow-side-ic" style="background:${BRAND[ic] || BRAND.link}${ic === 'x' ? ';border:1px solid #555' : ''}">${SOCIAL_ICONS[ic]}</span><span>${esc(x.name)}</span></a>`; }).join('')}</div></details>` : '';
+    const evSidebarEn = () => `<aside class="ev-sb" aria-label="Top events">${sbEnSocial}${sbEnBox('eg', 'Top 7 exhibitions in Egypt', '/events/exhibitions/', 'All Egypt exhibitions')}${sbEnBox('gulf', 'Top 7 exhibitions in the Gulf', '/events/gulf/', 'All Gulf exhibitions')}${sbEnBox('sport', 'Top 7 championships', '/events/championships/', 'All championships')}</aside>`;
+    sideBar = (p, o) => evSidebarEn() + SIDEBAR_SCRIPT;
     const waLink = (msg) => esc(`https://wa.me/${d.settings.whatsapp}?text=` + encodeURIComponent(msg));
     const HOME = ['Home', '/'], EVH = ['Events', '/events/'];
     const cnt = (k) => its.filter((i) => gOf(i.group).kind === k).length;
@@ -912,7 +928,9 @@ ${menuJs}
   // ----- tag archive pages -----
   for (const [tg, list] of tagMapOf(articles)) {
     const tp = `/tags/${encodeURIComponent(tslug(tg))}/`;
-    w(`tags/${tslug(tg)}/index.html`, head2({ ttl: `${s.tagged}: ${tg} | ${s.brand}`, dsc: `${tg} - ${s.taggedDesc}`, p: tp, ldList: [crumbs([[s.home, '/'], [s.articles, '/articles/'], [tg, tp]])] }) + shell(`<p class="ow-crumb"><a href="${url('/')}" title="${s.home}">${s.home}</a> / <a href="${url('/articles/')}" title="${s.articles}">${s.articles}</a></p><h1>${s.tagged}: ${esc(tg)}</h1><div class="ow-grid">${list.map(artCard).join('')}</div><p><a class="ow-link" href="${url('/articles/')}">${s.allArticles}</a></p>`, tp));
+    const tagBody = `<p class="ow-crumb"><a href="${url('/')}" title="${s.home}">${s.home}</a> / <a href="${url('/articles/')}" title="${s.articles}">${s.articles}</a></p><h1>${s.tagged}: ${esc(tg)}</h1><div class="ow-grid ow-g${Math.min(list.length, 3)}">${list.map(artCard).join('')}</div><p><a class="ow-link" href="${url('/articles/')}">${s.allArticles}</a></p>`;
+    const tagSb = sideBar ? sideBar(tp, { articles: false }) : '';
+    w(`tags/${tslug(tg)}/index.html`, head2({ ttl: `${s.tagged}: ${tg} | ${s.brand}`, dsc: `${tg} - ${s.taggedDesc}`, p: tp, ldList: [crumbs([[s.home, '/'], [s.articles, '/articles/'], [tg, tp]])] }) + shell(tagSb ? `<div class="sb-grid"><div class="ev-main">${tagBody}</div>${tagSb}</div>` : tagBody, tp, tagSb ? 'ow-wide' : ''));
   }
 
   for (const p of PATHS[lang]) {

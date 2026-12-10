@@ -176,7 +176,7 @@ html[data-theme="light"] .ow-social a:hover .ow-si, html[data-theme="light"] .ow
 .ow-btn2 { display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 24px; border: 1.5px solid #5a5a5a; color: #fff; font-weight: 600; font-size: 17px; border-radius: 999px; text-decoration: none; background: transparent; }
 .ow-btn2:hover { border-color: var(--ow-red, #e11d2e); }
 @media (max-width: 719px) { html[lang="en"] .ow-cta { flex-wrap: nowrap; gap: 8px; } html[lang="en"] .ow-cta .ow-btn, html[lang="en"] .ow-cta .ow-btn2 { padding: 0 14px; font-size: 15px; white-space: nowrap; } }
-@media (max-width: 380px) { .ow-top { gap: 6px; padding: 10px 12px; } .ow-top .ow-logo, .ow-top img { max-height: 38px; width: auto; } .ow-menu summary { padding: 0 10px; font-size: 14px; } .ow-lang { padding: 0 10px; } }
+@media (max-width: 430px) { .ow-top { gap: 6px; padding: 10px 12px; } .ow-top .ow-logo, .ow-top img { max-height: 38px; width: auto; } .ow-menu summary { padding: 0 10px; font-size: 14px; } .ow-lang { padding: 0 10px; } }
 html[lang="en"] body, html[lang="en"] button, html[lang="en"] summary, html[lang="en"] .ow-btn, html[lang="en"] .ow-btn2, html[lang="en"] .ow-lang { font-family: 'Poppins', 'IBM Plex Sans Arabic', 'Segoe UI', system-ui, sans-serif; }
 html[lang="en"] body * { font-family: 'Poppins', 'IBM Plex Sans Arabic', 'Segoe UI', system-ui, sans-serif; }
 .ow-vgrid { grid-template-columns: 1fr; }
@@ -362,6 +362,16 @@ a.ow-tag:hover { background: var(--ow-red, #e11d2e); color: #fff !important; bor
 @media (min-width: 960px) {
   .ow-page.ow-wide .ow-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; }
   .ow-page.ow-wide .ow-grid .ow-art img { aspect-ratio: 16 / 9; object-fit: cover; }
+}
+
+/* tag archives: cards fill the row, so a short archive never leaves dead columns */
+@media (min-width: 960px) {
+  .ow-page.ow-wide .ow-grid.ow-g1 { grid-template-columns: minmax(0, 1fr); }
+  .ow-page.ow-wide .ow-grid.ow-g2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .ow-page.ow-wide .ow-grid.ow-g1 > .ow-card.ow-art:has(.ow-art-i) { display: grid; grid-template-columns: minmax(0, 1.12fr) minmax(0, 1fr); grid-template-rows: auto auto; column-gap: 24px; align-items: start; align-content: center; }
+  .ow-page.ow-wide .ow-grid.ow-g1 > .ow-card.ow-art:has(.ow-art-i) .ow-art-i { grid-column: 1; grid-row: 1 / span 2; }
+  .ow-page.ow-wide .ow-grid.ow-g1 > .ow-card.ow-art:has(.ow-art-i) h3 { grid-column: 2; grid-row: 1; }
+  .ow-page.ow-wide .ow-grid.ow-g1 > .ow-card.ow-art:has(.ow-art-i) p { grid-column: 2; grid-row: 2; }
 }
 
 @media (min-width: 720px) {
@@ -860,3 +870,14 @@ html[data-theme="light"] .ev-card:hover b, html[data-theme="light"] .ev-card:foc
   .ow-art-i img, .ev-card-im img, .ow-card.ow-art, .ev-card { transition: none; }
   .ow-card.ow-art:hover .ow-art-i img, .ow-card.ow-art:focus-visible .ow-art-i img, .ev-card.ev-card-i:hover .ev-card-im img { transform: none; }
 }
+/* social box inside the listing sidebars */
+.ev-sb-soc { padding: 12px 14px 14px; }
+/* two-column layout for the home and tag pages, same as the events pages */
+.sb-grid { display: block; width: 100%; }
+@media (min-width: 1000px) {
+  .sb-grid { display: grid; grid-template-columns: minmax(0,1fr) 320px; gap: 28px; align-items: start; }
+  .sb-grid .ev-sb { margin-top: 0; }
+}
+.sb-grid .ev-sb-list a { color: var(--ow-ink); text-decoration: none; font-size: 15px; line-height: 1.55; display: block; }
+.sb-grid .ev-sb-list a:hover { color: #ff5a67; }
+.sb-grid .ev-sb-more { color: var(--ow-gold); }
