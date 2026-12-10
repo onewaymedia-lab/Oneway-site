@@ -17,8 +17,9 @@ const S = {
     phone: 'التليفون', whatsapp: 'واتساب', address: 'العنوان', email: 'الإيميل', openMap: 'افتح اللوكيشن', map: 'اللوكيشن',
     talkWa: 'كلمنا على واتساب', ready: 'جاهزين نرد عليك.', readyWa: 'جاهزين نرد عليك على واتساب.',
     addYt: 'ضيف لينك يوتيوب من اللوحة', watchFb: 'شاهد على فيسبوك', viewShot: 'مشاهدة', watchDr: 'شاهد على جوجل درايف', revDef: 'رأي عميل', photoHere: 'مكان الصور', defVideo: 'فيديو من ون واي ميديا', ytTitle: 'فيديو', lbOpen: 'كبّر الصورة', lbClose: 'اقفل', lbNext: 'الصورة اللي بعدها', lbPrev: 'الصورة اللي قبلها', lbOf: 'من', menu: 'القائمة', mServices: 'خدماتنا', mWork: 'من شغلنا', mPackages: 'الباقات', workAlt: ' - ون واي ميديا',
-    artTitle: 'مقالات ونصايح', artHead: 'مقالات ونصايح عن البث المباشر والتصوير | ون واي ميديا',
-    artDesc: 'مقالات ونصايح عملية عن البث المباشر وتصوير الفيديو والتصوير الفوتوغرافي في مصر من ون واي ميديا.', artEmpty: 'هننزل مقالات ونصايح جديدة قريباً.',
+    artTitle: 'مقالات ونصائح في التصوير', artHead: 'مقالات ونصائح في التصوير | ون واي ميديا',
+    artDesc: 'نصائح عملية في التصوير وتغطية الفعاليات: المؤتمرات والمعارض والبطولات في مصر والخليج، من واقع شغلنا في ون واي ميديا.', artEmpty: 'هننزل مقالات ونصايح جديدة قريباً.',
+    artIntro: 'هنا بنكتب عن تصوير وتغطية الفعاليات من واقع شغلنا في المؤتمرات والمعارض والبطولات: نصائح عملية للتحضير قبل اليوم، وإدارة التصوير والبث المباشر في اليوم نفسه، وتسليم المحتوى بعده.',
     faqHead: 'الأسئلة الشائعة | ون واي ميديا', faqDesc: 'إجابات على أسئلة العملاء عن الأسعار ومدة التسليم ومناطق التغطية وطريقة الحجز مع ون واي ميديا.',
     floatWa: 'واتساب', toTop: 'للأعلى', logoAlt: 'شعار ون واي ميديا', defTitle: 'ون واي ميديا',
     latestArt: 'أحدث المقالات', prevArt: 'المقال السابق', nextArt: 'المقال التالي', shareArt: 'شارك المقال',
@@ -70,7 +71,9 @@ const ICONS = {
   video: '<svg viewBox="0 0 24 24"><rect x="2.5" y="6" width="13" height="12" rx="2.5"/><path d="M15.5 10.5l6-3.5v10l-6-3.5z"/></svg>',
   photo: '<svg viewBox="0 0 24 24"><path d="M3 8.5A2.5 2.5 0 0 1 5.5 6h2l1.6-2h5.8L16.5 6h2A2.5 2.5 0 0 1 21 8.5v9a2.5 2.5 0 0 1-2.5 2.5h-13A2.5 2.5 0 0 1 3 17.5z"/><circle cx="12" cy="13" r="3.8"/></svg>',
 };
-const mdInline = (s) => esc(s).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>').replace(/\[([^\]]+)\]\((https?:[^)\s]+)\)/g, '<a href="$2" rel="noopener">$1</a>');
+const mdInline = (s) => esc(s).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
+  .replace(/\[([^\]]+)\]\((https?:[^)\s]+)\)/g, '<a href="$2" rel="nofollow noopener noreferrer" target="_blank">$1</a>')
+  .replace(/\[([^\]]+)\]\((\/[^)\s]*)(?:\s+&quot;([^)]*?)&quot;)?\)/g, (m, txt, href, ti) => `<a href="${href}"${ti ? ` title="${ti}"` : ''}>${txt}</a>`);
 const md = (src) => {
   const out = []; let list = []; let hn = 0;
   const flush = () => { if (list.length) { out.push('<ul>' + list.map((x) => `<li>${mdInline(x)}</li>`).join('') + '</ul>'); list = []; } };
@@ -170,7 +173,7 @@ const evNavHtml = (arr, k, { url, esc, nm, dt, lp, ln, rtl }) => { const pv = ar
 const bdiLatin = (s) => s.replace(/\(([^()]*[A-Za-z][^()]*)\)/g, '<bdi dir="ltr">($1)</bdi>');
 const shortLabel = (s) => s.replace(/\s*\([^()]*[A-Za-z][^()]*\)\s*/g, ' ').replace(/\s+/g, ' ').trim();
 const artSecChips = (a, p) => String(a.body || '').split('\n').filter((l) => /^##\s+/.test(l)).slice(0, 5).map((l, i) => ({ href: `${p}#sec-${i + 1}`, name: l.replace(/^##\s+/, '').replace(/\*\*/g, '').replace(/\[([^\]]+)\]\([^)]*\)/g, '$1') }));
-const alsoSearchHtml = (label, rows, { url, esc }) => { const seen = new Set(); const uniq = rows.filter((r) => (seen.has(r.href) ? false : (seen.add(r.href), true))).slice(0, 5); return uniq.length ? `<section class="ow-alsos"><h3 class="ow-alsos-h">${label}</h3><div class="ow-pills">${uniq.map((r) => `<a href="${url(r.href)}">${bdiLatin(esc(shortLabel(r.name)))}</a>`).join('')}</div></section>` : ''; };
+const alsoSearchHtml = (label, rows, { url, esc }) => { const seen = new Set(); const uniq = rows.filter((r) => (seen.has(r.href) ? false : (seen.add(r.href), true))).slice(0, 5); return uniq.length ? `<section class="ow-alsos"><h3 class="ow-alsos-h">${label}</h3><div class="ow-pills">${uniq.map((r) => `<a href="${url(r.href)}" title="${esc(r.name)}">${bdiLatin(esc(shortLabel(r.name)))}</a>`).join('')}</div></section>` : ''; };
 const evOf = (d) => { const r = evOf0(d); return r ? { groups: r.groups, items: evSorted(r.items) } : r; };
 const evOkEn = (ev) => { const gs = ev.groups.filter((g) => g.name_en && g.desc_en); const its = ev.items.filter((i) => i.about_en && i.dates_en && i.name_en && gs.some((g) => g.id === i.group)); return { gs, its }; };
 const evPathsEn = (ev) => { const { gs, its } = evOkEn(ev); if (!its.length) return []; const out = ['/events/', '/events/exhibitions/', '/events/championships/']; if (its.some((i) => gs.some((g) => g.id === i.group && g.kind === 'g'))) out.push('/events/gulf/'); for (const g of gs) { if (g.kind !== 'g' && its.filter((i) => i.group === g.id).length >= 3) out.push(`/events/${EV_SEC[g.kind][0]}/${g.slug}/`); } for (const i of its) out.push(`/events/${i.slug}/`); for (const sg of new Set(its.flatMap((i) => evTags(i).filter((t) => t.en).map((t) => t.slug)))) out.push(evTagPath(sg)); return out; };
@@ -412,7 +415,7 @@ function buildLang(lang) {
     ((albums.length || ringHtml) ? `<h3 class="ow-big">${picsHead}</h3>${ringHtml}${albums.length ? `<div class="ow-albums">${albums.join('')}</div>` : ''}` : '');
 
   const tagChips = (a) => artTags(a).map((tg) => `<a class="ow-tag" href="${url(`/tags/${encodeURIComponent(tslug(tg))}/`)}" title="${esc(tg)}">${esc(tg)}</a>`).join('');
-  const artCard = (a) => `<a class="ow-card ow-art" href="${url(`/articles/${a.slug}/`)}">${a.cover ? `<img src="${esc(a.cover)}" alt="${esc(a.title)}" loading="lazy" decoding="async" width="640" height="360">` : ''}<h3>${esc(a.title)}</h3><p>${esc(a.description)}</p></a>`;
+  const artCard = (a) => `<a class="ow-card ow-art" href="${url(`/articles/${a.slug}/`)}" title="${esc(a.title)}">${a.cover ? `<img src="${esc(a.cover)}" alt="${esc(a.title)}" loading="lazy" decoding="async" width="640" height="360">` : ''}<h3>${esc(a.title)}</h3><p>${esc(a.description)}</p></a>`;
   const articlesSec = articles.length ? sec('ow-alt', 'articles', t.articles || s.artTitle, `<div class="ow-grid">${articles.slice(0, 3).map(artCard).join('')}</div><p><a class="ow-link" href="${url('/articles/')}">${s.allArticles}</a></p>`) : '';
 
   const clientItem = (c) => c.logo ? `<div class="ow-logo-i"><img src="${esc(c.logo)}" alt="${esc(c.name)}" loading="lazy" decoding="async"></div>` : `<div class="ow-logo-i ow-logo-ph"><span>${esc(c.name)}</span></div>`;
@@ -545,14 +548,49 @@ ${menuJs}
 
   // ----- articles -----
   const pubLd = { '@type': 'Organization', name: s.brand, url: SITE + url('/'), ...(logoOk ? { logo: { '@type': 'ImageObject', url: abs(d.logo.image) } } : {}) };
-  w('articles/index.html', head2({ ttl: s.artHead, dsc: s.artDesc, p: '/articles/', ldList: [crumbs([[s.home, '/'], [s.articles, '/articles/']])] }) + shell(`<h1>${s.artTitle}</h1>${articles.length ? `<h2 class="ow-cat">${s.latestArt}</h2><div class="ow-grid">${articles.map(artCard).join('')}</div>` : `<p class="ow-meta">${s.artEmpty}</p>`}`, '/articles/', 'ow-wide'));
+  // articles list: 12 per page on every screen size, numbered pages after that
+  const ART_PER = 12;
+  const artPageCount = Math.max(1, Math.ceil(articles.length / ART_PER));
+  const artPagePath = (n) => (n <= 1 ? '/articles/' : `/articles/page/${n}/`);
+  const artPager = (n) => {
+    if (artPageCount < 2) return '';
+    const nums = [];
+    for (let k = 1; k <= artPageCount; k++) nums.push(k === n ? `<span class="ow-pg is-on" aria-current="page">${k}</span>` : `<a class="ow-pg" href="${url(artPagePath(k))}">${k}</a>`);
+    const prev = n > 1 ? `<a class="ow-pg ow-pg-nav" href="${url(artPagePath(n - 1))}" rel="prev">${lang === 'ar' ? 'السابق' : 'Previous'}</a>` : '';
+    const next = n < artPageCount ? `<a class="ow-pg ow-pg-nav" href="${url(artPagePath(n + 1))}" rel="next">${lang === 'ar' ? 'التالي' : 'Next'}</a>` : '';
+    return `<nav class="ow-pager" aria-label="${lang === 'ar' ? 'صفحات المقالات' : 'Article pages'}">${prev}${nums.join('')}${next}</nav>`;
+  };
+  // date + reading time on the list cards (home page cards stay as they are)
+  const AR_MON = ['يناير', 'فبراير', 'مارس', 'أبريل', 'مايو', 'يونيو', 'يوليو', 'أغسطس', 'سبتمبر', 'أكتوبر', 'نوفمبر', 'ديسمبر'];
+  const artDateTxt = (d) => {
+    const m = String(d || '').match(/^(\d{4})-(\d{2})-(\d{2})/);
+    if (!m) return String(d || '');
+    return lang === 'ar' ? `${+m[3]} ${AR_MON[+m[2] - 1]} ${m[1]}` : `${+m[3]} ${['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'][+m[2] - 1]} ${m[1]}`;
+  };
+  const artMins = (a) => Math.max(1, Math.ceil(String(a.body || '').split(/\s+/).filter(Boolean).length / 180));
+  const artCardM = (a) => {
+    const m = artMins(a), dt = artDateTxt(a.date);
+    const rt = lang === 'ar' ? (m === 1 ? 'دقيقة قراءة' : m === 2 ? 'دقيقتين قراءة' : `${m} دقايق قراءة`) : `${m} min read`;
+    return `<a class="ow-card ow-art" href="${url(`/articles/${a.slug}/`)}" title="${esc(a.title)}">${a.cover ? `<img src="${esc(a.cover)}" alt="${esc(a.title)}" loading="lazy" decoding="async" width="640" height="360">` : ''}<h3>${esc(a.title)}</h3><p>${esc(a.description)}</p><span class="ow-card-meta">${dt ? `${esc(dt)} · ` : ''}${esc(rt)}</span></a>`;
+  };
+  const artListPage = (n, sidebar, script) => {
+    const slice = articles.slice((n - 1) * ART_PER, n * ART_PER);
+    const listLd = slice.length ? { '@context': 'https://schema.org', '@type': 'ItemList', inLanguage: lang, itemListElement: slice.map((x, k) => ({ '@type': 'ListItem', position: k + 1, url: SITE + url(`/articles/${x.slug}/`), name: x.title })) } : null;
+    const intro = n === 1 && s.artIntro ? `<p class="ow-artintro">${esc(s.artIntro)}</p>` : '';
+    const inner = `<h1>${s.artTitle}</h1>${intro}${slice.length ? `${n === 1 ? `<h2 class="ow-cat">${s.latestArt}</h2>` : ''}<div class="ow-grid">${slice.map(artCardM).join('')}</div>${artPager(n)}` : `<p class="ow-meta">${s.artEmpty}</p>`}`;
+    const ttl = n > 1 ? `${s.artTitle} - ${lang === 'ar' ? 'صفحة' : 'page'} ${n} | ${s.brand}` : s.artHead;
+    return head2({ ttl, dsc: s.artDesc, p: artPagePath(n), ldList: [crumbs([[s.home, '/'], [s.articles, '/articles/']]), ...(listLd ? [listLd] : [])] })
+      + (sidebar ? shell(`<div class="ev ev-grid ev-art"><div class="ev-main">${inner}</div>${sidebar}${script || ''}</div>`, artPagePath(n), 'ow-wide') : shell(inner, artPagePath(n), 'ow-wide'));
+  };
+  // Arabic gets its sidebar further down, once the events helpers exist
+  if (!(lang === 'ar' && evOf(d))) for (let n = 1; n <= artPageCount; n++) w(artPagePath(n).replace(/^\//, '') + 'index.html', artListPage(n, '', ''));
   for (const a of articles) {
     const p = `/articles/${a.slug}/`;
     const ld2 = { '@context': 'https://schema.org', '@type': 'Article', headline: a.title, description: a.description, inLanguage: lang, mainEntityOfPage: SITE + url(p), datePublished: artDate(a), dateModified: artDate(a), author: pubLd, publisher: pubLd, ...(a.cover ? { image: abs(a.cover) } : {}) };
     const ai = articles.findIndex((x) => x.slug === a.slug);
     const chevR = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>';
     const chevL = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>';
-    const navCard = (x, label, chev, chevFirst) => `<a class="ow-anav" href="${url(`/articles/${x.slug}/`)}"><span class="ow-anav-h">${chevFirst ? chev : ''}<span>${label}</span>${chevFirst ? '' : chev}</span>${x.cover ? `<img src="${esc(x.cover)}" alt="" loading="lazy" decoding="async">` : `<span class="ow-anav-n">${ICONS.photo}</span>`}<span class="ow-anav-t">${esc(x.title)}</span></a>`;
+    const navCard = (x, label, chev, chevFirst) => `<a class="ow-anav" href="${url(`/articles/${x.slug}/`)}" title="${esc(x.title)}"><span class="ow-anav-h">${chevFirst ? chev : ''}<span>${label}</span>${chevFirst ? '' : chev}</span>${x.cover ? `<img src="${esc(x.cover)}" alt="${esc(x.title)}" loading="lazy" decoding="async">` : `<span class="ow-anav-n">${ICONS.photo}</span>`}<span class="ow-anav-t">${esc(x.title)}</span></a>`;
     const shareUrl = `${SITE}${url(p)}`;
     const encU = encodeURIComponent(shareUrl);
     const shareBtns = [
@@ -567,16 +605,16 @@ ${menuJs}
     const aTags = artTags(a);
     const related = aTags.length ? articles.filter((x) => x.slug !== a.slug && artTags(x).some((tg) => aTags.includes(tg))).slice(0, 4) : [];
     const latest = articles.filter((x) => x.slug !== a.slug && !related.includes(x)).slice(0, 5);
-    const sideList = (list) => `<ul class="ow-latest-list">${list.map((x) => `<li><a href="${url(`/articles/${x.slug}/`)}">${esc(x.title)}</a></li>`).join('')}</ul>`;
+    const sideList = (list) => `<ul class="ow-latest-list">${list.map((x) => `<li><a href="${url(`/articles/${x.slug}/`)}" title="${esc(x.title)}">${esc(x.title)}</a></li>`).join('')}</ul>`;
     const socialBox = realSocials.length ? `<div class="ow-side-sec"><h3 class="ow-side-h">${s.followUs}</h3><div class="ow-side-c ow-side-social">${realSocials.map((x) => { const ic = iconFor(x.url); return `<a class="ow-side-soc" ${ext(x.url)}><span class="ow-side-ic" style="background:${BRAND[ic] || BRAND.link}${ic === 'x' ? ';border:1px solid #555' : ''}">${SOCIAL_ICONS[ic]}</span><span>${esc(x.name)}</span></a>`; }).join('')}</div></div>` : '';
     const relatedHtml = related.length ? `<div class="ow-side-sec"><h3 class="ow-side-h">${s.relatedArt}</h3><div class="ow-side-c">${sideList(related)}</div></div>` : '';
     const feat = latest.find((x) => x.cover);
     const rest = feat ? latest.filter((x) => x !== feat) : latest;
-    const featHtml = feat ? `<a class="ow-side-feat" href="${url(`/articles/${feat.slug}/`)}"><img src="${esc(feat.cover)}" alt="" loading="lazy" decoding="async"><span>${esc(feat.title)}</span></a>` : '';
+    const featHtml = feat ? `<a class="ow-side-feat" href="${url(`/articles/${feat.slug}/`)}"><img src="${esc(feat.cover)}" alt="${esc(feat.title)}" loading="lazy" decoding="async"><span>${esc(feat.title)}</span></a>` : '';
     const latestHtml = latest.length ? `<div class="ow-side-sec"><h3 class="ow-side-h">${s.latestArt}</h3><div class="ow-side-c">${featHtml}${sideList(rest)}</div></div>` : '';
     const allTags = [...tagMapOf(articles).keys()];
     const tagsBox = allTags.length ? `<div class="ow-side-sec"><h3 class="ow-side-h">${s.tagsTitle}</h3><div class="ow-side-c ow-side-tags">${allTags.map((tg) => `<a class="ow-tag" href="${url(`/tags/${encodeURIComponent(tslug(tg))}/`)}" title="${esc(tg)}">${esc(tg)}</a>`).join('')}</div></div>` : '';
-    w(`articles/${a.slug}/index.html`, head2({ ttl: `${a.title} | ${s.brand}`, dsc: a.description, p, type: 'article', image: a.cover || '', ldList: [ld2, crumbs([[s.home, '/'], [s.articles, '/articles/'], [a.title, p]])] }) + shell(`<div class="ow-artpage"><article class="ow-article"><p class="ow-crumb"><a href="${url('/')}" title="${s.home}">${s.home}</a> / <a href="${url('/articles/')}" title="${s.articles}">${s.articles}</a></p><h1>${esc(a.title)}</h1><p class="ow-meta">${esc(artDate(a))}${tagChips(a) ? ` <span class="ow-tags">${tagChips(a)}</span>` : ''}</p>${a.cover ? `<img class="ow-cover" src="${esc(a.cover)}" alt="${esc(a.coverAlt || a.title)}" width="800" height="450">` : ''}${shareBox}${md(a.body)}${alsoSearchHtml(lang === 'ar' ? 'الناس بتدور على إيه؟' : 'What people search for', artSecChips(a, p), { url, esc })}${artNav}</article><aside class="ow-aside"><div class="ow-side-panel ow-tit-a">${socialBox}${latestHtml}${relatedHtml}${tagsBox}</div></aside></div>`, p, 'ow-wide'));
+    w(`articles/${a.slug}/index.html`, head2({ ttl: `${a.title} | ${s.brand}`, dsc: a.description, p, type: 'article', image: a.cover || '', ldList: [ld2, crumbs([[s.home, '/'], [s.articles, '/articles/'], [a.title, p]])] }) + shell(`<div class="ow-artpage"><article class="ow-article"><p class="ow-crumb"><a href="${url('/')}" title="${s.home}">${s.home}</a> / <a href="${url('/articles/')}" title="${s.articles}">${s.articles}</a></p><h1>${esc(a.title)}</h1><p class="ow-meta">${esc(artDate(a))}${tagChips(a) ? ` <span class="ow-tags">${tagChips(a)}</span>` : ''}</p>${a.cover ? `<img class="ow-cover" src="${esc(a.cover)}" alt="${esc(a.coverAlt || a.title)}" width="800" height="450">` : ''}${shareBox}${md(a.body)}${alsoSearchHtml(lang === 'ar' ? 'الناس بتدور على إيه؟' : 'What people search for', artSecChips(a, p), { url, esc })}${artNav}</article><aside class="ow-aside"><div class="ow-side-panel ow-tit-a">${socialBox}${latestHtml}<span data-evside="1"></span>${relatedHtml}${tagsBox}</div></aside></div>`, p, 'ow-wide'));
   }
 
   // ----- pages -----
@@ -663,27 +701,79 @@ ${menuJs}
       if (m1 === mE && y1 === yE) return `${d1} – ${dE} ${mE} ${yE}`;
       return `${d1} ${m1} – ${dE} ${mE} ${yE}`;
     };
-    const sbBox = (kind, title, href, label) => {
-      const list = sbShuffle(sbPool(kind), `${sbSeed}-${kind}`).slice(0, 7);
-      const lis = list.map((i) => `<li><div><a href="${url(`/events/${i.slug}/`)}">${esc(i.name)}</a><small>${esc(sbDates(i))}</small></div></li>`).join('');
-      return `<details class="ev-sb-box" open><summary class="ev-sb-h"><h2 class="ev-sb-ht">${esc(title)}</h2></summary><ol class="ev-sb-list">${lis}</ol><a class="ev-sb-more" href="${url(href)}">${esc(label)}</a></details>`;
+    // first day of an event, for ordering the "nearest upcoming" block; null when no announced date
+    const sbStart = (i) => {
+      const str = sbClean(i);
+      if (/لم يتم تحديد/.test(str)) return null;
+      const m = str.match(new RegExp(`(\\d{1,2})\\s*(?:[–-]\\s*\\d{1,2}\\s*)?(${AM.join('|')})\\s*(\\d{4})`));
+      if (!m) return null;
+      return Date.UTC(+m[3], AM.indexOf(m[2]), +m[1]);
     };
-    const sbArts = () => {
-      const list = articles.slice().sort((x, y) => String(y.date || '').slice(0, 10).localeCompare(String(x.date || '').slice(0, 10))).slice(0, 5);
-      const lis = list.map((a) => `<li><div><a href="${url(`/articles/${a.slug}/`)}">${esc(a.title)}</a><small>${esc(String(a.date || '').slice(0, 10))}</small></div></li>`).join('');
-      return `<details class="ev-sb-box" open><summary class="ev-sb-h"><h2 class="ev-sb-ht">أحدث المقالات</h2></summary><ol class="ev-sb-list">${lis}</ol><a class="ev-sb-more" href="${url('/articles/')}">كل المقالات</a></details>`;
+    const sbToday = () => { const n = sbNow(); return Date.UTC(n.getUTCFullYear(), n.getUTCMonth(), n.getUTCDate()); };
+    let sbUpCache = null;
+    const sbUpcoming = (n = 8) => {
+      if (!sbUpCache) {
+        const t = sbToday();
+        sbUpCache = ev.items.filter((i) => { const s = sbStart(i); return s !== null && s >= t; })
+          .sort((a, b) => sbStart(a) - sbStart(b) || String(a.name).localeCompare(String(b.name), 'ar'));
+      }
+      return sbUpCache.slice(0, n);
     };
-    const evSidebar = (p) => {
+    const evUpBlock = () => {
+      const list = sbUpcoming(8);
+      if (!list.length) return '';
+      const cards = list.map((i) => `<a class="ev-card ev-card-u" href="${url(`/events/${i.slug}/`)}" title="${esc(i.name)}"><b>${esc(i.name)}</b><small class="ev-u-d">${esc(sbDates(i))}</small><small class="ev-u-v">${esc(i.venue || 'لم نتأكد من المكان بعد')}</small></a>`).join('');
+      return `<h2 class="ev-u-h">أقرب ${list.length} فعاليات جاية</h2><p class="ev-u-p">مرتّبة بالتاريخ، وبتتحدّث لوحدها مع كل تحديث للموقع.</p><div class="ev-list ev-list-u">${cards}</div>`;
+    };
+    // slugs already shown in the page's own content: the sidebar must not repeat them
+    const sbExclude = (p) => {
+      const out = new Set(), path = String(p || '');
+      // /events/exhibitions/ and /events/championships/ only show category cards, so nothing to exclude there;
+      // /events/gulf/ lists its events directly
+      if (path === '/events/gulf/') { ev.items.filter((i) => gOf(i.group).kind === 'g').forEach((i) => out.add(i.slug)); return out; }
+      const grp = (path.match(/^\/events\/(?:exhibitions|championships)\/([^/]+)\/$/) || [])[1];
+      if (grp) { const g = ev.groups.find((x) => x.slug === grp); if (g) byGroup(g.id).forEach((i) => out.add(i.slug)); return out; }
+      const tg = (path.match(/^\/events\/tags\/([^/]+)\/$/) || [])[1];
+      if (tg) { const sg = decodeURIComponent(tg); ev.items.filter((i) => evTags(i).some((t) => t.slug === sg)).forEach((i) => out.add(i.slug)); return out; }
+      const one = (path.match(/^\/events\/([^/]+)\/$/) || [])[1];
+      if (one) { const k = ev.items.findIndex((i) => i.slug === one); if (k >= 0) { out.add(one); if (ev.items[k - 1]) out.add(ev.items[k - 1].slug); if (ev.items[k + 1]) out.add(ev.items[k + 1].slug); } return out; }
+      if (path === '/events/') sbUpcoming(8).forEach((i) => out.add(i.slug));
+      return out;
+    };
+    const sbBox = (kind, title, href, label, excl, per = 7) => {
+      const list = sbShuffle(sbPool(kind).filter((i) => !excl.has(i.slug)), `${sbSeed}-${kind}`).slice(0, per);
+      if (!list.length) return '';
+      const lis = list.map((i) => `<li><div><a href="${url(`/events/${i.slug}/`)}" title="${esc(i.name)}">${esc(i.name)}</a><small>${esc(sbDates(i))}</small></div></li>`).join('');
+      return `<details class="ev-sb-box" open><summary class="ev-sb-h"><h2 class="ev-sb-ht">${esc(title)}</h2></summary><ol class="ev-sb-list">${lis}</ol><a class="ev-sb-more" href="${url(href)}" title="${esc(label)}">${esc(label)}</a></details>`;
+    };
+    const sbArts = (per = 5) => {
+      const list = articles.slice().sort((x, y) => String(y.date || '').slice(0, 10).localeCompare(String(x.date || '').slice(0, 10))).slice(0, per);
+      const lis = list.map((a) => `<li><div><a href="${url(`/articles/${a.slug}/`)}" title="${esc(a.title)}">${esc(a.title)}</a><small>${esc(String(a.date || '').slice(0, 10))}</small></div></li>`).join('');
+      return `<details class="ev-sb-box" open><summary class="ev-sb-h"><h2 class="ev-sb-ht">أحدث المقالات</h2></summary><ol class="ev-sb-list">${lis}</ol><a class="ev-sb-more" href="${url('/articles/')}" title="كل المقالات">كل المقالات</a></details>`;
+    };
+    const evSidebar = (p, opts = {}) => {
       const one = (String(p || '').match(/^\/events\/([^/]+)\/$/) || [])[1];
       const inGulf = /^\/events\/gulf(\/|$)/.test(p || '') || (one && ev.items.some((i) => i.slug === one && gOf(i.group).kind === 'g'));
       const order = inGulf ? ['gulf', 'eg', 'sport'] : ['eg', 'gulf', 'sport'];
-      const boxes = order.map((k) => k === 'gulf' ? sbBox('gulf', 'أفضل ٧ معارض في الخليج', '/events/gulf/', 'كل معارض الخليج')
-        : k === 'eg' ? sbBox('eg', 'أفضل ٧ معارض في مصر', '/events/exhibitions/', 'كل معارض ومؤتمرات مصر')
-        : sbBox('sport', 'أفضل ٧ بطولات', '/events/championships/', 'كل البطولات')).join('');
-      return `<aside class="ev-sb" aria-label="أفضل الفعاليات">${boxes}${sbArts()}</aside>`;
+      const excl = sbExclude(p), per = opts.per || 7, arNum = (n) => String(n).replace(/\d/g, (x) => '٠١٢٣٤٥٦٧٨٩'[x]);
+      const gulfPer = opts.per || 7;
+      const boxes = order.map((k) => k === 'gulf' ? sbBox('gulf', `أفضل ${arNum(gulfPer)} معارض في الخليج`, '/events/gulf/', 'كل معارض الخليج', excl, gulfPer)
+        : k === 'eg' ? sbBox('eg', `أفضل ${arNum(per)} معارض في مصر`, '/events/exhibitions/', 'كل معارض ومؤتمرات مصر', excl, per)
+        : sbBox('sport', `أفضل ${arNum(per)} بطولات`, '/events/championships/', 'كل البطولات', excl, per)).join('');
+      const arts = opts.articles === false ? '' : sbArts(per);
+      return `<aside class="ev-sb" aria-label="أفضل الفعاليات">${opts.articles === 'first' ? arts + boxes : boxes + arts}</aside>`;
     };
     const sbScript = `<script>(function(){var mq=matchMedia('(min-width:1000px)');function f(){var b=document.querySelectorAll('.ev-sb-box');for(var i=0;i<b.length;i++)b[i].open=mq.matches?true:i===0}f();try{mq.addEventListener('change',f)}catch(e){mq.addListener(f)}})();</script>`;
     const wrapEv = (inner, p) => `<div class="ev ev-grid"><div class="ev-main">${inner}</div>${evSidebar(p)}${sbScript}</div>`;
+    // article pages: three event boxes of 5 under "أحدث المقالات"
+    for (const a of articles) {
+      const f = path.join(outDir, `articles/${a.slug}/index.html`);
+      if (!fs.existsSync(f)) continue;
+      const boxes = evSidebar(`/articles/${a.slug}/`, { articles: false, per: 7 }).replace('<aside class="ev-sb"', '<div class="ev-sb ev-sb-static"').replace('</aside>', '</div>') + sbScript;
+      fs.writeFileSync(f, fs.readFileSync(f, 'utf8').replace('<span data-evside="1"></span>', boxes));
+    }
+    // /articles/ gets the three event boxes (no "latest articles" box on that page)
+    for (let n = 1; n <= artPageCount; n++) w(artPagePath(n).replace(/^\//, '') + 'index.html', artListPage(n, evSidebar(artPagePath(n), { articles: false }), sbScript));
     const crumbHtml = (items) => `<p class="ow-crumb">${items.map(([n, u], i) => (i < items.length - 1 ? `<a href="${url(u)}" title="${esc(n)}">${esc(n)}</a>` : esc(n))).join(' / ')}</p>`;
     const evCard = (i) => `<a class="ev-card" href="${url(`/events/${i.slug}/`)}" title="${esc(i.name)}"><b>${esc(i.name)}</b><small>${esc(i.dates)}</small></a>`;
     const secName = (k) => EV_SEC[k][1];
@@ -696,7 +786,7 @@ ${menuJs}
       evPage(tp, `فعاليات: ${nm} | ${s.brand}`, `${list.every((i) => gOf(i.group).kind === 'g') ? 'فعاليات الخليج' : 'فعاليات مصر'} تحت وسم ${nm}، بمواعيدها ومصادرها.`, [HOME, EVH, [nm, tp]], `<h1>${esc(nm)}</h1><p class="ev-sum">${list.every((i) => gOf(i.group).kind === 'g') ? 'فعاليات الخليج' : 'فعاليات مصر'} تحت وسم ${esc(nm)}.</p><div class="ev-list">${list.map(evCard).join('')}</div>`);
     }
     // main page
-    evPage('/events/', 'الفعاليات | ' + s.brand, 'معارض ومؤتمرات وبطولات رياضية في مصر والخليج بمواعيدها ومصادرها.', [HOME, EVH], `<h1>الفعاليات</h1><p class="ev-sum">معارض ومؤتمرات وبطولات رياضية في مصر والخليج، بمواعيدها ومصادرها، ومعاها إزاي ون واي ميديا يقدر يغطيها تصويرًا وبثًا مباشرًا.</p><div class="ev-list"><a class="ev-card ev-card-i" href="${url('/events/exhibitions/')}"><img src="/uploads/events-card-exhibitions.jpg" alt="" width="800" height="600" loading="lazy"><span><b>معارض ومؤتمرات مصر</b><small>${cntX} فعالية</small></span></a><a class="ev-card ev-card-i" href="${url('/events/championships/')}"><img src="/uploads/events-card-championships.jpg" alt="" width="800" height="600" loading="lazy"><span><b>البطولات الرياضية مصر</b><small>${cntS} فعالية</small></span></a>${cntG ? `<a class="ev-card ev-card-i" href="${url('/events/gulf/')}"><img src="/uploads/events-card-gulf.jpg" alt="" width="800" height="600" loading="lazy"><span><b>${EV_SEC.g[1]}</b><small>${cntG} فعالية</small></span></a>` : ''}</div>`);
+    evPage('/events/', 'الفعاليات | ' + s.brand, 'معارض ومؤتمرات وبطولات رياضية في مصر والخليج 2026–2027: المواعيد والمكان والمنظّم، بمصدر لكل فعالية.', [HOME, EVH], `<h1>الفعاليات</h1><p class="ev-sum">معارض ومؤتمرات وبطولات رياضية في مصر والخليج 2026–2027: المواعيد، المكان، والمنظّم، وبمصدر لكل فعالية.</p><p class="ev-sum">اختار القسم اللي يهمك، أو شوف أقرب الفعاليات الجاية، واعرف إزاي ون واي ميديا تقدر تغطيها تصوير وبث مباشر.</p><div class="ev-list ev-hub-cards"><a class="ev-card ev-card-i" href="${url('/events/exhibitions/')}" title="معارض ومؤتمرات مصر"><img src="/uploads/events-card-exhibitions.jpg" alt="معارض ومؤتمرات في مصر" width="800" height="600" loading="lazy"><span><b>معارض ومؤتمرات مصر</b><small>${cntX} فعالية</small></span></a><a class="ev-card ev-card-i" href="${url('/events/championships/')}" title="البطولات الرياضية مصر"><img src="/uploads/events-card-championships.jpg" alt="بطولات رياضية في مصر" width="800" height="600" loading="lazy"><span><b>البطولات الرياضية مصر</b><small>${cntS} فعالية</small></span></a>${cntG ? `<a class="ev-card ev-card-i" href="${url('/events/gulf/')}" title="${EV_SEC.g[1]}"><img src="/uploads/events-card-gulf.jpg" alt="معارض ومؤتمرات في الخليج" width="800" height="600" loading="lazy"><span><b>${EV_SEC.g[1]}</b><small>${cntG} فعالية</small></span></a>` : ''}</div>${evUpBlock()}`);
     // section pages
     for (const k of ['x', 's', 'g']) {
       if (k === 'g' && !ev.items.some((i) => ev.groups.some((g) => g.id === i.group && g.kind === 'g'))) continue;
@@ -715,16 +805,41 @@ ${menuJs}
       const g = gOf(i.group), [sl, sn] = EV_SEC[g.kind], ex = (g.kind === 'x' || g.kind === 'g'), cf = i.type === 'conf', p = `/events/${i.slug}/`;
       const venue = i.venue || 'لم نتأكد من المكان بعد، راجع المصدر';
       const facts = [['التاريخ', esc(i.dates)], ['المكان', esc(venue)], ...(i.org ? [['المنظم', esc(i.org)]] : []), ['النوع', esc(TYPE[i.type] || '')], ['المجموعة', `<a href="${url(`/events/${sl}/${g.kind === 'g' ? '' : g.slug + '/'}`)}" title="${esc(g.name)}">${esc(g.name)}</a>`]];
-      const h1 = ex ? `تصوير ${i.name}` : `تصوير وبث مباشر: ${i.name}`;
-      const ttl = `${h1} | ${s.brand}`;
-      const dsc = ex ? `تصوير وتغطية ${i.name} (${i.name_en}): التاريخ، المكان، المنظم، وإزاي ون واي ميديا يقدر يغطي مشاركتك.` : `تصوير وبث مباشر لـ${i.name} (${i.name_en}): التاريخ، المكان، المنظم، وإزاي ون واي ميديا يقدر يغطي البطولة.`;
+      const evYear = /لم يتم تحديد/.test(String(i.dates || '')) ? '' : ((String(i.name).match(/\b(20\d\d)\b/) || String(i.dates || '').match(/\b(20\d\d)\b/) || [''])[0]);
+      const named = evYear && !/\b(20\d\d)\b/.test(i.name) ? (/\s*\([^)]*\)\s*$/.test(i.name) ? i.name.replace(/\s*(\([^)]*\))\s*$/, ` ${evYear} $1`) : `${i.name} ${evYear}`) : i.name;
+      const h1 = ex ? `تصوير ${named} – المواعيد والمكان` : `تصوير وبث مباشر: ${named} – المواعيد والمكان`;
+      const ttl = `${h1} | ${s.brand}`.length <= 70 ? `${h1} | ${s.brand}` : h1;
+      // meta description: real dates + venue from the event's own data, aimed at 150-160 characters
+      const evDsc = () => {
+        const clean = (x) => String(x || '').replace(/\s+/g, ' ').trim();
+        const vFull = clean(i.venue);
+        const vShort = vFull.replace(/\([^)]*\)/g, ' ').replace(/\s+/g, ' ').split('،')[0].trim();
+        const names = [clean(named), clean(named).replace(/\s*\([^)]*\)/g, '').replace(/\s+/g, ' ').trim()];
+        const tbd = /لم يتم تحديد/.test(sbClean(i));
+        const d = tbd ? '' : sbDates(i);
+        const venues = [vShort, vFull].filter(Boolean).filter((v, k, a) => a.indexOf(v) === k);
+        const tails = [
+          ' المواعيد والمكان، وتغطية ون واي ميديا بالصور والفيديو ومقاطع الريلز للنشر على السوشيال ميديا.',
+          ' المواعيد والمكان، وتغطية ون واي ميديا بالصور والفيديو والريلز.',
+          ' المواعيد والمكان، وتغطية ون واي ميديا بالصور والفيديو.',
+          ' المواعيد والمكان، مع تغطية كاملة من ون واي ميديا.',
+        ];
+        const out = [];
+        for (const nm of names) for (const v of (venues.length ? venues : [''])) for (const tl of tails) {
+          const place = v && !nm.includes(v) ? ` في ${v}` : '';
+          if (tbd) { out.push(`${nm}${place}: الميعاد لسه مش متحدد رسميًا،${tl}`); out.push(`${nm}${place} — الميعاد لسه مش متحدد رسميًا.${tl}`); out.push(`${nm}: الميعاد لسه مش متحدد رسميًا.${tl}`); }
+          else { out.push(`${nm}${place} ${d}:${tl}`); out.push(`${nm} ${d}${place}:${tl}`); out.push(`${nm}${place} ${d} —${tl}`); out.push(`${nm} ${d}:${tl}`); }
+        }
+        return out.find((x) => x.length >= 150 && x.length <= 160) || out.slice().sort((a, b) => Math.abs(a.length - 155) - Math.abs(b.length - 155))[0];
+      };
+      const dsc = evDsc();
       const sum = ex ? `فريق ون واي ميديا يقدر يغطي مشاركتك في ${i.name} بالصور والفيديو ومقاطع ريلز، ويقدر يسلمك محتوى جاهز للنشر.` : `فريق ون واي ميديا يقدر يقدم تصوير وبث مباشر ومقاطع ريلز لـ${i.name} للأندية والاتحادات والرعاة.`;
       const cov = cf ? [['بث مباشر للجلسات', 'بث متعدد الكاميرات للمحاضرات والجلسات'], ['تصوير الجلسات', 'تغطية كاملة للجلسات العلمية وورش العمل'], ['مقاطع ريلز', 'لقطات قصيرة جاهزة للنشر على مدار اليوم'], ['لقطات المتحدثين والحضور', 'تغطية اللقاءات والكواليس'], ['فيديو ختامي', 'فيديو نهائي بعد انتهاء المؤتمر'], ['تسليم سريع', 'محتوى جاهز للنشر خلال أيام المؤتمر']] : ex ? [['تصوير الجناح والمنتجات (إن وجدت)', 'صور احترافية للجناح وللمنتجات لو موجودة'], ['فيديو الجناح', 'لقطات وفيديو تعريفي قصير'], ['مقاطع ريلز', 'تصوير بالموبايل وتسليم سريع'], ['لقطات الزوار والعملاء', 'تغطية اللقاءات في الجناح'], ['فيديو ختامي', 'فيديو نهائي بعد انتهاء المعرض'], ['تسليم سريع', 'محتوى جاهز للنشر خلال أيام المعرض']] : [['تصوير وبث مباشر', 'نقل المنافسات بكاميرات متعددة'], ['تصوير المنافسات', 'صور ولقطات اللحظات الحاسمة'], ['مقاطع ريلز على مدار اليوم', 'مقاطع قصيرة جاهزة للنشر'], ['لقطات الفائزين والمتسابقين', 'مقابلات ولقطات منصة التتويج'], ['ملخص يومي', 'فيديو ملخص نهاية كل يوم'], ['فيديو ختامي', 'فيديو نهائي للبطولة']];
       const aboutGen = `${i.name} (${i.name_en}) ${ex ? (i.type === 'conf' ? 'مؤتمر' : i.type === 'public' ? 'معرض للجمهور' : 'معرض تجاري') : 'بطولة'}${i.org ? `${ex ? '، ينظمه' : '، ينظمها'} ${i.org}` : ''}، وموعده: ${i.dates}.`;
       const about = i.about && String(i.about).trim() ? i.about : aboutGen;
       const q = [[`إمتى ${i.name}؟`, i.dates], [`أين يقام ${i.name}؟`, venue], [`هل ون واي ميديا هي منظمة ${i.name}؟`, 'لا، إحنا فريق تصوير مستقل يقدر يغطي مشاركتك، وما عندناش علاقة تنظيمية بالفعالية.'], ex ? [`هل يقدر فريق ون واي ميديا يصوّر مشاركتي في ${i.name}؟`, 'يقدر، ابعتلنا أيام حضورك على واتساب ونأكد لك التصوير.'] : [`هل يقدر فريق ون واي ميديا يصوّر ${i.name}؟`, 'يقدر، ابعتلنا اسم ناديك أو اتحادك وأيام المنافسات على واتساب ونأكد لك التصوير.']];
       const cta = cf ? [`منظم أو مشارك في ${/^(مؤتمر|المؤتمر)/.test(i.name) ? i.name : 'مؤتمر ' + i.name}؟ محتاج تصوير أو بث مباشر؟`, 'احجز تغطية مؤتمرك مع ون واي ميديا. ابعتلنا اسم المؤتمر وأيامه، ونأكد لك التصوير على واتساب'] : ex ? [`عندك جناح في ${i.name}؟ محتاج تصوير؟ بث مباشر؟ تصوير فيديو؟ تصوير فوتو؟`, 'احجز تصوير جناحك مع ون واي ميديا. ابعتلنا أيام حضورك ورقم جناحك، ونأكد لك التصوير على واتساب'] : [`نادي أو اتحاد أو أكاديمية في ${i.name}؟ محتاج تصوير؟ بث مباشر؟ تصوير فيديو؟ تصوير فوتو؟`, 'احجز تصوير مشاركتك مع ون واي ميديا. ابعتلنا اسم ناديك وأيام المنافسات، ونأكد لك التصوير على واتساب'];
-      const heroSrc = i.image && fileOk(i.image) ? i.image : (ex ? (i.kind === 'g' ? '/uploads/events-hero-exhibitions.jpg' : '/uploads/events-hero-exhibitions-eg.jpg') : '/uploads/events-hero-championships.jpg'); const img = heroSrc && fileOk(heroSrc) ? `<div class="ev-hero"><img src="${esc(heroSrc)}" alt="" loading="eager" decoding="async"></div>` : '';
+      const heroSrc = i.image && fileOk(i.image) ? i.image : (ex ? (i.kind === 'g' ? '/uploads/events-hero-exhibitions.jpg' : '/uploads/events-hero-exhibitions-eg.jpg') : '/uploads/events-hero-championships.jpg'); const img = heroSrc && fileOk(heroSrc) ? `<div class="ev-hero"><img src="${esc(heroSrc)}" alt="${i.image && fileOk(i.image) ? esc(i.name) : ''}" loading="eager" decoding="async"></div>` : '';
       const shUrl = `${SITE}${url(p)}`, eU = encodeURIComponent(shUrl), eT = encodeURIComponent(h1);
       const shB = [['facebook', `https://www.facebook.com/sharer/sharer.php?u=${eU}`, 'فيسبوك', '#1877f2', ''], ['x', `https://twitter.com/intent/tweet?url=${eU}&text=${eT}`, 'إكس', '#000000', ';border:1px solid #444'], ['whatsapp', `https://wa.me/?text=${encodeURIComponent(h1 + ' ' + shUrl)}`, 'واتساب', '#25d366', ''], ['telegram', `https://t.me/share/url?url=${eU}&text=${eT}`, 'تليجرام', '#26a5e4', ''], ['messenger', `fb-messenger://share?link=${eU}`, 'ماسنجر', '#0084ff', ';background:linear-gradient(45deg,#00b2ff,#0068ff)']];
       const shBox = `<div class="ow-share"><span class="ow-share-t">شارك الفعالية</span><span class="ow-share-row">${shB.map(([ic, u, nm, col, ex]) => `<a class="ow-share-b" href="${u}" target="_blank" rel="nofollow noopener noreferrer" aria-label="${nm}" title="${nm}" style="background:${col}${ex}">${SOCIAL_ICONS[ic]}</a>`).join('')}</span></div>`;
@@ -756,7 +871,7 @@ ${menuJs}
       const list = its.filter((i) => evTags(i).some((t) => t.en && t.slug === sg)); const nm = evTags(list[0]).find((t) => t.slug === sg).en; const tp = evTagPath(sg);
       evPage(tp, `Events: ${nm} | ${s.brand}`, `${list.every((i) => gOf(i.group).kind === 'g') ? 'Gulf events' : 'Events in Egypt'} tagged ${nm}, with dates and sources.`, [HOME, EVH, [nm, tp]], `<h1>${esc(nm)}</h1><p class="ev-sum">${list.every((i) => gOf(i.group).kind === 'g') ? 'Gulf events' : 'Events in Egypt'} tagged ${esc(nm)}.</p><div class="ev-list">${list.map(card).join('')}</div>`);
     }
-    evPage('/events/', 'Events | ' + s.brand, 'Exhibitions, conferences and sports championships in Egypt and the Gulf, with dates and sources, and how OneWay Media can cover them with photo, video and live streaming.', [HOME, EVH], `<h1>Events</h1><p class="ev-sum">Exhibitions, conferences and sports championships in Egypt and the Gulf, with their dates and sources, and how OneWay Media can cover them with photo, video and live streaming.</p><div class="ev-list"><a class="ev-card ev-card-i" href="${url('/events/exhibitions/')}"><img src="/uploads/events-card-exhibitions.jpg" alt="" width="800" height="600" loading="lazy"><span><b>Exhibitions &amp; Conferences Egypt</b><small>${cnt('x')} ${cnt('x') === 1 ? 'event' : 'events'}</small></span></a><a class="ev-card ev-card-i" href="${url('/events/championships/')}"><img src="/uploads/events-card-championships.jpg" alt="" width="800" height="600" loading="lazy"><span><b>Sports Championships Egypt</b><small>${cnt('s')} ${cnt('s') === 1 ? 'event' : 'events'}</small></span></a>${cnt('g') ? `<a class="ev-card ev-card-i" href="${url('/events/gulf/')}"><img src="/uploads/events-card-gulf.jpg" alt="" width="800" height="600" loading="lazy"><span><b>${esc(EN_SEC.g[1])}</b><small>${cnt('g')} ${cnt('g') === 1 ? 'event' : 'events'}</small></span></a>` : ''}</div>`);
+    evPage('/events/', 'Events | ' + s.brand, 'Exhibitions, conferences and sports championships in Egypt and the Gulf, with dates and sources, and how OneWay Media can cover them with photo, video and live streaming.', [HOME, EVH], `<h1>Events</h1><p class="ev-sum">Exhibitions, conferences and sports championships in Egypt and the Gulf, with their dates and sources, and how OneWay Media can cover them with photo, video and live streaming.</p><div class="ev-list"><a class="ev-card ev-card-i" href="${url('/events/exhibitions/')}" title="Exhibitions and conferences in Egypt"><img src="/uploads/events-card-exhibitions.jpg" alt="Exhibitions and conferences in Egypt" width="800" height="600" loading="lazy"><span><b>Exhibitions &amp; Conferences Egypt</b><small>${cnt('x')} ${cnt('x') === 1 ? 'event' : 'events'}</small></span></a><a class="ev-card ev-card-i" href="${url('/events/championships/')}" title="Sports championships in Egypt"><img src="/uploads/events-card-championships.jpg" alt="Sports championships in Egypt" width="800" height="600" loading="lazy"><span><b>Sports Championships Egypt</b><small>${cnt('s')} ${cnt('s') === 1 ? 'event' : 'events'}</small></span></a>${cnt('g') ? `<a class="ev-card ev-card-i" href="${url('/events/gulf/')}" title="${EV_SEC.g[1]}"><img src="/uploads/events-card-gulf.jpg" alt="Exhibitions and conferences in the Gulf" width="800" height="600" loading="lazy"><span><b>${esc(EN_SEC.g[1])}</b><small>${cnt('g')} ${cnt('g') === 1 ? 'event' : 'events'}</small></span></a>` : ''}</div>`);
     for (const k of ['x', 's', 'g']) {
       if (k === 'g' && !cnt('g')) continue;
       const eg = k === 'g', [sl, sn] = EN_SEC[k];
@@ -781,7 +896,7 @@ ${menuJs}
       const q = [[`When is ${nm}?`, i.dates_en], [`Where is ${nm} held?`, venue], [`Is OneWay Media the organizer of ${nm}?`, 'No. We are an independent coverage team that can cover your participation, and we have no organizing role in the event.'], ex ? [`Can OneWay Media cover my participation in ${nm}?`, 'Yes. Send us your attendance days on WhatsApp and we will confirm the coverage.'] : [`Can OneWay Media cover ${nm}?`, 'Yes. Send us your club or federation name and the competition days on WhatsApp and we will confirm the coverage.']];
       const cta = cf ? [`Organizing or attending ${nm}? Need filming or live streaming?`, 'Book coverage of your conference with OneWay Media. Send us the conference name and its days, and we confirm on WhatsApp'] : ex ? [`Have a booth at ${nm}? Need photo, video or live streaming?`, 'Book coverage of your booth with OneWay Media. Send us your attendance days and booth number, and we confirm on WhatsApp'] : [`A club, federation or academy at ${nm}? Need photo, video or live streaming?`, 'Book coverage of your participation with OneWay Media. Send us your club name and the competition days, and we confirm on WhatsApp'];
       const heroSrc = i.image && fileOk(i.image) ? i.image : (ex ? '/uploads/events-hero-exhibitions-en.jpg' : '/uploads/events-hero-championships-en.jpg');
-      const img = heroSrc && fileOk(heroSrc) ? `<div class="ev-hero"><img src="${esc(heroSrc)}" alt="" loading="eager" decoding="async"></div>` : '';
+      const img = heroSrc && fileOk(heroSrc) ? `<div class="ev-hero"><img src="${esc(heroSrc)}" alt="${i.image && fileOk(i.image) ? esc(i.name_en || i.name) : ''}" loading="eager" decoding="async"></div>` : '';
       const shUrl = `${SITE}${url(p)}`, eU = encodeURIComponent(shUrl), eT = encodeURIComponent(h1);
       const shB = [['facebook', `https://www.facebook.com/sharer/sharer.php?u=${eU}`, 'Facebook', '#1877f2', ''], ['x', `https://twitter.com/intent/tweet?url=${eU}&text=${eT}`, 'X', '#000000', ';border:1px solid #444'], ['whatsapp', `https://wa.me/?text=${encodeURIComponent(h1 + ' ' + shUrl)}`, 'WhatsApp', '#25d366', ''], ['telegram', `https://t.me/share/url?url=${eU}&text=${eT}`, 'Telegram', '#26a5e4', ''], ['messenger', `fb-messenger://share?link=${eU}`, 'Messenger', '#0084ff', ';background:linear-gradient(45deg,#00b2ff,#0068ff)']];
       const shBox = `<div class="ow-share"><span class="ow-share-t">Share this event</span><span class="ow-share-row">${shB.map(([ic, u, n2, col, x2]) => `<a class="ow-share-b" href="${u}" target="_blank" rel="nofollow noopener noreferrer" aria-label="${n2}" title="${n2}" style="background:${col}${x2}">${SOCIAL_ICONS[ic]}</a>`).join('')}</span></div>`;

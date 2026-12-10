@@ -306,7 +306,7 @@ a.ow-tag:hover { background: var(--ow-red, #e11d2e); color: #fff !important; bor
 .ow-side-panel .ow-latest-list li:first-child { border-top: 0; padding-top: 2px; }
 .ow-side-panel .ow-latest-list li:nth-child(odd) a { color: #ff5a67; }
 .ow-side-feat { display: block; text-decoration: none !important; margin-bottom: 10px; }
-.ow-side-feat img { width: 100%; border-radius: 10px; display: block; margin-bottom: 8px; }
+.ow-side-feat img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 10px; display: block; margin-bottom: 8px; }
 .ow-side-feat span { color: var(--ow-ink) !important; font-weight: 700; font-size: 15px; line-height: 1.6; }
 .ow-tit-a .ow-side-h { background: #1b1b1b; color: #fff !important; border-inline-start: 4px solid var(--ow-red, #e11d2e); }
 
@@ -659,6 +659,8 @@ html[data-theme="light"] #packages .ow-card.ow-hot{border-color:#e4e4e7}
 @media (min-width: 1000px) {
   .ev.ev-grid { display: grid; grid-template-columns: minmax(0,1fr) 320px; gap: 28px; align-items: start; }
   .ev-sb { position: sticky; top: 84px; margin-top: 0; }
+  .ev.ev-art .ev-sb { position: static; top: auto; }
+  .ev-sb-static { position: static !important; margin: 22px 0 0; }
   .ev-sb-h { cursor: default; pointer-events: none; }
   .ev-sb-h::after { display: none; }
 }
@@ -666,6 +668,16 @@ html[data-theme="light"] .ev-sb-box { border-color: #e4e4e7; }
 html[data-theme="light"] .ev-sb-list li { border-color: #e4e4e7; }
 html[data-theme="light"] .ev-sb-list li::before { background: #f4f4f5; border-color: #d4d4d8; }
 html[data-theme="light"] .ev .ev-sb .ev-sb-list a { color: #111; }
+
+/* articles list: sidebar wrapper + 12-per-page pager */
+.ev.ev-grid.ev-art { max-width: 1280px; }
+.ow-pager { display: flex; flex-wrap: wrap; gap: 8px; margin: 26px 0 0; }
+.ow-pg { display: inline-flex; align-items: center; justify-content: center; min-width: 42px; height: 42px; padding: 0 14px; border-radius: 10px; border: 1px solid #2a2a2a; background: var(--ow-alt); color: var(--ow-ink) !important; text-decoration: none !important; font-size: 15px; }
+.ow-pg:hover { border-color: var(--ow-red, #e11d2e); }
+.ow-pg.is-on { background: var(--ow-red, #e11d2e); border-color: var(--ow-red, #e11d2e); color: #fff !important; }
+html[data-theme="light"] .ow-pg { border-color: #e4e4e7; color: #111 !important; }
+.ow-artintro { max-width: 72ch; margin: 0 0 20px; font-size: 17px; line-height: 1.85; }
+.ow-art .ow-card-meta { display: block; margin-top: 10px; color: var(--ow-mute); font-size: 13px; }
 .ev-hcrumb { position: absolute; right: 14px; bottom: 10px; z-index: 2; margin: 0 !important; max-width: calc(100% - 28px); background: none; color: rgba(255,255,255,.92) !important; text-shadow: 0 1px 5px rgba(0,0,0,.95); }
 .ev-hcrumb a { color: rgba(255,255,255,.92) !important; }
 @media (max-width: 719px) { .ev-hcrumb { font-size: 12px !important; line-height: 1.45; right: 10px; bottom: 6px; max-width: calc(100% - 20px); } }
@@ -787,3 +799,16 @@ html[data-theme="light"] .ow-flogo.ow-fl{display:block}
 }
 html[dir="ltr"] .ow-hero > .ow-hero-logo { left: auto; right: 4vw; }
 html[dir="ltr"] .ow-about-logo { left: auto; right: 38vw; }
+
+
+/* --- fixes: article sidebar + prev/next article card --- */
+.ow-side-feat img { width: 100%; height: 160px; object-fit: cover; border-radius: 10px; display: block; margin-bottom: 8px; }
+.ev-sb-static { display: flex; flex-direction: column; gap: 14px; }
+.ev-sb-static .ev-sb-list a { color: var(--ow-ink) !important; text-decoration: none !important; }
+.ev-sb-static .ev-sb-list a:hover { color: #ff5a67 !important; }
+.ev-sb-static .ev-sb-more { color: #ff5a67 !important; }
+.ow-article .ow-anav { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 12px; padding: 10px 12px 12px; height: 100%; }
+.ow-article .ow-anav-h { flex: 0 0 100%; margin: -10px -12px 2px; }
+.ow-article .ow-anav img, .ow-article .ow-anav-n { width: 120px; height: 90px; margin: 0; flex: 0 0 auto; }
+.ow-article .ow-anav-t { flex: 1 1 140px; min-width: 0; padding: 0; }
+@media (max-width: 719px) { .ow-article .ow-anav img, .ow-article .ow-anav-n { width: 96px; height: 72px; } .ow-article .ow-anav-t { flex-basis: 110px; font-size: 13px; } }
