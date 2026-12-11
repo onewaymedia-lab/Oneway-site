@@ -212,11 +212,33 @@ for (const lang of LANGS) {
   const x = DATA[lang];
   PATHS[lang] = new Set(['/', ...x.pages.map((p) => `/${p.slug}/`), '/articles/', ...(x.faqs.length ? ['/faq/'] : []), ...x.articles.map((a) => `/articles/${a.slug}/`), ...[...tagMapOf(x.articles).keys()].map((tg) => `/tags/${encodeURIComponent(tslug(tg))}/`), ...(lang === 'ar' && evOf(x.d) ? evPaths(evOf(x.d)) : []), ...(lang === 'en' && evOf(x.d) ? evPathsEn(evOf(x.d)) : [])]);
 }
-const alternates = (p) => LANGS.filter((l) => PATHS[l].has(p));
+// tag archives: an article's AR and EN tags are paired by position, so each tag page can point at
+// its counterpart in the other language. Tags that do not pair cleanly get no alternate.
+const TAGPAIR = {}; // a path in either language -> { ar: path, en: path }
+{
+  const enBySlug = new Map(DATA.en.articles.map((a) => [a.slug, a]));
+  const fwd = new Map();
+  for (const a of DATA.ar.articles) {
+    const b = enBySlug.get(a.slug);
+    if (!b) continue;
+    const at = artTags(a), bt = artTags(b);
+    if (!at.length || at.length !== bt.length) continue;
+    for (let i = 0; i < at.length; i++) {
+      const ap = `/tags/${encodeURIComponent(tslug(at[i]))}/`, bp = `/tags/${encodeURIComponent(tslug(bt[i]))}/`;
+      if (fwd.has(ap) && fwd.get(ap) !== bp) { fwd.set(ap, null); continue; }
+      fwd.set(ap, bp);
+    }
+  }
+  const back = new Map();
+  for (const [ap, bp] of fwd) { if (!bp) continue; if (back.has(bp) && back.get(bp) !== ap) { back.set(bp, null); continue; } back.set(bp, ap); }
+  for (const [ap, bp] of fwd) if (bp && back.get(bp) === ap) { TAGPAIR[ap] = { ar: ap, en: bp }; TAGPAIR[bp] = { ar: ap, en: bp }; }
+}
+const pathIn = (l, p) => (TAGPAIR[p] ? TAGPAIR[p][l] : p);
+const alternates = (p) => LANGS.filter((l) => PATHS[l].has(pathIn(l, p)));
 const hreflangTags = (p) => {
   const alts = alternates(p);
   if (alts.length < 2) return '';
-  return alts.map((l) => `<link rel="alternate" hreflang="${l}" href="${SITE}${PFX[l]}${p}">`).join('\n') + `\n<link rel="alternate" hreflang="x-default" href="${SITE}${p}">`;
+  return alts.map((l) => `<link rel="alternate" hreflang="${l}" href="${SITE}${PFX[l]}${pathIn(l, p)}">`).join('\n') + `\n<link rel="alternate" hreflang="x-default" href="${SITE}${pathIn('ar', p)}">`;
 };
 
 fs.rmSync('dist', { recursive: true, force: true });
@@ -319,7 +341,7 @@ function buildLang(lang) {
   const clipT = (t, max = 60) => { const str = String(t || '').replace(/\s+/g, ' ').trim(); if (str.length <= max) return str; const cut = str.slice(0, max - 1); const sp = cut.lastIndexOf(' '); return (sp > max * 0.55 ? cut.slice(0, sp) : cut).replace(/[\s–\-:،,|]+$/, '') + '…'; };
   const pickT = (list, max = 60) => { for (const c of list) { const t = String(c || '').replace(/\s+/g, ' ').trim(); if (t && t.length <= max) return t; } return clipT(list[list.length - 1] || '', max); };
   const pickTNoClip = (list, max = 60) => { for (const c of list) { const t = String(c || '').replace(/\s+/g, ' ').trim(); if (t && t.length <= max) return t; } return String(list[list.length - 1] || '').replace(/\s+/g, ' ').trim(); };
-  const switchHref = (p) => (PATHS[other].has(p) ? PFX[other] + p : PFX[other] + '/');
+  const switchHref = (p) => (PATHS[other].has(pathIn(other, p)) ? PFX[other] + pathIn(other, p) : PFX[other] + '/');
   const switcher = (p) => `<a class="ow-lang" href="${switchHref(p)}" hreflang="${other}" lang="${other}">${s.switchLabel}</a>`;
   const t = d.titles;
   const wa = `https://wa.me/${d.settings.whatsapp}?text=` + encodeURIComponent(d.settings.whatsappMessage);
@@ -974,7 +996,7 @@ ${menuJs}
       const lis = list.map((a) => `<li><div><a href="${url(`/articles/${a.slug}/`)}" title="${esc(a.title)}">${esc(a.title)}</a><small>${esc(String(a.date || '').slice(0, 10))}</small></div></li>`).join('');
       return `<details class="ev-sb-box" open><summary class="ev-sb-h"><h2 class="ev-sb-ht">Latest articles</h2></summary><ol class="ev-sb-list">${lis}</ol><a class="ev-sb-more" href="${url('/articles/')}" title="All articles">All articles</a></details>`;
     };
-    const evSidebarEn = (p) => {
+    const evSidebarEn = (p, o = {}) => {
       const seed = String(p || ''), excl = new Set();
       if (seed === '/events/gulf/') { its.filter((i) => gOf(i.group).kind === 'g').forEach((i) => excl.add(i.slug)); }
       const one = (seed.match(/^\/events\/([^/]+)\/$/) || [])[1];
@@ -983,7 +1005,8 @@ ${menuJs}
       if (grp) { const g = groups.find((x) => x.slug === grp); if (g) byGroup(g.id).forEach((i) => excl.add(i.slug)); }
       const tg = (seed.match(/^\/events\/tags\/([^/]+)\/$/) || [])[1];
       if (tg) { const sg = decodeURIComponent(tg); its.filter((i) => evTags(i).some((t) => t.en && t.slug === sg)).forEach((i) => excl.add(i.slug)); }
-      return `<aside class="ev-sb" aria-label="Top events">${sbEnSocial}${sbEnBox('eg', 'Top 7 exhibitions in Egypt', '/events/exhibitions/', 'All Egypt exhibitions', excl, 7, seed)}${sbEnBox('gulf', 'Top 7 exhibitions in the Gulf', '/events/gulf/', 'All Gulf exhibitions', excl, 7, seed)}${sbEnBox('sport', 'Top 7 championships', '/events/championships/', 'All championships', excl, 7, seed)}${sbEnArts()}</aside>`;
+      const soc = o.social === false ? '' : sbEnSocial, arts = o.articles === false ? '' : sbEnArts();
+      return `<aside class="ev-sb" aria-label="Top events">${soc}${sbEnBox('eg', 'Top 7 exhibitions in Egypt', '/events/exhibitions/', 'All Egypt exhibitions', excl, 7, seed)}${sbEnBox('gulf', 'Top 7 exhibitions in the Gulf', '/events/gulf/', 'All Gulf exhibitions', excl, 7, seed)}${sbEnBox('sport', 'Top 7 championships', '/events/championships/', 'All championships', excl, 7, seed)}${arts}</aside>`;
     };
     const wrapEvEn = (inner, p) => `<div class="ev ev-grid"><div class="ev-main">${inner}</div>${evSidebarEn(p)}${SIDEBAR_SCRIPT}</div>`;
     sideBar = (p, o) => evSidebarEn(p) + SIDEBAR_SCRIPT;
@@ -1030,14 +1053,25 @@ ${menuJs}
       const inner = `${img}<h1>${esc(h1)}</h1>${tagRow(i)}<p class="ev-sum">${esc(sum)}</p>${shBox}<div class="ev-facts">${facts.map(([k, v]) => `<div class="ev-f"><b>${k}</b>${v}</div>`).join('')}</div>${i.last_verified ? `<div class="ev-ver">Data last reviewed: ${esc(lv(i.last_verified))}</div>` : ''}<div class="ev-ver"><b>Source:</b> <a href="${esc(i.source_url)}" rel="nofollow noopener noreferrer" target="_blank">${esc(i.source_label_en || i.source_label)}</a></div><h2>About</h2><p>${esc(i.about_en)}</p><h2>${cf ? 'How we can cover the conference' : ex ? 'How we can cover your booth' : 'How we can cover the championship'}</h2><div class="ev-cov">${cov.map(([a, b]) => `<div class="ev-c"><b>${esc(a)}</b>${esc(b)}</div>`).join('')}</div><div class="ev-cta ev-quote"><div class="ev-cta-h">${esc(cta[0])}</div><p>${esc(cta[1])}</p><ol class="ev-qsteps">${steps.map((x) => `<li>${esc(x)}</li>`).join('')}</ol><a class="ow-btn ev-qbtn" href="${waLink(waMsg)}" target="_blank" rel="nofollow noopener noreferrer">Get a quote on WhatsApp</a></div><p class="ev-disc">OneWay Media is an independent media coverage company. We are not the event organizer or an official partner of the event.</p>${evVid(i, 'Video from our work')}<h2>Quick questions</h2><div class="ev-faq">${q.map(([a, b]) => `<div><b>${esc(a)}</b><br><span>${esc(b)}</span></div>`).join('')}</div>${alsoSearchHtml('What people search for', [{ href: `/events/${sl}/`, name: 'Events we cover' }, { href: '/events/', name: 'All events in Egypt and the Gulf' }, { href: '/articles/', name: 'Articles on event photography' }, { href: '/contact/', name: 'Book a photographer' }], { url, esc })}${evNavHtml(its, evK, { url, esc, nm: (x) => x.name_en, dt: (x) => x.dates_en, lp: 'Previous event', ln: 'Next event', rtl: false })}`;
       evPage(p, ttl, dsc, [HOME, EVH, [sn, `/events/${sl}/`], ...(g.kind === 'g' ? [] : [[g.name_en, `/events/${sl}/${g.slug + '/'}`]]), [nm, p]], inner, { heroCrumb: true, ld2: [evLd(i, p, 'en', i.about_en, heroSrc, g.kind === 'g' ? null : 'EG')], img: heroSrc });
     }
+    // article pages and the articles index: the same event boxes the Arabic pages carry
+    for (const a of articles) {
+      const f = path.join(outDir, `articles/${a.slug}/index.html`);
+      if (!fs.existsSync(f)) continue;
+      const boxes = evSidebarEn(`/articles/${a.slug}/`, { social: false, articles: false }).replace('<aside class="ev-sb"', '<div class="ev-sb ev-sb-static"').replace('</aside>', '</div>') + SIDEBAR_SCRIPT;
+      fs.writeFileSync(f, fs.readFileSync(f, 'utf8').replace('<span data-evside="1"></span>', boxes));
+    }
+    for (let n = 1; n <= artPageCount; n++) w(artPagePath(n).replace(/^\//, '') + 'index.html', artListPage(n, evSidebarEn(artPagePath(n), { articles: false }), SIDEBAR_SCRIPT));
   }
 
   // ----- tag archive pages -----
+  const tagDsc = (tg, n) => (lang === 'ar'
+    ? `${tg}: ${n === 1 ? 'مقال واحد' : n + ' مقالات'} على ون واي ميديا بنصايح عملية في تصوير المؤتمرات والمعارض والفعاليات في مصر والخليج.`
+    : `${tg}: ${n} ${n === 1 ? 'article' : 'articles'} from OneWay Media with practical tips on covering conferences, exhibitions and events in Egypt and the Gulf.`);
   for (const [tg, list] of tagMapOf(articles)) {
     const tp = `/tags/${encodeURIComponent(tslug(tg))}/`;
     const tagBody = `<p class="ow-crumb"><a href="${url('/')}" title="${s.home}">${s.home}</a> / <a href="${url('/articles/')}" title="${s.articles}">${s.articles}</a></p><h1>${s.tagged}: ${esc(tg)}</h1><div class="ow-grid ow-g${Math.min(list.length, 3)}">${list.map(artCard).join('')}</div><p><a class="ow-link" href="${url('/articles/')}">${s.allArticles}</a></p>`;
     const tagSb = sideBar ? sideBar(tp, { articles: false }) : '';
-    w(`tags/${tslug(tg)}/index.html`, head2({ ttl: `${s.tagged}: ${tg} | ${s.brand}`, dsc: `${tg} - ${s.taggedDesc}`, p: tp, ldList: [crumbs([[s.home, '/'], [s.articles, '/articles/'], [tg, tp]])] }) + shell(tagSb ? `<div class="sb-grid"><div class="ev-main">${tagBody}</div>${tagSb}</div>` : tagBody, tp, tagSb ? 'ow-wide' : ''));
+    w(`tags/${tslug(tg)}/index.html`, head2({ ttl: `${s.tagged}: ${tg} | ${s.brand}`, dsc: tagDsc(tg, list.length), p: tp, ldList: [crumbs([[s.home, '/'], [s.articles, '/articles/'], [tg, tp]])] }) + shell(tagSb ? `<div class="sb-grid"><div class="ev-main">${tagBody}</div>${tagSb}</div>` : tagBody, tp, tagSb ? 'ow-wide' : ''));
   }
 
   for (const p of PATHS[lang]) {
@@ -1066,7 +1100,7 @@ for (const lang of LANGS) buildLang(lang);
 fs.writeFileSync('dist/robots.txt', `User-agent: *\nAllow: /\nDisallow: /admin/\nDisallow: /content/\n\nSitemap: ${SITE}/sitemap.xml\n`);
 const entry = (e) => {
   const alts = alternates(e.p);
-  const links = alts.length > 1 ? alts.map((l) => `<xhtml:link rel="alternate" hreflang="${l}" href="${SITE}${PFX[l]}${e.p}"/>`).join('') + `<xhtml:link rel="alternate" hreflang="x-default" href="${SITE}${e.p}"/>` : '';
+  const links = alts.length > 1 ? alts.map((l) => `<xhtml:link rel="alternate" hreflang="${l}" href="${SITE}${PFX[l]}${pathIn(l, e.p)}"/>`).join('') + `<xhtml:link rel="alternate" hreflang="x-default" href="${SITE}${pathIn('ar', e.p)}"/>` : '';
   return `<url><loc>${SITE}${PFX[e.lang]}${e.p}</loc><lastmod>${e.last}</lastmod>${links}</url>`;
 };
 fs.writeFileSync('dist/sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">${sitemapEntries.map(entry).join('')}</urlset>\n`);

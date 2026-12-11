@@ -46,7 +46,7 @@
       "slug": "live-streaming-guide",
       "date": "2026-11-26",
       "tags": [
-        "video production",
+        "live streaming",
         "tips"
       ],
       "draft": false,
@@ -60,8 +60,10 @@
       "slug": "event-photography-tips",
       "date": "2026-11-29",
       "tags": [
-        "video production",
-        "tips"
+        "photography",
+        "conference photography",
+        "exhibition photography",
+        "event photography"
       ],
       "draft": false,
       "cover": "/uploads/event-photography-tips.jpg",
