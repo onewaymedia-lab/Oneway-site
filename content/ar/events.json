@@ -4430,6 +4430,99 @@
         "tags_en": [
           "Exhibition"
         ]
+      },
+      {
+        "slug": "arab-security-conference-2026",
+        "name": "مؤتمر الأمن العربي 2026 (Arab Security Conference)",
+        "name_en": "Arab Security Conference 2026 (ASC, 10th round)",
+        "kind": "x",
+        "group": "g-tech",
+        "type": "conf",
+        "dates": "انعقدت في موعدها 27 – 28 سبتمبر 2026 (الدورة القادمة: لم يتم تحديد الميعاد حتى الآن)",
+        "date_status": "tbd",
+        "venue": "فندق نايل ريتز كارلتون، كورنيش النيل، القاهرة",
+        "org": "Arab Security Consultants",
+        "source_label": "الموقع الرسمي للمؤتمر",
+        "source_url": "https://www.arabsecurityconference.com/",
+        "last_verified": "2026-12-11",
+        "note": "",
+        "image": "",
+        "about": "مؤتمر الأمن السيبراني السنوي في القاهرة، ودورته العاشرة انعقدت يومي 27 و28 سبتمبر 2026 في فندق نايل ريتز كارلتون على كورنيش النيل. البرنامج بيضم محاضرات وورش تقنية ومسابقة War Game، وبيجمع المتخصصين والشركات العاملين في أمن المعلومات في المنطقة، ومؤسسه ورئيسه د. بهاء حسن.",
+        "dates_en": "Was held as scheduled 27 – 28 September 2026 (next edition: not yet announced)",
+        "venue_en": "The Nile Ritz-Carlton, Nile Corniche, Cairo",
+        "org_en": "Arab Security Consultants",
+        "source_label_en": "Official conference website",
+        "about_en": "The annual cybersecurity conference in Cairo; its tenth round was held on 27 and 28 September 2026 at The Nile Ritz-Carlton on the Nile Corniche. The programme includes keynotes, technical workshops and a War Game competition, and it brings together security professionals and companies from across the region. Founded and chaired by Dr. Bahaa Hasan.",
+        "tags": [
+          "مؤتمر",
+          "أمن سيبراني"
+        ],
+        "tags_en": [
+          "Conference",
+          "Cybersecurity"
+        ]
+      },
+      {
+        "slug": "workspace-expo-2027",
+        "name": "معرض وورك سبيس 2027 (Workspace Expo) لحلول بيئة العمل",
+        "name_en": "Workspace Expo 2027 (Workplace Solutions)",
+        "kind": "x",
+        "group": "g-build",
+        "type": "trade",
+        "dates": "10 – 12 يونيو 2027",
+        "date_status": "confirmed",
+        "venue": "مركز مصر للمعارض الدولية (EIEC)، القاهرة الجديدة",
+        "org": "TDS Expo مع ICEC",
+        "source_label": "الموقع الرسمي للمعرض",
+        "source_url": "https://workspace-egypt.com/",
+        "last_verified": "2026-12-11",
+        "note": "",
+        "image": "",
+        "about": "معرض متخصص في حلول بيئة العمل، بيتقام من 10 لـ12 يونيو 2027 في مركز مصر للمعارض الدولية بالقاهرة الجديدة. بيغطي الأثاث المكتبي والديكورات الداخلية والإضاءة الذكية وتقنيات المكاتب وحلول الصوت والصورة والاجتماعات، وبيجمع الموردين مع المطورين والمهندسين والمقاولين وصناع القرار في المشروعات الإدارية والتجارية والتعليمية. المعرض جزء من TDS Expo.",
+        "dates_en": "10 – 12 June 2027",
+        "venue_en": "Egypt International Exhibition Center (EIEC), New Cairo",
+        "org_en": "TDS Expo with ICEC",
+        "source_label_en": "Official exhibition website",
+        "about_en": "An exhibition specialised in workplace solutions, held from 10 to 12 June 2027 at the Egypt International Exhibition Center in New Cairo. It covers office furniture, workplace interiors, smart lighting, office technology and audio-visual and conferencing solutions, and connects suppliers with developers, architects, contractors and decision makers on administrative, commercial and educational projects. It runs as part of TDS Expo.",
+        "tags": [
+          "معرض تجاري",
+          "أثاث ومكاتب"
+        ],
+        "tags_en": [
+          "Trade exhibition",
+          "Office and furniture"
+        ]
+      },
+      {
+        "slug": "windoorex-egypt-2027",
+        "name": "معرض ويندوركس مصر 2027 (Windoorex) للزجاج والألومنيوم",
+        "name_en": "Windoorex Egypt 2027 (Glass, Aluminium, Windows and Doors)",
+        "kind": "x",
+        "group": "g-build",
+        "type": "trade",
+        "dates": "6 – 8 مايو 2027",
+        "date_status": "confirmed",
+        "venue": "مركز مصر للمعارض الدولية (EIEC)، القاهرة الجديدة",
+        "org": "AGEX – الشركة العربية الألمانية للمعارض والنشر",
+        "source_label": "الموقع الرسمي للمعرض",
+        "source_url": "https://www.windoorex.com/",
+        "last_verified": "2026-12-11",
+        "note": "",
+        "image": "",
+        "about": "معرض متخصص في الزجاج والألومنيوم والنوافذ والأبواب والواجهات، بيتقام من 6 لـ8 مايو 2027 في مركز مصر للمعارض الدولية بالقاهرة الجديدة. الموقع الرسمي بيذكر إن دورة 2026 شارك فيها أكثر من 300 شركة وأكثر من 17,500 زائر و4 أجنحة دولية، والجمهور المستهدف مقاولين ومطورين ومهندسين ومستشارين وملاك مشروعات. المعرض بتنظمه AGEX.",
+        "dates_en": "6 – 8 May 2027",
+        "venue_en": "Egypt International Exhibition Center (EIEC), New Cairo",
+        "org_en": "AGEX – Arabian German Exhibitions & Publishing",
+        "source_label_en": "Official exhibition website",
+        "about_en": "An exhibition specialised in glass, aluminium, windows, doors and facades, held from 6 to 8 May 2027 at the Egypt International Exhibition Center in New Cairo. The official website states that the 2026 edition drew more than 300 companies, over 17,500 visitors and 4 country pavilions, with contractors, developers, architects, consultants and project owners as the target audience. Organised by AGEX.",
+        "tags": [
+          "معرض تجاري",
+          "زجاج وألومنيوم"
+        ],
+        "tags_en": [
+          "Trade exhibition",
+          "Glass and aluminium"
+        ]
       }
     ]
   }
