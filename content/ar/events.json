@@ -1665,7 +1665,7 @@
         "org": "الجمعية المصرية لأطباء التخدير",
         "source_label": "الموقع الرسمي للجمعية",
         "source_url": "https://eg-sa.com/?page_id=438",
-        "last_verified": "2026-12-02",
+        "last_verified": "2026-12-11",
         "note": "",
         "image": "",
         "about": "المؤتمر الدولي السنوي للجمعية المصرية لأطباء التخدير. بيجمع أطباء التخدير والعناية المركزة وعلاج الألم من مصر وخارجها في محاضرات وجلسات علمية وورش عمل في التخصص.",
@@ -1679,6 +1679,94 @@
         ],
         "tags_en": [
           "Conference"
+        ],
+        "extra_facts": [
+          [
+            "الدورة",
+            "الحادية والأربعين"
+          ],
+          [
+            "مواعيد المؤتمر",
+            "3 – 4 ديسمبر 2026، من 10 صباحًا لـ6 مساءً"
+          ],
+          [
+            "الورش المصاحبة",
+            "5 – 7 ديسمبر 2026 في أكاديمية الأميرة فاطمة ومستشفيات باب الشعرية والزهراء والحسين الجامعية"
+          ],
+          [
+            "رسوم التسجيل",
+            "5,000 جنيه للمصريين و300 دولار للأجانب، وتشمل التسجيل والاستراحة والغداء (حسب صفحة التسجيل)"
+          ],
+          [
+            "آخر موعد للتسجيل",
+            "2 ديسمبر 2026"
+          ],
+          [
+            "صفحة التسجيل",
+            {
+              "text": "منار ترافل (جهة التسجيل)",
+              "url": "https://www.manartravel-eg.com/en/events/41st-international-annual-conference-egyptian-anesthesia-2026"
+            }
+          ],
+          [
+            "تليفون التسجيل",
+            "+20 2 2359 4110"
+          ],
+          [
+            "الموقع الرسمي",
+            {
+              "text": "eg-sa.com",
+              "url": "https://eg-sa.com/?page_id=438"
+            }
+          ],
+          [
+            "الاسم المختصر",
+            "ESA 2026"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Edition",
+            "41st"
+          ],
+          [
+            "Conference hours",
+            "3 – 4 December 2026, 10:00 to 18:00"
+          ],
+          [
+            "Pre-conference workshops",
+            "5 – 7 December 2026 at Princess Fatma Academy and Bab El-Shaaria, Al-Zahraa and Al-Hussein university hospitals"
+          ],
+          [
+            "Registration fees",
+            "EGP 5,000 for Egyptians and USD 300 for foreign attendees, including registration, coffee break and lunch (per the registration page)"
+          ],
+          [
+            "Registration deadline",
+            "2 December 2026"
+          ],
+          [
+            "Registration page",
+            {
+              "text": "Manar Travel (registration)",
+              "url": "https://www.manartravel-eg.com/en/events/41st-international-annual-conference-egyptian-anesthesia-2026"
+            }
+          ],
+          [
+            "Registration phone",
+            "+20 2 2359 4110"
+          ],
+          [
+            "Official website",
+            {
+              "text": "eg-sa.com",
+              "url": "https://eg-sa.com/?page_id=438"
+            }
+          ],
+          [
+            "Short name",
+            "ESA 2026"
+          ]
         ]
       },
       {
