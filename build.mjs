@@ -921,18 +921,67 @@ ${menuJs}
     const lv = (x) => { const m = String(x || '').match(/^(\d{4})-(\d{2})-(\d{2})/); return m ? `${+m[3]} ${MN[+m[2] - 1]} ${m[1]}` : String(x || ''); };
     const TYPE = { trade: 'Trade exhibition', public: 'Public exhibition', champ: 'Championship', conf: 'Conference' };
     const crumbHtml = (list) => `<p class="ow-crumb">${list.map(([n, u], k) => (k < list.length - 1 ? `<a href="${url(u)}" title="${esc(n)}">${esc(n)}</a>` : esc(n))).join(' / ')}</p>`;
-    const evPage = (p, ttl, dsc, crumbItems, inner, { noindex = false, ld2 = [], img = '', heroCrumb = false } = {}) => w(`${p.replace(/^\//, '')}index.html`, head2({ ttl, dsc, p, noindex, image: img, ldList: [{ '@context': 'https://schema.org', '@type': 'WebPage', name: ttl, description: dsc, url: SITE + url(p), inLanguage: 'en' }, crumbs(crumbItems), ...ld2] }) + shell(`<div class="ev">${heroCrumb && inner.startsWith('<div class="ev-hero">') ? inner.replace('</div>', crumbHtml(crumbItems).replace('class="ow-crumb"', 'class="ow-crumb ev-hcrumb"') + '</div>') : crumbHtml(crumbItems) + inner}</div>`, p, 'ow-wide'));
-    const card = (i) => `<a class="ev-card" href="${url(`/events/${i.slug}/`)}" title="${esc(i.name_en)}"><b>${esc(i.name_en)}</b><small>${esc(i.dates_en)}</small></a>`;
-    const sbEnBox = (kind, title, href, label, per = 7) => {
-      const pool = its.filter((i) => kind === 'gulf' ? gOf(i.group).kind === 'g' : kind === 'sport' ? i.kind === 's' : (i.kind === 'x' && gOf(i.group).kind !== 'g'));
-      const list = pool.slice(0, per);
+    const evUpEn = () => {
+      const today = new Date().toISOString().slice(0, 10);
+      const list = its.filter((i) => { const d = evIso(i, 'en'); return d && d.start >= today; })
+        .sort((a, b) => evIso(a, 'en').start.localeCompare(evIso(b, 'en').start) || String(a.name_en).localeCompare(String(b.name_en)))
+        .slice(0, 8);
       if (!list.length) return '';
-      const lis = list.map((i) => `<li><div><a href="${url(`/events/${i.slug}/`)}" title="${esc(i.name_en)}">${esc(i.name_en)}</a><small>${esc(i.dates_en)}</small></div></li>`).join('');
+      const cards = list.map((i) => `<a class="ev-card ev-card-u" href="${url(`/events/${i.slug}/`)}" title="${esc(i.name_en)}"><b>${esc(i.name_en)}</b><small class="ev-u-d">${esc(i.dates_en)}</small><small class="ev-u-v">${esc(i.venue_en || 'Venue not confirmed yet')}</small></a>`).join('');
+      return `<h2 class="ev-u-h">The next ${list.length} upcoming events</h2><p class="ev-u-p">Sorted by date, and updated automatically every time the site updates.</p><div class="ev-list ev-list-u">${cards}</div>`;
+    };
+    const evPage = (p, ttl, dsc, crumbItems, inner, { noindex = false, ld2 = [], img = '', heroCrumb = false } = {}) => w(`${p.replace(/^\//, '')}index.html`, head2({ ttl, dsc, p, noindex, image: img, ldList: [{ '@context': 'https://schema.org', '@type': 'WebPage', name: ttl, description: dsc, url: SITE + url(p), inLanguage: 'en' }, crumbs(crumbItems), ...ld2] }) + shell(wrapEvEn(heroCrumb && inner.startsWith('<div class="ev-hero">') ? inner.replace('</div>', crumbHtml(crumbItems).replace('class="ow-crumb"', 'class="ow-crumb ev-hcrumb"') + '</div>') : crumbHtml(crumbItems) + inner, p), p, 'ow-wide'));
+    const card = (i) => `<a class="ev-card" href="${url(`/events/${i.slug}/`)}" title="${esc(i.name_en)}"><b>${esc(i.name_en)}</b><small>${esc(i.dates_en)}</small></a>`;
+    const sbEnHash = (str) => { let h = 2166136261; for (let k = 0; k < str.length; k++) { h ^= str.charCodeAt(k); h = Math.imul(h, 16777619); } return h >>> 0; };
+    const sbEnShuffle = (arr, seed) => { let a = sbEnHash(seed) >>> 0; const r = () => { a = (a + 0x6D2B79F5) >>> 0; let t = a; t = Math.imul(t ^ (t >>> 15), t | 1); t ^= t + Math.imul(t ^ (t >>> 7), t | 61); return ((t ^ (t >>> 14)) >>> 0) / 4294967296; }; const o = arr.slice(); for (let i = o.length - 1; i > 0; i--) { const j = Math.floor(r() * (i + 1)); const t = o[i]; o[i] = o[j]; o[j] = t; } return o; };
+    const sbEnDates = (i) => {
+      const d = evIso(i, 'en');
+      if (d) {
+        const f = (x) => { const [y, m, dd] = x.split('-'); return `${+dd} ${MN[+m - 1]} ${y}`; };
+        if (d.start === d.end) return f(d.start);
+        const [y1, m1, d1] = d.start.split('-'), [y2, m2, d2] = d.end.split('-');
+        if (y1 === y2 && m1 === m2) return `${+d1} – ${+d2} ${MN[+m2 - 1]} ${y2}`;
+        if (y1 === y2) return `${+d1} ${MN[+m1 - 1]} – ${+d2} ${MN[+m2 - 1]} ${y2}`;
+        return `${f(d.start)} – ${f(d.end)}`;
+      }
+      const raw = String(i.dates_en || '').replace(/[（(][^)）]*[)）]/g, ' ').replace(/\s+/g, ' ').trim();
+      if (/^(dates not announced|next edition not announced)/i.test(raw)) return 'Dates not announced yet';
+      return raw.split(/\s+(?:per|according to)\s+/i)[0].slice(0, 60);
+    };
+    const sbEnBox = (kind, title, href, label, excl = new Set(), per = 7, seed = '') => {
+      const today = new Date().toISOString().slice(0, 10);
+      const pool = its.filter((i) => {
+        const k = gOf(i.group).kind === 'g' ? 'gulf' : i.kind === 's' ? 'sport' : 'eg';
+        if (k !== kind) return false;
+        if (k !== 'sport' && i.type === 'conf') return false; // the boxes list exhibitions, not conferences or summits
+        const d = evIso(i, 'en');
+        return !d || d.end >= today;
+      });
+      const list = sbEnShuffle(pool.filter((i) => !excl.has(i.slug)), `${seed}-${kind}`).slice(0, per);
+      if (!list.length) return '';
+      const lis = list.map((i) => `<li><div><a href="${url(`/events/${i.slug}/`)}" title="${esc(i.name_en)}">${esc(i.name_en)}</a><small>${esc(sbEnDates(i))}</small></div></li>`).join('');
       return `<details class="ev-sb-box" open><summary class="ev-sb-h"><h2 class="ev-sb-ht">${esc(title)}</h2></summary><ol class="ev-sb-list">${lis}</ol><a class="ev-sb-more" href="${url(href)}" title="${esc(label)}">${esc(label)}</a></details>`;
     };
     const sbEnSocial = realSocials.length ? `<details class="ev-sb-box ev-sb-soc-box" open><summary class="ev-sb-h"><h2 class="ev-sb-ht">Follow us</h2></summary><div class="ow-side-social ev-sb-soc">${realSocials.map((x) => { const ic = iconFor(x.url); return `<a class="ow-side-soc" ${ext(x.url)}><span class="ow-side-ic" style="background:${BRAND[ic] || BRAND.link}${ic === 'x' ? ';border:1px solid #555' : ''}">${SOCIAL_ICONS[ic]}</span><span>${esc(x.name)}</span></a>`; }).join('')}</div></details>` : '';
-    const evSidebarEn = () => `<aside class="ev-sb" aria-label="Top events">${sbEnSocial}${sbEnBox('eg', 'Top 7 exhibitions in Egypt', '/events/exhibitions/', 'All Egypt exhibitions')}${sbEnBox('gulf', 'Top 7 exhibitions in the Gulf', '/events/gulf/', 'All Gulf exhibitions')}${sbEnBox('sport', 'Top 7 championships', '/events/championships/', 'All championships')}</aside>`;
-    sideBar = (p, o) => evSidebarEn() + SIDEBAR_SCRIPT;
+    const sbEnArts = (per = 5) => {
+      const list = articles.slice().sort((x, y) => String(y.date || '').slice(0, 10).localeCompare(String(x.date || '').slice(0, 10))).slice(0, per);
+      if (!list.length) return '';
+      const lis = list.map((a) => `<li><div><a href="${url(`/articles/${a.slug}/`)}" title="${esc(a.title)}">${esc(a.title)}</a><small>${esc(String(a.date || '').slice(0, 10))}</small></div></li>`).join('');
+      return `<details class="ev-sb-box" open><summary class="ev-sb-h"><h2 class="ev-sb-ht">Latest articles</h2></summary><ol class="ev-sb-list">${lis}</ol><a class="ev-sb-more" href="${url('/articles/')}" title="All articles">All articles</a></details>`;
+    };
+    const evSidebarEn = (p) => {
+      const seed = String(p || ''), excl = new Set();
+      if (seed === '/events/gulf/') { its.filter((i) => gOf(i.group).kind === 'g').forEach((i) => excl.add(i.slug)); }
+      const one = (seed.match(/^\/events\/([^/]+)\/$/) || [])[1];
+      if (one) { excl.add(one); const k = its.findIndex((i) => i.slug === one); if (k >= 0) { if (its[k - 1]) excl.add(its[k - 1].slug); if (its[k + 1]) excl.add(its[k + 1].slug); } }
+      const grp = (seed.match(/^\/events\/(?:exhibitions|championships)\/([^/]+)\/$/) || [])[1];
+      if (grp) { const g = groups.find((x) => x.slug === grp); if (g) byGroup(g.id).forEach((i) => excl.add(i.slug)); }
+      const tg = (seed.match(/^\/events\/tags\/([^/]+)\/$/) || [])[1];
+      if (tg) { const sg = decodeURIComponent(tg); its.filter((i) => evTags(i).some((t) => t.en && t.slug === sg)).forEach((i) => excl.add(i.slug)); }
+      return `<aside class="ev-sb" aria-label="Top events">${sbEnSocial}${sbEnBox('eg', 'Top 7 exhibitions in Egypt', '/events/exhibitions/', 'All Egypt exhibitions', excl, 7, seed)}${sbEnBox('gulf', 'Top 7 exhibitions in the Gulf', '/events/gulf/', 'All Gulf exhibitions', excl, 7, seed)}${sbEnBox('sport', 'Top 7 championships', '/events/championships/', 'All championships', excl, 7, seed)}${sbEnArts()}</aside>`;
+    };
+    const wrapEvEn = (inner, p) => `<div class="ev ev-grid"><div class="ev-main">${inner}</div>${evSidebarEn(p)}${SIDEBAR_SCRIPT}</div>`;
+    sideBar = (p, o) => evSidebarEn(p) + SIDEBAR_SCRIPT;
     const waLink = (msg) => esc(`https://wa.me/${d.settings.whatsapp}?text=` + encodeURIComponent(msg));
     const HOME = ['Home', '/'], EVH = ['Events', '/events/'];
     const cnt = (k) => its.filter((i) => gOf(i.group).kind === k).length;
@@ -941,7 +990,7 @@ ${menuJs}
       const list = its.filter((i) => evTags(i).some((t) => t.en && t.slug === sg)); const nm = evTags(list[0]).find((t) => t.slug === sg).en; const tp = evTagPath(sg);
       evPage(tp, `Events: ${nm} | ${s.brand}`, `${list.every((i) => gOf(i.group).kind === 'g') ? 'Gulf events' : 'Events in Egypt'} tagged ${nm}, with dates and sources.`, [HOME, EVH, [nm, tp]], `<h1>${esc(nm)}</h1><p class="ev-sum">${list.every((i) => gOf(i.group).kind === 'g') ? 'Gulf events' : 'Events in Egypt'} tagged ${esc(nm)}.</p><div class="ev-list">${list.map(card).join('')}</div>`);
     }
-    evPage('/events/', 'Events | ' + s.brand, 'Exhibitions, conferences and sports championships in Egypt and the Gulf, with dates and sources, and how OneWay Media can cover them with photo, video and live streaming.', [HOME, EVH], `<h1>Events</h1><p class="ev-sum">Exhibitions, conferences and sports championships in Egypt and the Gulf, with their dates and sources, and how OneWay Media can cover them with photo, video and live streaming.</p><div class="ev-list"><a class="ev-card ev-card-i" href="${url('/events/exhibitions/')}" title="Exhibitions and conferences in Egypt"><span class="ev-card-im"><img src="/uploads/events-card-exhibitions.jpg" alt="Exhibitions and conferences in Egypt" width="800" height="600" loading="lazy"></span><span><b>Exhibitions &amp; Conferences Egypt</b><small>${cnt('x')} ${cnt('x') === 1 ? 'event' : 'events'}</small></span></a><a class="ev-card ev-card-i" href="${url('/events/championships/')}" title="Sports championships in Egypt"><span class="ev-card-im"><img src="/uploads/events-card-championships.jpg" alt="Sports championships in Egypt" width="800" height="600" loading="lazy"></span><span><b>Sports Championships Egypt</b><small>${cnt('s')} ${cnt('s') === 1 ? 'event' : 'events'}</small></span></a>${cnt('g') ? `<a class="ev-card ev-card-i" href="${url('/events/gulf/')}" title="${EV_SEC.g[1]}"><span class="ev-card-im"><img src="/uploads/events-card-gulf.jpg" alt="Exhibitions and conferences in the Gulf" width="800" height="600" loading="lazy"></span><span><b>${esc(EN_SEC.g[1])}</b><small>${cnt('g')} ${cnt('g') === 1 ? 'event' : 'events'}</small></span></a>` : ''}</div>`);
+    evPage('/events/', 'Events | ' + s.brand, 'Exhibitions, conferences and sports championships in Egypt and the Gulf, with dates and sources, and how OneWay Media can cover them with photo, video and live streaming.', [HOME, EVH], `<h1>Events</h1><p class="ev-sum">Exhibitions, conferences and sports championships in Egypt and the Gulf, with their dates and sources, and how OneWay Media can cover them with photo, video and live streaming.</p><p class="ev-sum">Pick a section, or see the nearest upcoming events, and find out how OneWay Media can cover them with photo, video and live streaming.</p><div class="ev-list"><a class="ev-card ev-card-i" href="${url('/events/exhibitions/')}" title="Exhibitions and conferences in Egypt"><span class="ev-card-im"><img src="/uploads/events-card-exhibitions.jpg" alt="Exhibitions and conferences in Egypt" width="800" height="600" loading="lazy"></span><span><b>Exhibitions &amp; Conferences Egypt</b><small>${cnt('x')} ${cnt('x') === 1 ? 'event' : 'events'}</small></span></a><a class="ev-card ev-card-i" href="${url('/events/championships/')}" title="Sports championships in Egypt"><span class="ev-card-im"><img src="/uploads/events-card-championships.jpg" alt="Sports championships in Egypt" width="800" height="600" loading="lazy"></span><span><b>Sports Championships Egypt</b><small>${cnt('s')} ${cnt('s') === 1 ? 'event' : 'events'}</small></span></a>${cnt('g') ? `<a class="ev-card ev-card-i" href="${url('/events/gulf/')}" title="${EV_SEC.g[1]}"><span class="ev-card-im"><img src="/uploads/events-card-gulf.jpg" alt="Exhibitions and conferences in the Gulf" width="800" height="600" loading="lazy"></span><span><b>${esc(EN_SEC.g[1])}</b><small>${cnt('g')} ${cnt('g') === 1 ? 'event' : 'events'}</small></span></a>` : ''}</div>${evUpEn()}`);
     for (const k of ['x', 's', 'g']) {
       if (k === 'g' && !cnt('g')) continue;
       const eg = k === 'g', [sl, sn] = EN_SEC[k];
