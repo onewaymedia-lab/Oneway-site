@@ -590,7 +590,7 @@ ${menuJs}
   if (!(lang === 'ar' && evOf(d))) for (let n = 1; n <= artPageCount; n++) w(artPagePath(n).replace(/^\//, '') + 'index.html', artListPage(n, '', ''));
   for (const a of articles) {
     const p = `/articles/${a.slug}/`;
-    const ld2 = { '@context': 'https://schema.org', '@type': 'Article', headline: a.title, description: a.description, inLanguage: lang, mainEntityOfPage: SITE + url(p), datePublished: artDate(a), dateModified: artDate(a), author: pubLd, publisher: pubLd, ...(a.cover ? { image: abs(a.cover) } : {}) };
+    const ld2 = { '@context': 'https://schema.org', '@type': 'Article', headline: a.title, description: a.description, inLanguage: lang, mainEntityOfPage: SITE + url(p), datePublished: artDate(a), dateModified: a.updated || artDate(a), author: pubLd, publisher: pubLd, ...((a.tags || []).length ? { keywords: a.tags.join(', '), articleSection: a.tags[0] } : {}), ...(a.cover ? { image: abs(a.cover) } : {}) };
     const ai = articles.findIndex((x) => x.slug === a.slug);
     const chevR = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>';
     const chevL = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>';
@@ -618,7 +618,11 @@ ${menuJs}
     const latestHtml = latest.length ? `<div class="ow-side-sec"><h3 class="ow-side-h">${s.latestArt}</h3><div class="ow-side-c">${featHtml}${sideList(rest)}</div></div>` : '';
     const allTags = [...tagMapOf(articles).keys()];
     const tagsBox = allTags.length ? `<div class="ow-side-sec"><h3 class="ow-side-h">${s.tagsTitle}</h3><div class="ow-side-c ow-side-tags">${allTags.map((tg) => `<a class="ow-tag" href="${url(`/tags/${encodeURIComponent(tslug(tg))}/`)}" title="${esc(tg)}">${esc(tg)}</a>`).join('')}</div></div>` : '';
-    w(`articles/${a.slug}/index.html`, head2({ ttl: `${a.title} | ${s.brand}`, dsc: a.description, p, type: 'article', image: a.cover || '', ldList: [ld2, crumbs([[s.home, '/'], [s.articles, '/articles/'], [a.title, p]])] }) + shell(`<div class="ow-artpage"><article class="ow-article"><p class="ow-crumb"><a href="${url('/')}" title="${s.home}">${s.home}</a> / <a href="${url('/articles/')}" title="${s.articles}">${s.articles}</a></p><h1>${esc(a.title)}</h1><p class="ow-meta">${esc(artDate(a))}${tagChips(a) ? ` <span class="ow-tags">${tagChips(a)}</span>` : ''}</p>${a.cover ? `<img class="ow-cover" src="${esc(a.cover)}" alt="${esc(a.coverAlt || a.title)}" width="800" height="450">` : ''}${shareBox}${md(a.body)}${alsoSearchHtml(lang === 'ar' ? 'الناس بتدور على إيه؟' : 'What people search for', artSecChips(a, p), { url, esc })}${artNav}</article><aside class="ow-aside"><div class="sb-range"><div class="sb-stick"><div class="ow-side-panel ow-tit-a">${socialBox}${latestHtml}<span data-evside="1"></span>${relatedHtml}${tagsBox}</div></div></div></aside></div>`, p, 'ow-wide', { waMsg: lang === 'ar' ? `مرحبا، عايز أستفسر عن: ${a.title}` : `Hello, I'd like to ask about: ${a.title}` }));
+    const artFaq = (Array.isArray(a.faq) ? a.faq : []).filter((f) => f && String(f.q || '').trim() && String(f.a || '').trim());
+    const plainA = (t) => String(t).replace(/\[([^\]]+)\]\([^)]*\)/g, '$1').replace(/[*_`#>]/g, '').trim();
+    const artFaqHtml = artFaq.length ? `<h2 id="faq">${lang === 'ar' ? 'الأسئلة الشائعة' : 'Frequently asked questions'}</h2>${artFaq.map((f, i) => `<details class="ow-faq"${i === 0 ? ' open' : ''}><summary>${esc(f.q)}</summary>${md(f.a)}</details>`).join('')}` : '';
+    const artFaqLd = artFaq.length ? { '@context': 'https://schema.org', '@type': 'FAQPage', inLanguage: lang, mainEntity: artFaq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: plainA(f.a) } })) } : null;
+    w(`articles/${a.slug}/index.html`, head2({ ttl: `${a.title} | ${s.brand}`, dsc: a.description, p, type: 'article', image: a.cover || '', ldList: [ld2, ...(artFaqLd ? [artFaqLd] : []), crumbs([[s.home, '/'], [s.articles, '/articles/'], [a.title, p]])] }) + shell(`<div class="ow-artpage"><article class="ow-article"><p class="ow-crumb"><a href="${url('/')}" title="${s.home}">${s.home}</a> / <a href="${url('/articles/')}" title="${s.articles}">${s.articles}</a></p><h1>${esc(a.title)}</h1><p class="ow-meta">${esc(artDate(a))}${tagChips(a) ? ` <span class="ow-tags">${tagChips(a)}</span>` : ''}</p>${a.cover ? `<img class="ow-cover" src="${esc(a.cover)}" alt="${esc(a.coverAlt || a.title)}" width="800" height="450">` : ''}${shareBox}${md(a.body)}${artFaqHtml}${alsoSearchHtml(lang === 'ar' ? 'الناس بتدور على إيه؟' : 'What people search for', artSecChips(a, p), { url, esc })}${artNav}</article><aside class="ow-aside"><div class="sb-range"><div class="sb-stick"><div class="ow-side-panel ow-tit-a">${socialBox}${latestHtml}<span data-evside="1"></span>${relatedHtml}${tagsBox}</div></div></div></aside></div>`, p, 'ow-wide', { waMsg: lang === 'ar' ? `مرحبا، عايز أستفسر عن: ${a.title}` : `Hello, I'd like to ask about: ${a.title}` }));
   }
 
   // ----- pages -----
@@ -934,7 +938,7 @@ ${menuJs}
   }
 
   for (const p of PATHS[lang]) {
-    const last = p.startsWith('/articles/') && p !== '/articles/' ? (artDate(articles.find((a) => `/articles/${a.slug}/` === p) || {}) || today) : today;
+    const last = p.startsWith('/articles/') && p !== '/articles/' ? (((articles.find((a) => `/articles/${a.slug}/` === p) || {}).updated) || artDate(articles.find((a) => `/articles/${a.slug}/` === p) || {}) || today) : today;
     sitemapEntries.push({ p, lang, last });
   }
 }
