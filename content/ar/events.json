@@ -2601,7 +2601,7 @@
         "org": "هيئة كهرباء ومياه دبي (ديوا)",
         "source_label": "الموقع الرسمي للمعرض",
         "source_url": "https://www.wetex.ae/en",
-        "last_verified": "2026-12-04",
+        "last_verified": "2026-12-11",
         "note": "",
         "image": "",
         "about": "معرض المياه والطاقة والتكنولوجيا والبيئة، وبتنظمه هيئة كهرباء ومياه دبي كل سنة. بيغطي الطاقة المتجددة والمركبات الكهربائية والذكاء الاصطناعي والمدن الذكية والمستدامة. الموقع الرسمي بيذكر 28 سنة من الشغل في الاستدامة.",
@@ -2617,6 +2617,96 @@
         "tags_en": [
           "UAE",
           "Dubai"
+        ],
+        "extra_facts": [
+          [
+            "الاسم الكامل",
+            "معرض المياه والطاقة والتكنولوجيا والبيئة (WETEX)"
+          ],
+          [
+            "المواعيد",
+            "19 – 21 أكتوبر 2027"
+          ],
+          [
+            "المكان",
+            "مركز دبي التجاري العالمي (DWTC)، دبي"
+          ],
+          [
+            "المنظم",
+            "هيئة كهرباء ومياه دبي (ديوا)"
+          ],
+          [
+            "الرعاية",
+            "تحت توجيهات صاحب السمو الشيخ محمد بن راشد آل مكتوم، وبرعاية سمو الشيخ أحمد بن سعيد آل مكتوم رئيس المجلس الأعلى للطاقة في دبي"
+          ],
+          [
+            "البداية",
+            "بيتنظم سنويًا من سنة 1999"
+          ],
+          [
+            "القطاعات",
+            "المياه والطاقة والبيئة والاستدامة والطاقة المتجددة والنظيفة والنفط والغاز والطاقة الشمسية"
+          ],
+          [
+            "فعالية مصاحبة",
+            "قمة الاقتصاد الأخضر العالمي (World Green Economy Summit)"
+          ],
+          [
+            "أرقام الدورة 27",
+            "95,000 متر مربع، حوالي 3,100 شركة من 65 دولة، 18 جناح دولي، 68 راعي، وأكثر من 50,000 زائر"
+          ],
+          [
+            "الموقع الرسمي",
+            {
+              "text": "wetex.ae",
+              "url": "https://www.wetex.ae/en"
+            }
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Full name",
+            "Water, Energy, Technology and Environment Exhibition (WETEX)"
+          ],
+          [
+            "Dates",
+            "19 – 21 October 2027"
+          ],
+          [
+            "Venue",
+            "Dubai World Trade Centre (DWTC), Dubai"
+          ],
+          [
+            "Organiser",
+            "Dubai Electricity and Water Authority (DEWA)"
+          ],
+          [
+            "Patronage",
+            "Under the directives of HH Sheikh Mohammed bin Rashid Al Maktoum and the patronage of HH Sheikh Ahmed bin Saeed Al Maktoum, Chairman of the Dubai Supreme Council of Energy"
+          ],
+          [
+            "Since",
+            "Held annually since 1999"
+          ],
+          [
+            "Sectors",
+            "Water, energy, environment and sustainability, renewable and clean energy, oil and gas, and solar power"
+          ],
+          [
+            "Co-located event",
+            "World Green Economy Summit"
+          ],
+          [
+            "27th edition figures",
+            "95,000 square metres, around 3,100 companies from 65 countries, 18 international pavilions, 68 sponsors and more than 50,000 visitors"
+          ],
+          [
+            "Official website",
+            {
+              "text": "wetex.ae",
+              "url": "https://www.wetex.ae/en"
+            }
+          ]
         ]
       },
       {
