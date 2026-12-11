@@ -697,6 +697,9 @@ ${menuJs}
   };
   if (lang === 'ar' && evOf(d)) {
     const ev = evOf(d);
+    // build-time guard: a confirmed date that the ISO parser cannot read must be visible in the build log,
+    // otherwise the Event schema would silently ship without startDate
+    { const miss = ev.items.filter((i) => /^(confirmed|secondary)$/.test(String(i.date_status || '')) && !evIso(i, 'ar')); if (miss.length) console.log('Event schema: ISO date could not be read for ' + miss.map((i) => i.slug).join(', ')); }
     const gOf = (id) => ev.groups.find((g) => g.id === id);
     const byGroup = (id) => ev.items.filter((i) => i.group === id);
     const AM = ['يناير', 'فبراير', 'مارس', 'أبريل', 'مايو', 'يونيو', 'يوليو', 'أغسطس', 'سبتمبر', 'أكتوبر', 'نوفمبر', 'ديسمبر'];
