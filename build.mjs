@@ -1119,6 +1119,18 @@ const FBMAP = {};
 }
 for (const lang of LANGS) buildLang(lang);
 
+// ---------- permanent redirects for merged pages ----------
+// Two pages for one event were merged into the page named as the organiser names it.
+// Cloudflare Pages reads dist/_redirects, so the old URLs keep working as 301s.
+const REDIRECTS = [
+  ['/events/windoorex-middle-east-2027/', '/events/windoorex-egypt-2027/'],
+  ['/en/events/windoorex-middle-east-2027/', '/en/events/windoorex-egypt-2027/'],
+  ['/events/lift-city-expo/', '/events/lift-city-expo-egypt-2027/'],
+  ['/en/events/lift-city-expo/', '/en/events/lift-city-expo-egypt-2027/'],
+  ['/events/workspace-expo-2027/', '/events/the-design-show/'],
+  ['/en/events/workspace-expo-2027/', '/en/events/the-design-show/'],
+];
+fs.writeFileSync('dist/_redirects', REDIRECTS.map(([a, b]) => `${a} ${b} 301`).join('\n') + '\n');
 fs.writeFileSync('dist/robots.txt', `User-agent: *\nAllow: /\nDisallow: /admin/\nDisallow: /content/\n\nSitemap: ${SITE}/sitemap.xml\n`);
 const entry = (e) => {
   const alts = alternates(e.p);

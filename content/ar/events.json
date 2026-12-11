@@ -523,8 +523,8 @@
       },
       {
         "slug": "the-design-show",
-        "name": "معرض ذا ديزاين شو للتصميم والأثاث",
-        "name_en": "The Design Show",
+        "name": "معرض ذا ديزاين شو (TDS Expo) للتصميم والأثاث وحلول بيئة العمل",
+        "name_en": "The Design Show (TDS Expo) for design, furniture and workplace solutions",
         "kind": "x",
         "group": "g-build",
         "type": "trade",
@@ -534,15 +534,15 @@
         "org": "ICEC",
         "source_label": "الموقع الرسمي",
         "source_url": "https://thedesign-show.com",
-        "last_verified": "2026-11-30",
+        "last_verified": "2026-12-11",
         "note": "",
         "image": "",
-        "about": "معرض للتصميم الداخلي والخارجي والأثاث والتشطيبات. الموقع الرسمي بيوصفه كمنصة لعرض مواد التشطيب وحلول التصميم وربط المصنعين بالمشترين.",
+        "about": "معرض التصميم والأثاث والتشطيبات في مصر، وبيعرض جوّاه بروفايل متخصص في حلول بيئة العمل (Workspace Solutions) بيغطي الأثاث المكتبي والديكورات الداخلية والإضاءة الذكية وتقنيات المكاتب وحلول الصوت والصورة والاجتماعات. الموقع الرسمي بيوصفه كمنصة لعرض مواد التشطيب وحلول التصميم وربط المصنعين بالمشترين، وبيجمع المطورين والمهندسين والمعماريين والمقاولين وصناع القرار.",
         "dates_en": "10 – 12 June 2027",
         "venue_en": "Egypt International Exhibition Center (EIEC), New Cairo",
         "org_en": "ICEC",
         "source_label_en": "Official website",
-        "about_en": "An exhibition for interior and exterior design, furniture and finishing. The official website describes it as a platform to showcase finishing materials and design solutions and to connect manufacturers with buyers.",
+        "about_en": "Egypt's exhibition for design, furniture and finishing, which includes a specialised Workspace Solutions profile covering office furniture, workplace interiors, smart lighting, office technology and audio-visual and conferencing solutions. The official website describes it as a platform to showcase finishing materials and design solutions and to connect manufacturers with buyers, bringing together developers, architects, engineers, contractors and decision makers.",
         "tags": [
           "معرض تجاري"
         ],
@@ -1561,37 +1561,6 @@
         ],
         "tags_en": [
           "Trade Exhibition"
-        ]
-      },
-      {
-        "slug": "lift-city-expo",
-        "name": "معرض ليفت سيتي إكسبو (الدورة 8)",
-        "name_en": "Lift City Expo 2027",
-        "kind": "x",
-        "group": "g-build",
-        "type": "trade",
-        "dates": "1 – 3 يوليو 2027",
-        "date_status": "confirmed",
-        "venue": "مركز مصر للمعارض الدولية (EIEC)، القاهرة الجديدة",
-        "org": "ACT",
-        "source_label": "الموقع الرسمي للمعرض",
-        "source_url": "https://www.liftcityexpo.com/",
-        "last_verified": "2026-11-30",
-        "note": "",
-        "image": "",
-        "about": "الدورة الثامنة من معرض ومؤتمر دولي للمصاعد والسلالم المتحركة وتقنياتها وملحقاتها. بينظمه ACT وبيستهدف المصنّعين والموردين والموزعين والمتخصصين في النقل الرأسي في مصر والمنطقة.",
-        "dates_en": "1 – 3 July 2027",
-        "venue_en": "Egypt International Exhibition Center (EIEC), New Cairo",
-        "org_en": "ACT",
-        "source_label_en": "Official exhibition website",
-        "about_en": "The 8th edition of an international exhibition and conference for elevators, escalators and their technologies and accessories. It is organized by ACT and targets manufacturers, suppliers, distributors and vertical transport specialists in Egypt and the region.",
-        "tags": [
-          "معرض تجاري",
-          "مؤتمر"
-        ],
-        "tags_en": [
-          "Trade Exhibition",
-          "Conference"
         ]
       },
       {
@@ -3713,21 +3682,21 @@
         "kind": "x",
         "group": "g-build",
         "type": "trade",
-        "dates": "8 – 10 أبريل 2027",
+        "dates": "1 – 3 يوليو 2027",
         "date_status": "confirmed",
-        "venue": "مركز القاهرة الدولي للمؤتمرات (CICC)، مدينة نصر، القاهرة",
-        "org": "",
+        "venue": "مركز مصر للمعارض الدولية (EIEC)، القاهرة الجديدة",
+        "org": "ACT – الشركة المتقدمة للمعارض والمؤتمرات",
         "source_label": "الموقع الرسمي للمعرض",
-        "source_url": "https://liftcityexpo.com/eg/",
-        "last_verified": "2026-12-07",
+        "source_url": "https://liftcityexpo.com/",
+        "last_verified": "2026-12-11",
         "note": "",
         "image": "",
-        "about": "المعرض والمؤتمر الدولي الثامن لمصاعد وسلالم المتحركة وملحقاتها في مصر، وبيجمع الشركات المصنعة والموردين والمهندسين والمقاولين وشركات التركيب والصيانة. المنظمون بيتوقعوا أكتر من 200 عارض و600 علامة تجارية و10 آلاف زائر من أكتر من 20 دولة، والمعرض بيتقام في مركز القاهرة الدولي للمؤتمرات بمدينة نصر.",
-        "dates_en": "8 – 10 April 2027",
-        "venue_en": "Cairo International Convention Center (CICC), Nasr City, Cairo",
-        "org_en": "",
+        "about": "المعرض والمؤتمر الدولي الثامن للمصاعد والسلالم المتحركة وتقنياتها وملحقاتها في مصر، وبيتقام من 1 لـ3 يوليو 2027 في مركز مصر للمعارض الدولية بالقاهرة الجديدة. بيجمع المصنّعين والموردين والمهندسين والمقاولين وشركات التركيب والصيانة، والمنظمون بيتوقعوا أكتر من 200 عارض و600 علامة تجارية و10 آلاف زائر من أكتر من 20 دولة.",
+        "dates_en": "1 – 3 July 2027",
+        "venue_en": "Egypt International Exhibition Center (EIEC), New Cairo",
+        "org_en": "ACT – Advanced Creators for Trade Fairs & Conferences",
         "source_label_en": "Official exhibition website",
-        "about_en": "The 8th international exhibition and conference for elevators, escalators and their accessories in Egypt, bringing together manufacturers, suppliers, engineers, contractors and installation and maintenance companies. The organizers expect more than 200 exhibitors, 600 brands and 10,000 visitors from more than 20 countries, at the Cairo International Convention Center in Nasr City.",
+        "about_en": "The 8th international exhibition and conference for elevators, escalators, their technologies and accessories in Egypt, held from 1 to 3 July 2027 at the Egypt International Exhibition Center in New Cairo. It brings together manufacturers, suppliers, engineers, contractors and installation and maintenance companies, and the organisers expect more than 200 exhibitors, 600 brands and 10,000 visitors from more than 20 countries.",
         "tags": [
           "معرض تجاري"
         ],
@@ -4142,35 +4111,6 @@
         ]
       },
       {
-        "slug": "windoorex-middle-east-2027",
-        "name": "معرض ويندوركس الشرق الأوسط 2027 (WinDoorEx Middle East)",
-        "name_en": "WinDoorEx Middle East 2027",
-        "kind": "x",
-        "group": "g-build",
-        "type": "trade",
-        "dates": "6 – 8 مايو 2027",
-        "date_status": "confirmed",
-        "venue": "مركز مصر للمعارض الدولية (EIEC)، القاهرة الجديدة",
-        "org": "الشركة العربية الألمانية للمعارض والنشر (AGEX)",
-        "source_label": "الموقع الرسمي للمعرض",
-        "source_url": "https://www.windoorex.com/",
-        "last_verified": "2026-12-09",
-        "note": "",
-        "image": "",
-        "about": "المعرض الدولي المتخصص في الزجاج والألومنيوم والقطاعات واليو بي في سي والأبواب والشبابيك والواجهات في الشرق الأوسط. بيجمع المصنّعين والموردين مع المشترين والمقاولين والمطورين والمعماريين والاستشاريين وأصحاب المشروعات، وبيتقام على تلات أيام في مركز مصر للمعارض الدولية بالقاهرة الجديدة. التنظيم من الشركة العربية الألمانية للمعارض والنشر (AGEX)، وبيتقام في نفس الموعد مع معرض Glass & Aluminium Middle East.",
-        "dates_en": "6 – 8 May 2027",
-        "venue_en": "Egypt International Exhibition Center (EIEC), New Cairo",
-        "org_en": "Arabian German for Exhibitions & Publishing (AGEX)",
-        "source_label_en": "Official exhibition website",
-        "about_en": "The international exhibition for glass, aluminium, profiles, uPVC, doors, windows and facades in the Middle East. It connects manufacturers and suppliers with buyers, contractors, developers, architects, consultants and project owners, and runs over three days at the Egypt International Exhibition Center in New Cairo. It is organized by Arabian German for Exhibitions & Publishing (AGEX) and co-located with Glass & Aluminium Middle East.",
-        "tags": [
-          "معرض"
-        ],
-        "tags_en": [
-          "Exhibition"
-        ]
-      },
-      {
         "slug": "propak-mena-2027",
         "name": "معرض بروباك الشرق الأوسط وشمال أفريقيا 2027 (ProPak MENA)",
         "name_en": "ProPak MENA 2027",
@@ -4463,37 +4403,6 @@
         ]
       },
       {
-        "slug": "workspace-expo-2027",
-        "name": "معرض وورك سبيس 2027 (Workspace Expo) لحلول بيئة العمل",
-        "name_en": "Workspace Expo 2027 (Workplace Solutions)",
-        "kind": "x",
-        "group": "g-build",
-        "type": "trade",
-        "dates": "10 – 12 يونيو 2027",
-        "date_status": "confirmed",
-        "venue": "مركز مصر للمعارض الدولية (EIEC)، القاهرة الجديدة",
-        "org": "TDS Expo مع ICEC",
-        "source_label": "الموقع الرسمي للمعرض",
-        "source_url": "https://workspace-egypt.com/",
-        "last_verified": "2026-12-11",
-        "note": "",
-        "image": "",
-        "about": "معرض متخصص في حلول بيئة العمل، بيتقام من 10 لـ12 يونيو 2027 في مركز مصر للمعارض الدولية بالقاهرة الجديدة. بيغطي الأثاث المكتبي والديكورات الداخلية والإضاءة الذكية وتقنيات المكاتب وحلول الصوت والصورة والاجتماعات، وبيجمع الموردين مع المطورين والمهندسين والمقاولين وصناع القرار في المشروعات الإدارية والتجارية والتعليمية. المعرض جزء من TDS Expo.",
-        "dates_en": "10 – 12 June 2027",
-        "venue_en": "Egypt International Exhibition Center (EIEC), New Cairo",
-        "org_en": "TDS Expo with ICEC",
-        "source_label_en": "Official exhibition website",
-        "about_en": "An exhibition specialised in workplace solutions, held from 10 to 12 June 2027 at the Egypt International Exhibition Center in New Cairo. It covers office furniture, workplace interiors, smart lighting, office technology and audio-visual and conferencing solutions, and connects suppliers with developers, architects, contractors and decision makers on administrative, commercial and educational projects. It runs as part of TDS Expo.",
-        "tags": [
-          "معرض تجاري",
-          "أثاث ومكاتب"
-        ],
-        "tags_en": [
-          "Trade exhibition",
-          "Office and furniture"
-        ]
-      },
-      {
         "slug": "windoorex-egypt-2027",
         "name": "معرض ويندوركس مصر 2027 (Windoorex) للزجاج والألومنيوم",
         "name_en": "Windoorex Egypt 2027 (Glass, Aluminium, Windows and Doors)",
@@ -4509,12 +4418,12 @@
         "last_verified": "2026-12-11",
         "note": "",
         "image": "",
-        "about": "معرض متخصص في الزجاج والألومنيوم والنوافذ والأبواب والواجهات، بيتقام من 6 لـ8 مايو 2027 في مركز مصر للمعارض الدولية بالقاهرة الجديدة. الموقع الرسمي بيذكر إن دورة 2026 شارك فيها أكثر من 300 شركة وأكثر من 17,500 زائر و4 أجنحة دولية، والجمهور المستهدف مقاولين ومطورين ومهندسين ومستشارين وملاك مشروعات. المعرض بتنظمه AGEX.",
+        "about": "معرض ويندوركس مصر للزجاج والألومنيوم والقطاعات واليو بي في سي والأبواب والشبابيك والواجهات، بيتقام من 6 لـ8 مايو 2027 في مركز مصر للمعارض الدولية بالقاهرة الجديدة، وبيتقام في نفس الموعد مع معرض Glass & Aluminium Middle East عند نفس المنظم. الموقع الرسمي بيذكر إن دورة 2026 شارك فيها أكثر من 300 شركة وأكثر من 17,500 زائر و4 أجنحة دولية، والجمهور المستهدف مقاولين ومطورين ومهندسين ومستشارين وملاك مشروعات. المعرض بتنظمه AGEX.",
         "dates_en": "6 – 8 May 2027",
         "venue_en": "Egypt International Exhibition Center (EIEC), New Cairo",
         "org_en": "AGEX – Arabian German Exhibitions & Publishing",
         "source_label_en": "Official exhibition website",
-        "about_en": "An exhibition specialised in glass, aluminium, windows, doors and facades, held from 6 to 8 May 2027 at the Egypt International Exhibition Center in New Cairo. The official website states that the 2026 edition drew more than 300 companies, over 17,500 visitors and 4 country pavilions, with contractors, developers, architects, consultants and project owners as the target audience. Organised by AGEX.",
+        "about_en": "Windoorex Egypt, the exhibition for glass, aluminium, profiles, uPVC, doors, windows and facades, runs from 6 to 8 May 2027 at the Egypt International Exhibition Center in New Cairo, alongside Glass & Aluminium Middle East by the same organiser. The official website states that the 2026 edition drew more than 300 companies, over 17,500 visitors and 4 country pavilions, with contractors, developers, architects, consultants and project owners as the target audience. Organised by AGEX.",
         "tags": [
           "معرض تجاري",
           "زجاج وألومنيوم"
