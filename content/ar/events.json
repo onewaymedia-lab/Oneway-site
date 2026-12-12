@@ -146,7 +146,8 @@
         "tags_en": [
           "Trade Exhibition",
           "Conference"
-        ]
+        ],
+        "org_url": "https://www.dmgevents.com/"
       },
       {
         "slug": "big5-construct-egypt",
@@ -175,7 +176,8 @@
         ],
         "tags_en": [
           "Trade Exhibition"
-        ]
+        ],
+        "org_url": "https://www.dmgevents.com/"
       },
       {
         "slug": "pharmaconex",
@@ -204,7 +206,8 @@
         ],
         "tags_en": [
           "Trade Exhibition"
-        ]
+        ],
+        "org_url": "https://www.informamarkets.com/"
       },
       {
         "slug": "cairo-ict",
@@ -523,7 +526,8 @@
           "Construction"
         ],
         "venue_en": "Egypt International Exhibition Center (EIEC), New Cairo",
-        "org_en": "Arabian German Exhibitions & Publishing (AGEX)"
+        "org_en": "Arabian German Exhibitions & Publishing (AGEX)",
+        "org_url": "https://arabian-german.com/"
       },
       {
         "slug": "the-design-show",
@@ -580,7 +584,8 @@
         ],
         "tags_en": [
           "Trade Exhibition"
-        ]
+        ],
+        "org_url": "https://www.informamarkets.com/"
       },
       {
         "slug": "idex-egypt",
@@ -1246,7 +1251,8 @@
         ],
         "tags_en": [
           "Championship"
-        ]
+        ],
+        "org_url": "https://www.aidainternational.org/"
       },
       {
         "slug": "wpc-awpc-powerlifting",
@@ -1333,7 +1339,8 @@
         ],
         "tags_en": [
           "Championship"
-        ]
+        ],
+        "org_url": "https://www.uipmworld.org/"
       },
       {
         "slug": "uipm-obstacle-laser-run-cairo",
@@ -1362,7 +1369,8 @@
         ],
         "tags_en": [
           "Championship"
-        ]
+        ],
+        "org_url": "https://www.uipmworld.org/"
       },
       {
         "slug": "agri-expo",
@@ -1422,7 +1430,8 @@
         ],
         "tags_en": [
           "Trade Exhibition"
-        ]
+        ],
+        "org_url": "https://www.informamarkets.com/"
       },
       {
         "slug": "agrena",
@@ -1740,7 +1749,12 @@
             "Short name",
             "ESA 2026"
           ]
-        ]
+        ],
+        "ticket": {
+          "price": 5000,
+          "currency": "EGP",
+          "url": "https://www.manartravel-eg.com/en/events/41st-international-annual-conference-egyptian-anesthesia-2026"
+        }
       },
       {
         "slug": "egh-gastrohep",
@@ -1972,7 +1986,8 @@
         ],
         "tags_en": [
           "Conference"
-        ]
+        ],
+        "org_url": "https://www.diaglobal.org/"
       },
       {
         "slug": "epog27",
@@ -2187,7 +2202,8 @@
         "tags_en": [
           "UAE",
           "Dubai"
-        ]
+        ],
+        "org_url": "https://messefrankfurt.com/"
       },
       {
         "slug": "light-intelligent-building-middle-east-2027",
@@ -2218,7 +2234,8 @@
         "tags_en": [
           "UAE",
           "Dubai"
-        ]
+        ],
+        "org_url": "https://messefrankfurt.com/"
       },
       {
         "slug": "gulf-print-pack-2027",
@@ -2404,7 +2421,8 @@
         "tags_en": [
           "UAE",
           "Dubai"
-        ]
+        ],
+        "org_url": "https://www.rxglobal.com/"
       },
       {
         "slug": "middle-east-energy-2027",
@@ -2559,7 +2577,8 @@
         "tags_en": [
           "UAE",
           "Dubai"
-        ]
+        ],
+        "org_url": "https://messefrankfurt.com/"
       },
       {
         "slug": "wetex-2027",
@@ -2680,7 +2699,8 @@
               "url": "https://www.wetex.ae/en"
             }
           ]
-        ]
+        ],
+        "org_url": "https://www.dewa.gov.ae/"
       },
       {
         "slug": "gulfood-manufacturing-2027",
@@ -2804,7 +2824,8 @@
         "tags_en": [
           "UAE",
           "Dubai"
-        ]
+        ],
+        "org_url": "https://messefrankfurt.com/"
       },
       {
         "slug": "dubai-airshow-2027",
@@ -2866,7 +2887,8 @@
         "tags_en": [
           "UAE",
           "Dubai"
-        ]
+        ],
+        "org_url": "https://www.dmgevents.com/"
       },
       {
         "slug": "perfume-world-expo",
@@ -3445,7 +3467,8 @@
         ],
         "tags_en": [
           "Trade Exhibition"
-        ]
+        ],
+        "org_url": "https://www.terrapinn.com/"
       },
       {
         "slug": "gifa-metec-mea-2027",
@@ -3735,7 +3758,8 @@
         ],
         "tags_en": [
           "Conference"
-        ]
+        ],
+        "org_url": "https://ccg-eg.org/"
       },
       {
         "slug": "solar-storage-live-egypt-2027",
@@ -3764,7 +3788,8 @@
         ],
         "tags_en": [
           "Exhibition"
-        ]
+        ],
+        "org_url": "https://www.terrapinn.com/"
       },
       {
         "slug": "petzoo-africa-2027",
@@ -3851,7 +3876,8 @@
         ],
         "tags_en": [
           "Conference"
-        ]
+        ],
+        "org_url": "https://ccg-eg.org/"
       },
       {
         "slug": "esrnm-2026",
@@ -3967,7 +3993,8 @@
         ],
         "tags_en": [
           "Conference"
-        ]
+        ],
+        "org_url": "https://ccg-eg.org/"
       },
       {
         "slug": "esage-2026",
@@ -4054,7 +4081,8 @@
         ],
         "tags_en": [
           "Conference"
-        ]
+        ],
+        "org_url": "https://ccg-eg.org/"
       },
       {
         "slug": "pda-manufacturing-excellence-2027",
@@ -4141,7 +4169,8 @@
         ],
         "tags_en": [
           "Exhibition"
-        ]
+        ],
+        "org_url": "https://www.informamarkets.com/"
       },
       {
         "slug": "global-entrepreneurship-festival-2026",
@@ -4228,7 +4257,8 @@
         ],
         "tags_en": [
           "Conference"
-        ]
+        ],
+        "org_url": "https://globalcioforum.com/"
       },
       {
         "slug": "fi-africa-2027",
@@ -4257,7 +4287,8 @@
         ],
         "tags_en": [
           "Exhibition"
-        ]
+        ],
+        "org_url": "https://www.informamarkets.com/"
       },
       {
         "slug": "technoprint-expo-2027",
@@ -4344,7 +4375,8 @@
         ],
         "tags_en": [
           "Exhibition"
-        ]
+        ],
+        "org_url": "https://www.dmgevents.com/"
       },
       {
         "slug": "metal-steel-egypt-2027",
@@ -4373,7 +4405,8 @@
         ],
         "tags_en": [
           "Exhibition"
-        ]
+        ],
+        "org_url": "https://arabian-german.com/"
       },
       {
         "slug": "arab-security-conference-2026",
@@ -4435,7 +4468,8 @@
         "tags_en": [
           "Trade exhibition",
           "Glass and aluminium"
-        ]
+        ],
+        "org_url": "https://arabian-german.com/"
       },
       {
         "slug": "smart-vision-summit-egypt-2026",
@@ -4528,7 +4562,8 @@
         "tags_en": [
           "Trade exhibition",
           "Wood and furniture"
-        ]
+        ],
+        "org_url": "https://www.strategic.ae/"
       },
       {
         "slug": "future-hospitality-summit-egypt-2026",
@@ -4621,7 +4656,8 @@
         "tags_en": [
           "Trade exhibition",
           "Lighting"
-        ]
+        ],
+        "org_url": "https://proexpo-eg.com/"
       }
     ]
   }

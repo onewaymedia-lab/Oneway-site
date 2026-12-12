@@ -728,7 +728,22 @@ ${menuJs}
     if (about) o.description = about;
     if (heroSrc && fileOk(heroSrc)) o.image = [SITE + heroSrc];
     const org = String((lang === 'en' ? (i.org_en || i.org) : i.org) || '').trim();
-    if (org) o.organizer = { '@type': 'Organization', name: org };
+    // organizer.url is only added when the organiser's own website was verified and stored in the data;
+    // an unverified link is worse than a missing field
+    const orgUrl = String(i.org_url || '').trim();
+    const orgLd = org ? { '@type': 'Organization', name: org, ...(orgUrl ? { url: orgUrl } : {}) } : null;
+    if (orgLd) o.organizer = orgLd;
+    // performer: for exhibitions and conferences the organiser is the entity putting the event on. A sports
+    // championship's performer is the athletes and teams, which we do not track, so those pages get none.
+    if (orgLd && i.kind !== 's') o.performer = { ...orgLd };
+    // offers: a real published price only where the data carries one (i.ticket). Otherwise availability and the
+    // event page itself, with no price at all rather than a made-up 0. Editions that already took place get none.
+    const past = /انعقدت|was held/i.test(String(i.dates || '') + ' ' + String(i.dates_en || ''));
+    if (!past) {
+      const t = i.ticket && typeof i.ticket === 'object' ? i.ticket : null;
+      if (t && t.price != null && t.url) o.offers = { '@type': 'Offer', price: String(t.price), priceCurrency: t.currency || 'EGP', availability: 'https://schema.org/InStock', url: t.url, ...(t.valid_from ? { validFrom: t.valid_from } : {}) };
+      else o.offers = { '@type': 'Offer', availability: 'https://schema.org/InStock', url: SITE + url(p) };
+    }
     return o;
   };
   if (lang === 'ar' && evOf(d)) {
