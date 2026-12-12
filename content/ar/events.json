@@ -673,7 +673,7 @@
         "dates": "6 – 9 ديسمبر 2027",
         "date_status": "confirmed",
         "venue": "مركز مصر للمعارض الدولية (EIEC)، القاهرة الجديدة",
-        "org": "",
+        "org": "هيئة التسليح بوزارة الدفاع (Egyptian Armament Authority)",
         "source_label": "الموقع الرسمي",
         "source_url": "https://egyptdefenceexpo.com",
         "last_verified": "2026-11-30",
@@ -689,7 +689,8 @@
         ],
         "tags_en": [
           "Trade Exhibition"
-        ]
+        ],
+        "org_en": "Egyptian Armament Authority, Ministry of Defence"
       },
       {
         "slug": "hvac-r-egypt",
@@ -3016,7 +3017,7 @@
         "dates": "11 – 13 مايو 2027",
         "date_status": "confirmed",
         "venue": "مركز دبي التجاري العالمي، دبي",
-        "org": "",
+        "org": "RX",
         "source_label": "الموقع الرسمي للمعرض",
         "source_url": "https://www.theairportshow.com/",
         "last_verified": "2026-12-06",
@@ -3025,7 +3026,7 @@
         "about": "معرض متخصص في البنية التحتية للمطارات وتشغيلها وأمنها وتجربة المسافر، ويقام معه منتدى قادة المطارات العالمي ومؤتمر المرأة في الطيران الشرق الأوسط. وبيستهدف: مشغلو المطارات، شركات الطيران، شركات الخدمات الأرضية، موردو معدات المطارات، هيئات الطيران المدني.",
         "dates_en": "11 – 13 May 2027",
         "venue_en": "Dubai World Trade Centre, Dubai, UAE",
-        "org_en": "",
+        "org_en": "RX",
         "source_label_en": "Official website",
         "about_en": "B2B exhibition for airport infrastructure, operations, security and passenger experience; co-located with the Global Airport Leaders' Forum and the Women in Aviation Middle East Conference. Intended for: Airport operators, airlines, ground handlers, airport equipment suppliers and civil aviation authorities.",
         "tags": [
@@ -3035,7 +3036,8 @@
         "tags_en": [
           "UAE",
           "Dubai"
-        ]
+        ],
+        "org_url": "https://rxglobal.com/"
       },
       {
         "slug": "propaper-dubai-2027",
@@ -3303,7 +3305,7 @@
         "dates": "8 – 10 ديسمبر 2026",
         "date_status": "confirmed",
         "venue": "فستيفال أرينا، مدينة دبي للمهرجانات، دبي",
-        "org": "",
+        "org": "Verifair",
         "source_label": "الموقع الرسمي للمعرض",
         "source_url": "https://www.diflexonline.com/",
         "last_verified": "2026-12-06",
@@ -3312,7 +3314,7 @@
         "about": "الدورة السادسة من معرض ومؤتمر الأحذية والحقائب والشنط والإكسسوارات والمنتجات الجلدية. وبيستهدف: مصنّعو ومصدّرو الأحذية والجلود، والمستوردون والموزّعون.",
         "dates_en": "8 – 10 December 2026",
         "venue_en": "Festival Arena, Dubai Festival City, Dubai, UAE",
-        "org_en": "",
+        "org_en": "Verifair",
         "source_label_en": "Official website",
         "about_en": "6th edition of the footwear, bags, luggage, accessories and leather products exhibition and conference. Intended for: Footwear and leather manufacturers and exporters, importers and distributors.",
         "tags": [
@@ -3322,7 +3324,8 @@
         "tags_en": [
           "UAE",
           "Dubai"
-        ]
+        ],
+        "org_url": "https://www.verifair.org/"
       },
       {
         "slug": "dubai-woodshow-2027",
