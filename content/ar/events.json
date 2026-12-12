@@ -116,7 +116,8 @@
         ],
         "tags_en": [
           "Public Exhibition"
-        ]
+        ],
+        "org_url": "https://gebo.gov.eg/"
       },
       {
         "slug": "egypes",
@@ -561,7 +562,8 @@
         ],
         "tags_en": [
           "Trade Exhibition"
-        ]
+        ],
+        "org_url": "https://www.icec-events.com/"
       },
       {
         "slug": "cityscape-egypt",
@@ -650,7 +652,8 @@
         "tags_en": [
           "Trade Exhibition",
           "Conference"
-        ]
+        ],
+        "org_url": "https://upa.gov.eg/"
       },
       {
         "slug": "edex",
@@ -884,7 +887,8 @@
         ],
         "tags_en": [
           "Championship"
-        ]
+        ],
+        "org_url": "https://eefegypt.org/"
       },
       {
         "slug": "croquet-egypt",
@@ -912,7 +916,8 @@
         ],
         "tags_en": [
           "Championship"
-        ]
+        ],
+        "org_url": "https://egycf.com/"
       },
       {
         "slug": "badminton-egypt-international",
@@ -941,7 +946,8 @@
         ],
         "tags_en": [
           "Championship"
-        ]
+        ],
+        "org_url": "https://ebfbadminton.com/"
       },
       {
         "slug": "wtt-youth-contender-cairo",
@@ -1028,7 +1034,8 @@
         ],
         "tags_en": [
           "Championship"
-        ]
+        ],
+        "org_url": "https://pharaohsquash.com/"
       },
       {
         "slug": "fip-africa-padel-cup",
@@ -1205,7 +1212,8 @@
         ],
         "tags_en": [
           "Championship"
-        ]
+        ],
+        "org_url": "https://cac-4africa.com/"
       },
       {
         "slug": "african-para-track-cycling",
@@ -1234,7 +1242,8 @@
         ],
         "tags_en": [
           "Championship"
-        ]
+        ],
+        "org_url": "https://cac-4africa.com/"
       },
       {
         "slug": "aida-world-cup-sharm",
@@ -1588,7 +1597,8 @@
         ],
         "tags_en": [
           "Trade Exhibition"
-        ]
+        ],
+        "org_url": "https://ifpexpo.com/"
       },
       {
         "slug": "africa-poultry-show",
@@ -1770,7 +1780,8 @@
           "price": 5000,
           "currency": "EGP",
           "url": "https://www.manartravel-eg.com/en/events/41st-international-annual-conference-egyptian-anesthesia-2026"
-        }
+        },
+        "org_url": "https://eg-sa.com/"
       },
       {
         "slug": "egh-gastrohep",
@@ -1799,7 +1810,8 @@
         ],
         "tags_en": [
           "Conference"
-        ]
+        ],
+        "org_url": "https://egyptgastrohep.com/"
       },
       {
         "slug": "airtech",
@@ -1888,7 +1900,8 @@
         ],
         "tags_en": [
           "Conference"
-        ]
+        ],
+        "org_url": "https://esbs-eg.com/"
       },
       {
         "slug": "medical-innovation-summit",
@@ -2099,7 +2112,8 @@
         "tags_en": [
           "UAE",
           "Dubai"
-        ]
+        ],
+        "org_url": "https://www.worldhealthexpo.com/"
       },
       {
         "slug": "aeedc-dubai-2027",
@@ -2192,7 +2206,8 @@
         "tags_en": [
           "UAE",
           "Dubai"
-        ]
+        ],
+        "org_url": "https://dubaisce.gov.ae/"
       },
       {
         "slug": "intersec-global-2027",
@@ -2967,7 +2982,8 @@
         ],
         "tags_en": [
           "Trade Exhibition"
-        ]
+        ],
+        "org_url": "https://www.ceiegypt.org/"
       },
       {
         "slug": "airport-show-2027",
@@ -3695,7 +3711,8 @@
         ],
         "tags_en": [
           "Trade Exhibition"
-        ]
+        ],
+        "org_url": "https://artline.com.eg/"
       },
       {
         "slug": "edugate-cairo-2027",
@@ -3931,7 +3948,8 @@
         ],
         "tags_en": [
           "Conference"
-        ]
+        ],
+        "org_url": "https://esrnm.com/"
       },
       {
         "slug": "egyptair-medical-congress-2026",
@@ -3960,7 +3978,8 @@
         ],
         "tags_en": [
           "Conference"
-        ]
+        ],
+        "org_url": "https://hospital.egyptair.com/"
       },
       {
         "slug": "asns-2026",
@@ -3989,7 +4008,8 @@
         ],
         "tags_en": [
           "Conference"
-        ]
+        ],
+        "org_url": "https://med.asu.edu.eg/"
       },
       {
         "slug": "heart-is-life-aic-2026",
@@ -4048,7 +4068,8 @@
         ],
         "tags_en": [
           "Conference"
-        ]
+        ],
+        "org_url": "https://esage-egypt.com/"
       },
       {
         "slug": "efss-2026",
@@ -4077,7 +4098,8 @@
         ],
         "tags_en": [
           "Conference"
-        ]
+        ],
+        "org_url": "https://efss-eg.com/"
       },
       {
         "slug": "minia-pediatrics-congress-2027",
@@ -4166,7 +4188,8 @@
         ],
         "tags_en": [
           "Conference"
-        ]
+        ],
+        "org_url": "https://egscrs.org/"
       },
       {
         "slug": "propak-mena-2027",
@@ -4225,7 +4248,8 @@
         ],
         "tags_en": [
           "Conference"
-        ]
+        ],
+        "org_url": "https://entrepreneurshipvillage.com/"
       },
       {
         "slug": "alexandria-dental-congress-2026",
@@ -4344,7 +4368,8 @@
         ],
         "tags_en": [
           "Exhibition"
-        ]
+        ],
+        "org_url": "https://tagegypt.net/"
       },
       {
         "slug": "cardioegypt-2026",
@@ -4529,7 +4554,8 @@
         "tags_en": [
           "Conference",
           "Financial markets"
-        ]
+        ],
+        "org_url": "https://www.smartvisioneg.com/"
       },
       {
         "slug": "ai-everything-mea-egypt-2027",
