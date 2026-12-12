@@ -252,7 +252,7 @@
         "dates": "15 – 17 نوفمبر 2027",
         "date_status": "confirmed",
         "venue": "مركز مصر للمعارض الدولية (EIEC)، القاهرة الجديدة",
-        "org": "",
+        "org": "إنفورما ماركتس (Informa Markets)",
         "source_label": "الموقع الرسمي",
         "source_url": "https://www.egypt-energy.com/",
         "last_verified": "2026-11-30",
@@ -268,7 +268,9 @@
         ],
         "tags_en": [
           "Trade Exhibition"
-        ]
+        ],
+        "org_en": "Informa Markets",
+        "org_url": "https://www.informamarkets.com/"
       },
       {
         "slug": "print-2-pack",
@@ -280,7 +282,7 @@
         "dates": "11 – 13 سبتمبر 2027",
         "date_status": "confirmed",
         "venue": "مركز مصر للمعارض الدولية (EIEC)، القاعات 1 و2 و3",
-        "org": "",
+        "org": "نايل تريد فيرز (Nile Trade Fairs)",
         "source_label": "الموقع الرسمي",
         "source_url": "https://print2packexpo.com",
         "last_verified": "2026-11-30",
@@ -296,7 +298,9 @@
         ],
         "tags_en": [
           "Trade Exhibition"
-        ]
+        ],
+        "org_en": "Nile Trade Fairs",
+        "org_url": "https://www.nilefairs.com/"
       },
       {
         "slug": "cafex-hotelier",
@@ -367,7 +371,7 @@
         "dates": "8 – 10 أكتوبر 2027",
         "date_status": "confirmed",
         "venue": "مركز مصر للمعارض الدولية (EIEC)، القاهرة الجديدة",
-        "org": "",
+        "org": "إنفورما ماركتس (Informa Markets)",
         "source_label": "الموقع الرسمي",
         "source_url": "https://autotechegypt.com",
         "last_verified": "2026-11-30",
@@ -383,7 +387,9 @@
         ],
         "tags_en": [
           "Trade Exhibition"
-        ]
+        ],
+        "org_en": "Informa Markets",
+        "org_url": "https://www.informamarkets.com/"
       },
       {
         "slug": "automorrow-egypt",
@@ -395,7 +401,7 @@
         "dates": "1 – 4 أبريل 2027",
         "date_status": "confirmed",
         "venue": "مركز القاهرة الدولي للمؤتمرات (CICC)، مدينة نصر",
-        "org": "",
+        "org": "Art Line ACG-ITF",
         "source_label": "الموقع الرسمي",
         "source_url": "https://automorrowegypt.com/visit/",
         "last_verified": "2026-11-30",
@@ -411,7 +417,9 @@
         ],
         "tags_en": [
           "Public Exhibition"
-        ]
+        ],
+        "org_en": "Art Line ACG-ITF",
+        "org_url": "https://www.acg-itf.com/"
       },
       {
         "slug": "ceramica-market",
@@ -2125,7 +2133,7 @@
         "dates": "19 – 21 يناير 2027",
         "date_status": "confirmed",
         "venue": "مركز دبي التجاري العالمي (DWTC)، دبي، الإمارات",
-        "org": "",
+        "org": "INDEX Conferences & Exhibitions",
         "source_label": "الموقع الرسمي للمعرض",
         "source_url": "https://www.aeedc.com",
         "last_verified": "2026-12-04",
@@ -2134,7 +2142,7 @@
         "about": "مؤتمر ومعرض طب الأسنان، وبيوصف نفسه بأكبر مؤتمر علمي سنوي ومعرض لطب الأسنان في العالم. بيضم مؤتمر علمي ومعرض ومنصة Dental Business Hub للقاءات بين صناع القرار والموردين، والموقع الرسمي بيذكر إنه بيجمع أكتر من 80 ألف متخصص من 192 دولة.",
         "dates_en": "19 – 21 January 2027",
         "venue_en": "Dubai World Trade Centre (DWTC), Dubai, UAE",
-        "org_en": "",
+        "org_en": "INDEX Conferences & Exhibitions",
         "source_label_en": "Official exhibition website",
         "about_en": "A dental conference and exhibition that describes itself as the largest annual scientific dental conference and exhibition in the world. It includes a scientific conference, an exhibition and the Dental Business Hub for meetings between decision-makers and suppliers. The official website says it connects more than 80,000 professionals from 192 countries.",
         "tags": [
@@ -2144,7 +2152,8 @@
         "tags_en": [
           "UAE",
           "Dubai"
-        ]
+        ],
+        "org_url": "https://www.index.ae/"
       },
       {
         "slug": "dubai-derma-2027",
@@ -2156,7 +2165,7 @@
         "dates": "6 – 8 أبريل 2027",
         "date_status": "confirmed",
         "venue": "مركز دبي التجاري العالمي (DWTC)، دبي، الإمارات",
-        "org": "",
+        "org": "INDEX Conferences & Exhibitions",
         "source_label": "الموقع الرسمي للمعرض",
         "source_url": "https://www.dubaiderma.com",
         "last_verified": "2026-12-04",
@@ -2165,7 +2174,7 @@
         "about": "مؤتمر ومعرض للأمراض الجلدية والليزر والتجميل، وبيوصف نفسه بأهم حدث علمي للعناية بالبشرة في الشرق الأوسط وشمال أفريقيا وشبه القارة الهندية. الدورة 25 بتجمع حدثين كبار في حدث واحد، والموقع الرسمي بيذكر أكتر من 25 ألف زائر وأكتر من 1800 علامة تجارية دولية وأكتر من 340 متحدث من 115 دولة. الكورس التحضيري من 3 لـ 6 أبريل.",
         "dates_en": "6 – 8 April 2027",
         "venue_en": "Dubai World Trade Centre (DWTC), Dubai, UAE",
-        "org_en": "",
+        "org_en": "INDEX Conferences & Exhibitions",
         "source_label_en": "Official exhibition website",
         "about_en": "A dermatology, laser and aesthetics conference and exhibition that describes itself as the leading scientific skincare event in the Middle East, North Africa and the Indian Subcontinent. The 25th edition brings two leading events together, and the official website cites 25,000+ visitors, 1,800+ international brands and 340+ speakers from 115 countries. The pre-conference course runs 3 – 6 April.",
         "tags": [
@@ -2175,7 +2184,8 @@
         "tags_en": [
           "UAE",
           "Dubai"
-        ]
+        ],
+        "org_url": "https://www.index.ae/"
       },
       {
         "slug": "world-green-economy-summit-2027",
@@ -2283,7 +2293,7 @@
         "dates": "12 – 14 يناير 2027",
         "date_status": "confirmed",
         "venue": "قاعات الزعابيل 4 – 6، مركز دبي التجاري العالمي (DWTC)، دبي، الإمارات",
-        "org": "",
+        "org": "إنفورما الشرق الأوسط (Informa Middle East)",
         "source_label": "الموقع الرسمي للمعرض",
         "source_url": "https://www.gulfprintpack.com/",
         "last_verified": "2026-12-04",
@@ -2292,7 +2302,7 @@
         "about": "معرض تكنولوجيا الطباعة والتغليف، وبيوصف نفسه بأهم معرض في المنطقة للطابعين ومقدمي خدمات الطباعة ومشتري الطباعة. دورة 2027 هي الخامسة عشرة، وبتغطي الطباعة التجارية والليبلز والتغليف واللوحات واللافتات والمنسوجات المطبوعة رقميًا. الموقع الرسمي بيذكر أكتر من 8 آلاف متخصص وأكتر من 250 عارض. (على موقع مركز دبي التجاري العالمي اسمه Gulf Pack & Gulf Print.)",
         "dates_en": "12 – 14 January 2027",
         "venue_en": "Za'abeel Halls 4 – 6, Dubai World Trade Centre (DWTC), Dubai, UAE",
-        "org_en": "",
+        "org_en": "Informa Middle East",
         "source_label_en": "Official exhibition website",
         "about_en": "A print and packaging technology trade show that describes itself as the leading one in the region for printers, print service providers and print buyers. The 2027 show is the 15th edition and covers commercial printing, labels, packaging, posters, banners and digitally printed textiles. The official website cites 8,000+ professionals and 250+ exhibitors. (The Dubai World Trade Centre lists it as Gulf Pack & Gulf Print.)",
         "tags": [
@@ -2302,7 +2312,8 @@
         "tags_en": [
           "UAE",
           "Dubai"
-        ]
+        ],
+        "org_url": "https://www.informamarkets.com/"
       },
       {
         "slug": "world-of-coffee-dubai-2027",
@@ -2314,7 +2325,7 @@
         "dates": "26 – 28 يناير 2027",
         "date_status": "confirmed",
         "venue": "قاعات الزعابيل، مركز دبي التجاري العالمي (DWTC)، دبي، الإمارات",
-        "org": "",
+        "org": "DXB Live",
         "source_label": "الموقع الرسمي للمعرض",
         "source_url": "https://dubai.worldofcoffee.org/",
         "last_verified": "2026-12-04",
@@ -2323,7 +2334,7 @@
         "about": "معرض القهوة، وفيه قرية للمنتجين وقرية للمحامص ومنطقة بطولات وغرفة تذوق ومحاضرات وجايزة أفضل منتج جديد وجايزة تصميم القهوة، حسب الموقع الرسمي.",
         "dates_en": "26 – 28 January 2027",
         "venue_en": "Za'abeel Halls, Dubai World Trade Centre (DWTC), Dubai, UAE",
-        "org_en": "",
+        "org_en": "DXB Live",
         "source_label_en": "Official exhibition website",
         "about_en": "A coffee show with a Producer Village, a Roaster Village, a Championship Area, a Cupping Room, lectures, the Best New Product Award and the Coffee Design Award, according to the official website.",
         "tags": [
@@ -2333,7 +2344,8 @@
         "tags_en": [
           "UAE",
           "Dubai"
-        ]
+        ],
+        "org_url": "https://dxblive.com/"
       },
       {
         "slug": "breakbulk-middle-east-2027",
@@ -2345,7 +2357,7 @@
         "dates": "2 – 3 فبراير 2027",
         "date_status": "confirmed",
         "venue": "مركز دبي التجاري العالمي (DWTC)، دبي، الإمارات",
-        "org": "",
+        "org": "Hyve Group",
         "source_label": "الموقع الرسمي للمعرض",
         "source_url": "https://middleeast.breakbulk.com/home",
         "last_verified": "2026-12-04",
@@ -2354,7 +2366,7 @@
         "about": "معرض ومؤتمر لمجتمع الشحن العام وبضائع المشاريع في المنطقة. دورة 2027 بشعار «Connecting the Middle East's New Era of Project Opportunity»، وبتتوسع لقاعة 4 فتبقى أكبر بنسبة 21%، وفيها باقة Premium Pass جديدة، حسب الموقع الرسمي.",
         "dates_en": "2 – 3 February 2027",
         "venue_en": "Dubai World Trade Centre (DWTC), Dubai, UAE",
-        "org_en": "",
+        "org_en": "Hyve Group",
         "source_label_en": "Official exhibition website",
         "about_en": "An exhibition and conference for the project cargo and breakbulk community in the region. The 2027 edition has the theme \"Connecting the Middle East's New Era of Project Opportunity\", expands into Hall 4 to be 21% larger, and adds a new Premium Pass, according to the official website.",
         "tags": [
@@ -2364,7 +2376,8 @@
         "tags_en": [
           "UAE",
           "Dubai"
-        ]
+        ],
+        "org_url": "https://hyve.group/"
       },
       {
         "slug": "gulfood-2027",
@@ -2407,7 +2420,7 @@
         "dates": "24 – 26 مارس 2027",
         "date_status": "confirmed",
         "venue": "القاعات 1 – 8 والجناح (Pavilion)، مركز دبي التجاري العالمي (DWTC)، دبي، الإمارات",
-        "org": "",
+        "org": "الفجر للمعلومات والخدمات (Al Fajer Information & Services)",
         "source_label": "الموقع الرسمي للمعرض",
         "source_url": "https://www.arabplast.info/",
         "last_verified": "2026-12-04",
@@ -2416,7 +2429,7 @@
         "about": "معرض دولي للبلاستيك وإعادة التدوير والبتروكيماويات والتغليف والمطاط، وبيتعمل كل سنتين. دورة 2027 هي الدورة الدولية الـ18، وبتركز على الابتكار والاستدامة والاقتصاد الدائري. الموقع الرسمي بيذكر في آخر دورة أكتر من 27 ألف زائر مهني من 141 دولة.",
         "dates_en": "24 – 26 March 2027",
         "venue_en": "Halls 1 – 8 and the Pavilion, Dubai World Trade Centre (DWTC), Dubai, UAE",
-        "org_en": "",
+        "org_en": "Al Fajer Information & Services",
         "source_label_en": "Official exhibition website",
         "about_en": "An international exhibition for plastics, recycling, petrochemicals, packaging and rubber, held every two years. The 2027 show is the 18th international edition and focuses on innovation, sustainability and the circular economy. The official website cites 27,776+ trade visitors from 141 countries.",
         "tags": [
@@ -2426,7 +2439,8 @@
         "tags_en": [
           "UAE",
           "Dubai"
-        ]
+        ],
+        "org_url": "https://www.alfajer.com/"
       },
       {
         "slug": "arabian-travel-market-2027",
@@ -2470,7 +2484,7 @@
         "dates": "11 – 13 مايو 2027",
         "date_status": "confirmed",
         "venue": "مركز دبي للمعارض (إكسبو سيتي)، دبي، الإمارات",
-        "org": "",
+        "org": "إنفورما ماركتس (Informa Markets)",
         "source_label": "كتيّب المعرض الرسمي",
         "source_url": "https://www.middleeast-energy.com/content/dam/markets/emea/middle-east-energy/en/exhibit/dubai-exhibition-centre/mee27-event-brochure-dec.pdf",
         "last_verified": "2026-12-04",
@@ -2479,7 +2493,7 @@
         "about": "معرض لقطاع الكهرباء والطاقة، بقاله أكتر من خمسين سنة. في 2027 بينتقل لمركز دبي للمعارض في إكسبو سيتي، وبيذكر الكتيّب الرسمي مجتمعًا من أكتر من 200 ألف متخصص.",
         "dates_en": "11 – 13 May 2027",
         "venue_en": "Dubai Exhibition Centre (Expo City), Dubai, UAE",
-        "org_en": "",
+        "org_en": "Informa Markets",
         "source_label_en": "Official event brochure",
         "about_en": "An exhibition for the power and energy sector, running for more than five decades. In 2027 it moves to Dubai Exhibition Centre at Expo City, and the official brochure cites a community of more than 200,000 professionals.",
         "tags": [
@@ -2489,7 +2503,8 @@
         "tags_en": [
           "UAE",
           "Dubai"
-        ]
+        ],
+        "org_url": "https://www.informamarkets.com/"
       },
       {
         "slug": "index-dubai-2027",
@@ -2501,7 +2516,7 @@
         "dates": "1 – 3 يونيو 2027",
         "date_status": "confirmed",
         "venue": "مركز دبي التجاري العالمي (DWTC)، دبي، الإمارات",
-        "org": "",
+        "org": "dmg events",
         "source_label": "الموقع الرسمي للمعرض",
         "source_url": "https://www.indexexhibition.com/",
         "last_verified": "2026-12-04",
@@ -2510,7 +2525,7 @@
         "about": "معرض للتصميم الداخلي بقاله 40 سنة، بيربط العلامات العالمية بمصممي الديكور والمعماريين والمطورين والموزعين في المنطقة. الموقع الرسمي بيذكر أكتر من 33 ألف زائر وأكتر من 590 علامة عالمية وأكتر من 100 متحدث. تأجل لـ1 – 3 يونيو 2027 حسب إعلان الجهة المنظمة.",
         "dates_en": "1 – 3 June 2027",
         "venue_en": "Dubai World Trade Centre (DWTC), Dubai, UAE",
-        "org_en": "",
+        "org_en": "dmg events",
         "source_label_en": "Official exhibition website",
         "about_en": "An interior design exhibition in its 40th year, connecting global brands with interior designers, architects, developers and distributors in the region. The official website cites 33,000+ visitors, 590+ exhibiting global brands and 100+ speakers. According to the organizer's announcement, it was postponed to 1 – 3 June 2027.",
         "tags": [
@@ -2520,7 +2535,8 @@
         "tags_en": [
           "UAE",
           "Dubai"
-        ]
+        ],
+        "org_url": "https://www.dmgevents.com/"
       },
       {
         "slug": "the-hotel-show-dubai-2027",
@@ -2532,7 +2548,7 @@
         "dates": "1 – 3 يونيو 2027",
         "date_status": "confirmed",
         "venue": "مركز دبي التجاري العالمي (DWTC)، دبي، الإمارات",
-        "org": "",
+        "org": "dmg events",
         "source_label": "الموقع الرسمي للمعرض",
         "source_url": "https://www.thehotelshow.com/",
         "last_verified": "2026-12-04",
@@ -2541,7 +2557,7 @@
         "about": "معرض للضيافة في الشرق الأوسط وشمال أفريقيا، بيربط أصحاب القرار في الفنادق والمطاعم ومراكز العافية واللياقة بالموردين العالميين. الموقع الرسمي بيذكر أكتر من 10 آلاف زائر وأكتر من 300 عارض و155 متحدث. تأجل لـ1 – 3 يونيو 2027 حسب إعلان الجهة المنظمة.",
         "dates_en": "1 – 3 June 2027",
         "venue_en": "Dubai World Trade Centre (DWTC), Dubai, UAE",
-        "org_en": "",
+        "org_en": "dmg events",
         "source_label_en": "Official exhibition website",
         "about_en": "A hospitality show for the Middle East and North Africa, connecting decision-makers from hotels, restaurants, wellness clinics and fitness centres with global suppliers. The official website cites 10,000+ visitors, 300+ exhibitors and 155 speakers. According to the organizer's announcement, it was postponed to 1 – 3 June 2027.",
         "tags": [
@@ -2551,7 +2567,8 @@
         "tags_en": [
           "UAE",
           "Dubai"
-        ]
+        ],
+        "org_url": "https://www.dmgevents.com/"
       },
       {
         "slug": "gisec-global-2027",
@@ -2748,7 +2765,7 @@
         "dates": "1 – 3 نوفمبر 2027",
         "date_status": "confirmed",
         "venue": "مركز دبي للمعارض (إكسبو سيتي)، دبي، الإمارات",
-        "org": "",
+        "org": "inD Events",
         "source_label": "صفحة الفعالية على موقع مركز دبي للمعارض",
         "source_url": "https://www.dubaiexhibitioncentre.com/en/whats-on/gulfood-manufacturing-2027",
         "last_verified": "2026-12-04",
@@ -2757,7 +2774,7 @@
         "about": "معرض تصنيع الأغذية والمشروبات، وبتوصفه صفحة المركز بأنه الأكبر والأكثر تأثيرًا في العالم في المجال ده. الدورة الـ13 في 2027، ومقسمة لخمس قطاعات: المكونات والتصنيع والتغليف وحلول سلاسل الإمداد والتحكم والأتمتة.",
         "dates_en": "1 – 3 November 2027",
         "venue_en": "Dubai Exhibition Centre (Expo City), Dubai, UAE",
-        "org_en": "",
+        "org_en": "inD Events",
         "source_label_en": "Event page on the Dubai Exhibition Centre website",
         "about_en": "A food and beverage manufacturing exhibition that the venue page calls the world's biggest and most influential in its field. The 13th edition in 2027 is divided into five sectors: ingredients, processing, packaging, supply chain solutions, and control and automation.",
         "tags": [
@@ -2767,7 +2784,8 @@
         "tags_en": [
           "UAE",
           "Dubai"
-        ]
+        ],
+        "org_url": "https://ind-group.com/"
       },
       {
         "slug": "world-governments-summit-2027",
@@ -2779,7 +2797,7 @@
         "dates": "1 – 3 فبراير 2027",
         "date_status": "confirmed",
         "venue": "دبي، الإمارات",
-        "org": "",
+        "org": "منظمة القمة العالمية للحكومات (World Governments Summit)",
         "source_label": "الموقع الرسمي للمعرض",
         "source_url": "https://www.worldgovernmentssummit.org/events/summits/2027",
         "last_verified": "2026-12-04",
@@ -2788,7 +2806,7 @@
         "about": "قمة بتجمع الحكومات والمنظمات الدولية وقادة الفكر والقطاع الخاص. الموقع الرسمي بيحدد موعد دورة 2027 من 1 لـ 3 فبراير في دبي. الدورة السابقة كانت من 3 لـ 5 فبراير 2026 في مدينة جميرا بدبي بشعار «Shaping Future Governments».",
         "dates_en": "1 – 3 February 2027",
         "venue_en": "Dubai, UAE",
-        "org_en": "",
+        "org_en": "World Governments Summit Organization",
         "source_label_en": "Official exhibition website",
         "about_en": "A summit that brings together governments, international organizations, thought leaders and the private sector. The official website sets the 2027 edition for 1 – 3 February in Dubai. The previous edition ran 3 – 5 February 2026 at Madinat Jumeirah, Dubai, under the theme \"Shaping Future Governments\".",
         "tags": [
@@ -2798,7 +2816,8 @@
         "tags_en": [
           "UAE",
           "Dubai"
-        ]
+        ],
+        "org_url": "https://www.worldgovernmentssummit.org/"
       },
       {
         "slug": "dubai-international-boat-show-2027",
@@ -2810,7 +2829,7 @@
         "dates": "3 – 7 نوفمبر 2027",
         "date_status": "confirmed",
         "venue": "مرسى دبي (Dubai Harbour)، دبي، الإمارات",
-        "org": "",
+        "org": "مركز دبي التجاري العالمي (DWTC)",
         "source_label": "الموقع الرسمي للمعرض",
         "source_url": "https://boatshowdubai.com/",
         "last_verified": "2026-12-04",
@@ -2819,7 +2838,7 @@
         "about": "معرض للقوارب واليخوت وأسلوب الحياة الفاخر البحري. الدورة الـ33 في 2027 بتتقام من 3 لـ 7 نوفمبر في Dubai Harbour. الدورة السابقة (الـ32) كانت من 25 لـ 29 نوفمبر 2026 في نفس المكان، ونوفمبر بقى الموعد السنوي الثابت للمعرض.",
         "dates_en": "3 – 7 November 2027",
         "venue_en": "Dubai Harbour, Dubai, UAE",
-        "org_en": "",
+        "org_en": "Dubai World Trade Centre (DWTC)",
         "source_label_en": "Official exhibition website",
         "about_en": "A boat, yacht and marine luxury lifestyle show. The 33rd edition runs 3 – 7 November 2027 at Dubai Harbour. The previous edition (the 32nd) ran 25 – 29 November 2026 at the same venue, and November is now the show's permanent annual slot.",
         "tags": [
@@ -2829,7 +2848,8 @@
         "tags_en": [
           "UAE",
           "Dubai"
-        ]
+        ],
+        "org_url": "https://www.dwtc.com/"
       },
       {
         "slug": "automechanika-dubai-2027",
@@ -2873,7 +2893,7 @@
         "dates": "15 – 19 نوفمبر 2027",
         "date_status": "confirmed",
         "venue": "مطار دبي ورلد سنترال (DWC)، موقع معرض دبي للطيران، دبي، الإمارات",
-        "org": "",
+        "org": "إنفورما ماركتس (Informa Markets)",
         "source_label": "الموقع الرسمي للمعرض",
         "source_url": "https://www.dubaiairshow.aero/",
         "last_verified": "2026-12-04",
@@ -2882,7 +2902,7 @@
         "about": "معرض للطيران والفضاء والدفاع، وبيتعمل كل سنتين. دورة 2027 هي الدورة رقم 20. الدورة السابقة (الـ19) كانت من 17 لـ 21 نوفمبر 2025 في نفس الموقع.",
         "dates_en": "15 – 19 November 2027",
         "venue_en": "Dubai World Central (DWC), Dubai Airshow site, Dubai, UAE",
-        "org_en": "",
+        "org_en": "Informa Markets",
         "source_label_en": "Official exhibition website",
         "about_en": "An aviation, space and defence show, held every two years. The 2027 edition is the 20th. The previous edition (the 19th) ran 17 – 21 November 2025 at the same site.",
         "tags": [
@@ -2892,7 +2912,8 @@
         "tags_en": [
           "UAE",
           "Dubai"
-        ]
+        ],
+        "org_url": "https://www.informamarkets.com/"
       },
       {
         "slug": "big-5-global-2027",
@@ -3026,7 +3047,7 @@
         "dates": "12 – 14 أكتوبر 2027",
         "date_status": "confirmed",
         "venue": "فستيفال أرينا، مدينة دبي للمهرجانات، دبي",
-        "org": "",
+        "org": "Verifair",
         "source_label": "الموقع الرسمي للمعرض",
         "source_url": "https://www.propaperdubai.com/",
         "last_verified": "2026-12-06",
@@ -3035,7 +3056,7 @@
         "about": "معرض تجاري متخصص في سلسلة قيمة الورق والمناديل والتغليف والكرتون والملصقات والطباعة. وبيستهدف: المصنّعون والمحوّلون والموردون والموزّعون ومتخذو القرار في قطاع الورق والتغليف.",
         "dates_en": "12 – 14 October 2027",
         "venue_en": "Festival Arena, Dubai Festival City, Dubai, UAE",
-        "org_en": "",
+        "org_en": "Verifair",
         "source_label_en": "Official website",
         "about_en": "Trade exhibition covering the paper, tissue, packaging, corrugation, label and printing value chain. Intended for: Manufacturers, converters, suppliers, distributors and decision-makers in paper and packaging.",
         "tags": [
@@ -3045,7 +3066,8 @@
         "tags_en": [
           "UAE",
           "Dubai"
-        ]
+        ],
+        "org_url": "https://www.verifair.org/"
       },
       {
         "slug": "sgi-mena-2026",
@@ -3057,7 +3079,7 @@
         "dates": "7 – 9 ديسمبر 2026",
         "date_status": "confirmed",
         "venue": "مركز دبي التجاري العالمي، دبي",
-        "org": "",
+        "org": "Global Links Exhibition Organizers & Conferences",
         "source_label": "الموقع الرسمي للمعرض",
         "source_url": "https://www.signmiddleeast.com/",
         "last_verified": "2026-12-06",
@@ -3066,7 +3088,7 @@
         "about": "معرض B2B للافتات والطباعة الرقمية، اتوسّع ليشمل شاشات LED والعرض الرقمي والصوت الاحترافي والإضاءة. وبيستهدف: مصنّعو وموردو حلول الطباعة واللافتات، ومشترو التجزئة والفعاليات والضيافة والمساحات العامة.",
         "dates_en": "7 – 9 December 2026",
         "venue_en": "Dubai World Trade Centre, Dubai, UAE",
-        "org_en": "",
+        "org_en": "Global Links Exhibition Organizers & Conferences",
         "source_label_en": "Official website",
         "about_en": "B2B exhibition for signage and print, expanded to LED, digital display, professional audio and lighting. Intended for: Print and signage manufacturers and solution providers; buyers from retail, events, hospitality and public spaces.",
         "tags": [
@@ -3076,7 +3098,8 @@
         "tags_en": [
           "UAE",
           "Dubai"
-        ]
+        ],
+        "org_url": "https://glexhibitions.com/"
       },
       {
         "slug": "wt-middle-east-2027",
@@ -3088,7 +3111,7 @@
         "dates": "لم يتم تحديد الميعاد الرسمي حتى الآن — آخر دورة 10 – 11 نوفمبر 2026",
         "date_status": "unconfirmed",
         "venue": "مركز دبي التجاري العالمي، دبي",
-        "org": "",
+        "org": "Quartz Business Media",
         "source_label": "الموقع الرسمي للمعرض",
         "source_url": "https://wtprocessandmachinery.com/middle-east",
         "last_verified": "2026-12-06",
@@ -3097,7 +3120,7 @@
         "about": "معرض B2B لصناعة التبغ والنيكوتين: تصنيع وتجهيز وأوراق تبغ ومنتجات الجيل الجديد، ويقام معه World Vape Show وWorld Cigar Show. وبيستهدف: المصنّعون وموردو الماكينات والتجهيزات وتجّار أوراق التبغ وشركات المنتجات البديلة.",
         "dates_en": "Next edition not announced — last held 10 – 11 November 2026",
         "venue_en": "Dubai World Trade Centre, Dubai, UAE",
-        "org_en": "",
+        "org_en": "Quartz Business Media",
         "source_label_en": "Official website",
         "about_en": "B2B tobacco and nicotine industry show: processing, machinery, leaf tobacco and next-generation products; co-located with World Vape Show and World Cigar Show. Intended for: Manufacturers, machinery and equipment suppliers, leaf tobacco traders and next-generation product companies.",
         "tags": [
@@ -3107,7 +3130,8 @@
         "tags_en": [
           "UAE",
           "Dubai"
-        ]
+        ],
+        "org_url": "https://www.quartzltd.com/"
       },
       {
         "slug": "organic-natural-2027",
@@ -3119,7 +3143,7 @@
         "dates": "8 – 10 نوفمبر 2027",
         "date_status": "confirmed",
         "venue": "مركز دبي التجاري العالمي، دبي",
-        "org": "",
+        "org": "Global Links Exhibition Organizers & Conferences",
         "source_label": "الموقع الرسمي للمعرض",
         "source_url": "https://organicandnatural.com/",
         "last_verified": "2026-12-06",
@@ -3128,7 +3152,7 @@
         "about": "معرض تجاري للمنتجات العضوية والطبيعية والحلال في خمسة قطاعات: الأغذية والمشروبات، الصحة، الجمال، المعيشة، البيئة. وبيستهدف: المنتجون والمصدّرون والمستوردون والموزّعون ومسؤولو الشراء في التجزئة.",
         "dates_en": "8 – 10 November 2027",
         "venue_en": "Dubai World Trade Centre, Dubai, UAE",
-        "org_en": "",
+        "org_en": "Global Links Exhibition Organizers & Conferences",
         "source_label_en": "Official website",
         "about_en": "Trade expo for organic, natural and halal products across food and beverage, health, beauty, living and environment. Intended for: Producers, exporters, importers, distributors and retail procurement heads.",
         "tags": [
@@ -3138,7 +3162,8 @@
         "tags_en": [
           "UAE",
           "Dubai"
-        ]
+        ],
+        "org_url": "https://glexhibitions.com/"
       },
       {
         "slug": "iatf-2027",
@@ -3150,7 +3175,7 @@
         "dates": "12 – 14 أبريل 2027",
         "date_status": "confirmed",
         "venue": "مركز دبي التجاري العالمي، دبي",
-        "org": "",
+        "org": "Nihalani Events Management",
         "source_label": "الموقع الرسمي للمعرض",
         "source_url": "https://www.internationalapparelandtextilefair.com/",
         "last_verified": "2026-12-06",
@@ -3159,7 +3184,7 @@
         "about": "معرض توريد للأزياء والمنسوجات، الدورة 22، يجمع مصنّعي الأقمشة والملابس مع المشترين في الخليج. وبيستهدف: مصنّعو الأقمشة والملابس، العلامات التجارية، تجّار التجزئة، مسؤولو الشراء.",
         "dates_en": "12 – 14 April 2027",
         "venue_en": "Dubai World Trade Centre, Dubai, UAE",
-        "org_en": "",
+        "org_en": "Nihalani Events Management",
         "source_label_en": "Official website",
         "about_en": "Fashion and textile sourcing fair (22nd edition) bringing fabric and apparel manufacturers together with GCC buyers. Intended for: Fabric and apparel manufacturers, brands, retailers and sourcing buyers.",
         "tags": [
@@ -3169,7 +3194,8 @@
         "tags_en": [
           "UAE",
           "Dubai"
-        ]
+        ],
+        "org_url": "https://nihalanievents.com/"
       },
       {
         "slug": "world-art-dubai-2027",
@@ -3181,7 +3207,7 @@
         "dates": "10 – 13 يونيو 2027",
         "date_status": "confirmed",
         "venue": "مركز دبي التجاري العالمي، قاعات زعبيل 2 و3، دبي",
-        "org": "",
+        "org": "inD Events",
         "source_label": "الموقع الرسمي للمعرض",
         "source_url": "https://worldartdubai.com/",
         "last_verified": "2026-12-06",
@@ -3190,7 +3216,7 @@
         "about": "معرض فني (الدورة العاشرة) بأكثر من 10,000 عمل من أكثر من 300 جاليري وفنان من أكثر من 65 دولة. وبيستهدف: الجاليريهات والفنانون وجامعو الأعمال والزوّار.",
         "dates_en": "10 – 13 June 2027",
         "venue_en": "Dubai World Trade Centre, Za'abeel Halls 2 & 3, Dubai, UAE",
-        "org_en": "",
+        "org_en": "inD Events",
         "source_label_en": "Official website",
         "about_en": "Art fair (10th edition) with 10,000+ artworks from 300+ galleries and solo artists across 65+ countries. Intended for: Galleries, artists, collectors and public visitors.",
         "tags": [
@@ -3200,7 +3226,8 @@
         "tags_en": [
           "UAE",
           "Dubai"
-        ]
+        ],
+        "org_url": "https://ind-group.com/"
       },
       {
         "slug": "jewellery-bride-arabia",
@@ -3212,7 +3239,7 @@
         "dates": "لم يتم تحديد الميعاد الرسمي حتى الآن — دورة 3 – 6 ديسمبر 2026 اتأجلت",
         "date_status": "unconfirmed",
         "venue": "مركز دبي التجاري العالمي، دبي",
-        "org": "",
+        "org": "The Opulence Events",
         "source_label": "الموقع الرسمي للمعرض",
         "source_url": "https://jewellerybridearabia.com/",
         "last_verified": "2026-12-10",
@@ -3221,7 +3248,7 @@
         "about": "معرض للمجوهرات والساعات ومستلزمات الأعراس والأزياء في مركز دبي التجاري العالمي، وبيستهدف تجّار المجوهرات والساعات ومصمّمي الأعراس والزوّار. الموقع الرسمي أعلن إن دورة 3 – 6 ديسمبر 2026 اتأجلت، والمواعيد الجديدة لسه ما اتعلنتش.",
         "dates_en": "Next edition not announced — the 3 – 6 December 2026 edition was postponed",
         "venue_en": "Dubai World Trade Centre, Dubai, UAE",
-        "org_en": "",
+        "org_en": "The Opulence Events",
         "source_label_en": "Official website",
         "about_en": "Jewellery, watch and bridal show at Dubai World Trade Centre, aimed at jewellery and watch trade, bridal businesses and visitors. The official website has announced that the 3 – 6 December 2026 edition was postponed, and new dates will be announced on the same site once confirmed.",
         "tags": [
@@ -3231,7 +3258,8 @@
         "tags_en": [
           "UAE",
           "Dubai"
-        ]
+        ],
+        "org_url": "https://opulenceeventsdubai.com/"
       },
       {
         "slug": "mro-middle-east-2027",
@@ -3243,7 +3271,7 @@
         "dates": "2 – 3 فبراير 2027",
         "date_status": "confirmed",
         "venue": "مركز دبي التجاري العالمي، دبي",
-        "org": "",
+        "org": "أفييشن ويك نتورك (Aviation Week Network)",
         "source_label": "الموقع الرسمي للمعرض",
         "source_url": "https://mromiddleeast.aviationweek.com/",
         "last_verified": "2026-12-06",
@@ -3252,7 +3280,7 @@
         "about": "معرض ومؤتمر لصيانة وإصلاح وعمرة الطائرات، ويقام معه معرض تصاميم وتجهيزات كابينة الطائرة. وبيستهدف: شركات الطيران، شركات الصيانة والإصلاح، موردو قطع الغيار والتجهيزات.",
         "dates_en": "2 – 3 February 2027",
         "venue_en": "Dubai World Trade Centre, Dubai, UAE",
-        "org_en": "",
+        "org_en": "Aviation Week Network",
         "source_label_en": "Official website",
         "about_en": "Aviation maintenance, repair and overhaul exhibition and conference, co-located with the aircraft interiors show AIME. Intended for: Airlines, MRO providers, parts and equipment suppliers.",
         "tags": [
@@ -3262,7 +3290,8 @@
         "tags_en": [
           "UAE",
           "Dubai"
-        ]
+        ],
+        "org_url": "https://aviationweek.com/"
       },
       {
         "slug": "diflex-2026",
@@ -3305,7 +3334,7 @@
         "dates": "6 – 8 أبريل 2027",
         "date_status": "confirmed",
         "venue": "مركز دبي التجاري العالمي، قاعات الشيخ سعيد، دبي",
-        "org": "",
+        "org": "Strategic Marketing & Exhibitions",
         "source_label": "الموقع الرسمي للمعرض",
         "source_url": "https://woodshowglobal.com/dubai",
         "last_verified": "2026-12-06",
@@ -3314,7 +3343,7 @@
         "about": "الدورة 23 من المعرض التجاري المتخصص في الأخشاب وماكينات تصنيع الأخشاب، ويقام معه معرض IFAC Dubai. وبيستهدف: مصنّعو الأخشاب والمستوردون والموزّعون وموردو الماكينات والمهندسون.",
         "dates_en": "6 – 8 April 2027",
         "venue_en": "Dubai World Trade Centre, Sheikh Saeed Halls, Dubai, UAE",
-        "org_en": "",
+        "org_en": "Strategic Marketing & Exhibitions",
         "source_label_en": "Official website",
         "about_en": "23rd edition of the region's dedicated wood and woodworking machinery trade show, held alongside IFAC Dubai. Intended for: Wood manufacturers, importers, distributors, machinery suppliers and specifiers.",
         "tags": [
@@ -3324,7 +3353,8 @@
         "tags_en": [
           "UAE",
           "Dubai"
-        ]
+        ],
+        "org_url": "https://strategic.ae/"
       },
       {
         "slug": "ips-2027",
@@ -3336,7 +3366,7 @@
         "dates": "12 – 14 أبريل 2027",
         "date_status": "confirmed",
         "venue": "مركز دبي التجاري العالمي، دبي",
-        "org": "",
+        "org": "Strategic Marketing & Exhibitions",
         "source_label": "الموقع الرسمي للمعرض",
         "source_url": "https://ipscongress.com/",
         "last_verified": "2026-12-06",
@@ -3345,7 +3375,7 @@
         "about": "الدورة 23 من منصة استثمار عقاري متوافقة مع رؤية دائرة الأراضي والأملاك في دبي. وبيستهدف: المطوّرون والمستثمرون والمؤسسات المالية وشركات التسويق العقاري.",
         "dates_en": "12 – 14 April 2027",
         "venue_en": "Dubai World Trade Centre, Dubai, UAE",
-        "org_en": "",
+        "org_en": "Strategic Marketing & Exhibitions",
         "source_label_en": "Official website",
         "about_en": "23rd edition of a real estate investment platform aligned with the Dubai Land Department. Intended for: Developers, investors, financial institutions and property marketers.",
         "tags": [
@@ -3355,7 +3385,8 @@
         "tags_en": [
           "UAE",
           "Dubai"
-        ]
+        ],
+        "org_url": "https://strategic.ae/"
       },
       {
         "slug": "cabsat-2027",
@@ -3367,7 +3398,7 @@
         "dates": "4 – 6 مايو 2027",
         "date_status": "confirmed",
         "venue": "مركز دبي للمعارض، مدينة إكسبو دبي، دبي",
-        "org": "",
+        "org": "مركز دبي التجاري العالمي (DWTC)",
         "source_label": "الموقع الرسمي للمعرض",
         "source_url": "https://cabsat.com/",
         "last_verified": "2026-12-06",
@@ -3376,7 +3407,7 @@
         "about": "أكبر معرض للإعلام والبث والأقمار الصناعية وأنظمة الصوت والصورة الاحترافية في الشرق الأوسط وأفريقيا وجنوب آسيا. وبيستهدف: قنوات وشركات الإنتاج والبث، مزوّدو التقنيات والاستوديوهات، وشركات الصوت والصورة الاحترافية.",
         "dates_en": "4 – 6 May 2027",
         "venue_en": "Dubai Exhibition Centre, Expo City Dubai, Dubai, UAE",
-        "org_en": "",
+        "org_en": "Dubai World Trade Centre (DWTC)",
         "source_label_en": "Official website",
         "about_en": "The MEASA region's media, broadcast, satellite and professional AV exhibition. Intended for: Broadcasters, production companies, technology providers, studios and Pro AV integrators.",
         "tags": [
@@ -3386,7 +3417,8 @@
         "tags_en": [
           "UAE",
           "Dubai"
-        ]
+        ],
+        "org_url": "https://www.dwtc.com/"
       },
       {
         "slug": "forex-expo-dubai-2027",
@@ -3398,7 +3430,7 @@
         "dates": "12 – 13 أكتوبر 2027",
         "date_status": "confirmed",
         "venue": "مركز دبي التجاري العالمي، دبي",
-        "org": "",
+        "org": "Huan Qiao Event Management (HQMENA)",
         "source_label": "الموقع الرسمي للمعرض",
         "source_url": "https://theforexexpo.com/dubai",
         "last_verified": "2026-12-06",
@@ -3407,7 +3439,7 @@
         "about": "الدورة العاشرة من معرض تداول العملات والوسطاء والتقنيات المالية. وبيستهدف: الوسطاء ومزوّدو السيولة والوسطاء المعرفون والمتداولون والمستثمرون.",
         "dates_en": "12 – 13 October 2027",
         "venue_en": "Dubai World Trade Centre, Dubai, UAE",
-        "org_en": "",
+        "org_en": "Huan Qiao Event Management (HQMENA)",
         "source_label_en": "Official website",
         "about_en": "10th edition of the forex trading, brokerage and fintech expo. Intended for: Brokers, liquidity providers, IBs, traders and investors.",
         "tags": [
@@ -3417,7 +3449,8 @@
         "tags_en": [
           "UAE",
           "Dubai"
-        ]
+        ],
+        "org_url": "https://hqmena.com/"
       },
       {
         "slug": "egypt-coating-show-2027",
@@ -3429,7 +3462,7 @@
         "dates": "10 – 12 يناير 2027",
         "date_status": "confirmed",
         "venue": "مركز مصر للمعارض الدولية (EIEC)، قاعة 4، القاهرة الجديدة",
-        "org": "",
+        "org": "dmg events",
         "source_label": "الموقع الرسمي للمعرض",
         "source_url": "https://www.egyptcoatingsshow.com/",
         "last_verified": "2026-12-06",
@@ -3438,7 +3471,7 @@
         "about": "معرض متخصص في صناعة الطلاء والدهانات: مواد خام ومكوّنات التركيبات ومعدات إنتاج وتقنيات اختبار. كان اسمه قبل كده Middle East Coatings Show Egypt (MECS Egypt). وبيستهدف: المصنّعون وموردو المواد الخام والمشترو والمهندسون والكيميائيون ومتخذو القرار في قطاع الطلاء.",
         "dates_en": "10 – 12 January 2027",
         "venue_en": "Egypt International Exhibition Center (EIEC), Hall 4, New Cairo",
-        "org_en": "",
+        "org_en": "dmg events",
         "source_label_en": "Official exhibition website",
         "about_en": "Coatings and paints exhibition: raw materials, formulation ingredients, production equipment and testing technologies. Formerly known as Middle East Coatings Show Egypt (MECS Egypt). Intended for: Manufacturers, raw-material suppliers, buyers, formulators, chemists and decision-makers in coatings.",
         "tags": [
@@ -3446,7 +3479,8 @@
         ],
         "tags_en": [
           "Trade Exhibition"
-        ]
+        ],
+        "org_url": "https://www.dmgevents.com/"
       },
       {
         "slug": "watrex-expo-2027",
@@ -3576,7 +3610,7 @@
         "dates": "11 – 13 سبتمبر 2027",
         "date_status": "confirmed",
         "venue": "مركز مصر للمعارض الدولية (EIEC)، قاعات 1 و2 و3، القاهرة الجديدة",
-        "org": "",
+        "org": "نايل تريد فيرز (Nile Trade Fairs)",
         "source_label": "الموقع الرسمي للمعرض",
         "source_url": "https://www.papermideast.com/",
         "last_verified": "2026-12-06",
@@ -3585,7 +3619,7 @@
         "about": "المعرض الدولي للورق والطباعة والتغليف. وبيستهدف: مصنّعو الورق والتغليف والطباعة والموردون والمشترون.",
         "dates_en": "11 – 13 September 2027",
         "venue_en": "Egypt International Exhibition Center (EIEC), Halls 1–3, New Cairo",
-        "org_en": "",
+        "org_en": "Nile Trade Fairs",
         "source_label_en": "Official exhibition website",
         "about_en": "International paper, printing and packaging exhibition. Intended for: Paper, packaging and printing manufacturers, suppliers and buyers.",
         "tags": [
@@ -3593,7 +3627,8 @@
         ],
         "tags_en": [
           "Trade Exhibition"
-        ]
+        ],
+        "org_url": "https://www.nilefairs.com/"
       },
       {
         "slug": "denimsandjeans-egypt",
@@ -4661,7 +4696,7 @@
         "dates": "انعقدت في موعدها 9 – 12 يناير 2026 (الدورة القادمة 2028: لم يتم تحديد الميعاد حتى الآن)",
         "date_status": "tbd",
         "venue": "مركز مصر للمعارض الدولية (EIEC)، القاهرة الجديدة",
-        "org": "",
+        "org": "ACG-ITF",
         "source_label": "الموقع الرسمي للمعرض",
         "source_url": "https://plastexegypt.com/",
         "last_verified": "2026-12-12",
@@ -4670,7 +4705,7 @@
         "about": "المعرض المتخصص في صناعات البلاستيك والمطاط في الشرق الأوسط وشمال أفريقيا. آخر دورة انعقدت من 9 لـ12 يناير 2026 في مركز مصر للمعارض الدولية بالقاهرة الجديدة، والمعرض بيتقام كل سنتين، والدورة القادمة 2028 من غير موعد رسمي معلن لحد الآن. البيانات من الموقع الرسمي للمعرض وبيانات المعارض المنشورة.",
         "dates_en": "Was held as scheduled 9 – 12 January 2026 (the next edition, 2028, has no announced date yet)",
         "venue_en": "Egypt International Exhibition Center (EIEC), New Cairo",
-        "org_en": "",
+        "org_en": "ACG-ITF",
         "source_label_en": "Official exhibition website",
         "about_en": "The plastics and rubber exhibition for the Middle East and North Africa. Its last edition ran from 9 to 12 January 2026 at the Egypt International Exhibition Center in New Cairo; the show runs every two years and the next edition, in 2028, has no officially announced date yet. Details from the official exhibition website and published exhibition listings.",
         "tags": [
@@ -4680,7 +4715,8 @@
         "tags_en": [
           "Trade exhibition",
           "Plastics and rubber"
-        ]
+        ],
+        "org_url": "https://www.acg-itf.com/"
       },
       {
         "slug": "middle-east-lighting-expo-2026",
