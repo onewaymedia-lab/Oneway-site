@@ -4529,6 +4529,99 @@
           "Trade exhibition",
           "Wood and furniture"
         ]
+      },
+      {
+        "slug": "future-hospitality-summit-egypt-2026",
+        "name": "قمة الضيافة المستقبلية مصر 2026 (FHS Egypt) – الدورة الأولى",
+        "name_en": "Future Hospitality Summit Egypt 2026 (1st edition)",
+        "kind": "x",
+        "group": "g-food",
+        "type": "conf",
+        "dates": "انعقدت في موعدها 10 – 11 نوفمبر 2026 (دورة 2027: لم يتم تحديد الميعاد حتى الآن)",
+        "date_status": "tbd",
+        "venue": "فندق سوفيتيل داون تاون القاهرة النيل، كورنيش النيل، القاهرة",
+        "org": "The Bench",
+        "source_label": "الموقع الرسمي للقمة",
+        "source_url": "https://futurehospitality.com/egypt",
+        "last_verified": "2026-12-12",
+        "note": "",
+        "image": "",
+        "about": "قمة استثمار وتطوير الفنادق والضيافة في مصر، ودورتها الأولى انعقدت يومي 10 و11 نوفمبر 2026 في فندق سوفيتيل داون تاون القاهرة النيل بتنظيم The Bench. بتجمع المستثمرين والمطورين ومشغلي الفنادق وصناديق الاستثمار، وبتشهد إعلان توقيعات ومشروعات فندقية جديدة، والدورة القادمة 2027 اتعلن عنها من غير موعد محدد.",
+        "dates_en": "Was held as scheduled 10 – 11 November 2026 (the 2027 edition date has not been announced yet)",
+        "venue_en": "Sofitel Downtown Cairo Nile, Nile Corniche, Cairo",
+        "org_en": "The Bench",
+        "source_label_en": "Official summit website",
+        "about_en": "A summit for hotel investment and development in Egypt. Its first edition was held on 10 and 11 November 2026 at the Sofitel Downtown Cairo Nile, organised by The Bench, bringing together investors, developers, hotel operators and investment funds, and hosting new hotel signings and project announcements. A 2027 edition has been announced with no date set yet.",
+        "tags": [
+          "مؤتمر",
+          "ضيافة وفنادق"
+        ],
+        "tags_en": [
+          "Conference",
+          "Hospitality and hotels"
+        ]
+      },
+      {
+        "slug": "plastex-egypt-2026",
+        "name": "معرض بلاستكس مصر 2026 (PLASTEX) للبلاستيك والمطاط",
+        "name_en": "PLASTEX Egypt 2026 (Plastics and Rubber)",
+        "kind": "x",
+        "group": "g-industry",
+        "type": "trade",
+        "dates": "انعقدت في موعدها 9 – 12 يناير 2026 (الدورة القادمة 2028: لم يتم تحديد الميعاد حتى الآن)",
+        "date_status": "tbd",
+        "venue": "مركز مصر للمعارض الدولية (EIEC)، القاهرة الجديدة",
+        "org": "",
+        "source_label": "الموقع الرسمي للمعرض",
+        "source_url": "https://plastexegypt.com/",
+        "last_verified": "2026-12-12",
+        "note": "",
+        "image": "",
+        "about": "المعرض المتخصص في صناعات البلاستيك والمطاط في الشرق الأوسط وشمال أفريقيا. آخر دورة انعقدت من 9 لـ12 يناير 2026 في مركز مصر للمعارض الدولية بالقاهرة الجديدة، والمعرض بيتقام كل سنتين، والدورة القادمة 2028 من غير موعد رسمي معلن لحد الآن. البيانات من الموقع الرسمي للمعرض وبيانات المعارض المنشورة.",
+        "dates_en": "Was held as scheduled 9 – 12 January 2026 (the next edition, 2028, has no announced date yet)",
+        "venue_en": "Egypt International Exhibition Center (EIEC), New Cairo",
+        "org_en": "",
+        "source_label_en": "Official exhibition website",
+        "about_en": "The plastics and rubber exhibition for the Middle East and North Africa. Its last edition ran from 9 to 12 January 2026 at the Egypt International Exhibition Center in New Cairo; the show runs every two years and the next edition, in 2028, has no officially announced date yet. Details from the official exhibition website and published exhibition listings.",
+        "tags": [
+          "معرض تجاري",
+          "بلاستيك ومطاط"
+        ],
+        "tags_en": [
+          "Trade exhibition",
+          "Plastics and rubber"
+        ]
+      },
+      {
+        "slug": "middle-east-lighting-expo-2026",
+        "name": "معرض الشرق الأوسط للإضاءة 2026 (Middle East Lighting Expo)",
+        "name_en": "Middle East Lighting Expo 2026",
+        "kind": "x",
+        "group": "g-industry",
+        "type": "trade",
+        "dates": "انعقدت في موعدها 20 – 22 أغسطس 2026 (دورة 2027: لم يتم تأكيد الميعاد حتى الآن)",
+        "date_status": "tbd",
+        "venue": "مركز مصر للمعارض الدولية (EIEC)، القاهرة الجديدة",
+        "org": "برو إكسبو (ProExpo)",
+        "source_label": "الموقع الرسمي للمعرض",
+        "source_url": "https://middleeastlighting-expo.com/",
+        "last_verified": "2026-12-12",
+        "note": "",
+        "image": "",
+        "about": "معرض متخصص في تقنيات الليد وأنظمة الإضاءة الحديثة والديكورية والمكونات الإلكترونية وخطوط الإنتاج. آخر دورة انعقدت من 20 لـ22 أغسطس 2026 في مركز مصر للمعارض الدولية بالقاهرة الجديدة، والمنظم برو إكسبو. بيستهدف المصنعين والموزعين والمقاولين والمصممين الداخليين وتجار الجملة والتجزئة، وبيتقام معاه فعاليات متخصصة في تقنيات المباني الذكية.",
+        "dates_en": "Was held as scheduled 20 – 22 August 2026 (the 2027 edition date is not confirmed yet)",
+        "venue_en": "Egypt International Exhibition Center (EIEC), New Cairo",
+        "org_en": "ProExpo",
+        "source_label_en": "Official exhibition website",
+        "about_en": "An exhibition for LED technology, modern and decorative lighting systems, electronic components and production lines. Its last edition ran from 20 to 22 August 2026 at the Egypt International Exhibition Center in New Cairo, organised by ProExpo. It targets manufacturers, distributors, contractors, interior designers and wholesalers and retailers, and runs alongside specialised smart building technology events.",
+        "tags": [
+          "معرض تجاري",
+          "إضاءة"
+        ],
+        "tags_en": [
+          "Trade exhibition",
+          "Lighting"
+        ]
       }
     ]
   }
