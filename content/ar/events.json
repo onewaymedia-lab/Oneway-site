@@ -496,30 +496,34 @@
       },
       {
         "slug": "egypt-projects",
-        "name": "معرض إيجيبت بروجكتس للبناء والتشطيبات (الدورة 10)",
-        "name_en": "Egypt Projects",
+        "name": "معرض إيجيبت بروجكتس 2027 (Egypt Projects) لمواد البناء والتشييد – الدورة 10",
+        "name_en": "Egypt Projects 2027 (Construction & Building Materials, 10th edition)",
         "kind": "x",
         "group": "g-build",
         "type": "trade",
         "dates": "18 – 20 سبتمبر 2027",
         "date_status": "confirmed",
-        "venue": "",
-        "org": "",
-        "source_label": "منشور المنظم على LinkedIn",
-        "source_url": "https://www.linkedin.com/posts/egyptprojectsexhibiton_building-on-years-of-phenomenal-success-and-activity-7523034635094843392-HgcX",
-        "last_verified": "2026-11-30",
-        "note": "المكان غير مؤكد",
+        "venue": "مركز مصر للمعارض الدولية (EIEC)، القاهرة الجديدة",
+        "org": "الشركة العربية الألمانية للمعارض والنشر (AGEX)",
+        "source_label": "الموقع الرسمي للمعرض",
+        "source_url": "https://www.egypt-projects.com/",
+        "last_verified": "2026-12-12",
+        "note": "",
         "image": "",
-        "about": "معرض للبناء والتشطيبات، والمنظم بيوصفه بأنه الأول في مصر في المجال ده. الدورة العاشرة، ومعلوماتنا التفصيلية عنه محدودة حاليًا.",
+        "about": "المعرض الدولي العاشر لمواد البناء والتشييد، بيتقام من 18 لـ20 سبتمبر 2027 في مركز مصر للمعارض الدولية بالقاهرة الجديدة. بيغطي الأسمنت والخرسانة ومعداتها وأدوات البناء ومواد الطلاء والكيماويات والتكييف والأرضيات والتشطيبات والمواسير. الموقع الرسمي بيقول إن المعرض شغال من 2016 وإن 80% من العارضين بيحجزوا الدورة اللي بعدها، والتنظيم من AGEX.",
         "dates_en": "18 – 20 September 2027",
-        "source_label_en": "Organizer post on LinkedIn",
-        "about_en": "A construction and finishing exhibition that the organizer describes as the first of its kind in Egypt. This is the 10th edition, and our detailed information about it is limited for now.",
+        "source_label_en": "Official exhibition website",
+        "about_en": "The 10th international exhibition for construction and building materials, held from 18 to 20 September 2027 at the Egypt International Exhibition Center in New Cairo. It covers cement and concrete, machinery and construction tools, coatings and construction chemicals, HVAC, paints, flooring and finishing materials, and pipes. The official website says it has run since 2016 and that 80% of exhibitors rebook, and it is organised by AGEX.",
         "tags": [
-          "معرض تجاري"
+          "معرض تجاري",
+          "بناء وتشييد"
         ],
         "tags_en": [
-          "Trade Exhibition"
-        ]
+          "Trade exhibition",
+          "Construction"
+        ],
+        "venue_en": "Egypt International Exhibition Center (EIEC), New Cairo",
+        "org_en": "Arabian German Exhibitions & Publishing (AGEX)"
       },
       {
         "slug": "the-design-show",
@@ -4431,6 +4435,99 @@
         "tags_en": [
           "Trade exhibition",
           "Glass and aluminium"
+        ]
+      },
+      {
+        "slug": "smart-vision-summit-egypt-2026",
+        "name": "قمة سمارت فيجن مصر 2026 (Smart Vision Summit) – الدورة التاسعة",
+        "name_en": "Smart Vision Summit Egypt 2026 (9th edition)",
+        "kind": "x",
+        "group": "g-tech",
+        "type": "conf",
+        "dates": "انعقدت في موعدها 5 – 6 ديسمبر 2026 (الدورة القادمة: لم يتم تحديد الميعاد حتى الآن)",
+        "date_status": "tbd",
+        "venue": "فندق نايل ريتز كارلتون، القاهرة",
+        "org": "Smart Vision",
+        "source_label": "الموقع الرسمي للقمة",
+        "source_url": "https://smartvisionexpo.com/en",
+        "last_verified": "2026-12-12",
+        "note": "",
+        "image": "",
+        "about": "قمة لأسواق المال والاستثمار والتداول والفنتك والذكاء الاصطناعي في القاهرة. دورتها التاسعة انعقدت يومي 5 و6 ديسمبر 2026 في فندق نايل ريتز كارلتون من 10 الصبح لـ6 المغرب، وركزت على إزاي الذكاء الاصطناعي بيغيّر تحليل الأسواق والتداول، وبتجمع المستثمرين والمتخصصين وصناع القرار في مكان واحد.",
+        "dates_en": "Was held as scheduled 5 – 6 December 2026 (next edition: not yet announced)",
+        "venue_en": "Nile Ritz-Carlton, Cairo",
+        "org_en": "Smart Vision",
+        "source_label_en": "Official summit website",
+        "about_en": "A summit for financial markets, investment, trading, fintech and AI in Cairo. Its ninth edition was held on 5 and 6 December 2026 at the Nile Ritz-Carlton, from 10:00 to 18:00, focused on how artificial intelligence is changing how markets are analysed and traded, and bringing investors, specialists and decision makers into one room.",
+        "tags": [
+          "مؤتمر",
+          "أسواق المال"
+        ],
+        "tags_en": [
+          "Conference",
+          "Financial markets"
+        ]
+      },
+      {
+        "slug": "ai-everything-mea-egypt-2027",
+        "name": "معرض AI Everything الشرق الأوسط وأفريقيا مصر 2027",
+        "name_en": "AI Everything MEA Egypt 2027",
+        "kind": "x",
+        "group": "g-tech",
+        "type": "trade",
+        "dates": "1 – 2 يونيو 2027",
+        "date_status": "confirmed",
+        "venue": "مركز مصر للمعارض الدولية (EIEC)، القاهرة الجديدة",
+        "org": "",
+        "source_label": "الموقع الرسمي للمعرض",
+        "source_url": "https://www.aieverythingegypt.com/",
+        "last_verified": "2026-12-12",
+        "note": "",
+        "image": "",
+        "about": "أسبوع تقني متخصص في الذكاء الاصطناعي لمصر والشرق الأوسط وأفريقيا، بيتقام يومي 1 و2 يونيو 2027 في مركز مصر للمعارض الدولية بالقاهرة الجديدة. بيجمع الشركات والشركات الناشئة والمستثمرين والمتحدثين، وفيه قمة Sovereign AI Summit عن سيادة الذكاء الاصطناعي وأثره الاقتصادي، ورعاة الدورة من الشركات العالمية زي e& وMicrosoft وCisco، ومصر للطيران الناقل الرسمي.",
+        "dates_en": "1 – 2 June 2027",
+        "venue_en": "Egypt International Exhibition Center (EIEC), New Cairo",
+        "org_en": "",
+        "source_label_en": "Official exhibition website",
+        "about_en": "An AI-focused tech week for Egypt, the Middle East and Africa, held on 1 and 2 June 2027 at the Egypt International Exhibition Center in New Cairo. It brings together enterprises, startups, investors and speakers, includes a Sovereign AI Summit on AI sovereignty and its economic impact, and lists e&, Microsoft and Cisco among its partners with EgyptAir as official carrier.",
+        "tags": [
+          "معرض تجاري",
+          "ذكاء اصطناعي"
+        ],
+        "tags_en": [
+          "Trade exhibition",
+          "Artificial intelligence"
+        ]
+      },
+      {
+        "slug": "cairo-woodshow-2027",
+        "name": "معرض القاهرة للخشب 2027 (Cairo WoodShow) – الدورة 12",
+        "name_en": "Cairo WoodShow 2027 (12th edition)",
+        "kind": "x",
+        "group": "g-build",
+        "type": "trade",
+        "dates": "25 – 28 نوفمبر 2027",
+        "date_status": "confirmed",
+        "venue": "مركز القاهرة الدولي للمؤتمرات (CICC)، مدينة نصر، القاهرة",
+        "org": "Strategic Marketing and Exhibitions",
+        "source_label": "الموقع الرسمي للمعرض",
+        "source_url": "https://woodshowglobal.com/cairo",
+        "last_verified": "2026-12-12",
+        "note": "",
+        "image": "",
+        "about": "معرض B2B للخشب ومستلزماته ومعدات النجارة في شمال أفريقيا، وجزء من سلسلة Global WoodShow مع دبي والسعودية. دورته الاتناشر بتتقام من 25 لـ28 نوفمبر 2027 في مركز القاهرة الدولي للمؤتمرات بمدينة نصر، ومعاها مؤتمر WoodShow ومعرض IFAC القاهرة. الموقع الرسمي بيذكر إن الدورة العاشرة استقبلت 18,195 زائر و451 عارض من 68 دولة و10 أجنحة دولية.",
+        "dates_en": "25 – 28 November 2027",
+        "venue_en": "Cairo International Convention Center (CICC), Nasr City, Cairo",
+        "org_en": "Strategic Marketing and Exhibitions",
+        "source_label_en": "Official exhibition website",
+        "about_en": "A business-to-business exhibition for wood, wood accessories and woodworking machinery in North Africa, part of the Global WoodShow series alongside Dubai and Saudi Arabia. Its 12th edition runs from 25 to 28 November 2027 at the Cairo International Convention Center in Nasr City, alongside the WoodShow Conference and IFAC Cairo. The official website states the 10th edition drew 18,195 visitors, 451 exhibitors from 68 countries and 10 country pavilions.",
+        "tags": [
+          "معرض تجاري",
+          "خشب وأثاث"
+        ],
+        "tags_en": [
+          "Trade exhibition",
+          "Wood and furniture"
         ]
       }
     ]
