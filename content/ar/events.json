@@ -86,7 +86,8 @@
         ],
         "tags_en": [
           "Trade Exhibition"
-        ]
+        ],
+        "org_url": "https://www.proevents.com.tr/"
       },
       {
         "slug": "cairo-book-fair",
@@ -352,7 +353,8 @@
         ],
         "tags_en": [
           "Trade Exhibition"
-        ]
+        ],
+        "org_url": "https://pyramidsfair.com/"
       },
       {
         "slug": "autotech-egypt",
@@ -823,7 +825,8 @@
         ],
         "tags_en": [
           "Championship"
-        ]
+        ],
+        "org_url": "https://africachessconfederation.org/"
       },
       {
         "slug": "golf-egyptian-open",
@@ -996,7 +999,8 @@
         ],
         "tags_en": [
           "Championship"
-        ]
+        ],
+        "org_url": "https://www.psaworldtour.com/"
       },
       {
         "slug": "egyptian-junior-open-squash",
@@ -1053,7 +1057,8 @@
         ],
         "tags_en": [
           "Championship"
-        ]
+        ],
+        "org_url": "https://www.padelfip.com/"
       },
       {
         "slug": "fie-cairo-world-cup-junior",
@@ -1082,7 +1087,8 @@
         ],
         "tags_en": [
           "Championship"
-        ]
+        ],
+        "org_url": "https://fie.org/"
       },
       {
         "slug": "african-open-judo-sharm",
@@ -1169,7 +1175,8 @@
         ],
         "tags_en": [
           "Championship"
-        ]
+        ],
+        "org_url": "https://triathlon.org/"
       },
       {
         "slug": "african-track-cycling-championships",
@@ -1551,7 +1558,8 @@
         ],
         "tags_en": [
           "Trade Exhibition"
-        ]
+        ],
+        "org_url": "https://pyramidsfair.com/"
       },
       {
         "slug": "fresh-africa",
@@ -1609,7 +1617,8 @@
         ],
         "tags_en": [
           "Trade Exhibition"
-        ]
+        ],
+        "org_url": "https://www.proevents.com.tr/"
       },
       {
         "slug": "fruits-veg-packaging",
@@ -1638,7 +1647,8 @@
         ],
         "tags_en": [
           "Trade Exhibition"
-        ]
+        ],
+        "org_url": "https://www.proevents.com.tr/"
       },
       {
         "slug": "egyptian-anesthesia-conf",
@@ -1818,7 +1828,8 @@
         ],
         "tags_en": [
           "Trade Exhibition"
-        ]
+        ],
+        "org_url": "https://ifg-eg.com/"
       },
       {
         "slug": "mactech",
@@ -1847,7 +1858,8 @@
         ],
         "tags_en": [
           "Trade Exhibition"
-        ]
+        ],
+        "org_url": "https://ifg-eg.com/"
       },
       {
         "slug": "esbs-bariatric",
@@ -1935,7 +1947,8 @@
         ],
         "tags_en": [
           "Trade Exhibition"
-        ]
+        ],
+        "org_url": "https://ifg-eg.com/"
       },
       {
         "slug": "earth-moving-expo",
@@ -1964,7 +1977,8 @@
         ],
         "tags_en": [
           "Trade Exhibition"
-        ]
+        ],
+        "org_url": "https://ifg-eg.com/"
       },
       {
         "slug": "dia-africa-access-summit",
@@ -3504,7 +3518,8 @@
         ],
         "tags_en": [
           "Trade Exhibition"
-        ]
+        ],
+        "org_url": "https://www.messe-duesseldorf.de/"
       },
       {
         "slug": "egypt-fasteners-tools-expo-2027",
@@ -3709,7 +3724,8 @@
         ],
         "tags_en": [
           "Public Exhibition"
-        ]
+        ],
+        "org_url": "https://edugate-eg.com/"
       },
       {
         "slug": "lift-city-expo-egypt-2027",
@@ -4120,7 +4136,8 @@
         ],
         "tags_en": [
           "Conference"
-        ]
+        ],
+        "org_url": "https://www.pda.org/"
       },
       {
         "slug": "egscrs-2026",
@@ -4237,7 +4254,8 @@
         ],
         "tags_en": [
           "Conference"
-        ]
+        ],
+        "org_url": "https://www.alexu.edu.eg/"
       },
       {
         "slug": "world-cio-200-egypt-2027",
@@ -4447,7 +4465,8 @@
         "tags_en": [
           "Conference",
           "Cybersecurity"
-        ]
+        ],
+        "org_url": "https://asc.com.eg/"
       },
       {
         "slug": "windoorex-egypt-2027",
