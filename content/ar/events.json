@@ -5082,6 +5082,156 @@
         "tags_en": [
           "Championship"
         ]
+      },
+      {
+        "slug": "zayed-charity-run-2026",
+        "name": "سباق زايد الخيري 2026 (الدورة 11)",
+        "name_en": "Zayed Charity Run 2026 (11th edition)",
+        "kind": "s",
+        "group": "s-endure",
+        "type": "champ",
+        "dates": "الجمعة 18 ديسمبر 2026",
+        "date_status": "confirmed",
+        "venue": "مدينة الشيخ زايد، الجيزة",
+        "org": "وزارة الشباب والرياضة ومجلس أبوظبي الرياضي وERTH أبوظبي",
+        "org_url": "https://zayedcharityrun.com/",
+        "source_label": "موقع سباق زايد الخيري",
+        "source_url": "https://zayedcharityrun.com/cairo/",
+        "last_verified": "2026-12-13",
+        "note": "المسافات الرسمية لنسخة 2026 مش معلنة",
+        "image": "",
+        "about": "سباق خيري بينطلق من مدينة الشيخ زايد وريعه لمستشفى أهل مصر لعلاج الحروق. الدورة 11 يوم الجمعة 18 ديسمبر 2026، وفئات الكراسي المتحركة متأكدة، لكن المسافات الرسمية لنسخة 2026 لسه مش معلنة على الموقع. نسخة 2025 كانت 10 كم جري و5 كم بارا و5 كم كراسي متحركة (حسب تقرير صحفي).",
+        "dates_en": "Friday 18 December 2026",
+        "venue_en": "Sheikh Zayed City, Giza",
+        "org_en": "Ministry of Youth and Sports, Abu Dhabi Sports Council and ERTH Abu Dhabi",
+        "source_label_en": "Zayed Charity Run website",
+        "about_en": "A charity run starting in Sheikh Zayed City, with proceeds going to the Ahl Masr burns hospital. The 11th edition is on Friday 18 December 2026, and wheelchair categories are confirmed, but the 2026 distances are not published on the site yet. The 2025 edition was 10K running, 5K para and 5K wheelchair (per a press report).",
+        "tags": [
+          "بطولة"
+        ],
+        "tags_en": [
+          "Championship"
+        ]
+      },
+      {
+        "slug": "el-gouna-half-marathon-2026",
+        "name": "نصف ماراثون الجونة 2026 (الدورة 8)",
+        "name_en": "El Gouna Half Marathon 2026 (8th edition)",
+        "kind": "s",
+        "group": "s-endure",
+        "type": "champ",
+        "dates": "انعقدت في موعدها 21 نوفمبر 2026 (الدورة القادمة: لم يُعلن موعدها بعد)",
+        "date_status": "tbd",
+        "venue": "أبو تيج مارينا، الجونة، البحر الأحمر",
+        "org": "The TriFactory مع الجونة وأوراسكوم",
+        "org_url": "https://www.thetrifactory.com/",
+        "source_label": "موقع The TriFactory",
+        "source_url": "https://www.thetrifactory.com/ElGounaHalfMarathon",
+        "last_verified": "2026-12-13",
+        "note": "",
+        "image": "",
+        "about": "نصف ماراثون على البحر الأحمر في الجونة بمسافات 21 كم و10 كم و5 كم و1 كم للناشئين، بتنظيم The TriFactory. الدورة الثامنة انعقدت 21 نوفمبر 2026.",
+        "dates_en": "Held on 21 November 2026 (next edition: date not yet announced)",
+        "venue_en": "Abu Tig Marina, El Gouna, Red Sea",
+        "org_en": "The TriFactory with El Gouna and Orascom",
+        "source_label_en": "The TriFactory website",
+        "about_en": "A half marathon on the Red Sea in El Gouna with 21K, 10K, 5K and a 1K kids race, organised by The TriFactory. The eighth edition was held on 21 November 2026.",
+        "tags": [
+          "بطولة"
+        ],
+        "tags_en": [
+          "Championship"
+        ]
+      },
+      {
+        "slug": "madinaty-half-marathon-2026",
+        "name": "نصف ماراثون مدينتي 2026 (الدورة 6)",
+        "name_en": "Madinaty Half Marathon 2026 (6th edition)",
+        "kind": "s",
+        "group": "s-endure",
+        "type": "champ",
+        "dates": "انعقدت في موعدها 5 يونيو 2026 (الدورة القادمة: لم يُعلن موعدها بعد)",
+        "date_status": "tbd",
+        "venue": "مول مدينتي أوبن إير، شرق القاهرة",
+        "org": "The TriFactory",
+        "org_url": "https://www.thetrifactory.com/",
+        "source_label": "موقع The TriFactory",
+        "source_url": "https://www.thetrifactory.com/MadinatyHalfMarathon2026",
+        "last_verified": "2026-12-13",
+        "note": "",
+        "image": "",
+        "about": "نصف ماراثون في مدينتي بمسافات 21 كم و10 كم و5 كم و2 كم ترفيهي، بتنظيم The TriFactory. الدورة السادسة انعقدت 5 يونيو 2026.",
+        "dates_en": "Held on 5 June 2026 (next edition: date not yet announced)",
+        "venue_en": "Madinaty Open Air Mall, East Cairo",
+        "org_en": "The TriFactory",
+        "source_label_en": "The TriFactory website",
+        "about_en": "A half marathon in Madinaty with 21K, 10K, 5K and a 2K fun run, organised by The TriFactory. The sixth edition was held on 5 June 2026.",
+        "tags": [
+          "بطولة"
+        ],
+        "tags_en": [
+          "Championship"
+        ]
+      },
+      {
+        "slug": "dahab-half-marathon-2026",
+        "name": "نصف ماراثون دهب 2026 (الدورة 11)",
+        "name_en": "Dahab Half Marathon 2026 (11th edition)",
+        "kind": "s",
+        "group": "s-endure",
+        "type": "champ",
+        "dates": "انعقدت في موعدها 1 مايو 2026 (الدورة القادمة: لم يُعلن موعدها بعد)",
+        "date_status": "tbd",
+        "venue": "دهب، جنوب سيناء",
+        "org": "Cairo Runners",
+        "org_url": "https://www.cairorunners.com/",
+        "source_label": "موقع Cairo Runners",
+        "source_url": "https://www.cairorunners.com/dahab-half-marathon-2026/",
+        "last_verified": "2026-12-13",
+        "note": "",
+        "image": "",
+        "about": "نصف ماراثون في دهب بمسافات 21 كم و10 كم و5 كم ترفيهي، بتنظيم Cairo Runners. الدورة الـ11 انعقدت 1 مايو 2026.",
+        "dates_en": "Held on 1 May 2026 (next edition: date not yet announced)",
+        "venue_en": "Dahab, South Sinai",
+        "org_en": "Cairo Runners",
+        "source_label_en": "Cairo Runners website",
+        "about_en": "A half marathon in Dahab with 21K, 10K and 5K fun run distances, organised by Cairo Runners. The 11th edition was held on 1 May 2026.",
+        "tags": [
+          "بطولة"
+        ],
+        "tags_en": [
+          "Championship"
+        ]
+      },
+      {
+        "slug": "grand-egyptian-museum-marathon",
+        "name": "ماراثون المتحف المصري الكبير",
+        "name_en": "Grand Egyptian Museum Marathon",
+        "kind": "s",
+        "group": "s-endure",
+        "type": "champ",
+        "dates": "لم يتم تحديد الميعاد الرسمي حتى الآن",
+        "date_status": "unconfirmed",
+        "venue": "المتحف المصري الكبير، الجيزة",
+        "org": "وزارة الشباب والرياضة والاتحاد المصري لألعاب القوى وWorld Athletics وTriFactory وCairo Runners",
+        "org_url": "",
+        "source_label": "خبر المنشأ (النهار)",
+        "source_url": "https://www.alnaharegypt.com/1165385",
+        "last_verified": "2026-12-13",
+        "note": "الميعاد والمسافات وتفاصيل التسجيل مش معلنة",
+        "image": "",
+        "about": "ماراثون قيد التحضير حوالين المتحف المصري الكبير، بمشاركة وزارة الشباب والرياضة والاتحاد المصري لألعاب القوى ولجنة الطرق في World Athletics وشركتي TriFactory وCairo Runners، والمسار المفترض يتعتمد دوليًا. لسه مفيش موعد ولا مسافات ولا تفاصيل تسجيل معلنة.",
+        "dates_en": "Official date not announced yet",
+        "venue_en": "Grand Egyptian Museum, Giza",
+        "org_en": "Ministry of Youth and Sports, Egyptian Athletics Federation, World Athletics, TriFactory and Cairo Runners",
+        "source_label_en": "Launch report (Al-Nahar)",
+        "about_en": "A marathon in preparation around the Grand Egyptian Museum, with the Ministry of Youth and Sports, the Egyptian Athletics Federation, World Athletics' road running committee, TriFactory and Cairo Runners; the course is to be internationally certified. No date, distances or entry details are published yet.",
+        "tags": [
+          "بطولة"
+        ],
+        "tags_en": [
+          "Championship"
+        ]
       }
     ]
   }
