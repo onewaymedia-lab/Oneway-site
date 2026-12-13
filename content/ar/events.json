@@ -4752,6 +4752,216 @@
           "Lighting"
         ],
         "org_url": "https://proexpo-eg.com/"
+      },
+      {
+        "slug": "egyptian-luxor-marathon-2027",
+        "name": "ماراثون الأقصر المصري 2027 (الدورة 34)",
+        "name_en": "34th Egyptian Luxor Marathon 2027",
+        "kind": "s",
+        "group": "s-endure",
+        "type": "champ",
+        "dates": "الجمعة 8 يناير 2027",
+        "date_status": "confirmed",
+        "venue": "معبد حتشبسوت، الأقصر",
+        "org": "إيجيبشن ماراثون إيفنتس (Egyptian Marathon Events)",
+        "org_url": "https://www.egyptianmarathon.com/",
+        "source_label": "موقع Egyptian Marathon Events الرسمي",
+        "source_url": "https://www.egyptianmarathon.com/events/EgyptianLuxorMarathon2027",
+        "last_verified": "2026-12-13",
+        "note": "",
+        "image": "",
+        "about": "ماراثون كامل بيبدأ من معبد حتشبسوت ويمشي على النيل في الأقصر، ومعه مسافات 5 كم و12 كم ونصف ماراثون، والماراثون معتمد من AIMS. الدورة 34 بتنظيم Egyptian Marathon Events يوم الجمعة 8 يناير 2027.",
+        "dates_en": "Friday 8 January 2027",
+        "venue_en": "Hatshepsut Temple, Luxor",
+        "org_en": "Egyptian Marathon Events",
+        "source_label_en": "Egyptian Marathon Events website",
+        "about_en": "A full marathon starting at Hatshepsut Temple and running along the Nile in Luxor, with 5K, 12K and half marathon distances alongside it; the marathon is AIMS certified. The 34th edition is organised by Egyptian Marathon Events on Friday 8 January 2027.",
+        "tags": [
+          "بطولة"
+        ],
+        "tags_en": [
+          "Championship"
+        ]
+      },
+      {
+        "slug": "saqqara-half-marathon-2027",
+        "name": "نصف ماراثون سقارة 2027 (الدورة 5)",
+        "name_en": "Saqqara Half Marathon 2027 (5th edition)",
+        "kind": "s",
+        "group": "s-endure",
+        "type": "champ",
+        "dates": "الجمعة 5 فبراير 2027",
+        "date_status": "confirmed",
+        "venue": "سقارة، الجيزة",
+        "org": "The TriFactory",
+        "org_url": "https://www.thetrifactory.com/",
+        "source_label": "موقع The TriFactory",
+        "source_url": "https://www.thetrifactory.com/SaqqaraHalfMarathon",
+        "last_verified": "2026-12-13",
+        "note": "",
+        "image": "",
+        "about": "سباق جري في سقارة بمسافات 5 كم و10 كم و21 كم، بتنظيم The TriFactory. الدورة الخامسة يوم الجمعة 5 فبراير 2027.",
+        "dates_en": "Friday 5 February 2027",
+        "venue_en": "Saqqara, Giza",
+        "org_en": "The TriFactory",
+        "source_label_en": "The TriFactory website",
+        "about_en": "A race in Saqqara with 5K, 10K and 21K distances, organised by The TriFactory. The fifth edition runs on Friday 5 February 2027.",
+        "tags": [
+          "بطولة"
+        ],
+        "tags_en": [
+          "Championship"
+        ]
+      },
+      {
+        "slug": "cairo-marathon-2027",
+        "name": "ماراثون القاهرة 2027 (CM27)",
+        "name_en": "Cairo Marathon 2027 (CM27)",
+        "kind": "s",
+        "group": "s-endure",
+        "type": "champ",
+        "dates": "الجمعة 2 أبريل 2027",
+        "date_status": "confirmed",
+        "venue": "حديقة ميريلاند، مصر الجديدة، القاهرة",
+        "org": "Cairo Runners",
+        "org_url": "https://www.cairorunners.com/",
+        "source_label": "موقع ماراثون القاهرة الرسمي",
+        "source_url": "https://cairohalfmarathon.com/",
+        "last_verified": "2026-12-13",
+        "note": "",
+        "image": "",
+        "about": "سباق القاهرة السنوي بتنظيم Cairo Runners، والمسافات المعلنة نصف ماراثون 21 كم و10 كم و5 كم (مفيش ماراثون كامل في المسافات المعلنة). البداية 6 الصبح يوم الجمعة 2 أبريل 2027 من حديقة ميريلاند في مصر الجديدة.",
+        "dates_en": "Friday 2 April 2027",
+        "venue_en": "Merryland Park, Heliopolis, Cairo",
+        "org_en": "Cairo Runners",
+        "source_label_en": "Cairo Marathon website",
+        "about_en": "Cairo Runners' annual city race. The published distances are a 21K half marathon, a 10K race and a 5K fun run, with no full marathon among them. Start is 6 AM on Friday 2 April 2027 at Merryland Park in Heliopolis.",
+        "tags": [
+          "بطولة"
+        ],
+        "tags_en": [
+          "Championship"
+        ]
+      },
+      {
+        "slug": "sneferu-pyramids-challenge-2027",
+        "name": "تحدي أهرامات الملك سنفرو 2027 (الدورة 2)",
+        "name_en": "King Sneferu Pyramids Challenge 2027 (2nd edition)",
+        "kind": "s",
+        "group": "s-endure",
+        "type": "champ",
+        "dates": "الجمعة 15 أكتوبر 2027",
+        "date_status": "confirmed",
+        "venue": "دهشور، الجيزة",
+        "org": "إيجيبشن ماراثون إيفنتس (Egyptian Marathon Events)",
+        "org_url": "https://www.egyptianmarathon.com/",
+        "source_label": "موقع Egyptian Marathon Events الرسمي",
+        "source_url": "https://www.egyptianmarathon.com/events",
+        "last_verified": "2026-12-13",
+        "note": "",
+        "image": "",
+        "about": "سباق 5 كم حوالين الهرم الأحمر و10 كم حوالين الهرم الأسود في دهشور، بتنظيم Egyptian Marathon Events يوم الجمعة 15 أكتوبر 2027.",
+        "dates_en": "Friday 15 October 2027",
+        "venue_en": "Dahshur, Giza",
+        "org_en": "Egyptian Marathon Events",
+        "source_label_en": "Egyptian Marathon Events website",
+        "about_en": "A 5K around the Red Pyramid and a 10K around the Black Pyramid in Dahshur, organised by Egyptian Marathon Events on Friday 15 October 2027.",
+        "tags": [
+          "بطولة"
+        ],
+        "tags_en": [
+          "Championship"
+        ]
+      },
+      {
+        "slug": "sharm-el-sheikh-half-marathon-2027",
+        "name": "نصف ماراثون شرم الشيخ 2027 (الدورة 16)",
+        "name_en": "16th Sharm El Sheikh Half Marathon 2027",
+        "kind": "s",
+        "group": "s-endure",
+        "type": "champ",
+        "dates": "السبت 13 نوفمبر 2027",
+        "date_status": "confirmed",
+        "venue": "شرم الشيخ، البحر الأحمر",
+        "org": "إيجيبشن ماراثون إيفنتس (Egyptian Marathon Events)",
+        "org_url": "https://www.egyptianmarathon.com/",
+        "source_label": "موقع Egyptian Marathon Events الرسمي",
+        "source_url": "https://www.egyptianmarathon.com/events/SharmElSheikhHalfMarathon2027",
+        "last_verified": "2026-12-13",
+        "note": "",
+        "image": "",
+        "about": "نصف ماراثون على طرق شرم الشيخ الساحلية بمسافات 5 كم و10 كم ونصف ماراثون، ومعتمد من AIMS. الدورة 16 يوم السبت 13 نوفمبر 2027.",
+        "dates_en": "Saturday 13 November 2027",
+        "venue_en": "Sharm El Sheikh, Red Sea",
+        "org_en": "Egyptian Marathon Events",
+        "source_label_en": "Egyptian Marathon Events website",
+        "about_en": "A half marathon along Sharm El Sheikh's coastal roads with 5K, 10K and half marathon distances, AIMS certified. The 16th edition runs on Saturday 13 November 2027.",
+        "tags": [
+          "بطولة"
+        ],
+        "tags_en": [
+          "Championship"
+        ]
+      },
+      {
+        "slug": "pyramids-half-marathon-2026",
+        "name": "نصف ماراثون الأهرامات 2026 (Marakez)",
+        "name_en": "Marakez Pyramids Half Marathon 2026",
+        "kind": "s",
+        "group": "s-endure",
+        "type": "champ",
+        "dates": "انعقدت في موعدها 11 – 12 ديسمبر 2026 (الدورة القادمة: لم يُعلن موعدها بعد)",
+        "date_status": "tbd",
+        "venue": "هضبة الأهرامات، الجيزة",
+        "org": "The TriFactory",
+        "org_url": "https://www.thetrifactory.com/",
+        "source_label": "موقع نصف ماراثون الأهرامات الرسمي",
+        "source_url": "https://www.pyramidshalfmarathon.com/",
+        "last_verified": "2026-12-13",
+        "note": "",
+        "image": "",
+        "about": "نصف ماراثون الأهرامات بمسافات 5 كم و10 كم و21.1 كم، ومعتمد من AIMS من 2023. الدورة الثامنة انعقدت 11–12 ديسمبر 2026 على هضبة الجيزة، والدورة اللي قبلها شارك فيها أكتر من 10 آلاف عدّاء من أكتر من 120 دولة حسب المنظم.",
+        "dates_en": "Held on 11 – 12 December 2026 (next edition: date not yet announced)",
+        "venue_en": "Giza Plateau",
+        "org_en": "The TriFactory",
+        "source_label_en": "Pyramids Half Marathon website",
+        "about_en": "The Pyramids Half Marathon, with 5K, 10K and 21.1K distances and AIMS certification since 2023. The eighth edition was held on 11–12 December 2026 on the Giza Plateau; the organiser reports more than 10,000 runners from over 120 nationalities in the previous edition.",
+        "tags": [
+          "بطولة"
+        ],
+        "tags_en": [
+          "Championship"
+        ]
+      },
+      {
+        "slug": "alexandria-marathon-2026",
+        "name": "ماراثون الإسكندرية 2026",
+        "name_en": "Alexandria Marathon 2026",
+        "kind": "s",
+        "group": "s-endure",
+        "type": "champ",
+        "dates": "انعقدت في موعدها 6 نوفمبر 2026 (الدورة القادمة: لم يُعلن موعدها بعد)",
+        "date_status": "tbd",
+        "venue": "مكتبة الإسكندرية، الإسكندرية",
+        "org": "Alex Runners",
+        "org_url": "",
+        "source_label": "موقع ماراثون الإسكندرية الرسمي",
+        "source_url": "https://alexandriamarathon.com/",
+        "last_verified": "2026-12-13",
+        "note": "",
+        "image": "",
+        "about": "ماراثون كامل 42.195 كم بيبدأ من مكتبة الإسكندرية ويمشي على الكورنيش، ومعه نصف ماراثون 21 كم و10 كم و5 كم. انعقد يوم 6 نوفمبر 2026 بتنظيم Alex Runners.",
+        "dates_en": "Held on 6 November 2026 (next edition: date not yet announced)",
+        "venue_en": "Bibliotheca Alexandrina, Alexandria",
+        "org_en": "Alex Runners",
+        "source_label_en": "Alexandria Marathon website",
+        "about_en": "A full 42.195K marathon starting at the Bibliotheca Alexandrina and running along the corniche, with a 21K half marathon, a 10K race and a 5K fun run. Held on 6 November 2026, organised by Alex Runners.",
+        "tags": [
+          "بطولة"
+        ],
+        "tags_en": [
+          "Championship"
+        ]
       }
     ]
   }
