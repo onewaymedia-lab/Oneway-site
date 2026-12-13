@@ -5232,6 +5232,38 @@
         "tags_en": [
           "Championship"
         ]
+      },
+      {
+        "slug": "cysec-egypt-2027",
+        "name": "مؤتمر CYSEC مصر 2027 للأمن السيبراني",
+        "name_en": "CYSEC Egypt 2027",
+        "kind": "x",
+        "group": "g-tech",
+        "type": "conf",
+        "dates": "الأربعاء 29 سبتمبر 2027",
+        "date_status": "confirmed",
+        "venue": "القاهرة",
+        "org": "CYSEC Global",
+        "org_url": "https://egypt.cysecglobal.com/",
+        "source_label": "الموقع الرسمي للمؤتمر",
+        "source_url": "https://egypt.cysecglobal.com/",
+        "last_verified": "2026-12-13",
+        "note": "مكان القاعة لسه مش معلن؛ نسخة 2026 كانت في فندق سانت ريجيس العاصمة الإدارية",
+        "image": "",
+        "about": "مؤتمر الأمن السيبراني بتاع CYSEC Global في نسخته المصرية، وميعاده المعلن على الموقع الرسمي الأربعاء 29 سبتمبر 2027 في القاهرة. نسخة 2026 انعقدت 4 نوفمبر في فندق سانت ريجيس بالعاصمة الإدارية، ومكان قاعة نسخة 2027 لسه مش معلن.",
+        "dates_en": "Wednesday 29 September 2027",
+        "venue_en": "Cairo",
+        "org_en": "CYSEC Global",
+        "source_label_en": "Official conference website",
+        "about_en": "CYSEC Global's Egypt edition of its cybersecurity summit, with the date published on the official site: Wednesday 29 September 2027 in Cairo. The 2026 edition was held on 4 November at the St. Regis New Capital, and the 2027 venue hall is not announced yet.",
+        "tags": [
+          "مؤتمر",
+          "أمن سيبراني"
+        ],
+        "tags_en": [
+          "Conference",
+          "Cybersecurity"
+        ]
       }
     ]
   }
