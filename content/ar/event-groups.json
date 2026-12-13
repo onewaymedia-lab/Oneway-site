@@ -77,9 +77,9 @@
    "kind": "s",
    "slug": "endurance",
    "name": "التحمل والجري والدراجات",
-   "desc": "بطولات الترايثلون والجري والماراثونات والدراجات والغوص الحر في مصر",
+   "desc": "بطولات الترايثلون والجري والماراثونات والدراجات في مصر",
    "name_en": "Endurance, running and cycling",
-   "desc_en": "Triathlon, running and marathon, cycling and freediving championships in Egypt"
+   "desc_en": "Triathlon, running and marathon, and cycling championships in Egypt"
   },
   {
    "id": "s-power",
@@ -107,6 +107,15 @@
    "desc": "معارض ومؤتمرات الإمارات والسعودية وقطر",
    "name_en": "Gulf Exhibitions & Conferences",
    "desc_en": "Exhibitions and conferences in the UAE, Saudi Arabia and Qatar"
+  },
+  {
+   "id": "s-water",
+   "kind": "s",
+   "slug": "water",
+   "name": "بطولات المياه",
+   "desc": "بطولات الغوص والغوص الحر والسباحة في المياه المفتوحة وكرة الماء في مصر",
+   "name_en": "Water sports",
+   "desc_en": "Diving, freediving, open water swimming and water polo championships in Egypt"
   }
  ]
 }

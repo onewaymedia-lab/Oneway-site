@@ -1259,7 +1259,7 @@
         "name": "كأس العالم للغوص الحر (AIDA) - شرم الشيخ",
         "name_en": "AIDA World Apnea Freediving World Cup",
         "kind": "s",
-        "group": "s-endure",
+        "group": "s-water",
         "type": "champ",
         "dates": "20 – 27 مايو 2027",
         "date_status": "confirmed",
@@ -4956,6 +4956,126 @@
         "org_en": "Alex Runners",
         "source_label_en": "Alexandria Marathon website",
         "about_en": "A full 42.195K marathon starting at the Bibliotheca Alexandrina and running along the corniche, with a 21K half marathon, a 10K race and a 5K fun run. Held on 6 November 2026, organised by Alex Runners.",
+        "tags": [
+          "بطولة"
+        ],
+        "tags_en": [
+          "Championship"
+        ]
+      },
+      {
+        "slug": "ows-world-cup-somabay-2027",
+        "name": "كأس العالم للسباحة في المياه المفتوحة 2026/27 – محطة سوما باي",
+        "name_en": "World Aquatics Open Water Swimming World Cup 2026/27 – Somabay",
+        "kind": "s",
+        "group": "s-water",
+        "type": "champ",
+        "dates": "19 – 20 مارس 2027",
+        "date_status": "confirmed",
+        "venue": "سوما باي، البحر الأحمر",
+        "org": "World Aquatics",
+        "org_url": "https://www.worldaquatics.com/",
+        "source_label": "موقع World Aquatics الرسمي",
+        "source_url": "https://www.worldaquatics.com/news/4594509/competition-overview-ows-wc-2026-27-stop-2-somabay",
+        "last_verified": "2026-12-13",
+        "note": "",
+        "image": "",
+        "about": "المحطة الثانية في كأس العالم للسباحة في المياه المفتوحة، بتنظيم World Aquatics على سواحل سوما باي. المحطة الافتتاحية في كانكون بالمكسيك في نوفمبر 2026.",
+        "dates_en": "19 – 20 March 2027",
+        "venue_en": "Somabay, Red Sea",
+        "org_en": "World Aquatics",
+        "source_label_en": "World Aquatics website",
+        "about_en": "The second stop of the World Aquatics Open Water Swimming World Cup, organised by World Aquatics off the coast of Somabay. The opening stop was in Cancún, Mexico, in November 2026.",
+        "tags": [
+          "بطولة"
+        ],
+        "tags_en": [
+          "Championship"
+        ]
+      },
+      {
+        "slug": "sinai-freediving-cup-2027",
+        "name": "كأس سيناء للغوص الحر 2027 (الدورة 4)",
+        "name_en": "Sinai Freediving Cup 2027 (4th edition)",
+        "kind": "s",
+        "group": "s-water",
+        "type": "champ",
+        "dates": "28 مارس – 1 أبريل 2027",
+        "date_status": "confirmed",
+        "venue": "كانيون بول، دهب، جنوب سيناء",
+        "org": "كأس سيناء للغوص الحر (AIDA)",
+        "org_url": "https://sinaifreedivingcup.com/",
+        "source_label": "موقع كأس سيناء للغوص الحر",
+        "source_url": "https://sinaifreedivingcup.com/",
+        "last_verified": "2026-12-13",
+        "note": "",
+        "image": "",
+        "about": "بطولة فرق في الغوص الحر بنظام AIDA، 9 فرق على 3 أيام وتخصصات DNF وSTA وDYNB، في كانيون بول بدهب. الدورة الرابعة من 28 مارس لـ1 أبريل 2027.",
+        "dates_en": "28 March – 1 April 2027",
+        "venue_en": "Canyon Pool, Dahab, South Sinai",
+        "org_en": "Sinai Freediving Cup (AIDA)",
+        "source_label_en": "Sinai Freediving Cup website",
+        "about_en": "A team freediving competition under AIDA rules: nine teams over three days in the DNF, STA and DYNB disciplines at Canyon Pool in Dahab. The fourth edition runs from 28 March to 1 April 2027.",
+        "tags": [
+          "بطولة"
+        ],
+        "tags_en": [
+          "Championship"
+        ]
+      },
+      {
+        "slug": "world-apnea-pool-sharm-2027",
+        "name": "كأس العالم للغوص الحر (برك) – شرم الشيخ 2027",
+        "name_en": "World Apnea Freediving World Cup (Pool) – Sharm El Sheikh 2027",
+        "kind": "s",
+        "group": "s-water",
+        "type": "champ",
+        "dates": "9 – 10 مايو 2027",
+        "date_status": "confirmed",
+        "venue": "مركز شرم الشيخ الرياضي، شرم الشيخ",
+        "org": "AIDA International (المنظم المسجل: Alice Cattaneo)",
+        "org_url": "https://www.aidainternational.org/",
+        "source_label": "موقع AIDA الرسمي",
+        "source_url": "https://www.aidainternational.org/Events/EventDetails-5350",
+        "last_verified": "2026-12-13",
+        "note": "",
+        "image": "",
+        "about": "مسابقة برك في الغوص الحر بتخصصات DYNB وDYN وDNF وSTA، مسجلة على تقويم AIDA ومكانها مركز شرم الشيخ الرياضي يوم 9–10 مايو 2027.",
+        "dates_en": "9 – 10 May 2027",
+        "venue_en": "Sharm El Sheikh Sports Center, Sharm El Sheikh",
+        "org_en": "AIDA International (registered organiser: Alice Cattaneo)",
+        "source_label_en": "AIDA website",
+        "about_en": "A pool freediving competition in the DYNB, DYN, DNF and STA disciplines, listed on the AIDA calendar at Sharm El Sheikh Sports Center on 9–10 May 2027.",
+        "tags": [
+          "بطولة"
+        ],
+        "tags_en": [
+          "Championship"
+        ]
+      },
+      {
+        "slug": "red-sea-open-cup-2026",
+        "name": "كأس البحر الأحمر المفتوحة 2026 (البطولة الوطنية المفتوحة)",
+        "name_en": "2026 Red Sea Open Cup (National Open Championship)",
+        "kind": "s",
+        "group": "s-water",
+        "type": "champ",
+        "dates": "انعقدت في موعدها 26 – 30 أكتوبر 2026 (الدورة القادمة: لم يُعلن موعدها بعد)",
+        "date_status": "tbd",
+        "venue": "دهب، جنوب سيناء",
+        "org": "CMAS (الاتحاد الدولي للأنشطة تحت المائية)",
+        "org_url": "https://www.cmas.org/",
+        "source_label": "تقويم CMAS للغوص الحر",
+        "source_url": "https://www.cmas.org/freediving/calendar.html",
+        "last_verified": "2026-12-13",
+        "note": "",
+        "image": "",
+        "about": "بطولة وطنية مفتوحة في الغوص الحر على البحر الأحمر في دهب، مسجلة على تقويم CMAS. انعقدت 26–30 أكتوبر 2026.",
+        "dates_en": "Held on 26 – 30 October 2026 (next edition: date not yet announced)",
+        "venue_en": "Dahab, South Sinai",
+        "org_en": "CMAS (World Underwater Federation)",
+        "source_label_en": "CMAS freediving calendar",
+        "about_en": "A national open freediving championship on the Red Sea in Dahab, listed on the CMAS calendar. Held on 26–30 October 2026.",
         "tags": [
           "بطولة"
         ],
