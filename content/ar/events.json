@@ -5264,6 +5264,68 @@
           "Conference",
           "Cybersecurity"
         ]
+      },
+      {
+        "slug": "esnpc-congress-2027",
+        "name": "المؤتمر الدولي الـ60 لـ ESNPC 2027 (طب الأطفال وحديثي الولادة)",
+        "name_en": "60th International Congress of ESNPC 2027",
+        "kind": "x",
+        "group": "g-health",
+        "type": "conf",
+        "dates": "الأربعاء 14 – السبت 17 أبريل 2027",
+        "date_status": "confirmed",
+        "venue": "مركز الداو الدولي للمؤتمرات، الغردقة",
+        "org": "CCG لتنظيم المؤتمرات",
+        "org_url": "https://ccg-eg.org/",
+        "source_label": "صفحة المؤتمر على موقع المنظم CCG",
+        "source_url": "https://ccg-eg.org/events/60th-international-congress-of-esnpc/",
+        "last_verified": "2026-12-14",
+        "note": "البرنامج العلمي لسه هيعلن",
+        "image": "",
+        "about": "المؤتمر الدولي الستين لجمعية ESNPC لأطباء الأطفال وحديثي الولادة، وشعاره «Towards Better Clinical Practice» وبيغطي رعاية حديثي الولادة والمبتسرين. بيتنظم بواسطة CCG في مركز الداو الدولي للمؤتمرات بالغردقة من 14 لـ17 أبريل 2027، والبرنامج العلمي لسه هيعلن.",
+        "dates_en": "Wednesday 14 – Saturday 17 April 2027",
+        "venue_en": "Al Dau International Conference Center, Hurghada",
+        "org_en": "CCG conferences and events",
+        "source_label_en": "Congress page on the organiser's CCG website",
+        "about_en": "The 60th international congress of ESNPC for paediatricians and neonatologists, themed “Towards Better Clinical Practice” and covering neonatal and preterm care. Organised by CCG at the Al Dau International Conference Center in Hurghada from 14 to 17 April 2027; the scientific programme is still to be announced.",
+        "tags": [
+          "مؤتمر"
+        ],
+        "tags_en": [
+          "Conference"
+        ]
+      },
+      {
+        "slug": "wcai-2026",
+        "name": "المؤتمر العالمي الـ15 للذكاء الاصطناعي 2026 (WCAI-2026)",
+        "name_en": "15th World Conference on Artificial Intelligence 2026 (WCAI-2026)",
+        "kind": "x",
+        "group": "g-tech",
+        "type": "conf",
+        "dates": "انعقدت في موعدها 12 – 14 نوفمبر 2026 (الدورة القادمة: لم يتم تحديد الميعاد حتى الآن)",
+        "date_status": "tbd",
+        "venue": "قاعة فندق كوين كراون بيراميدز، القاهرة",
+        "org": "Global Center",
+        "org_url": "https://globalcenter.info/",
+        "source_label": "الموقع الرسمي للمؤتمر",
+        "source_url": "https://globalcenter.info/wcit/",
+        "last_verified": "2026-12-14",
+        "note": "",
+        "image": "",
+        "about": "المؤتمر العالمي الخامس عشر للذكاء الاصطناعي، وشعاره «Empowering the Future with Artificial Intelligence»، وبينعقد حضورياً وأونلاين. الدورة دي انعقدت 12–14 نوفمبر 2026 في قاعة فندق كوين كراون بيراميدز بالقاهرة، والأوراق المقبولة بتتنشر في دوريات مفهرسة.",
+        "dates_en": "Held on 12 – 14 November 2026 (next edition: date not announced yet)",
+        "venue_en": "Queen Crown Pyramids Hotel meeting hall, Cairo",
+        "org_en": "Global Center",
+        "source_label_en": "Official conference website",
+        "about_en": "The 15th World Conference on Artificial Intelligence, themed “Empowering the Future with Artificial Intelligence”, held both in person and online. This edition ran 12–14 November 2026 in the Queen Crown Pyramids Hotel meeting hall in Cairo, with accepted papers published in indexed journals.",
+        "tags": [
+          "مؤتمر",
+          "ذكاء اصطناعي"
+        ],
+        "tags_en": [
+          "Conference",
+          "Artificial intelligence"
+        ]
       }
     ]
   }
