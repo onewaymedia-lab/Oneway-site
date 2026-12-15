@@ -5326,6 +5326,96 @@
           "Conference",
           "Artificial intelligence"
         ]
+      },
+      {
+        "slug": "egypt-mining-forum-2027",
+        "name": "منتدى مصر للتعدين 2027 (Egypt Mining Forum)",
+        "name_en": "Egypt Mining Forum 2027",
+        "kind": "x",
+        "group": "g-industry",
+        "type": "conf",
+        "dates": "الاثنين 27 – الثلاثاء 28 سبتمبر 2027",
+        "date_status": "confirmed",
+        "venue": "لم يتم تحديد المكان على الموقع الرسمي حتى الآن",
+        "org": "dmg events",
+        "org_url": "https://www.dmgevents.com/",
+        "source_label": "الموقع الرسمي للمنتدى",
+        "source_url": "https://www.egyptminingforum.com/",
+        "last_verified": "2026-12-15",
+        "note": "المكان لسه مش معلن على الموقع الرسمي",
+        "image": "",
+        "about": "منتدى مصر للتعدين بتنظيم dmg events، وافتتحه الرئيس عبد الفتاح السيسي في نسخة 2026 اللي حضرها 4,684 مشارك. الدورة الجديدة يوم 27–28 سبتمبر 2027، والمكان لسه مش معلن على الموقع الرسمي.",
+        "dates_en": "Monday 27 – Tuesday 28 September 2027",
+        "venue_en": "Venue not yet announced on the official site",
+        "org_en": "dmg events",
+        "source_label_en": "Official forum website",
+        "about_en": "The Egypt Mining Forum, organised by dmg events and inaugurated by President Abdel Fattah El Sisi at the 2026 edition, which drew 4,684 attendees. The next edition runs 27–28 September 2027; the venue is not yet announced on the official site.",
+        "tags": [
+          "مؤتمر"
+        ],
+        "tags_en": [
+          "Conference"
+        ]
+      },
+      {
+        "slug": "esnt-congress-2027",
+        "name": "المؤتمر الـ45 للجمعية المصرية لأمراض الكلى والزرع 2027 (ESNT)",
+        "name_en": "45th Congress of the Egyptian Society of Nephrology and Transplantation 2027 (ESNT)",
+        "kind": "x",
+        "group": "g-health",
+        "type": "conf",
+        "dates": "الخميس 25 – السبت 27 مارس 2027",
+        "date_status": "confirmed",
+        "venue": "فندق إنتركونتيننتال سيتي ستارز، القاهرة",
+        "org": "الجمعية المصرية لأمراض الكلى والزرع (ESNT)",
+        "org_url": "https://esnt-online.com/",
+        "source_label": "الموقع الرسمي للجمعية",
+        "source_url": "https://esnt-online.com/era-education-cairo-2027/",
+        "last_verified": "2026-12-15",
+        "note": "قبل المؤتمر بيومين فيه اجتماع تعليمي لمنظمة ERA بنفس المدينة (23–24 مارس) بتسجيل منفصل",
+        "image": "",
+        "about": "المؤتمر السنوي الـ45 للجمعية المصرية لأمراض الكلى والزرع، ومكانه فندق إنتركونتيننتال سيتي ستارز بالقاهرة، من 25 لـ27 مارس 2027. وقبله بيومين (23–24 مارس) اجتماع تعليمي لمنظمة ERA بالتعاون مع الجمعية، وبتسجيل منفصل.",
+        "dates_en": "Thursday 25 – Saturday 27 March 2027",
+        "venue_en": "InterContinental City Stars Hotel, Cairo",
+        "org_en": "Egyptian Society of Nephrology and Transplantation (ESNT)",
+        "source_label_en": "Official society website",
+        "about_en": "The 45th annual congress of the Egyptian Society of Nephrology and Transplantation, held at the InterContinental City Stars Hotel in Cairo from 25 to 27 March 2027. Two days earlier (23–24 March) an ERA education meeting runs with the society, with separate registration.",
+        "tags": [
+          "مؤتمر"
+        ],
+        "tags_en": [
+          "Conference"
+        ]
+      },
+      {
+        "slug": "cairo-water-week-2026",
+        "name": "أسبوع القاهرة للمياه 2026 (Cairo Water Week)",
+        "name_en": "Cairo Water Week 2026",
+        "kind": "x",
+        "group": "g-industry",
+        "type": "conf",
+        "dates": "انعقدت في موعدها 25 – 29 أكتوبر 2026 (الدورة القادمة: لم يتم تحديد الميعاد حتى الآن)",
+        "date_status": "tbd",
+        "venue": "القاهرة",
+        "org": "وزارة الموارد المائية والري",
+        "org_url": "https://www.cairowaterweek.eg/",
+        "source_label": "الموقع الرسمي لأسبوع القاهرة للمياه",
+        "source_url": "https://www.cairowaterweek.eg/",
+        "last_verified": "2026-12-15",
+        "note": "قاعة الانعقاد مش معلنة على الموقع",
+        "image": "",
+        "about": "أسبوع القاهرة للمياه بتنظيم وزارة الموارد المائية والري، وموضوع نسخة 2026 كان «المياه كعامل محفز للسلام والازدهار المشترك وكوكب مستدام». انعقدت من 25 لـ29 أكتوبر 2026 في القاهرة، والدورة القادمة لسه ميعادها مش معلن.",
+        "dates_en": "Held on 25 – 29 October 2026 (next edition: date not announced yet)",
+        "venue_en": "Cairo",
+        "org_en": "Ministry of Water Resources and Irrigation",
+        "source_label_en": "Cairo Water Week website",
+        "about_en": "Cairo Water Week, organised by the Ministry of Water Resources and Irrigation; the 2026 edition's theme was “Water as a Catalyst for Peace, Shared Prosperity, and a Sustainable Planet”. It ran 25–29 October 2026 in Cairo, and the next edition's date is not announced.",
+        "tags": [
+          "مؤتمر"
+        ],
+        "tags_en": [
+          "Conference"
+        ]
       }
     ]
   }
