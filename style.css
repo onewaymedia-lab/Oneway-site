@@ -336,13 +336,13 @@ a.ow-tag:hover { background: var(--ow-red, #e11d2e); color: #fff !important; bor
 @media (min-width: 720px) {
   .ow-hero-has-img .ow-hero-img { inset-inline-end: auto; left: 0; right: auto; width: 60%; opacity: 1;
     -webkit-mask-image: linear-gradient(to right, #000 50%, transparent 100%); mask-image: linear-gradient(to right, #000 50%, transparent 100%); -webkit-mask-composite: source-over; mask-composite: add; }
-  .ow-hero > .ow-hero-logo { position: absolute; z-index: 1; left: 4vw; bottom: 34px; width: 210px; height: auto; filter: drop-shadow(0 2px 8px #000); pointer-events: none; }
+  .ow-hero > .wp-pic > .ow-hero-logo { position: absolute; z-index: 1; left: 4vw; bottom: 34px; width: 210px; height: auto; filter: drop-shadow(0 2px 8px #000); pointer-events: none; }
   .ow-about-has-img { padding-inline: 0; overflow: hidden; min-height: 420px; display: flex; flex-direction: column; justify-content: center; }
   .ow-about-has-img > h2, .ow-about-has-img > .ow-about { position: relative; z-index: 2; width: 34vw; max-width: 34vw; margin-inline: 8vw auto; box-sizing: border-box; }
   .ow-about-pic { position: absolute; top: 0; bottom: 0; left: 0; width: 58%; height: 100%; object-fit: cover; pointer-events: none; -webkit-mask-image: linear-gradient(to right, #000 45%, transparent 100%); mask-image: linear-gradient(to right, #000 45%, transparent 100%); }
   .ow-about-logo { position: absolute; left: 38vw; top: 50%; transform: translateY(-50%); width: 200px; height: auto; z-index: 1; filter: drop-shadow(0 2px 8px #000); pointer-events: none; }
 }
-@media (max-width: 719px) { .ow-hero > .ow-hero-logo, .ow-about-pic, .ow-about-logo { display: none; } }
+@media (max-width: 719px) { .ow-hero > .wp-pic > .ow-hero-logo, .ow-about-pic, .ow-about-logo { display: none; } }
 @media (max-width: 719px) { .ow-hero-img { width: 100%; height: 70%; bottom: auto; opacity: .35;
   -webkit-mask-image: linear-gradient(to bottom, #000 30%, transparent 100%); mask-image: linear-gradient(to bottom, #000 30%, transparent 100%); -webkit-mask-composite: source-over; mask-composite: add; } }
 .ow-lb button { direction: ltr; unicode-bidi: isolate; }
@@ -547,10 +547,10 @@ html[data-theme="light"] .ow-eyebrow span:first-child,html[data-theme="light"] .
 html[data-theme="light"] .ow-live{background:#e11d2e;color:#fff}
 @media (max-width:719px){html[data-theme="light"] .ow-hero-img{opacity:.18}}
 @media (max-width:719px){html[data-theme="light"] .ow-hero-img{display:none}}
-@media (min-width:720px){html[data-theme="light"] .ow-hero-has-img .ow-hero-img{width:22%;-webkit-mask-image:linear-gradient(to right,#000 70%,transparent);mask-image:linear-gradient(to right,#000 70%,transparent)}html[data-theme="light"] .ow-hero > .ow-hero-logo{width:170px}}
+@media (min-width:720px){html[data-theme="light"] .ow-hero-has-img .ow-hero-img{width:22%;-webkit-mask-image:linear-gradient(to right,#000 70%,transparent);mask-image:linear-gradient(to right,#000 70%,transparent)}html[data-theme="light"] .ow-hero > .wp-pic > .ow-hero-logo{width:170px}}
 
 .ow-hero-light{display:none}
-html[data-theme="light"] .ow-hero-img,html[data-theme="light"] .ow-hero > .ow-hero-logo{display:none!important}
+html[data-theme="light"] .ow-hero-img,html[data-theme="light"] .ow-hero > .wp-pic > .ow-hero-logo{display:none!important}
 
 .ow-cl,.ow-cp{display:none}
 html[data-theme="light"] .ow-contact-img .ow-cl,html[data-theme="light"] .ow-contact-img .ow-cp{display:block}
@@ -807,7 +807,7 @@ html[data-theme="light"] .ow-flogo.ow-fl{display:block}
   html[dir="ltr"] .ow-about-pic { left: auto; right: 0; -webkit-mask-image: linear-gradient(to left, #000 45%, transparent 100%); mask-image: linear-gradient(to left, #000 45%, transparent 100%); }
   html[dir="ltr"][data-theme="light"] .ow-hero-light img { object-position: right bottom; margin-left: 0; margin-right: -70px; -webkit-mask-image: linear-gradient(to left, #000 0, #000 17%, rgba(0,0,0,.3) 34%, rgba(0,0,0,.3) 90%, transparent 100%); mask-image: linear-gradient(to left, #000 0, #000 17%, rgba(0,0,0,.3) 34%, rgba(0,0,0,.3) 90%, transparent 100%); }
 }
-html[dir="ltr"] .ow-hero > .ow-hero-logo { left: auto; right: 4vw; }
+html[dir="ltr"] .ow-hero > .wp-pic > .ow-hero-logo { left: auto; right: 4vw; }
 html[dir="ltr"] .ow-about-logo { left: auto; right: 38vw; }
 
 
