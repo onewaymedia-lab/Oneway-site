@@ -5416,6 +5416,66 @@
         "tags_en": [
           "Conference"
         ]
+      },
+      {
+        "slug": "aspec-2027",
+        "name": "مؤتمر أطفال عين شمس الدولي الـ27 (ASPEC 2027)",
+        "name_en": "27th ASPEC Ain Shams Pediatric Congress 2027",
+        "kind": "x",
+        "group": "g-health",
+        "type": "conf",
+        "dates": "الأربعاء 5 – الخميس 6 مايو 2027",
+        "date_status": "confirmed",
+        "venue": "فندق جيوان، القاهرة",
+        "org": "CCG لتنظيم المؤتمرات",
+        "org_url": "https://ccg-eg.org/",
+        "source_label": "صفحة المؤتمر على موقع المنظم CCG",
+        "source_url": "https://ccg-eg.org/events/aspec27/",
+        "last_verified": "2026-12-16",
+        "note": "البرنامج العلمي قيد الإعداد",
+        "image": "",
+        "about": "مؤتمر أطفال عين شمس الدولي في دورته الـ27، بتنظيم CCG في فندق جيوان بالقاهرة يوم 5–6 مايو 2027. البرنامج العلمي لسه قيد الإعداد حسب صفحة المنظم.",
+        "dates_en": "Wednesday 5 – Thursday 6 May 2027",
+        "venue_en": "Gewan Hotel, Cairo",
+        "org_en": "CCG conferences and events",
+        "source_label_en": "Congress page on the organiser's CCG website",
+        "about_en": "The 27th edition of the Ain Shams pediatric congress, organised by CCG at the Gewan Hotel in Cairo on 5–6 May 2027. The scientific programme is still in preparation according to the organiser's page.",
+        "tags": [
+          "مؤتمر"
+        ],
+        "tags_en": [
+          "Conference"
+        ]
+      },
+      {
+        "slug": "dia-egypt-2026",
+        "name": "مؤتمر DIA مصر 2026 (الاجتماع السنوي لفريق ESDL)",
+        "name_en": "DIA Egypt 2026 (ESDL annual meeting)",
+        "kind": "x",
+        "group": "g-health",
+        "type": "conf",
+        "dates": "انعقدت في موعدها 7 – 9 أكتوبر 2026 (الدورة القادمة: لم يتم تحديد الميعاد حتى الآن)",
+        "date_status": "tbd",
+        "venue": "فندق إنتركونتيننتال سيتي ستارز، القاهرة",
+        "org": "ICOM",
+        "org_url": "https://icomgroup.org/",
+        "source_label": "الموقع الرسمي للمؤتمر",
+        "source_url": "https://diaegypt.org/",
+        "last_verified": "2026-12-16",
+        "note": "",
+        "image": "",
+        "about": "الاجتماع السنوي لفريق ESDL في السكر والغدد الصماء، بتنظيم ICOM. انعقد 7–9 أكتوبر 2026 في فندق إنتركونتيننتال سيتي ستارز بالقاهرة، وميعاد الدورة القادمة لسه مش معلن.",
+        "dates_en": "Held on 7 – 9 October 2026 (next edition: date not announced yet)",
+        "venue_en": "InterContinental City Stars Hotel, Cairo",
+        "org_en": "ICOM",
+        "source_label_en": "Official conference website",
+        "about_en": "The annual meeting of the ESDL group in diabetes and endocrinology, organised by ICOM. It was held 7–9 October 2026 at the InterContinental City Stars Hotel in Cairo, and the next edition's date is not announced.",
+        "tags": [
+          "مؤتمر"
+        ],
+        "tags_en": [
+          "Conference"
+        ]
       }
     ]
   }
