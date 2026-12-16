@@ -53,6 +53,17 @@
           "badge_en": "Promo video",
           "description": "",
           "date": "2026-12-01"
+        },
+        {
+          "youtube": "https://youtu.be/4Q92fUcAcOs",
+          "facebook": "",
+          "drive": "",
+          "title": "FISU - Sharm 2026",
+          "title_en": "FISU - Sharm 2026",
+          "badge": "حدث رياضي",
+          "badge_en": "Sports Event",
+          "description": "",
+          "date": "2026-12-17"
         }
       ]
     }
