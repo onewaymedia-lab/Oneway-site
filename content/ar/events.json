@@ -5476,6 +5476,102 @@
         "tags_en": [
           "Conference"
         ]
+      },
+      {
+        "slug": "escrs-winter-meeting-cairo-2027",
+        "name": "الاجتماع الشتوي الـ31 للجمعية الأوروبية لجراحة الساد والانكسار 2027 بالقاهرة (ESCRS Winter Meeting)",
+        "name_en": "31st ESCRS Winter Meeting 2027, Cairo",
+        "kind": "x",
+        "group": "g-health",
+        "type": "conf",
+        "dates": "الأربعاء 17 – السبت 20 مارس 2027",
+        "date_status": "confirmed",
+        "venue": "فندق إنتركونتيننتال سيتي ستارز، القاهرة",
+        "org": "الجمعية الأوروبية لجراحة الساد والانكسار (ESCRS) بالتعاون مع الجمعية المصرية لطب العيون (EOS)",
+        "org_url": "https://wintermeeting.escrs.org/",
+        "source_label": "الموقع الرسمي للاجتماع (ESCRS)",
+        "source_url": "https://wintermeeting.escrs.org/congress-information/welcome-message/",
+        "last_verified": "2026-12-17",
+        "note": "التسجيل مفتوح على موقع الاجتماع، ومحور البرنامج قصر النظر",
+        "image": "",
+        "about": "الاجتماع الشتوي الـ31 للجمعية الأوروبية لجراحة الساد والانكسار، ويُعقد في فندق إنتركونتيننتال سيتي ستارز بالقاهرة من 17 لـ20 مارس 2027، بالتعاون مع الجمعية المصرية لطب العيون وEgSCRS وESOIRS. الموقع الرسمي بيقول إن محور البرنامج قصر النظر، وفيه كورسات تعليمية وجلسات مسرح عمليات وورش Wet Labs.",
+        "dates_en": "Wednesday 17 – Saturday 20 March 2027",
+        "venue_en": "InterContinental CityStars, Cairo",
+        "org_en": "European Society of Cataract and Refractive Surgeons (ESCRS) with the Egyptian Ophthalmological Society (EOS)",
+        "source_label_en": "Official meeting website (ESCRS)",
+        "about_en": "The 31st ESCRS Winter Meeting is held at the InterContinental CityStars in Cairo from 17 to 20 March 2027, in cooperation with the Egyptian Ophthalmological Society, EgSCRS and ESOIRS. The official site lists myopia as the programme theme, with instructional courses, theatre sessions and wet labs.",
+        "tags": [
+          "مؤتمر",
+          "طب العيون"
+        ],
+        "tags_en": [
+          "Conference",
+          "Ophthalmology"
+        ]
+      },
+      {
+        "slug": "luxor-derma-2027",
+        "name": "مؤتمر لوكسور ديرما 2027 للأمراض الجلدية (LUXOR DERMA)",
+        "name_en": "LUXOR DERMA 2027",
+        "kind": "x",
+        "group": "g-health",
+        "type": "conf",
+        "dates": "الخميس 4 – الجمعة 5 فبراير 2027",
+        "date_status": "confirmed",
+        "venue": "فندق شتيجنبرجر نايل بالاس، الأقصر",
+        "org": "CCG لتنظيم المؤتمرات",
+        "org_url": "https://ccg-eg.org/",
+        "source_label": "صفحة المؤتمر على موقع المنظم CCG",
+        "source_url": "https://ccg-eg.org/events/luxor-derma-feb-2027/",
+        "last_verified": "2026-12-17",
+        "note": "البرنامج العلمي لسه قيد الإعداد، والمنظم عنده نسخة تانية معلنة في سبتمبر 2027",
+        "image": "",
+        "about": "مؤتمر الأمراض الجلدية LUXOR DERMA في نسخة فبراير 2027، ويُعقد في فندق شتيجنبرجر نايل بالاس بالأقصر يومي 4 و5 فبراير، بتنظيم CCG. البرنامج العلمي لسه قيد الإعداد حسب صفحة المنظم، والمنظم معلن كمان نسخة تانية من المؤتمر في سبتمبر 2027.",
+        "dates_en": "Thursday 4 – Friday 5 February 2027",
+        "venue_en": "Steigenberger Nile Palace, Luxor",
+        "org_en": "CCG conferences and events",
+        "source_label_en": "Event page on the organiser's CCG website",
+        "about_en": "The February 2027 edition of the LUXOR DERMA dermatology conference, held at the Steigenberger Nile Palace in Luxor on 4–5 February and organised by CCG. The scientific programme is still in preparation according to the organiser, which also lists a second edition in September 2027.",
+        "tags": [
+          "مؤتمر",
+          "جلدية"
+        ],
+        "tags_en": [
+          "Conference",
+          "Dermatology"
+        ]
+      },
+      {
+        "slug": "neo-egypt-2027",
+        "name": "مؤتمر نيو إيجيبت 2027 لطب حديثي الولادة – الدورة 11 (NEO Egypt)",
+        "name_en": "11th NEO Egypt Conference 2027",
+        "kind": "x",
+        "group": "g-health",
+        "type": "conf",
+        "dates": "الخميس 22 – السبت 24 أبريل 2027",
+        "date_status": "confirmed",
+        "venue": "فندق شتيجنبرجر اللسان، رأس البر",
+        "org": "CCG لتنظيم المؤتمرات",
+        "org_url": "https://ccg-eg.org/",
+        "source_label": "صفحة المؤتمر على موقع المنظم CCG",
+        "source_url": "https://ccg-eg.org/events/neo11/",
+        "last_verified": "2026-12-17",
+        "note": "البرنامج العلمي لسه مش منشور (TBA)",
+        "image": "",
+        "about": "الدورة الـ11 من مؤتمر NEO Egypt لطب حديثي الولادة، في فندق شتيجنبرجر اللسان برأس البر من 22 لـ24 أبريل 2027، بتنظيم CCG. البرنامج العلمي لسه مش منشور على صفحة المؤتمر.",
+        "dates_en": "Thursday 22 – Saturday 24 April 2027",
+        "venue_en": "Steigenberger Hotel El Lessan, Ras El Bar",
+        "org_en": "CCG conferences and events",
+        "source_label_en": "Event page on the organiser's CCG website",
+        "about_en": "The 11th edition of the NEO Egypt neonatology conference, held at the Steigenberger Hotel El Lessan in Ras El Bar from 22 to 24 April 2027 and organised by CCG. The scientific programme is not published on the event page yet.",
+        "tags": [
+          "مؤتمر",
+          "حديثي الولادة"
+        ],
+        "tags_en": [
+          "Conference",
+          "Neonatology"
+        ]
       }
     ]
   }
