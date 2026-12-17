@@ -5572,6 +5572,70 @@
           "Conference",
           "Neonatology"
         ]
+      },
+      {
+        "slug": "african-games-cairo-2027",
+        "name": "دورة الألعاب الأفريقية الـ14 2027 بالقاهرة (African Games)",
+        "name_en": "14th African Games 2027, Cairo",
+        "kind": "s",
+        "group": "s-multi",
+        "type": "champ",
+        "dates": "الجمعة 20 أغسطس – الجمعة 3 سبتمبر 2027",
+        "date_status": "confirmed",
+        "venue": "القاهرة (الملاعب والصالات لسه ما اتعلنتش)",
+        "org": "وزارة الشباب والرياضة المصرية واللجنة العليا المنظمة",
+        "org_url": "https://www.emys.gov.eg/",
+        "source_label": "بيان وزارة الشباب والرياضة عن اجتماع اللجنة العليا",
+        "source_url": "https://www.emys.gov.eg/en/news/Egyptian-Prime-Minister-Chairs-Supreme-Committee-Meeting-for-14th-African-Games-Cairo-2027",
+        "last_verified": "2026-12-17",
+        "note": "15 يوم من المنافسات، حوالي 10 آلاف لاعب من 50 دولة، 40 رياضة أولمبية وغير أولمبية وبارالمبية؛ الملاعب لسه ما اتعلنتش",
+        "image": "",
+        "about": "الدورة الـ14 للألعاب الأفريقية، وبتستضيفها القاهرة من 20 أغسطس لـ3 سبتمبر 2027 على مدى 15 يوم. وزارة الشباب والرياضة أعلنت إن الدورة هتجمع حوالي 10 آلاف لاعب من 50 دولة في 40 رياضة أولمبية وغير أولمبية وبارالمبية، وإنها أكبر حدث متعدد الرياضات تستضيفه مصر من 1991. الملاعب والصالات لسه ما اتعلنتش.",
+        "dates_en": "Friday 20 August – Friday 3 September 2027",
+        "venue_en": "Cairo (venues not announced yet)",
+        "org_en": "Egyptian Ministry of Youth and Sports and the supreme organising committee",
+        "source_label_en": "Ministry of Youth and Sports statement on the organising committee meeting",
+        "about_en": "The 14th African Games, hosted by Cairo from 20 August to 3 September 2027 over 15 days. The Ministry of Youth and Sports said the Games will bring about 10,000 athletes from 50 countries across 40 Olympic, non-Olympic and Paralympic sports, the largest multi-sport event Egypt has hosted since 1991. Venues are not announced yet.",
+        "tags": [
+          "بطولة",
+          "ألعاب أفريقية"
+        ],
+        "tags_en": [
+          "Championship",
+          "African Games"
+        ]
+      },
+      {
+        "slug": "issf-world-championship-shotgun-2027",
+        "name": "بطولة العالم للرماية (الشوازن) 2027 بالقاهرة (ISSF World Championship Shotgun)",
+        "name_en": "2027 ISSF World Championship Shotgun, Cairo",
+        "kind": "s",
+        "group": "s-multi",
+        "type": "champ",
+        "dates": "الخميس 23 سبتمبر – السبت 2 أكتوبر 2027",
+        "date_status": "confirmed",
+        "venue": "القاهرة (المكان التفصيلي لسه ما اتعلنش)",
+        "org": "الاتحاد الدولي للرماية الرياضية (ISSF)",
+        "org_url": "https://www.issf-sports.org/",
+        "source_label": "صفحة البطولة في تقويم الاتحاد الدولي للرماية (ISSF)",
+        "source_url": "https://www.issf-sports.org/competitions/3473",
+        "last_verified": "2026-12-17",
+        "note": "المكان التفصيلي لسه ما اتعلنش على صفحة الاتحاد؛ البطولة مخصصة لمسابقات الشوازن",
+        "image": "",
+        "about": "بطولة العالم للرماية بمسابقات الشوازن، وبتستضيفها القاهرة من 23 سبتمبر لـ2 أكتوبر 2027 حسب تقويم الاتحاد الدولي للرماية الرياضية. الاتحاد كان أعلن منح القاهرة البطولة في يوليو 2025، والقاهرة استضافت قبل كده كؤوس عالم في الرماية من 2021 لـ2024. المكان التفصيلي لسه ما اتعلنش.",
+        "dates_en": "Thursday 23 September – Saturday 2 October 2027",
+        "venue_en": "Cairo (exact venue not announced yet)",
+        "org_en": "International Shooting Sport Federation (ISSF)",
+        "source_label_en": "Competition page in the ISSF calendar",
+        "about_en": "The ISSF World Championship in the shotgun disciplines, hosted by Cairo from 23 September to 2 October 2027 according to the International Shooting Sport Federation calendar. The ISSF awarded Cairo the championship in July 2025, and Cairo hosted ISSF World Cups from 2021 to 2024. The exact venue is not announced yet.",
+        "tags": [
+          "بطولة",
+          "رماية"
+        ],
+        "tags_en": [
+          "Championship",
+          "Shooting"
+        ]
       }
     ]
   }
