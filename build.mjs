@@ -916,7 +916,7 @@ ${menuJs}
     for (const [evK, i] of ev.items.entries()) {
       const g = gOf(i.group), [sl, sn] = EV_SEC[g.kind], ex = (g.kind === 'x' || g.kind === 'g'), cf = i.type === 'conf', p = `/events/${i.slug}/`;
       const venue = i.venue || 'لم نتأكد من المكان بعد، راجع المصدر';
-      const facts = [['التاريخ', esc(i.dates)], ['المكان', esc(venue)], ...(i.org ? [['المنظم', esc(i.org)]] : []), ['النوع', esc(TYPE[i.type] || '')], ['المجموعة', `<a href="${url(`/events/${sl}/${g.kind === 'g' || g.hidden ? '' : g.slug + '/'}`)}" title="${esc(g.name)}">${esc(g.name)}</a>`]];
+      const facts = [['التاريخ', esc(i.dates)], ['المكان', esc(venue)], ...(i.org ? [['المنظم', esc(i.org)]] : []), ['النوع', esc(TYPE[i.type] || '')], ...(g.hidden ? [] : [['المجموعة', `<a href="${url(`/events/${sl}/${g.kind === 'g' || g.hidden ? '' : g.slug + '/'}`)}" title="${esc(g.name)}">${esc(g.name)}</a>`]])];
       const evYear = /لم يتم تحديد/.test(String(i.dates || '')) ? '' : ((String(i.name).match(/\b(20\d\d)\b/) || String(i.dates || '').match(/\b(20\d\d)\b/) || [''])[0]);
       const named = evYear && !/\b(20\d\d)\b/.test(i.name) ? (/\s*\([^)]*\)\s*$/.test(i.name) ? i.name.replace(/\s*(\([^)]*\))\s*$/, ` ${evYear} $1`) : `${i.name} ${evYear}`) : i.name;
       const h1 = ex ? `تصوير ${named} – المواعيد والمكان` : `تصوير وبث مباشر: ${named} – المواعيد والمكان`;
@@ -1063,7 +1063,7 @@ ${menuJs}
     for (const [evK, i] of its.entries()) {
       const g = gOf(i.group), [sl, sn] = EN_SEC[g.kind], ex = (g.kind === 'x' || g.kind === 'g'), cf = i.type === 'conf', p = `/events/${i.slug}/`;
       const nm = i.name_en, venue = i.venue_en || 'We have not confirmed the venue yet, please check the source';
-      const facts = [['Date', esc(i.dates_en)], ['Venue', esc(venue)], ...(i.org_en ? [['Organizer', esc(i.org_en)]] : []), ['Type', esc(TYPE[i.type] || '')], ['Group', `<a href="${url(`/events/${sl}/${g.kind === 'g' || g.hidden ? '' : g.slug + '/'}`)}" title="${esc(g.name_en)}">${esc(g.name_en)}</a>`]];
+      const facts = [['Date', esc(i.dates_en)], ['Venue', esc(venue)], ...(i.org_en ? [['Organizer', esc(i.org_en)]] : []), ['Type', esc(TYPE[i.type] || '')], ...(g.hidden ? [] : [['Group', `<a href="${url(`/events/${sl}/${g.kind === 'g' || g.hidden ? '' : g.slug + '/'}`)}" title="${esc(g.name_en)}">${esc(g.name_en)}</a>`]])];
       const h1 = ex ? `${nm}: photo and video coverage` : `${nm}: photo, video and live streaming`;
       const ttl = pickT([`${h1} | ${s.brand}`, h1, `${nm}: photo and video coverage`, nm]);
       const dsc = (() => {
