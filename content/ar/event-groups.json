@@ -116,6 +116,16 @@
    "desc": "بطولات الغوص والغوص الحر والسباحة في المياه المفتوحة وكرة الماء في مصر",
    "name_en": "Water sports",
    "desc_en": "Diving, freediving, open water swimming and water polo championships in Egypt"
+  },
+  {
+   "id": "s-multi",
+   "kind": "s",
+   "slug": "multi-sport",
+   "name": "ألعاب متعددة الرياضات والرماية",
+   "desc": "ألعاب قارية متعددة الرياضات وبطولات الرماية في مصر",
+   "name_en": "Multi-sport games and shooting",
+   "desc_en": "Continental multi-sport games and shooting championships in Egypt",
+   "hidden": true
   }
  ]
 }
