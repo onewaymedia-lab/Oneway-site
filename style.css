@@ -689,11 +689,12 @@ html[data-theme="light"] .ev .ev-sb .ev-sb-list a { color: #111; }
 html[data-theme="light"] .ow-pg { border-color: #e4e4e7; color: #111 !important; }
 .ow-artintro { max-width: 72ch; margin: 0 0 20px; font-size: 17px; line-height: 1.85; }
 .ow-art .ow-card-meta { display: block; margin-top: 10px; color: var(--ow-mute); font-size: 13px; }
-.ev-hcrumb { position: static; z-index: auto; margin: 0 !important; max-width: 100%; background: none; color: var(--ow-mute) !important; text-shadow: none; }
-.ev-hcrumb a { color: var(--ow-mute) !important; text-decoration: none; }
-.ev-hcrumb a:hover, .ev-hcrumb a:focus-visible { color: var(--ow-red, #e11d2e) !important; }
-@media (max-width: 719px) { .ev-hcrumb { font-size: 12px !important; line-height: 1.45; margin: 6px 0 0 !important; } }
-.ev-hcrumb + .ev-eb { margin-top: 10px !important; }
+.ev-hcrumb { position: absolute; right: 14px; bottom: calc(55% + 10px); z-index: 3; margin: 0 !important; max-width: calc(100% - 28px); background: none; color: #fff !important; text-shadow: 0 1px 6px rgba(0,0,0,.95), 0 0 3px rgba(0,0,0,.85); }
+.ev-hcrumb a { color: var(--ow-red, #e11d2e) !important; text-decoration: none; }
+.ev-hcrumb a:hover, .ev-hcrumb a:focus-visible { color: #ff3045 !important; text-decoration: underline; }
+html[lang="en"] .ev-hcrumb { right: auto; left: 14px; }
+@media (max-width: 719px) { .ev-hero { margin-bottom: 46px; } .ev-hcrumb { position: absolute; top: 100%; bottom: auto; right: 0; left: 0; max-width: 100%; margin: 6px 0 0 !important; font-size: 12px !important; line-height: 1.45; color: var(--ow-mute) !important; text-shadow: none; } .ev-hcrumb a { color: var(--ow-mute) !important; } html[lang="en"] .ev-hcrumb { left: 0; right: 0; } }
+
 @media (min-width: 641px) { .ev-facts { position: relative; } .ev-facts:before { content: ""; position: absolute; top: 0; bottom: 0; left: 50%; width: 1px; background: linear-gradient(to bottom, transparent, rgba(255,255,255,.45) 25%, rgba(255,255,255,.45) 75%, transparent); pointer-events: none; } html[data-theme="light"] .ev-facts:before { background: linear-gradient(to bottom, transparent, #c4c4cc 25%, #c4c4cc 75%, transparent); } }
 
 .ow-fnav a.ow-lang, html[data-theme="light"] .ow-fnav a.ow-lang { color: #fff; }
@@ -701,8 +702,10 @@ html[data-theme="light"] .ow-pg { border-color: #e4e4e7; color: #111 !important;
 .ev-tags { margin: 12px 0 16px; }
 html[data-theme="light"] .ow-crumb { color: #111 !important; text-shadow: none; }
 html[data-theme="light"] .ow-crumb a { color: #e11d2e !important; text-shadow: none; }
-html[data-theme="light"] .ev-hcrumb, html[data-theme="light"] .ev-hcrumb a { color: #3f3f46 !important; text-shadow: none; }
-html[data-theme="light"] .ev-hcrumb a:hover, html[data-theme="light"] .ev-hcrumb a:focus-visible { color: var(--ow-red, #e11d2e) !important; }
+html[data-theme="light"] .ev-hcrumb { color: #fff !important; text-shadow: 0 1px 6px rgba(0,0,0,.95), 0 0 3px rgba(0,0,0,.85); }
+html[data-theme="light"] .ev-hcrumb a { color: var(--ow-red, #e11d2e) !important; }
+
+
 
 /* PHOTO_RING_PREVIEW: draggable 3D photo ring. Remove this block and the build.mjs PHOTO_RING_PREVIEW code to revert. */
 .ow-ring3d{--rw:240px;position:relative;margin:6px 0 26px;outline:none}
