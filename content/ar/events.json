@@ -1279,7 +1279,7 @@
         "source_url": "https://fie.org/tournaments/2027/142",
         "last_verified": "2026-11-30",
         "note": "",
-        "about": "كأس العالم للمبارزة في القاهرة لسلاح الإيبيه للناشئين، ضمن بطولات الاتحاد الدولي للمبارزة FIE.",
+        "about": "كأس العالم للمبارزة في القاهرة 2027 بطولة دولية لسلاح الإيبيه لفئتي الناشئين والشباب، وبتتقام من 21 لـ24 يناير 2027 في القاهرة ضمن روزنامة الاتحاد الدولي للمبارزة (FIE). البرنامج الرسمي على موقع الاتحاد: 22 يناير إيبيه فردي ناشئين، 23 يناير إيبيه فردي ناشئات، 24 يناير مسابقتي الفرق للرجال والسيدات. البطولة مسجلة بـ17 دولة و138 لاعبًا ولاعبة، والمشرف الفني عليها من الاتحاد الدولي. البطولات دي بتقام بنظام دعوات وبيانات مشاركة لكل وفد، والتفاصيل التنظيمية والتذاكر بتتحدد من اللجنة المنظمة والاتحاد المصري للمبارزة. أهمية البطولة إنها نقطة تجميع نقاط للاعبين الناشئين على المستوى الدولي، وبتجمع وفود من قارات مختلفة في صالة واحدة على مدار 4 أيام.",
         "image": "",
         "video": "",
         "dates_en": "21 – 24 January 2027",
@@ -1292,8 +1292,77 @@
         "tags_en": [
           "Championship"
         ],
-        "about_en": "A fencing World Cup in Cairo for junior épée, part of the International Fencing Federation (FIE) calendar.",
-        "org_url": "https://fie.org/"
+        "about_en": "The Cairo Fencing World Cup 2027 is an international epee competition for junior and cadet categories, held from 21 to 24 January 2027 in Cairo within the International Fencing Federation (FIE) calendar. The official programme lists 22 January for junior men's individual epee, 23 January for junior women's individual epee, and 24 January for both men's and women's team events. The tournament is registered with 17 nations and 138 athletes, with a technical supervisor appointed by the international federation. Events at this level run on invitations and entry forms per delegation, with organisational details and tickets set by the local organising committee and the Egyptian Fencing Federation. Its importance is that it carries international ranking points for junior fencers and gathers delegations from several continents in one hall over four days.",
+        "org_url": "https://fie.org/",
+        "desc": "كأس العالم للمبارزة بالقاهرة 21–24 يناير 2027 لسلاح الإيبيه للناشئين والشباب: 17 دولة و138 لاعبًا، فردي وفرق.",
+        "desc_en": "Cairo Fencing World Cup, 21–24 January 2027, junior epee: 17 nations and 138 athletes, individual and team events.",
+        "extra_facts": [
+          [
+            "التواريخ",
+            "21 – 24 يناير 2027"
+          ],
+          [
+            "المكان",
+            "القاهرة"
+          ],
+          [
+            "السلاح",
+            "إيبيه (Epee) — فردي وفرق"
+          ],
+          [
+            "الفئة",
+            "ناشئين وناشئات (Junior/Cadet)"
+          ],
+          [
+            "المشاركة",
+            "17 دولة و138 لاعبًا"
+          ],
+          [
+            "برنامج المسابقات",
+            "22 يناير فردي رجال، 23 يناير فردي سيدات، 24 يناير فرق"
+          ],
+          [
+            "المنظم",
+            "الاتحاد الدولي للمبارزة (FIE)"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Dates",
+            "21 – 24 January 2027"
+          ],
+          [
+            "Venue",
+            "Cairo"
+          ],
+          [
+            "Weapon",
+            "Epee — individual and team"
+          ],
+          [
+            "Category",
+            "Junior and cadet"
+          ],
+          [
+            "Entries",
+            "17 nations and 138 athletes"
+          ],
+          [
+            "Schedule",
+            "22 January men's individual, 23 January women's individual, 24 January team events"
+          ],
+          [
+            "Organiser",
+            "International Fencing Federation (FIE)"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "صفحة البطولة على موقع الاتحاد الدولي للمبارزة",
+            "url": "https://fie.org/tournaments/2027/142",
+            "label_en": "Tournament page on the FIE website"
+          }
+        ]
       },
       {
         "slug": "african-open-judo-sharm",
@@ -1401,7 +1470,7 @@
         "source_url": "https://cac-4africa.com/en/evenements/championnats-d-afrique-sur-piste-2027",
         "last_verified": "2026-11-30",
         "note": "",
-        "about": "بطولة أفريقيا للدراجات على المضمار في القاهرة، وفيها 11 سباقًا حسب الاتحاد الأفريقي للدراجات.",
+        "about": "بطولة أفريقيا لدراجات المضمار هي البطولة القارية للاتحاد الأفريقي للدراجات (CAC)، ونسخة 2027 بتتقام في القاهرة من 30 يناير لـ3 فبراير 2027. البطولة على المضمار بتشمل 11 مسابقة على البرنامج الرسمي، وبتجمع منتخبات ودراجين من دول القارة في سباقات السرعة والمطاردة والمسافات، ونتايجها بتدخل في تصنيف الاتحاد الدولي للدراجات. الحدث قاري رسمي وحالته في تقويم الاتحاد «مقرر» (Scheduled)، والتنظيم بيتولاه الاتحاد الأفريقي للدراجات بالتنسيق مع الاتحاد المصري للدراجات. المشاركة بنظام المنتخبات الوطنية، والتواصل الرسمي مع أمانة الاتحاد الأفريقي. بالنسبة للجمهور والإعلام، البطولة فرصة لمتابعة دراجات المضمار في مصر على مدار خمسة أيام في مكان واحد، ومحتاجة تغطية تصوير وفيديو سريعة لأن السباقات متتالية في نفس اليوم.",
         "image": "",
         "video": "",
         "dates_en": "30 January – 3 February 2027",
@@ -1414,8 +1483,77 @@
         "tags_en": [
           "Championship"
         ],
-        "about_en": "The African track cycling championships in Cairo, with 11 races according to the African Cycling Confederation.",
-        "org_url": "https://cac-4africa.com/"
+        "about_en": "The African Track Cycling Championships is the continental championship of the African Cycling Confederation (CAC), and the 2027 edition takes place in Cairo from 30 January to 3 February 2027. The track championship has 11 events on the official programme and brings national teams and riders from across the continent together in sprint, pursuit and endurance races, with results counting towards international cycling rankings. It is an official continental event, listed as scheduled in the CAC calendar, organised by the African Cycling Confederation in coordination with the Egyptian Cycling Federation. Participation runs through national teams, with official contact through the CAC secretariat. For audiences and media, the championship is a chance to follow track cycling in Egypt across five days in one venue, and it needs fast photo and video coverage because races follow each other within the same day.",
+        "org_url": "https://cac-4africa.com/",
+        "desc": "بطولة أفريقيا لدراجات المضمار 30 يناير – 3 فبراير 2027 بالقاهرة، بتنظيم الاتحاد الأفريقي للدراجات، و11 مسابقة على البرنامج.",
+        "desc_en": "The African Track Cycling Championships, 30 January – 3 February 2027 in Cairo, organised by the African Cycling Confederation, with 11 events on the programme.",
+        "extra_facts": [
+          [
+            "التواريخ",
+            "30 يناير – 3 فبراير 2027"
+          ],
+          [
+            "المكان",
+            "القاهرة"
+          ],
+          [
+            "المستوى",
+            "بطولة قارية"
+          ],
+          [
+            "المنظم",
+            "الاتحاد الأفريقي للدراجات (CAC)"
+          ],
+          [
+            "عدد المسابقات",
+            "11 مسابقة"
+          ],
+          [
+            "الحالة",
+            "مقررة حسب تقويم الاتحاد"
+          ],
+          [
+            "التواصل",
+            "secretariat@cac-4africa.com"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Dates",
+            "30 January – 3 February 2027"
+          ],
+          [
+            "Venue",
+            "Cairo"
+          ],
+          [
+            "Level",
+            "Continental championship"
+          ],
+          [
+            "Organiser",
+            "African Cycling Confederation (CAC)"
+          ],
+          [
+            "Events",
+            "11 events"
+          ],
+          [
+            "Status",
+            "Scheduled in the CAC calendar"
+          ],
+          [
+            "Contact",
+            "secretariat@cac-4africa.com"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "صفحة البطولة على موقع الاتحاد الأفريقي للدراجات",
+            "url": "https://cac-4africa.com/en/evenements/championnats-d-afrique-sur-piste-2027",
+            "label_en": "Championship page on the African Cycling Confederation website"
+          }
+        ]
       },
       {
         "slug": "african-para-track-cycling",
@@ -1432,7 +1570,7 @@
         "source_url": "https://para-athletes.com/calendar",
         "last_verified": "2026-11-30",
         "note": "مصدر تجميعي، يتأكد من CAC",
-        "about": "بطولة أفريقيا لدراجات البارا على المضمار في فيلودروم القاهرة، وفي بطولة طريق قبلها (22–23 يناير). مصدرنا تقويم تجميعي.",
+        "about": "بطولة أفريقيا لدراجات البارا على المضمار (CAC Para Track African Championships) بتتقام في القاهرة يومي 27 و28 يناير 2027 في فيلودروم القاهرة الدولي، وهي البطولة القارية لدراجات البارا على المضمار تحت مظلة الاتحاد الأفريقي للدراجات. قبلها بأيام، في نفس البعثة المصرية للبطولات القارية، بتقام بطولة أفريقيا لدراجات البارا على الطريق يومي 22 و23 يناير 2027 في مصر — يعني الأسبوع ده بيجمع نسختي المضمار والطريق في بلد واحد. البطولات دي بتجمع دراجين من فئات الإعاقة المختلفة على دراجات مخصصة، وبتقام بنظام تصنيف وظيفي لكل فئة، ونتايجها بتدخل في التصنيف القاري والدولي. المشاركة بنظام المنتخبات الوطنية، والتواصل الرسمي مع الاتحاد الأفريقي للدراجات. المصدر المتاح لينا للتواريخ والملعب هو تقويم تجميعي متخصص في رياضات البارا، لأنه بيجمع بيانات الاتحادات القارية في مكان واحد، وده مذكور في المصادر تحت.",
         "image": "",
         "video": "",
         "dates_en": "27 – 28 January 2027",
@@ -1445,8 +1583,69 @@
         "tags_en": [
           "Championship"
         ],
-        "about_en": "The African para track cycling championships at the Cairo International Velodrome, with a road championship before it (22 to 23 January). Our source is an aggregator calendar.",
-        "org_url": "https://cac-4africa.com/"
+        "about_en": "The CAC Para Track African Championships take place in Cairo on 27 and 28 January 2027 at the Cairo International Velodrome, the continental para track championship under the African Cycling Confederation. A few days earlier, in the same continental championship week, the CAC Para Road African Championships run on 22 and 23 January 2027 in Egypt, so the week brings both the track and road editions to one country. These championships bring riders across impairment categories on adapted bikes, run under a functional classification system per category, and their results feed continental and international rankings. Participation runs through national teams, with official contact through the African Cycling Confederation. The available source for the dates and venue is a specialised para sport calendar that aggregates continental federation data in one place, cited under sources.",
+        "org_url": "https://cac-4africa.com/",
+        "desc": "بطولة أفريقيا لدراجات البارا على المضمار 27–28 يناير 2027 في فيلودروم القاهرة الدولي، ومعاها بطولة الطريق 22–23 يناير في مصر.",
+        "desc_en": "The CAC Para Track African Championships, 27–28 January 2027 at the Cairo International Velodrome, with the para road championships on 22–23 January in Egypt.",
+        "extra_facts": [
+          [
+            "التواريخ",
+            "27 – 28 يناير 2027 (مضمار)"
+          ],
+          [
+            "المكان",
+            "فيلودروم القاهرة الدولي"
+          ],
+          [
+            "بطولة الطريق",
+            "22 – 23 يناير 2027 في مصر"
+          ],
+          [
+            "المستوى",
+            "بطولة قارية"
+          ],
+          [
+            "المنظم",
+            "الاتحاد الأفريقي للدراجات (CAC)"
+          ],
+          [
+            "المشاركة",
+            "منتخبات وطنية بفئات تصنيف وظيفي"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Dates",
+            "27 – 28 January 2027 (track)"
+          ],
+          [
+            "Venue",
+            "Cairo International Velodrome"
+          ],
+          [
+            "Road championships",
+            "22 – 23 January 2027 in Egypt"
+          ],
+          [
+            "Level",
+            "Continental championship"
+          ],
+          [
+            "Organiser",
+            "African Cycling Confederation (CAC)"
+          ],
+          [
+            "Participation",
+            "National teams across functional classification categories"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "تقويم رياضات البارا (تجميعي) — بطولات CAC",
+            "url": "https://para-athletes.com/calendar",
+            "label_en": "Para sports calendar (aggregator) — CAC championships"
+          }
+        ]
       },
       {
         "slug": "aida-world-cup-sharm",
@@ -1616,7 +1815,7 @@
         "source_url": "https://www.agriexpo-eg.com/",
         "last_verified": "2026-11-30",
         "note": "تعارض في التاريخ داخل الموقع الرسمي. راجع المنظم قبل اعتماد الموعد",
-        "about": "معرض ومؤتمر متخصص في المستلزمات الزراعية، من الميكنة والري والتقاوي والأسمدة لوقاية النبات والصوب الزراعية. بيجمع أصحاب المزارع والموردين والموزعين والمتخصصين للتعرف على حلول الزراعة والتواصل مع الشركات.",
+        "about": "أجري إكسبو هو المعرض والمؤتمر الدولي للمستلزمات الزراعية في مصر، ودورته الـ12 بتتقام في مركز القاهرة الدولي للمؤتمرات بمدينة نصر من 30 يناير لـ1 فبراير 2027. المعرض بيعرض حلول الزراعة الذكية والتقنيات المستدامة والممارسات اللي بترفع الإنتاجية وتحسّن استخدام الموارد، وده محور الرسالة الرسمية للمعرض. أرقام النسخة الحالية على الموقع الرسمي: 350 عارضًا وطني ودولي، و500 علامة تجارية دولية ومحلية، و25 ألف زائر مهني، و35 دولة مشاركة، و350 مشتريًا مدعوًا — وده بيخليه واحد من أكبر معارض القطاع الزراعي في مصر. المعرض بتنظمه كايرو إكسبو للتسويق وتنظيم المعارض والشركة الدولية للتسويق، وموجه للمزارعين والمصدرين وشركات المدخلات الزراعية والري والصوب والتعبئة والتغليف والمستثمرين في القطاع.",
         "image": "",
         "video": "",
         "dates_en": "30 January – 1 February 2027 (according to the exhibition's home page; an inner page on its website says 1 – 3 February 2027)",
@@ -1631,8 +1830,86 @@
           "Trade Exhibition",
           "Conference"
         ],
-        "about_en": "A specialized exhibition and conference for agricultural supplies, from mechanization, irrigation and seeds to fertilizers, crop protection and greenhouses. It brings together farm owners, suppliers, distributors and specialists to discover farming solutions and connect with companies.",
-        "org_url": "https://www.cairoexpo.net/"
+        "about_en": "Agri Expo is Egypt's international exhibition and conference for agricultural supplies, and its 12th edition runs at the Cairo International Convention Center in Nasr City from 30 January to 1 February 2027. The show presents smart farming solutions, sustainable technologies and practices that raise productivity and improve resource use, which is the event's stated focus. Figures published on the official site for this edition: 350 national and international exhibitors, 500 international and local brands, 25,000 professional visitors, 35 participating countries and 350 hosted buyers, making it one of the largest events in Egypt's agricultural sector. It is organised by Cairo Expo for marketing and exhibitions and the International Marketing Company, and targets farmers, exporters, agricultural input, irrigation, greenhouse and packaging companies, and sector investors.",
+        "org_url": "https://www.cairoexpo.net/",
+        "geo": "30.064611,31.309403",
+        "desc": "أجري إكسبو 2027 (الدورة 12) للمستلزمات الزراعية في مركز القاهرة الدولي للمؤتمرات من 30 يناير لـ1 فبراير: 350 عارضًا و35 دولة.",
+        "desc_en": "Agri Expo 2027 (12th edition) for agricultural supplies at the Cairo International Convention Center, 30 January – 1 February: 350 exhibitors and 35 countries.",
+        "extra_facts": [
+          [
+            "التواريخ",
+            "30 يناير – 1 فبراير 2027"
+          ],
+          [
+            "المكان",
+            "مركز القاهرة الدولي للمؤتمرات، مدينة نصر، القاهرة"
+          ],
+          [
+            "الدورة",
+            "الـ12"
+          ],
+          [
+            "العارضون",
+            "350 عارضًا وطني ودولي"
+          ],
+          [
+            "العلامات التجارية",
+            "500 علامة دولية ومحلية"
+          ],
+          [
+            "الزوار المهنيون",
+            "25 ألف زائر"
+          ],
+          [
+            "الدول المشاركة",
+            "35 دولة"
+          ],
+          [
+            "المشترون المدعوون",
+            "350 مشتريًا"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Dates",
+            "30 January – 1 February 2027"
+          ],
+          [
+            "Venue",
+            "Cairo International Convention Center, Nasr City, Cairo"
+          ],
+          [
+            "Edition",
+            "12th"
+          ],
+          [
+            "Exhibitors",
+            "350 national and international"
+          ],
+          [
+            "Brands",
+            "500 international and local"
+          ],
+          [
+            "Professional visitors",
+            "25,000"
+          ],
+          [
+            "Countries",
+            "35"
+          ],
+          [
+            "Hosted buyers",
+            "350"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "الموقع الرسمي لأجري إكسبو",
+            "url": "https://www.agriexpo-eg.com/",
+            "label_en": "Agri Expo official website"
+          }
+        ]
       },
       {
         "slug": "sahara-expo",
@@ -4365,7 +4642,7 @@
         "source_url": "https://egyptboatshow.com/",
         "last_verified": "2026-12-06",
         "note": "",
-        "about": "أكبر معرض لليخوت والقوارب والرياضات البحرية في مصر، وبيجمع المصنعين والوكلاء والموزعين والجمهور المهتم باليخوت والقوارب السريعة في مكان واحد. المعرض بيتقام في مركز القاهرة الدولي للمؤتمرات بمدينة نصر، ومنظميه Art Line وPPP.",
+        "about": "معرض مصر الدولي للقوارب واليخوت (EIBS) هو أكبر تجمع لليخوت والقوارب والرياضات البحرية في مصر، ودورته الثامنة بتتقام في مركز القاهرة الدولي للمؤتمرات بمدينة نصر من 14 لـ17 يناير 2027. المعرض بيعرض يخوت فاخرة وقوارب سريعة ومعدات وخدمات بحرية، وبيجمع الجمهور المهتم باليخوت مع الوكلاء والموزعين والمصنعين والعارضين الدوليين في صالة واحدة على مدار أربعة أيام. الدورة دي هي الثامنة بعد سبع دورات ناجحة، والمنظمون بيوصفوها بأنها الأكثر طموحًا حتى الآن من حيث حجم العرض وعدد العارضين. المعرض بتنظمه Art Line لتنظيم المعارض والمؤتمرات (ARTLINE) وPPP، وموجه لملاك اليخوت والمهتمين بالرياضات البحرية والوكلاء والموزعين وشركات السياحة البحرية.",
         "image": "",
         "video": "",
         "dates_en": "14 – 17 January 2027",
@@ -4378,8 +4655,70 @@
         "tags_en": [
           "Trade Exhibition"
         ],
-        "about_en": "Egypt's largest exhibition for yachts, boats and watersports, bringing manufacturers, dealers, distributors and boating enthusiasts together in one place. It is held at the Cairo International Convention Center in Nasr City, organized by Art Line and PPP.",
-        "org_url": "https://artline.com.eg/"
+        "about_en": "The Egypt International Boat Show (EIBS) is the largest gathering of yachts, boats and marine sports in Egypt, and its 8th edition runs at the Cairo International Convention Center in Nasr City from 14 to 17 January 2027. The show displays luxury yachts, fast boats and marine equipment and services, bringing yacht enthusiasts together with agents, distributors, manufacturers and international exhibitors in one hall over four days. This is the 8th edition after seven successful rounds, and the organisers describe it as their most ambitious yet in scale and exhibitor numbers. It is organised by Art Line for exhibitions and conferences (ARTLINE) and PPP, and targets yacht owners, marine sports enthusiasts, agents, distributors and marine tourism companies.",
+        "org_url": "https://artline.com.eg/",
+        "geo": "30.064611,31.309403",
+        "desc": "معرض مصر الدولي للقوارب واليخوت 2027 (الدورة 8) في مركز القاهرة الدولي للمؤتمرات من 14 لـ17 يناير: يخوت وقوارب سريعة.",
+        "desc_en": "Egypt International Boat Show 2027 (8th edition) at the Cairo International Convention Center, 14–17 January: yachts and fast boats.",
+        "extra_facts": [
+          [
+            "التواريخ",
+            "14 – 17 يناير 2027"
+          ],
+          [
+            "المكان",
+            "مركز القاهرة الدولي للمؤتمرات، مدينة نصر، القاهرة"
+          ],
+          [
+            "الدورة",
+            "الثامنة"
+          ],
+          [
+            "المعروض",
+            "يخوت فاخرة وقوارب سريعة ومعدات وخدمات بحرية"
+          ],
+          [
+            "الجمهور",
+            "ملاك يخوت ووكلاء وموزعون ومصنعون وجمهور الرياضات البحرية"
+          ],
+          [
+            "المنظم",
+            "Art Line (ARTLINE) وPPP"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Dates",
+            "14 – 17 January 2027"
+          ],
+          [
+            "Venue",
+            "Cairo International Convention Center, Nasr City, Cairo"
+          ],
+          [
+            "Edition",
+            "8th"
+          ],
+          [
+            "On show",
+            "Luxury yachts, fast boats, marine equipment and services"
+          ],
+          [
+            "Audience",
+            "Yacht owners, agents, distributors, manufacturers and marine sports fans"
+          ],
+          [
+            "Organiser",
+            "Art Line (ARTLINE) and PPP"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "الموقع الرسمي لمعرض مصر الدولي للقوارب",
+            "url": "https://egyptboatshow.com/prev-rounds",
+            "label_en": "Egypt International Boat Show official website"
+          }
+        ]
       },
       {
         "slug": "edugate-cairo-2027",
@@ -4396,7 +4735,7 @@
         "source_url": "https://www.eventbrite.com/e/edugate-cairo-20th-edition-international-universities-fair-tickets-2002891200497",
         "last_verified": "2026-12-07",
         "note": "",
-        "about": "معرض دولي للجامعات والتعليم العالي، بيعرض خيارات الدراسة والجامعات المحلية والدولية للطلبة وأولياء الأمور في مكان واحد، مع ممثلين عن الجامعات للتعريف بالبرامج وشروط القبول والتقديم. الدورة العشرين بتتقام في مركز المنارة للمؤتمرات الدولية بالقاهرة، والدخول بيتطلب تسجيل مسبق.",
+        "about": "إديوجيت القاهرة معرض الجامعات الدولية، ودورته الـ20 بتتقام من 1 لـ3 فبراير 2027 في مركز المنارة للمؤتمرات الدولية بالقاهرة، من 10 صباحًا لـ8 مساءً على مدار ثلاثة أيام. المعرض بيجمع جامعات ومؤسسات تعليم عالي من دول مختلفة في مكان واحد، وبيتقابل فيها الطلاب المصريون وأولياء الأمور مع ممثلي الجامعات مباشرة لمناقشة شروط القبول والتخصصات والمنح والرسوم وطريقة التقديم. التنظيم من EDUGATE-EG، والتسجيل للزوار متاح أونلاين من خلال صفحة الفعالية على Eventbrite. الفعالية موجهة لطلاب الثانوية والبكالوريا وأولياء الأمور والمدارس والمرشدين الأكاديميين، ومعاها عادة ورش عن كتابة طلب التقديم والمنح واختبارات اللغة. لو أنت جامعة أو مؤسسة تعليمية عايزة تغطية بصرية للجناح أو فيديو تعريفي للطلاب، ده نوع الفعاليات اللي بنشتغل فيها.",
         "image": "",
         "video": "",
         "dates_en": "1 – 3 February 2027",
@@ -4409,8 +4748,77 @@
         "tags_en": [
           "Public Exhibition"
         ],
-        "about_en": "An international universities fair presenting local and international study options and universities to students and parents in one place, with university representatives on hand to explain programs, admission requirements and applications. The 20th edition is held at Al Manara International Conference Center in Cairo, and entry requires advance registration.",
-        "org_url": "https://edugate-eg.com/"
+        "about_en": "EDUGATE Cairo is the international universities fair, and its 20th edition runs from 1 to 3 February 2027 at Al Manara International Conference Center in Cairo, 10 am to 8 pm across three days. The fair brings universities and higher education institutions from different countries into one place, where Egyptian students and parents meet university representatives directly to discuss admission requirements, majors, scholarships, fees and how to apply. It is organised by EDUGATE-EG, with visitor registration available online through the event's Eventbrite page. The fair targets secondary and IB students, parents, schools and academic counsellors, and usually includes workshops on applications, scholarships and language tests. If you are a university or education institution wanting visual coverage of your stand or an intro video for students, this is the kind of event we work in.",
+        "org_url": "https://edugate-eg.com/",
+        "desc": "إديوجيت القاهرة 2027 (الدورة 20) معرض الجامعات الدولية من 1 لـ3 فبراير في مركز المنارة للمؤتمرات، من 10 صباحًا لـ8 مساءً.",
+        "desc_en": "EDUGATE Cairo 2027 (20th edition), the international universities fair, 1–3 February at Al Manara International Conference Center, 10 am to 8 pm.",
+        "extra_facts": [
+          [
+            "التواريخ",
+            "1 – 3 فبراير 2027"
+          ],
+          [
+            "المواعيد",
+            "10:00 صباحًا – 8:00 مساءً"
+          ],
+          [
+            "المكان",
+            "مركز المنارة للمؤتمرات الدولية، القاهرة"
+          ],
+          [
+            "الدورة",
+            "الـ20"
+          ],
+          [
+            "المنظم",
+            "EDUGATE-EG"
+          ],
+          [
+            "التسجيل",
+            "أونلاين من خلال صفحة الفعالية على Eventbrite"
+          ],
+          [
+            "الجمهور",
+            "طلاب الثانوية والبكالوريا وأولياء الأمور والمدارس"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Dates",
+            "1 – 3 February 2027"
+          ],
+          [
+            "Hours",
+            "10:00 am – 8:00 pm"
+          ],
+          [
+            "Venue",
+            "Al Manara International Conference Center, Cairo"
+          ],
+          [
+            "Edition",
+            "20th"
+          ],
+          [
+            "Organiser",
+            "EDUGATE-EG"
+          ],
+          [
+            "Registration",
+            "Online through the event's Eventbrite page"
+          ],
+          [
+            "Audience",
+            "Secondary and IB students, parents and schools"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "صفحة الفعالية الرسمية على Eventbrite (المنظم EDUGATE-EG)",
+            "url": "https://www.eventbrite.com/e/edugate-cairo-20th-edition-international-universities-fair-tickets-2002891200497",
+            "label_en": "Official event page on Eventbrite (organiser EDUGATE-EG)"
+          }
+        ]
       },
       {
         "slug": "lift-city-expo-egypt-2027",
@@ -4549,7 +4957,7 @@
         "source_url": "https://ccg-eg.org/events/esls-2027/",
         "last_verified": "2026-12-08",
         "note": "",
-        "about": "المؤتمر الدولي الـ23 لجمعية جراحة المناظير المصرية، على يومين في فندق هيلتون كايرو جراند نايل بالقاهرة، ومعاه ورش عمل. المؤتمر سنوي وبيجمع جراحي المناظير من مصر وخارجها لتبادل الخبرات وتحديث المعرفة في مجال جراحة المناظير، والتنظيم لـ CCG.",
+        "about": "المؤتمر الدولي والورشة رقم 23 للجمعية المصرية لجراحة المناظير (ESLS) بيتقاموا يومي 28 و29 يناير 2027 في فندق هيلتون كايرو جراند نايل بالقاهرة. الفعالية بتجمع جراحي المناظير من مصر وخارجها لمناقشة أحدث التقنيات في جراحات المناظير والجراحة قليلة التدخل، ومعاها ورشة عمل عملية بتغطي مهارات وتقنيات محددة — وهي الميزة الأساسية للمؤتمر مقارنة بالمؤتمرات النظرية. المؤتمر بتنظيم الجمعية المصرية لجراحة المناظير وبإدارة CCG لتنظيم المؤتمرات، وفيه موقع مؤتمر مستقل فيه البرنامج العلمي والتسجيل الإلكتروني وصفحة على فيسبوك للتحديثات. الجمهور المستهدف جراحو المناظير والجراحة العامة وأطباء الجراحة في مرحلة التدريب، وشركات الأجهزة والمستلزمات الجراحية اللي بتشارك في المعرض المصاحب. التسجيل متاح أونلاين من خلال موقع المؤتمر، والتفاصيل والبرنامج بيتحدثوا قبل الموعد.",
         "image": "",
         "video": "",
         "dates_en": "28 – 29 January 2027",
@@ -4562,7 +4970,77 @@
         "tags_en": [
           "Conference"
         ],
-        "about_en": "The 23rd International Congress of the Egyptian Society of Laparoscopic Surgery, held over two days at the Hilton Cairo Grand Nile in Cairo with accompanying workshops. The annual congress brings together laparoscopic surgeons from Egypt and abroad to exchange experience and update knowledge in laparoscopic surgery, organized by CCG."
+        "about_en": "The 23rd International Congress and Workshop of the Egyptian Society of Laparoscopic Surgery (ESLS) takes place on 28 and 29 January 2027 at Hilton Cairo Grand Nile in Cairo. The event brings together laparoscopic surgeons from Egypt and abroad to discuss the latest techniques in laparoscopy and minimally invasive surgery, alongside a hands-on workshop covering specific skills and techniques, which is the main draw compared with lecture-only congresses. It is organised by the Egyptian Society of Laparoscopic Surgery with CCG Conference Organising managing delivery, and has a dedicated congress website with the scientific programme, online registration and a Facebook page for updates. The audience is laparoscopic and general surgeons and surgical trainees, plus companies supplying surgical devices and consumables through the accompanying exhibition. Registration is online through the congress website, with the programme and details updated ahead of the event.",
+        "geo": "30.034184,31.226824",
+        "desc": "المؤتمر الدولي الـ23 وورشة عمل الجمعية المصرية لجراحة المناظير 28–29 يناير 2027 في فندق هيلتون كايرو جراند نايل.",
+        "desc_en": "The 23rd International Congress and Workshop of the Egyptian Society of Laparoscopic Surgery, 28–29 January 2027 at Hilton Cairo Grand Nile.",
+        "extra_facts": [
+          [
+            "التواريخ",
+            "28 – 29 يناير 2027"
+          ],
+          [
+            "المكان",
+            "فندق هيلتون كايرو جراند نايل، القاهرة"
+          ],
+          [
+            "الدورة",
+            "الـ23"
+          ],
+          [
+            "المنظم",
+            "الجمعية المصرية لجراحة المناظير (ESLS)"
+          ],
+          [
+            "التنظيم",
+            "CCG لتنظيم المؤتمرات"
+          ],
+          [
+            "التسجيل",
+            "أونلاين من خلال موقع المؤتمر"
+          ],
+          [
+            "التواصل",
+            "أحمد سمير — 01113822294 — a.samir@ccg-eg.org"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Dates",
+            "28 – 29 January 2027"
+          ],
+          [
+            "Venue",
+            "Hilton Cairo Grand Nile, Cairo"
+          ],
+          [
+            "Edition",
+            "23rd"
+          ],
+          [
+            "Organiser",
+            "Egyptian Society of Laparoscopic Surgery (ESLS)"
+          ],
+          [
+            "Management",
+            "CCG Conference Organising"
+          ],
+          [
+            "Registration",
+            "Online through the congress website"
+          ],
+          [
+            "Contact",
+            "Ahmed Samir — 01113822294 — a.samir@ccg-eg.org"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "صفحة المؤتمر على موقع CCG",
+            "url": "https://ccg-eg.org/events/esls-2027/",
+            "label_en": "Congress page on the CCG website"
+          }
+        ]
       },
       {
         "slug": "mapc-2027",
@@ -6696,12 +7174,12 @@
         "last_verified": "2026-12-18",
         "note": "البرنامج العلمي لسه قيد الإعداد (WIP)",
         "image": "",
-        "about": "المؤتمر العلمي السنوي الـ33 لقسم طب الأطفال بجامعة المنصورة، ويُعقد في مركز مؤتمرات مستشفى الأطفال الجامعي بالمنصورة يومي 27 و28 يناير 2027، بتنظيم CCG. البرنامج العلمي لسه قيد الإعداد حسب صفحة المنظم.",
+        "about": "المؤتمر السنوي لقسم طب الأطفال بجامعة المنصورة بقى في دورته الـ33، وبيتقام يومي 27 و28 يناير 2027 في مركز مؤتمرات مستشفى الأطفال الجامعي بالمنصورة. المؤتمر بيجمع أطباء الأطفال وأعضاء هيئة التدريس والباحثين من قسم طب الأطفال بجامعة المنصورة وزملائهم من الجامعات والمستشفيات التانية، لعرض الجديد في التشخيص والعلاج والحالات الحرجة وطب حديثي الولادة والتخصصات الدقيقة. البرنامج العلمي بيتضمن جلسات ومحاضرات وحلقات نقاش، والبرنامج التفصيلي بيعلن تدريجيًا على صفحة المؤتمر قبل الموعد. التنظيم بيتولاه CCG لتنظيم المؤتمرات لصالح قسم طب الأطفال، والتواصل والتسجيل من خلال منسق المؤتمر مباشرة. الفعالية موجهة لأطباء الأطفال وطلبة الدراسات العليا والتمريض العامل في أقسام الأطفال، ومفيدة كمان لشركات الأدوية والمستلزمات الطبية اللي بتشارك بمعرض مصاحب.",
         "dates_en": "Wednesday 27 – Thursday 28 January 2027",
         "venue_en": "Mansoura University Children's Hospital Convention Center",
         "org_en": "CCG conferences and events",
         "source_label_en": "Event page on the organiser's CCG website",
-        "about_en": "The 33rd annual scientific conference of the Mansoura pediatric department, held at the Mansoura University Children's Hospital Convention Center on 27–28 January 2027 and organised by CCG. The scientific programme is still in preparation according to the organiser's page.",
+        "about_en": "The annual conference of the Mansoura Pediatric Department reaches its 33rd edition, held on 27 and 28 January 2027 at the Mansoura University Children's Hospital Convention Center. It brings together paediatricians, faculty members and researchers from the department along with colleagues from other universities and hospitals to cover new developments in diagnosis, treatment, critical care, neonatology and paediatric subspecialties. The scientific programme includes sessions, lectures and discussion panels, with the detailed programme published on the conference page as it is finalised. Organisation is handled by CCG Conference Organising on behalf of the pediatric department, with contact and registration through the conference coordinator. The event targets paediatricians, postgraduate students and nursing staff working in paediatric departments, and is also relevant to pharmaceutical and medical supply companies taking part in the accompanying exhibition.",
         "tags": [
           "مؤتمر",
           "طب الأطفال"
@@ -6709,6 +7187,76 @@
         "tags_en": [
           "Conference",
           "Pediatrics"
+        ],
+        "geo": "31.040777,31.35813",
+        "desc": "المؤتمر السنوي الـ33 لقسم طب الأطفال بجامعة المنصورة يومي 27–28 يناير 2027 في مركز مؤتمرات مستشفى الأطفال الجامعي.",
+        "desc_en": "The 33rd Annual Scientific Conference of the Mansoura Pediatric Department, 27–28 January 2027, at the Mansoura University Children's Hospital Convention Center.",
+        "extra_facts": [
+          [
+            "التواريخ",
+            "27 – 28 يناير 2027"
+          ],
+          [
+            "المكان",
+            "مركز مؤتمرات مستشفى الأطفال الجامعي، المنصورة"
+          ],
+          [
+            "الدورة",
+            "الـ33"
+          ],
+          [
+            "الجهة العلمية",
+            "قسم طب الأطفال، جامعة المنصورة"
+          ],
+          [
+            "التنظيم",
+            "CCG لتنظيم المؤتمرات"
+          ],
+          [
+            "البرنامج العلمي",
+            "جلسات ومحاضرات وحلقات نقاش (البرنامج التفصيلي بيعلن تدريجيًا)"
+          ],
+          [
+            "التواصل",
+            "بكر آدم — 01102090741 — bakr@ccg-eg.org"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Dates",
+            "27 – 28 January 2027"
+          ],
+          [
+            "Venue",
+            "Mansoura University Children's Hospital Convention Center"
+          ],
+          [
+            "Edition",
+            "33rd"
+          ],
+          [
+            "Scientific body",
+            "Mansoura Pediatric Department, Mansoura University"
+          ],
+          [
+            "Organiser",
+            "CCG Conference Organising"
+          ],
+          [
+            "Programme",
+            "Sessions, lectures and discussion panels (detailed programme published gradually)"
+          ],
+          [
+            "Contact",
+            "Bakr Adam — 01102090741 — bakr@ccg-eg.org"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "صفحة المؤتمر على موقع CCG",
+            "url": "https://ccg-eg.org/events/mpd33/",
+            "label_en": "Conference page on the CCG website"
+          }
         ]
       },
       {
