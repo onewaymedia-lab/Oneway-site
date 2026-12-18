@@ -689,7 +689,7 @@ html[data-theme="light"] .ev .ev-sb .ev-sb-list a { color: #111; }
 html[data-theme="light"] .ow-pg { border-color: #e4e4e7; color: #111 !important; }
 .ow-artintro { max-width: 72ch; margin: 0 0 20px; font-size: 17px; line-height: 1.85; }
 .ow-art .ow-card-meta { display: block; margin-top: 10px; color: var(--ow-mute); font-size: 13px; }
-.ev-hcrumb { position: static; z-index: auto; margin: 12px 0 0 !important; max-width: 100%; background: none; color: var(--ow-mute) !important; text-shadow: none; }
+.ev-hcrumb { position: static; z-index: auto; margin: 0 !important; max-width: 100%; background: none; color: var(--ow-mute) !important; text-shadow: none; }
 .ev-hcrumb a { color: var(--ow-mute) !important; text-decoration: none; }
 .ev-hcrumb a:hover, .ev-hcrumb a:focus-visible { color: var(--ow-red, #e11d2e) !important; }
 @media (max-width: 719px) { .ev-hcrumb { font-size: 12px !important; line-height: 1.45; margin: 6px 0 0 !important; } }
