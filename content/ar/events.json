@@ -216,7 +216,7 @@
         "source_url": "https://egypes.com",
         "last_verified": "2026-11-30",
         "note": "",
-        "about": "معرض ومؤتمر للطاقة على مدار تلات أيام، بيجمع قادة القطاع وصناع القرار. حسب الموقع الرسمي، فيه 55 شركة بترول وغاز وهندسة وخدمات مشاركة.",
+        "about": "إيجيبت إنرجي شو (المعروف قبل كده باسم EGYPES) هو أكبر حدث للطاقة في مصر، ودورة 2027 بتتقام في القاهرة من 30 مارس لـ1 أبريل تحت رعاية الرئيس عبد الفتاح السيسي. المعرض بيجمع الحكومات وصناع السياسات والمستثمرين والمشغلين وشركات التكنولوجيا من كل سلسلة قيمة الطاقة: البترول والغاز والطاقة المتجددة والهيدروجين وكفاءة الطاقة والتحول الطاقي. أرقام النسخة الحالية من الموقع الرسمي: 60 ألف زائر، و2500 مشارك في المؤتمر، و600 شركة عارضة، و400 متحدث عالمي، و55 شركة وطنية ودولية ومقاولي EPC، و15 جناح دولة. المعرض بتنظمه dmg events، ومعاه مؤتمر مصاحب بجلسات وزارية وتقنية، وده بيخليه أهم موعد سنوي لقطاع الطاقة في مصر والمنطقة.",
         "image": "",
         "video": "",
         "dates_en": "30 March – 1 April 2027",
@@ -231,8 +231,78 @@
           "Trade Exhibition",
           "Conference"
         ],
-        "about_en": "A three-day energy exhibition and conference that brings together industry leaders and decision makers. According to the official website, 55 oil, gas, engineering and services companies are taking part.",
-        "org_url": "https://www.dmgevents.com/"
+        "about_en": "The Egypt Energy Show (formerly EGYPES) is the largest energy event in Egypt, and the 2027 edition runs in Cairo from 30 March to 1 April under the patronage of President Abdel Fattah El-Sisi. It brings governments, policymakers, investors, operators and technology companies together across the full energy value chain: oil and gas, renewables, hydrogen, energy efficiency and the energy transition. Figures published on the official site for this edition: 60,000 attendees, 2,500 conference delegates, 600 exhibiting companies, 400 global speakers, 55 national and international oil companies and EPC contractors, and 15 country pavilions. The event is organised by dmg events and includes a conference with ministerial and technical sessions, which makes it the key annual appointment for the energy sector in Egypt and the region.",
+        "org_url": "https://www.dmgevents.com/",
+        "geo": "30.013845,31.385266",
+        "desc": "إيجيبت إنرجي شو 2027 (EGYPES سابقًا) في القاهرة 30 مارس – 1 أبريل: 600 شركة و15 جناح دولة و60 ألف زائر.",
+        "desc_en": "Egypt Energy Show 2027 (formerly EGYPES) in Cairo, 30 March – 1 April: 600 companies, 15 country pavilions and 60,000 attendees.",
+        "extra_facts": [
+          [
+            "التواريخ",
+            "30 مارس – 1 أبريل 2027"
+          ],
+          [
+            "المكان",
+            "مركز مصر للمعارض الدولية (EIEC)، القاهرة الجديدة"
+          ],
+          [
+            "الرعاية",
+            "رعاية رئيس الجمهورية عبد الفتاح السيسي"
+          ],
+          [
+            "العارضون",
+            "600 شركة و15 جناح دولة"
+          ],
+          [
+            "الزوار",
+            "60 ألف زائر"
+          ],
+          [
+            "المؤتمر",
+            "2500 مشارك و400 متحدث"
+          ],
+          [
+            "المنظم",
+            "dmg events"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Dates",
+            "30 March – 1 April 2027"
+          ],
+          [
+            "Venue",
+            "Egypt International Exhibition Center (EIEC), New Cairo"
+          ],
+          [
+            "Patronage",
+            "President Abdel Fattah El-Sisi"
+          ],
+          [
+            "Exhibitors",
+            "600 companies and 15 country pavilions"
+          ],
+          [
+            "Attendees",
+            "60,000"
+          ],
+          [
+            "Conference",
+            "2,500 delegates and 400 speakers"
+          ],
+          [
+            "Organiser",
+            "dmg events"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "الموقع الرسمي لإيجيبت إنرجي شو",
+            "url": "https://egypes.com",
+            "label_en": "Egypt Energy Show official website"
+          }
+        ]
       },
       {
         "slug": "big5-construct-egypt",
@@ -560,7 +630,7 @@
         "source_url": "https://automorrowegypt.com/visit/",
         "last_verified": "2026-11-30",
         "note": "",
-        "about": "معرض السيارات الدولي في مصر، ودورة 2027 هي التانية بخمس قاعات ومساحة 20 ألف متر. دورة 2026 زارها 102,438 زائر في أربع أيام حسب الموقع الرسمي.",
+        "about": "أوتومورو إيجيبت معرض السيارات والتنقل في مصر، ودورة 2027 بتتقام في مركز القاهرة الدولي للمؤتمرات بمدينة نصر من 1 لـ4 أبريل 2027. المعرض على 5 قاعات وفيها أكثر من 150 عربية، والزائر بيقدر يقعد جوه العربيات ويقارن بينها جنب بعض، وفيه مناطق تجربة وعروض حية لتقنيات التنقل، ولقاءات مباشرة مع المصنعين والوكلاء. مواعيد الزيارة: الخميس 1 أبريل من 4 العصر لـ10 مساءً، والجمعة والسبت والأحد من 11 صباحًا لـ10 مساءً — يعني 4 أيام بمواعيد مسائية مناسبة للعائلات. المكان نفسه بيستوعب أكثر من 20 ألف متر مربع من مساحات العرض، ووصوله سهل من صلاح سالم والأوتوستراد، وعلى حوالي 30 دقيقة من مطار القاهرة. التذاكر بتتفتح على مراحل، والتسجيل المسبق بيتم من الموقع الرسمي.",
         "image": "",
         "video": "",
         "dates_en": "1 – 4 April 2027",
@@ -573,8 +643,78 @@
         "tags_en": [
           "Public Exhibition"
         ],
-        "about_en": "Egypt's international motor show. The 2027 edition is the second, with five halls and 20,000 square meters. According to the official website, the 2026 edition drew 102,438 visitors over four days.",
-        "org_url": "https://www.acg-itf.com/"
+        "about_en": "Automorrow Egypt is the country's automotive and mobility show, and the 2027 edition runs at the Cairo International Convention Center in Nasr City from 1 to 4 April 2027. The show spans five halls with more than 150 vehicles, where visitors can sit in the cars and compare them side by side, with demonstration zones, live mobility technology displays and direct meetings with manufacturers and dealers. Opening hours are Thursday 1 April from 4 pm to 10 pm, then Friday, Saturday and Sunday from 11 am to 10 pm, four days with evening-friendly hours for families. The venue offers more than 20,000 square metres of exhibition space, with easy access from Salah Salem and the Autostrad and about 30 minutes from Cairo International Airport. Tickets are released in stages, with advance registration through the official website.",
+        "org_url": "https://www.acg-itf.com/",
+        "geo": "30.064611,31.309403",
+        "desc": "أوتومورو إيجيبت 2027 في مركز القاهرة الدولي للمؤتمرات من 1 لـ4 أبريل: 5 قاعات و150+ عربية، ومواعيد زيارة حتى 10 مساءً.",
+        "desc_en": "Automorrow Egypt 2027 at the Cairo International Convention Center, 1–4 April: five halls, 150+ vehicles, open until 10 pm.",
+        "extra_facts": [
+          [
+            "التواريخ",
+            "1 – 4 أبريل 2027"
+          ],
+          [
+            "المكان",
+            "مركز القاهرة الدولي للمؤتمرات، مدينة نصر"
+          ],
+          [
+            "القاعات",
+            "5 قاعات وأكثر من 150 عربية"
+          ],
+          [
+            "مواعيد الزيارة",
+            "الخميس 16:00–22:00، الجمعة والسبت والأحد 11:00–22:00"
+          ],
+          [
+            "المساحة",
+            "أكثر من 20 ألف متر مربع"
+          ],
+          [
+            "التذاكر",
+            "بتتفتح على مراحل — تسجيل مسبق من الموقع"
+          ],
+          [
+            "المنظم",
+            "Art Line ACG-ITF"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Dates",
+            "1 – 4 April 2027"
+          ],
+          [
+            "Venue",
+            "Cairo International Convention Center, Nasr City"
+          ],
+          [
+            "Halls",
+            "Five halls and 150+ vehicles"
+          ],
+          [
+            "Opening hours",
+            "Thursday 16:00–22:00; Friday, Saturday and Sunday 11:00–22:00"
+          ],
+          [
+            "Space",
+            "More than 20,000 sqm"
+          ],
+          [
+            "Tickets",
+            "Released in stages — advance registration on the site"
+          ],
+          [
+            "Organiser",
+            "Art Line ACG-ITF"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "صفحة الزيارة على الموقع الرسمي",
+            "url": "https://automorrowegypt.com/visit/",
+            "label_en": "Visit page on the official website"
+          }
+        ]
       },
       {
         "slug": "ceramica-market",
@@ -6426,7 +6566,7 @@
         "source_url": "https://cairohalfmarathon.com/",
         "last_verified": "2026-12-13",
         "note": "",
-        "about": "سباق القاهرة السنوي بتنظيم Cairo Runners، والمسافات المعلنة نصف ماراثون 21 كم و10 كم و5 كم (مفيش ماراثون كامل في المسافات المعلنة). البداية 6 الصبح يوم الجمعة 2 أبريل 2027 من حديقة ميريلاند في مصر الجديدة.",
+        "about": "ماراثون القاهرة بيتنظم من 2013، وده بيعني 13 سنة من تنظيم سباقات في شوارع القاهرة شارك فيها أكثر من 10 آلاف متسابق على مدار السنين. نسخة 2027 بتتقام يوم الجمعة 2 أبريل 2027، والانطلاق 6 صباحًا من حديقة ميريلاند في مصر الجديدة، والمسار بيمشي في شوارع القاهرة. السباق مفتوح لكل المستويات — من العدّاء المحترف اللي بيستهدف زمن، لحد اللي بيجري أول مرة — والتسجيل والتفاصيل والمسافات المتاحة بتتعلن على الموقع الرسمي. المنظم هو Cairo Runners، والسباق بيحتاج تنسيق مع الجهات المعنية لإغلاق الشوارع وتأمين المسار، وده اللي بيخليه حدث بيجمع آلاف العدّائين في صباح واحد.",
         "image": "",
         "video": "",
         "dates_en": "Friday 2 April 2027",
@@ -6439,8 +6579,77 @@
         "tags_en": [
           "Championship"
         ],
-        "about_en": "Cairo Runners' annual city race. The published distances are a 21K half marathon, a 10K race and a 5K fun run, with no full marathon among them. Start is 6 AM on Friday 2 April 2027 at Merryland Park in Heliopolis.",
-        "org_url": "https://www.cairorunners.com/"
+        "about_en": "Cairo Marathon has been organised since 2013, which means 13 years of races through Cairo's streets with more than 10,000 participants over the years. The 2027 edition takes place on Friday 2 April 2027, starting at 6 am from Meryland Park in Heliopolis, with the course running through Cairo's streets. The race is open to all levels, from the seasoned runner chasing a time to the first-timer, with registration, details and available distances published on the official site. It is organised by Cairo Runners, and the race requires coordination with the authorities to close roads and secure the course, which is what brings thousands of runners together in a single morning.",
+        "org_url": "https://www.cairorunners.com/",
+        "desc": "ماراثون القاهرة 2027 يوم الجمعة 2 أبريل، انطلاق 6 صباحًا من حديقة ميريلاند بمصر الجديدة، بتنظيم Cairo Runners.",
+        "desc_en": "Cairo Marathon 2027 on Friday 2 April, starting 6 am from Meryland Park in Heliopolis, organised by Cairo Runners.",
+        "extra_facts": [
+          [
+            "التاريخ",
+            "الجمعة 2 أبريل 2027"
+          ],
+          [
+            "الانطلاق",
+            "6:00 صباحًا"
+          ],
+          [
+            "نقطة التجمع",
+            "حديقة ميريلاند، مصر الجديدة، القاهرة"
+          ],
+          [
+            "المنظم",
+            "Cairo Runners"
+          ],
+          [
+            "تاريخ التنظيم",
+            "بيتنظم من 2013 (13 سنة)"
+          ],
+          [
+            "المشاركون",
+            "أكثر من 10 آلاف مشارك على مدار النسخ"
+          ],
+          [
+            "التسجيل",
+            "من خلال الموقع الرسمي"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Date",
+            "Friday 2 April 2027"
+          ],
+          [
+            "Start",
+            "6:00 am"
+          ],
+          [
+            "Assembly point",
+            "Meryland Park, Heliopolis, Cairo"
+          ],
+          [
+            "Organiser",
+            "Cairo Runners"
+          ],
+          [
+            "History",
+            "Organised since 2013 (13 years)"
+          ],
+          [
+            "Participants",
+            "More than 10,000 across editions"
+          ],
+          [
+            "Registration",
+            "Through the official website"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "الموقع الرسمي لماراثون القاهرة",
+            "url": "https://cairohalfmarathon.com/",
+            "label_en": "Cairo Marathon official website"
+          }
+        ]
       },
       {
         "slug": "sneferu-pyramids-challenge-2027",
@@ -6612,7 +6821,7 @@
         "source_url": "https://sinaifreedivingcup.com/",
         "last_verified": "2026-12-13",
         "note": "",
-        "about": "بطولة فرق في الغوص الحر بنظام AIDA، 9 فرق على 3 أيام وتخصصات DNF وSTA وDYNB، في كانيون بول بدهب. الدورة الرابعة من 28 مارس لـ1 أبريل 2027.",
+        "about": "كأس سيناء للغوص الحر بقى في دورته الرابعة، وبيتقام في دهب من 28 مارس لـ1 أبريل 2027. المسابقة نظامها مختلف عن المسابقات الفردية: فرق — 9 فرق — بتتنافس في المسبح على 3 أيام من المنافسات، في ثلاث تخصصات كلاسيكية: DNF (الغوص الحر بدون زعانف)، STA (الثبات في النفس)، وDYNB (المسافة بالزعانف المزدوجة)، ومعاهم تحدٍّ مفاجئ بعد أيام المنافسات. البطولة معتمدة من AIDA، وده معناه إن النتايج بتتحسب وفق قواعد الاتحاد الدولي للغوص الحر، والتحكيم والتنظيم بيتابعوا المعايير المعتمدة. الفعالية بتجمع غواصين من مصر وخارجها في دهب، وبتنتهي بحفل ختامي، والتنظيم والإقامة والتسجيل من خلال الموقع الرسمي للكأس.",
         "image": "",
         "video": "",
         "dates_en": "28 March – 1 April 2027",
@@ -6625,8 +6834,77 @@
         "tags_en": [
           "Championship"
         ],
-        "about_en": "A team freediving competition under AIDA rules: nine teams over three days in the DNF, STA and DYNB disciplines at Canyon Pool in Dahab. The fourth edition runs from 28 March to 1 April 2027.",
-        "org_url": "https://sinaifreedivingcup.com/"
+        "about_en": "The Sinai Freediving Cup reaches its fourth edition and takes place in Dahab from 28 March to 1 April 2027. Its format differs from individual competitions: nine teams compete in the pool across three competition days in three classic disciplines, DNF (constant weight no fins), STA (static apnea) and DYNB (dynamic with bi-fins), plus a surprise challenge after the competition days. The cup is AIDA-sanctioned, which means results are judged under the international freediving federation's rules and the organisation follows approved standards. The event gathers freedivers from Egypt and abroad in Dahab and closes with a final gathering, with organisation, accommodation and registration through the cup's official website.",
+        "org_url": "https://sinaifreedivingcup.com/",
+        "desc": "كأس سيناء للغوص الحر 2027 (الدورة 4) في دهب من 28 مارس لـ1 أبريل: مسابقة فرق AIDA في المسبح بـ9 فرق.",
+        "desc_en": "Sinai Freediving Cup 2027 (4th edition) in Dahab, 28 March – 1 April: an AIDA team pool competition with nine teams.",
+        "extra_facts": [
+          [
+            "التواريخ",
+            "28 مارس – 1 أبريل 2027"
+          ],
+          [
+            "المكان",
+            "دهب، جنوب سيناء"
+          ],
+          [
+            "الدورة",
+            "الرابعة"
+          ],
+          [
+            "النظام",
+            "منافسة فرق — 9 فرق — في المسبح"
+          ],
+          [
+            "التخصصات",
+            "DNF وSTA وDYNB + تحدٍّ مفاجئ"
+          ],
+          [
+            "الاعتماد",
+            "AIDA"
+          ],
+          [
+            "أيام المنافسة",
+            "3 أيام"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Dates",
+            "28 March – 1 April 2027"
+          ],
+          [
+            "Venue",
+            "Dahab, South Sinai"
+          ],
+          [
+            "Edition",
+            "4th"
+          ],
+          [
+            "Format",
+            "Team competition — nine teams — in the pool"
+          ],
+          [
+            "Disciplines",
+            "DNF, STA and DYNB plus a surprise challenge"
+          ],
+          [
+            "Sanction",
+            "AIDA"
+          ],
+          [
+            "Competition days",
+            "Three"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "الموقع الرسمي لكأس سيناء للغوص الحر",
+            "url": "https://sinaifreedivingcup.com/",
+            "label_en": "Sinai Freediving Cup official website"
+          }
+        ]
       },
       {
         "slug": "world-apnea-pool-sharm-2027",
@@ -7106,7 +7384,7 @@
         "source_url": "https://esnt-online.com/era-education-cairo-2027/",
         "last_verified": "2026-12-15",
         "note": "قبل المؤتمر بيومين فيه اجتماع تعليمي لمنظمة ERA بنفس المدينة (23–24 مارس) بتسجيل منفصل",
-        "about": "المؤتمر السنوي الـ45 للجمعية المصرية لأمراض الكلى والزرع، ومكانه فندق إنتركونتيننتال سيتي ستارز بالقاهرة، من 25 لـ27 مارس 2027. وقبله بيومين (23–24 مارس) اجتماع تعليمي لمنظمة ERA بالتعاون مع الجمعية، وبتسجيل منفصل.",
+        "about": "المؤتمر السنوي الـ45 للجمعية المصرية لأمراض الكلى والزرع (ESNT) بيتقام من 25 لـ27 مارس 2027، وقبله مباشرة اجتماع ERA التعليمي في القاهرة يومي 23 و24 مارس 2027. الاجتماعين منظمين بالتعاون بين الجمعية الأوروبية للكلى (ERA) والجمعية المصرية لأمراض الكلى والزرع، وده بيجمع أطباء الكلى من أوروبا والشرق الأوسط وأفريقيا في القاهرة في أسبوع واحد. مهم للمشاركين: الحضور في اجتماع ERA التعليمي منفصل تمامًا عن حضور مؤتمر ESNT، وكل واحد ليه تسجيل مستقل — يعني اللي عايز يحضر الاتنين لازم يسجل في الاتنين. الاجتماع التعليمي فيه رسوم مخفضة لطلبة الطب لتشجيعهم على التعرف على تخصص الكلى، والبرنامج موجه لأطباء الكلى والمتدربين والباحثين والعاملين في الرعاية الصحية المساندة. التفاصيل الكاملة والتسجيل من خلال مواقع ERA وESNT الرسمية.",
         "image": "",
         "video": "",
         "dates_en": "Thursday 25 – Saturday 27 March 2027",
@@ -7119,8 +7397,69 @@
         "tags_en": [
           "Conference"
         ],
-        "about_en": "The 45th annual congress of the Egyptian Society of Nephrology and Transplantation, held at the InterContinental City Stars Hotel in Cairo from 25 to 27 March 2027. Two days earlier (23–24 March) an ERA education meeting runs with the society, with separate registration.",
-        "org_url": "https://esnt-online.com/"
+        "about_en": "The 45th Annual Congress of the Egyptian Society of Nephrology and Transplantation (ESNT) runs from 25 to 27 March 2027, immediately after the ERA Education Meeting in Cairo on 23 and 24 March 2027. Both events are organised jointly by the European Renal Association (ERA) and the Egyptian Society of Nephrology and Transplantation, bringing nephrologists from Europe, the Middle East and Africa to Cairo in a single week. Important for participants: attendance at the ERA Education Meeting is completely separate from the ESNT Congress, and each requires its own registration, so attending both means registering for both. The education meeting offers medical students a reduced fee to encourage them into nephrology, and the programme targets nephrologists, trainees, researchers and allied health professionals. Full details and registration run through the official ERA and ESNT websites.",
+        "org_url": "https://esnt-online.com/",
+        "desc": "المؤتمر السنوي الـ45 للجمعية المصرية لأمراض الكلى والزرع 25–27 مارس 2027، وسبقه اجتماع ERA التعليمي 23–24 مارس.",
+        "desc_en": "The 45th Annual Congress of the Egyptian Society of Nephrology and Transplantation, 25–27 March 2027, preceded by the ERA Education Meeting on 23–24 March.",
+        "extra_facts": [
+          [
+            "مؤتمر ESNT",
+            "25 – 27 مارس 2027 (الدورة 45)"
+          ],
+          [
+            "اجتماع ERA التعليمي",
+            "23 – 24 مارس 2027 بالقاهرة"
+          ],
+          [
+            "التنظيم",
+            "ERA بالتعاون مع ESNT"
+          ],
+          [
+            "التسجيل",
+            "تسجيل منفصل لكل فعالية"
+          ],
+          [
+            "ميزة للطلبة",
+            "رسوم مخفضة لطلبة الطب في الاجتماع التعليمي"
+          ],
+          [
+            "الجمهور",
+            "أطباء كلى ومتدربون وباحثون وكوادر مساندة"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "ESNT Congress",
+            "25 – 27 March 2027 (45th edition)"
+          ],
+          [
+            "ERA Education Meeting",
+            "23 – 24 March 2027, Cairo"
+          ],
+          [
+            "Organisers",
+            "ERA in collaboration with ESNT"
+          ],
+          [
+            "Registration",
+            "Separate registration for each event"
+          ],
+          [
+            "Student benefit",
+            "Reduced fee for medical students at the education meeting"
+          ],
+          [
+            "Audience",
+            "Nephrologists, trainees, researchers and allied health professionals"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "صفحة اجتماع ERA التعليمي على موقع ESNT",
+            "url": "https://esnt-online.com/era-education-cairo-2027/",
+            "label_en": "ERA Education Meeting page on the ESNT website"
+          }
+        ]
       },
       {
         "slug": "cairo-water-week-2026",
