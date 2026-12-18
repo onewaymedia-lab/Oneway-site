@@ -107,7 +107,7 @@
         "source_url": "https://cairobookfair.org.eg",
         "last_verified": "2026-11-30",
         "note": "",
-        "about": "معرض الكتاب بتنظمه الهيئة المصرية العامة للكتاب، وبيجمع دور النشر والقراء في مكان واحد. دورة 2027 هي الـ58، وضيف الشرف فيها دولة قطر.",
+        "about": "معرض القاهرة الدولي للكتاب من أقدم وأكبر معارض الكتاب في العالم العربي، بتنظمه الهيئة المصرية العامة للكتاب التابعة لوزارة الثقافة، وبيتقام في مركز مصر للمعارض الدولية بالقاهرة الجديدة. الدورة 58 بتتقام من 20 يناير لـ2 فبراير 2027، وضيف الشرف فيها دولة قطر. المعرض انطلق سنة 1969 ضمن احتفالات القاهرة بالألفية، بمبادرة من الكاتب والوزير ثروت عكاشة، وأشرفت على أول دورة الكاتبة سهير القلماوي، ومن ساعتها بقى موعد سنوي لدور النشر والمثقفين والقراء من مصر والعالم. أرقام الهيئة المنظمة بتقول إن المعرض استقبل أكثر من 6 ملايين زائر في الدورة، وبيشارك فيه ناشرون من أكثر من 83 دولة، ومعاه برنامج ثقافي وفني واسع وأنشطة للأطفال. المعرض مش بس بيع كتب: فيه ندوات وتوقيعات وإصدارات جديدة ولقاءات مع مؤلفين، وده بيخليه أهم حدث ثقافي في السنة في مصر وأطول فعالية في روزنامة المعارض.",
         "image": "/uploads/events-hero-book.jpg",
         "video": "",
         "dates_en": "20 January – 2 February 2027",
@@ -120,8 +120,86 @@
         "tags_en": [
           "Public Exhibition"
         ],
-        "about_en": "The book fair is organized by the General Egyptian Book Organization and brings publishers and readers together in one place. The 2027 edition is the 58th, and the guest of honor is Qatar.",
-        "org_url": "https://gebo.gov.eg/"
+        "about_en": "The Cairo International Book Fair is one of the oldest and largest book fairs in the Arab world, organised by the Egyptian General Book Organization under the Ministry of Culture and held at the Egypt International Exhibition Center in New Cairo. The 58th edition runs from 20 January to 2 February 2027, with Qatar as guest of honour. The fair launched in 1969 as part of Cairo's millennium celebrations, on the initiative of writer and minister Tharwat Okasha, with writer Soheir El-Qalamawy supervising the first edition; since then it has become an annual appointment for publishers, intellectuals and readers from Egypt and abroad. Figures published by the organising body put attendance above 6 million visitors per edition, with publishers from more than 83 countries and a broad cultural and arts programme plus children's activities. It is more than a book sale: talks, signings, new releases and author meetings make it the biggest cultural event of the year in Egypt and the longest running item on the exhibitions calendar.",
+        "org_url": "https://gebo.gov.eg/",
+        "geo": "30.013845,31.385266",
+        "desc": "معرض القاهرة الدولي للكتاب 2027 (الدورة 58) من 20 يناير لـ2 فبراير في مركز مصر للمعارض الدولية، وضيف الشرف قطر.",
+        "desc_en": "Cairo International Book Fair 2027 (58th edition), 20 January to 2 February at the Egypt International Exhibition Center, with Qatar as guest of honour.",
+        "extra_facts": [
+          [
+            "التواريخ",
+            "20 يناير – 2 فبراير 2027"
+          ],
+          [
+            "الدورة",
+            "الـ58"
+          ],
+          [
+            "المكان",
+            "مركز مصر للمعارض الدولية (EIEC)، القاهرة الجديدة"
+          ],
+          [
+            "المنظم",
+            "الهيئة المصرية العامة للكتاب — وزارة الثقافة"
+          ],
+          [
+            "ضيف الشرف",
+            "دولة قطر"
+          ],
+          [
+            "الزيارة",
+            "أكثر من 6 ملايين زائر في الدورة"
+          ],
+          [
+            "الدول المشاركة",
+            "أكثر من 83 دولة"
+          ],
+          [
+            "أول دورة",
+            "1969"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Dates",
+            "20 January – 2 February 2027"
+          ],
+          [
+            "Edition",
+            "58th"
+          ],
+          [
+            "Venue",
+            "Egypt International Exhibition Center (EIEC), New Cairo"
+          ],
+          [
+            "Organiser",
+            "Egyptian General Book Organization — Ministry of Culture"
+          ],
+          [
+            "Guest of honour",
+            "Qatar"
+          ],
+          [
+            "Attendance",
+            "More than 6 million visitors per edition"
+          ],
+          [
+            "Countries",
+            "More than 83 countries"
+          ],
+          [
+            "First edition",
+            "1969"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "الموقع الرسمي للهيئة المصرية العامة للكتاب",
+            "url": "https://cairobookfair.org.eg",
+            "label_en": "Egyptian General Book Organization official website"
+          }
+        ]
       },
       {
         "slug": "egypes",
@@ -763,7 +841,7 @@
         "source_url": "https://afroplast.com/",
         "last_verified": "2026-12-07",
         "note": "",
-        "about": "معرض متخصص في تقنيات ومعدات صناعة البلاستيك والمطاط والمواد غير المنسوجة: ماكينات الحقن والبثق والتشكيل والمواد الخام والمنتجات النهائية، وبيستهدف المشترين من مصر والشرق الأوسط وأفريقيا. المعرض بتنظمه Vision Fairs وبيتقام في مركز مصر للمعارض الدولية بالقاهرة الجديدة.",
+        "about": "أفروبلاست معرض متخصص في تقنيات صناعة البلاستيك والمطاط والمواد غير المنسوجة، وبيتقام في مركز مصر للمعارض الدولية (EIEC) بالقاهرة الجديدة من 9 لـ12 يناير 2027. المعرض بيغطي الطيف الكامل لتقنيات القطاع: ماكينات الحقن والبثق والتشكيل، وخطوط الإنتاج، والمواد الخام، والمكونات، والمنتجات النهائية، ومعدات إعادة التدوير والاختبار. النسخة دي بتستهدف المشترين التجاريين من مصر ومنطقة الشرق الأوسط وشمال أفريقيا، والموقع الرسمي بيوصف الحدث كأهم نقطة توريد لتقنيات البلاستيك في المنطقة، وبيشمل عروض حية للمعدات على أرض المعرض مش بس كتالوجات. المعرض بتنظمه Vision Fairs وBusiness Plus Fairs، وفيه رعاة ذهبيون من شركات القطاع، وده مؤشر على حجم العارضين في مجال الماكينات والمواد الخام. الفعالية مفيدة لمصانع التعبئة والتغليف، ومصانع البلاستيك، وموردي المواد الخام، والمهندسين اللي بيدوروا على خطوط إنتاج جديدة أو تطوير خطوط قائمة.",
         "image": "",
         "video": "",
         "dates_en": "9 – 12 January 2027",
@@ -776,8 +854,78 @@
         "tags_en": [
           "Trade Exhibition"
         ],
-        "about_en": "An exhibition specialized in plastics, rubber and non-woven technologies and machinery: injection, extrusion and moulding machines, raw materials and finished products, aimed at buyers from Egypt, the Middle East and Africa. It is organized by Vision Fairs and held at the Egypt International Exhibition Center in New Cairo.",
-        "org_url": "https://visionfairs.com/"
+        "about_en": "AFROPLAST is an exhibition specialised in plastics, rubber and non-woven technologies, held at the Egypt International Exhibition Center (EIEC) in New Cairo from 9 to 12 January 2027. It covers the full technology spectrum of the sector: injection, extrusion and moulding machines, production lines, raw materials, components, finished products, and recycling and testing equipment. This edition targets trade buyers from Egypt and the wider Middle East and North Africa, and the official site describes it as the region's leading plastics technology sourcing event, with live demonstrations of equipment on the floor rather than catalogues alone. The show is organised by Vision Fairs and Business Plus Fairs, with gold sponsors from the sector, a signal of the scale of exhibitors in machinery and raw materials. The event suits packaging plants, plastics factories, raw material suppliers and engineers looking for new production lines or upgrades to existing ones.",
+        "org_url": "https://visionfairs.com/",
+        "geo": "30.013845,31.385266",
+        "desc": "أفروبلاست 2027 للبلاستيك والمطاط والمواد غير المنسوجة في مركز مصر للمعارض الدولية من 9 لـ12 يناير: ماكينات ومواد خام وموردون.",
+        "desc_en": "AFROPLAST 2027 for plastics, rubber and non-woven at the Egypt International Exhibition Center, 9–12 January: machinery, raw materials and suppliers.",
+        "extra_facts": [
+          [
+            "التواريخ",
+            "9 – 12 يناير 2027"
+          ],
+          [
+            "المكان",
+            "مركز مصر للمعارض الدولية (EIEC)، القاهرة الجديدة"
+          ],
+          [
+            "القطاع",
+            "البلاستيك والمطاط والمواد غير المنسوجة"
+          ],
+          [
+            "المعروض",
+            "ماكينات حقن وبثق وتشكيل، مواد خام، مكونات، منتجات نهائية"
+          ],
+          [
+            "الجمهور",
+            "مشترون تجاريون من مصر والشرق الأوسط وشمال أفريقيا"
+          ],
+          [
+            "المنظم",
+            "Vision Fairs وBusiness Plus Fairs"
+          ],
+          [
+            "التواصل",
+            "info@visionfairs.com — info@businessplusfairs.com"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Dates",
+            "9 – 12 January 2027"
+          ],
+          [
+            "Venue",
+            "Egypt International Exhibition Center (EIEC), New Cairo"
+          ],
+          [
+            "Sector",
+            "Plastics, rubber and non-woven"
+          ],
+          [
+            "On show",
+            "Injection, extrusion and moulding machines, raw materials, components, finished products"
+          ],
+          [
+            "Audience",
+            "Trade buyers from Egypt, the Middle East and North Africa"
+          ],
+          [
+            "Organiser",
+            "Vision Fairs and Business Plus Fairs"
+          ],
+          [
+            "Contact",
+            "info@visionfairs.com — info@businessplusfairs.com"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "الموقع الرسمي لأفروبلاست",
+            "url": "https://afroplast.com/",
+            "label_en": "AFROPLAST official website"
+          }
+        ]
       },
       {
         "slug": "egy-beauty-africa",
@@ -3061,7 +3209,7 @@
         "source_url": "https://perfumeworldexpo.com/",
         "last_verified": "2026-12-05",
         "note": "",
-        "about": "معرض تجاري متخصص في صناعة العطور ومستحضرات التجميل، بيقدم نفسه كالحدث التجاري الرائد للعطور في الشرق الأوسط وأفريقيا. تسعة أيام بيجمعوا مصنعي وموزعي العطور تحت سقف واحد، مع حجز أجنحة للشركات وتسجيل للزوار.",
+        "about": "معرض بيرفيوم وورلد إكسبو هو الحدث التجاري المتخصص في العطور ومستحضرات التجميل في الشرق الأوسط وأفريقيا، وبيقدّم نفسه كأكبر تجمع لصناعة العطور في المنطقة. نسخة مصر 2026 بتتقام في مركز مصر للمعارض الدولية (EIEC) على ٩ أيام متصلة، من 25 ديسمبر 2026 لـ2 يناير 2027 — مدة أطول من المعارض التجارية المعتادة اللي بتخلص في ٣ أو ٤ أيام، وده بيدي العارض والزائر وقت أوسع للتفاوض وبناء علاقات توريد. الجمهور المستهدف هو مصنعو العطور ومستحضرات التجميل وموردو المواد الخام والموزعون وتجار التجزئة والمشترون من مصر والخليج وأفريقيا. الموقع الرسمي بيوفر للشركات حجز أجنحة عرض، وللزوار تسجيل مسبق قبل الزيارة، ومعاه بيانات تواصل مباشرة مع فريق التنظيم على الإيميل والتليفون. لو شركتك عارضة أو بتفكر تعرض، أو محتاج تغطية بصرية كاملة للمعرض — من أجنحة ومنتجات ولقاءات مع المشترين ومقاطع ريلز جاهزة للنشر — ده نوع الفعاليات اللي بنشتغل فيها.",
         "image": "",
         "video": "",
         "dates_en": "25 December 2026 – 2 January 2027",
@@ -3074,7 +3222,77 @@
         "tags_en": [
           "Trade Exhibition"
         ],
-        "about_en": "A trade exhibition specialized in perfumery and cosmetics, presenting itself as the leading perfumery trade event in the Middle East and Africa. Nine days bringing perfume manufacturers and distributors under one roof, with stand booking for companies and visitor registration."
+        "about_en": "Perfume World Expo is the trade event specialised in perfumery and cosmetics for the Middle East and Africa, and presents itself as the region's largest gathering for the perfume industry. The 2026 Egypt edition runs at the Egypt International Exhibition Center (EIEC) for nine consecutive days, from 25 December 2026 to 2 January 2027, longer than the usual three or four day trade show, which gives exhibitors and buyers more time to negotiate and build supply relationships. The target audience is perfume and cosmetics manufacturers, raw material suppliers, distributors, retailers and buyers from Egypt, the Gulf and Africa. The official site offers stand booking for exhibiting companies and advance registration for visitors, with direct contact details for the organising team by email and phone. If your company exhibits, or you need full visual coverage of the show, from stands and products to buyer meetings and ready-to-post reels, this is the kind of event we work in.",
+        "geo": "30.013845,31.385266",
+        "desc": "معرض بيرفيوم وورلد إكسبو للعطور في مركز مصر للمعارض الدولية من 25 ديسمبر 2026 لـ2 يناير 2027: 9 أيام لمصنعي وموزعي العطور.",
+        "desc_en": "Perfume World Expo at the Egypt International Exhibition Center, 25 December 2026 to 2 January 2027: nine days for perfume makers and distributors.",
+        "extra_facts": [
+          [
+            "التواريخ",
+            "25 ديسمبر 2026 – 2 يناير 2027"
+          ],
+          [
+            "المدة",
+            "٩ أيام متصلة"
+          ],
+          [
+            "المكان",
+            "مركز مصر للمعارض الدولية (EIEC)، القاهرة الجديدة"
+          ],
+          [
+            "القطاع",
+            "العطور ومستحضرات التجميل والمواد الخام"
+          ],
+          [
+            "الجمهور",
+            "مصنعون وموزعون وتجار تجزئة ومشترون من مصر والخليج وأفريقيا"
+          ],
+          [
+            "الاشتراك",
+            "حجز أجنحة للشركات وتسجيل للزوار من الموقع الرسمي"
+          ],
+          [
+            "التواصل",
+            "info@perfumeworldexpo.com — 01031296748"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Dates",
+            "25 December 2026 – 2 January 2027"
+          ],
+          [
+            "Duration",
+            "9 consecutive days"
+          ],
+          [
+            "Venue",
+            "Egypt International Exhibition Center (EIEC), New Cairo"
+          ],
+          [
+            "Sector",
+            "Perfumery, cosmetics and raw materials"
+          ],
+          [
+            "Audience",
+            "Manufacturers, distributors, retailers and buyers from Egypt, the Gulf and Africa"
+          ],
+          [
+            "Participation",
+            "Stand booking for companies and visitor registration on the official site"
+          ],
+          [
+            "Contact",
+            "info@perfumeworldexpo.com — 01031296748"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "الموقع الرسمي لمعرض بيرفيوم وورلد إكسبو",
+            "url": "https://perfumeworldexpo.com/",
+            "label_en": "Perfume World Expo official website"
+          }
+        ]
       },
       {
         "slug": "local-manufacturing-deepening",
@@ -3091,7 +3309,7 @@
         "source_url": "https://sona3masr.com/107975/",
         "last_verified": "2026-12-05",
         "note": "",
-        "about": "معرض حكومي بيهدف لتعميق التصنيع المحلي والتكامل الصناعي بين المصنعين وتقليل الفاتورة الاستيرادية لمستلزمات الصناعات الهندسية. الدورة الرابعة بتشهد لأول مرة صالة مخصصة للأجهزة المنزلية والكهربائية تامة الصنع، واستضافة بعثات مشترين من دول عربية وأفريقية.",
+        "about": "معرض تعميق التصنيع المحلي انطلق قبل أربع سنوات بهدف واحد: إن المصنّع المصري يلاقي مكوّن محلي بديل للمستورد، وتقل الفاتورة الاستيرادية لمستلزمات الصناعات الهندسية. الدورة الرابعة بتتقام من 2 لـ5 يناير 2027 في مركز القاهرة الدولي للمؤتمرات بمدينة نصر، بتنظيم غرفة الصناعات الهندسية باتحاد الصناعات المصرية وتحت رعاية وزارة الصناعة. النسخ السابقة عملت تشبيك حقيقي بين شركات تصنيع المكونات ومصنّعي المنتج النهائي: الأولى عرضت المكونات المستوردة، والنسخ اللي بعدها اتحولت لعرض البديل المحلي القادر على التصنيع بمواصفات وجودة تنافسية. نسخة 2027 فيها لأول مرة صالة مخصصة للأجهزة المنزلية والكهربائية تامة الصنع، ومعاها استضافة بعثات مشترين من دول عربية وأفريقية لفتح فرص تصدير للمصنّعين المحليين. المعرض موجّه لمصنّعي المكونات والمعدات، ومصنّعي المنتج النهائي، والمستوردين اللي بيدوروا على بديل محلي، والمهندسين والفنيين في المصانع.",
         "image": "",
         "video": "",
         "dates_en": "2 – 5 January 2027",
@@ -3104,8 +3322,86 @@
         "tags_en": [
           "Trade Exhibition"
         ],
-        "about_en": "A government exhibition aimed at deepening local manufacturing, industrial integration between manufacturers, and reducing the import bill for engineering-industry supplies. The 4th edition features, for the first time, a hall dedicated to fully manufactured home and electrical appliances, and hosted buyer missions from Arab and African countries.",
-        "org_url": "https://www.ceiegypt.org/"
+        "about_en": "The Deepening Local Manufacturing Expo began four years ago with one aim: to give the Egyptian manufacturer a local alternative to imported components and cut the import bill for engineering-industry supplies. The 4th edition runs from 2 to 5 January 2027 at the Cairo International Convention Center in Nasr City, organised by the Engineering Industries Chamber of the Federation of Egyptian Industries under the patronage of the Ministry of Industry. Earlier editions created real matchmaking between component makers and finished-product manufacturers: the first edition displayed imported components, and later editions shifted to local alternatives able to manufacture to competitive specifications and quality. The 2027 edition has, for the first time, a hall dedicated to fully manufactured home and electrical appliances, alongside hosted buyer missions from Arab and African countries to open export opportunities for local manufacturers. The show targets component and machinery makers, finished-product manufacturers, importers looking for a local alternative, and plant engineers and technicians.",
+        "org_url": "https://www.ceiegypt.org/",
+        "geo": "30.064611,31.309403",
+        "desc": "معرض تعميق التصنيع المحلي (الدورة 4) في مركز القاهرة الدولي للمؤتمرات من 2 لـ5 يناير 2027، بتنظيم غرفة الصناعات الهندسية.",
+        "desc_en": "Deepening Local Manufacturing Expo (4th edition) at the Cairo International Convention Center, 2–5 January 2027, organised by the Engineering Industries Chamber.",
+        "extra_facts": [
+          [
+            "التواريخ",
+            "2 – 5 يناير 2027"
+          ],
+          [
+            "المكان",
+            "مركز القاهرة الدولي للمؤتمرات، مدينة نصر، القاهرة"
+          ],
+          [
+            "الدورة",
+            "الرابعة"
+          ],
+          [
+            "المنظم",
+            "غرفة الصناعات الهندسية باتحاد الصناعات المصرية"
+          ],
+          [
+            "الرعاية",
+            "وزارة الصناعة"
+          ],
+          [
+            "الجديد في 2027",
+            "صالة مخصصة للأجهزة المنزلية والكهربائية تامة الصنع"
+          ],
+          [
+            "بعثات المشترين",
+            "بعثات من دول عربية وأفريقية"
+          ],
+          [
+            "الهدف",
+            "تعميق التصنيع المحلي وتقليل الفاتورة الاستيرادية"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Dates",
+            "2 – 5 January 2027"
+          ],
+          [
+            "Venue",
+            "Cairo International Convention Center, Nasr City, Cairo"
+          ],
+          [
+            "Edition",
+            "4th"
+          ],
+          [
+            "Organiser",
+            "Engineering Industries Chamber, Federation of Egyptian Industries"
+          ],
+          [
+            "Patronage",
+            "Ministry of Industry"
+          ],
+          [
+            "New in 2027",
+            "A hall dedicated to fully manufactured home and electrical appliances"
+          ],
+          [
+            "Buyer missions",
+            "Missions from Arab and African countries"
+          ],
+          [
+            "Aim",
+            "Deepen local manufacturing and reduce the import bill"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "تصريحات رئيس غرفة الصناعات الهندسية (صناع مصر)",
+            "url": "https://sona3masr.com/107975/",
+            "label_en": "Engineering Industries Chamber chairman remarks (Sona3 Masr)"
+          }
+        ]
       },
       {
         "slug": "airport-show-2027",
@@ -3584,7 +3880,7 @@
         "source_url": "https://www.egyptcoatingsshow.com/",
         "last_verified": "2026-12-06",
         "note": "",
-        "about": "معرض متخصص في صناعة الطلاء والدهانات: مواد خام ومكوّنات التركيبات ومعدات إنتاج وتقنيات اختبار. كان اسمه قبل كده Middle East Coatings Show Egypt (MECS Egypt). وبيستهدف: المصنّعون وموردو المواد الخام والمشترو والمهندسون والكيميائيون ومتخذو القرار في قطاع الطلاء.",
+        "about": "إيجيبت كوتينج شو معرض متخصص في صناعة الطلاء والدهانات، وبيتقام في القاهرة من 10 لـ12 يناير 2027 على مدى ثلاثة أيام. المعرض بيجمع مصنّعي الدهانات وموردي المواد الخام والمكوّنات ومعدات الإنتاج وتقنيات الاختبار، والجمهور المستهدف فيه مصنّعون وموردون ومشترون وكيميائيون ومهندسون ومتخذو قرار في القطاع. المعرض كان اسمه قبل كده Middle East Coatings Show Egypt، والنسخة الحالية بترجع القاهرة بتركيز على السوق المصري كسوق نامي في الطلاء الصناعي والمعماري. مواعيد الزيارة: الأحد 10 يناير من 10 صباحًا لـ5 مساءً، الاثنين 11 يناير نفس المواعيد، والثلاثاء 12 يناير من 10 صباحًا لـ3 عصرًا — يعني آخر يوم أقصر، وده مهم لو بتخطط لزيارة أو تصوير. الموقع الرسمي بيوفر قائمة العارضين ومعلومات الحجز، وده بيساعد الزائر يحدد الشركات اللي عايز يقابلها قبل ما يجي.",
         "image": "",
         "video": "",
         "dates_en": "10 – 12 January 2027",
@@ -3597,8 +3893,78 @@
         "tags_en": [
           "Trade Exhibition"
         ],
-        "about_en": "Coatings and paints exhibition: raw materials, formulation ingredients, production equipment and testing technologies. Formerly known as Middle East Coatings Show Egypt (MECS Egypt). Intended for: Manufacturers, raw-material suppliers, buyers, formulators, chemists and decision-makers in coatings.",
-        "org_url": "https://www.dmgevents.com/"
+        "about_en": "Egypt Coatings Show is an exhibition specialised in the coatings industry, held in Cairo from 10 to 12 January 2027 over three days. It brings together coatings manufacturers, raw material and component suppliers, production equipment and testing technology, and targets manufacturers, suppliers, buyers, chemists, engineers and decision makers in the sector. The show was previously called Middle East Coatings Show Egypt, and this edition returns to Cairo focused on the Egyptian market as a growing market for industrial and architectural coatings. Opening hours are Sunday 10 January 10 am to 5 pm, Monday 11 January the same hours, and Tuesday 12 January 10 am to 3 pm, so the last day is shorter, which matters when planning a visit or a shoot. The official site publishes the exhibitor list and booking information, which helps visitors decide which companies to meet before arriving.",
+        "org_url": "https://www.dmgevents.com/",
+        "geo": "30.013845,31.385266",
+        "desc": "إيجيبت كوتينج شو 2027 لصناعة الطلاء والدهانات في القاهرة من 10 لـ12 يناير: مواد خام ومعدات إنتاج وتقنيات اختبار.",
+        "desc_en": "Egypt Coatings Show 2027 for the coatings industry in Cairo, 10–12 January: raw materials, production equipment and testing technologies.",
+        "extra_facts": [
+          [
+            "التواريخ",
+            "10 – 12 يناير 2027"
+          ],
+          [
+            "المكان",
+            "القاهرة (مركز مصر للمعارض الدولية)"
+          ],
+          [
+            "مواعيد الزيارة",
+            "الأحد والاثنين 10:00–17:00، الثلاثاء 10:00–15:00"
+          ],
+          [
+            "القطاع",
+            "الطلاء والدهانات: مواد خام ومعدات وتقنيات اختبار"
+          ],
+          [
+            "الجمهور",
+            "مصنعون وموردون ومشترون وكيميائيون ومهندسون"
+          ],
+          [
+            "الاسم السابق",
+            "Middle East Coatings Show Egypt (MECS Egypt)"
+          ],
+          [
+            "قائمة العارضين",
+            "متاحة على الموقع الرسمي"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Dates",
+            "10 – 12 January 2027"
+          ],
+          [
+            "Venue",
+            "Cairo (Egypt International Exhibition Center)"
+          ],
+          [
+            "Opening hours",
+            "Sunday and Monday 10:00–17:00, Tuesday 10:00–15:00"
+          ],
+          [
+            "Sector",
+            "Coatings: raw materials, equipment and testing"
+          ],
+          [
+            "Audience",
+            "Manufacturers, suppliers, buyers, chemists and engineers"
+          ],
+          [
+            "Former name",
+            "Middle East Coatings Show Egypt (MECS Egypt)"
+          ],
+          [
+            "Exhibitor list",
+            "Published on the official site"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "الموقع الرسمي لإيجيبت كوتينج شو",
+            "url": "https://www.egyptcoatingsshow.com/",
+            "label_en": "Egypt Coatings Show official website"
+          }
+        ]
       },
       {
         "slug": "watrex-expo-2027",
@@ -3768,7 +4134,7 @@
         "source_url": "https://egypt.denimsandjeans.com/",
         "last_verified": "2026-12-06",
         "note": "",
-        "about": "معرض B2B متخصص في سلسلة توريد الدنيم: الأقمشة والغسيل والتشطيب والملابس الجاهزة، وبيجمع مصانع الدنيم والمشترين العالميين تحت سقف واحد. الدورة الثالثة بتتقام في القاهرة، والمنظمون بيقدموا مصر كمركز صاعد لتوريد الدنيم بفضل الإعفاء الجمركي للاتحاد الأوروبي وأمريكا وتطوير البنية التحتية والاستثمارات في صناعة الملابس. المواعيد من 9:30 الصبح لـ6 المغرب.",
+        "about": "دنيم إند جينز إيجيبت معرض B2B متخصص في سلسلة توريد الدنيم بالكامل: الأقمشة والغسيل والتشطيب والملابس الجاهزة، وبيتقام في القاهرة يومي 13 و14 يناير 2027 من 9:30 صباحًا لـ6 مساءً. النسخة دي هي الثالثة في مصر، والمنظمون بيطرحوا مصر كمركز صاعد لتوريد الدنيم للمشترين العالميين، والسبب في كلامهم واضح: وصول معفى من الجمارك للاتحاد الأوروبي والولايات المتحدة، وتحسّن في البنية التحتية، واستثمارات في صناعة الملابس. المعرض بيجمع مصانع الدنيم ومصانع الغسيل والتشطيب ومصدري الملابس الجاهزة مع المشترين والعلامات التجارية العالمية في مكان واحد، وده بيخليه فرصة تشبيك مباشرة مش معرض عام. لو مصنع دنيم أو تصدير ملابس جاهزة وبتستهدف المشتري الأوروبي أو الأمريكي، الفعالية دي موجهة ليك بشكل مباشر.",
         "image": "",
         "video": "",
         "dates_en": "13 – 14 January 2027",
@@ -3781,8 +4147,78 @@
         "tags_en": [
           "Trade Exhibition"
         ],
-        "about_en": "A B2B exhibition specialized in the denim supply chain: fabrics, washing, finishing and ready-made garments, bringing denim mills and global buyers under one roof. The 3rd edition is held in Cairo, and the organizers present Egypt as a rising denim sourcing hub thanks to duty-free access to the EU and US, improved infrastructure and investment in the apparel industry. Opening hours 9:30am to 6pm.",
-        "org_url": "https://www.denimsandjeans.com/"
+        "about_en": "Denimsandjeans Egypt is a B2B show dedicated to the full denim supply chain: fabrics, washing, finishing and garments, held in Cairo on 13 and 14 January 2027 from 9:30 am to 6 pm. This is the third edition in Egypt, and the organisers present Egypt as a rising sourcing hub for global denim buyers: duty-free access to both the EU and the US, improving infrastructure, and investment in the apparel industry. The show brings denim mills, washing and finishing plants and garment exporters together with international buyers and brands in one place, which makes it a direct matchmaking event rather than a general trade fair. If you are a denim mill or a garment exporter targeting European or American buyers, this event is aimed directly at you.",
+        "org_url": "https://www.denimsandjeans.com/",
+        "geo": "30.072496,31.347289",
+        "desc": "دنيم إند جينز إيجيبت 2027 في القاهرة 13–14 يناير: معرض B2B لسلسلة توريد الدنيم من الأقمشة للغسيل والتشطيب والملابس الجاهزة.",
+        "desc_en": "Denimsandjeans Egypt 2027 in Cairo, 13–14 January: a B2B show for the denim supply chain from fabrics to washing, finishing and garments.",
+        "extra_facts": [
+          [
+            "التواريخ",
+            "13 – 14 يناير 2027"
+          ],
+          [
+            "المواعيد",
+            "9:30 صباحًا – 6:00 مساءً"
+          ],
+          [
+            "المكان",
+            "فندق إنتركونتيننتال سيتي ستارز، القاهرة"
+          ],
+          [
+            "الدورة",
+            "الثالثة في مصر"
+          ],
+          [
+            "القطاع",
+            "الدنيم: أقمشة، غسيل، تشطيب، ملابس جاهزة"
+          ],
+          [
+            "الجمهور",
+            "مصانع الدنيم ومصدرو الملابس والمشترون العالميون"
+          ],
+          [
+            "ميزة مصر",
+            "وصول معفى من الجمارك للاتحاد الأوروبي والولايات المتحدة"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Dates",
+            "13 – 14 January 2027"
+          ],
+          [
+            "Hours",
+            "9:30 am – 6:00 pm"
+          ],
+          [
+            "Venue",
+            "InterContinental Citystars, Cairo"
+          ],
+          [
+            "Edition",
+            "Third in Egypt"
+          ],
+          [
+            "Sector",
+            "Denim: fabrics, washing, finishing, garments"
+          ],
+          [
+            "Audience",
+            "Denim mills, garment exporters and global buyers"
+          ],
+          [
+            "Egypt's edge",
+            "Duty-free access to the EU and the US"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "الموقع الرسمي لـDenimsandjeans Egypt",
+            "url": "https://egypt.denimsandjeans.com/",
+            "label_en": "Denimsandjeans Egypt official website"
+          }
+        ]
       },
       {
         "slug": "cosmetics-industry-conference",
@@ -3799,7 +4235,7 @@
         "source_url": "https://cpcmsi-egypt.com/ar/events/cosmetics-industry-conference/",
         "last_verified": "2026-12-06",
         "note": "",
-        "about": "مؤتمر بتنظمه غرفة صناعة الأدوية ومستحضرات التجميل والمستلزمات الطبية باتحاد الصناعات المصرية، ومخصص لقطاع مستحضرات التجميل والعناية الشخصية، وبيجمع شركات ومصانع القطاع وأعضاء الغرفة في يومين من الفعاليات والجلسات. الغرفة بتضم ست قطاعات متخصصة، ومستحضرات التجميل واحد منها.",
+        "about": "مؤتمر صناعة مستحضرات التجميل 2027 بتنظمه غرفة صناعة الأدوية ومستحضرات التجميل والمستلزمات الطبية باتحاد الصناعات المصرية، وبيتقام في مركز المنارة للمؤتمرات بالقاهرة يومي 10 و11 يناير 2027 من 9 صباحًا لـ5 مساءً. محور المؤتمر هو الاتجاهات واللوائح والابتكارات اللي بتشكّل صناعة مستحضرات التجميل في مصر والمنطقة: التنظيمات والقرارات الجديدة اللي بتأثر على التصنيع والتسجيل والتسويق، والتقنيات والمكونات الجديدة، وتوجهات المستهلك في العناية الشخصية. الجمهور المستهدف هو شركات ومصانع مستحضرات التجميل والعناية الشخصية وأعضاء الغرفة والموردين والمختصين في الجودة والتنظيم، والمؤتمر فرصة للقاء الجهات الرقابية والزملاء في القطاع في مكان واحد. الحضور والمشاركة من خلال الغرفة المنظمة، والتفاصيل الكاملة والتسجيل بيتنسقوا مباشرة مع فريق الغرفة على الإيميل والتليفون.",
         "image": "",
         "video": "",
         "dates_en": "10 – 11 January 2027",
@@ -3812,8 +4248,77 @@
         "tags_en": [
           "Conference"
         ],
-        "about_en": "A conference organized by the Chamber of Pharmaceutical, Cosmetics and Medical Supplies Industry at the Federation of Egyptian Industries, dedicated to the cosmetics and personal-care sector, bringing together the sector's companies and factories and chamber members over two days of sessions and events. The chamber groups six specialized sectors, and cosmetics is one of them.",
-        "org_url": "https://cpmsi-egypt.com/"
+        "about_en": "The Cosmetics Industry Conference 2027 is organised by the Chamber of Pharmaceutical, Cosmetics and Medical Supplies Industry at the Federation of Egyptian Industries, and takes place at Al Manara Conference Center in Cairo on 10 and 11 January 2027, from 9 am to 5 pm. Its focus is the trends, regulations and innovations shaping the cosmetics industry in Egypt and the region: the new rules affecting manufacturing, registration and marketing, new technologies and ingredients, and consumer shifts in personal care. The audience is cosmetics and personal care companies and factories, chamber members, suppliers and quality and regulatory specialists; the conference is a chance to meet regulators and industry peers in one place. Attendance and participation run through the organising chamber, with full details and registration handled directly with the chamber team by email and phone.",
+        "org_url": "https://cpmsi-egypt.com/",
+        "desc": "مؤتمر صناعة مستحضرات التجميل 2027 في مركز المنارة للمؤتمرات 10–11 يناير: اتجاهات ولوائح وابتكارات القطاع في مصر والمنطقة.",
+        "desc_en": "Cosmetics Industry Conference 2027 at Al Manara Conference Center, 10–11 January: trends, regulations and innovation for the sector in Egypt and the region.",
+        "extra_facts": [
+          [
+            "التواريخ",
+            "10 – 11 يناير 2027"
+          ],
+          [
+            "المواعيد",
+            "9:00 صباحًا – 5:00 مساءً"
+          ],
+          [
+            "المكان",
+            "مركز المنارة للمؤتمرات، القاهرة"
+          ],
+          [
+            "المنظم",
+            "غرفة صناعة الأدوية ومستحضرات التجميل والمستلزمات الطبية — اتحاد الصناعات المصرية"
+          ],
+          [
+            "المحاور",
+            "الاتجاهات واللوائح والابتكارات في صناعة مستحضرات التجميل"
+          ],
+          [
+            "الجمهور",
+            "شركات ومصانع مستحضرات التجميل والعناية الشخصية وأعضاء الغرفة"
+          ],
+          [
+            "التواصل",
+            "drugchamber@yahoo.com — 02 23937270"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Dates",
+            "10 – 11 January 2027"
+          ],
+          [
+            "Hours",
+            "9:00 am – 5:00 pm"
+          ],
+          [
+            "Venue",
+            "Al Manara Conference Center, Cairo"
+          ],
+          [
+            "Organiser",
+            "Chamber of Pharmaceutical, Cosmetics and Medical Supplies Industry — Federation of Egyptian Industries"
+          ],
+          [
+            "Topics",
+            "Trends, regulations and innovation in cosmetics"
+          ],
+          [
+            "Audience",
+            "Cosmetics and personal care companies, factories and chamber members"
+          ],
+          [
+            "Contact",
+            "drugchamber@yahoo.com — 02 23937270"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "صفحة المؤتمر على موقع الغرفة",
+            "url": "https://cpcmsi-egypt.com/ar/events/cosmetics-industry-conference/",
+            "label_en": "Conference page on the chamber website"
+          }
+        ]
       },
       {
         "slug": "rhinoegypt-2027",
@@ -4925,7 +5430,7 @@
         "source_url": "https://www.egyptianmarathon.com/events/EgyptianLuxorMarathon2027",
         "last_verified": "2026-12-13",
         "note": "",
-        "about": "ماراثون كامل بيبدأ من معبد حتشبسوت ويمشي على النيل في الأقصر، ومعه مسافات 5 كم و12 كم ونصف ماراثون، والماراثون معتمد من AIMS. الدورة 34 بتنظيم Egyptian Marathon Events يوم الجمعة 8 يناير 2027.",
+        "about": "ماراثون الأقصر المصري من أقدم وأشهر سباقات المسافات الطويلة في مصر، وبيتميز بمسار بيمشي على النيل وفي قلب الأقصر بين المعابد والمناظر الأثرية. الدورة 34 بتتقام يوم الجمعة 8 يناير 2027، والانطلاق من معبد حتشبسوت. السباق فيه أربع مسافات: ماراثون كامل 42 كم معتمد من AIMS، ونصف ماراثون 21 كم، و12 كم، و5 كم، وكلهم بيتقاسموا نفس اليوم ونفس أجواء الفعالية. المشاركة مفتوحة لأي عدّاء من غير شروط تأهيل مسبقة، بشرط السن: 8 سنوات للـ5 كم، 10 سنوات للـ12 كم، 16 سنة للنصف ماراثون، و21 سنة للماراثون الكامل، والسن بيتحدد بسنة الميلاد. فيه حد زمني (Cut-off) 5:30 ساعات للماراثون و4 ساعات لباقي المسافات من الانطلاق الرسمي، والتوقيت بيتم بنظام MyLaps، والنتائج بتتنشر إجمالًا وفي فئات عمرية، وأول ٣ في كل مسافة (رجال وسيدات) بياخدوا جوائز خاصة. كل مشارك بياخد ميدالية، والتيشيرت الرسمي، ورقم السباق بشريحة التوقيت، ونقاط مياه، وشهادة رقمية، وصور السباق، ودعم طبي. الرسوم بتتدرج حسب مرحلة التسجيل: المرحلة الأخيرة (من 1 ديسمبر 2026 لـ1 يناير 2027) للـ5 كم 1000 جنيه، 12 كم 1100، 21 كم 1200، والماراثون 2000 جنيه، وللمشاركين الدوليين 80–100 يورو حسب المسافة. المنظمون بيوفروا باصات من نقاط تجمع في الأقصر الساعة 5:30 صباحًا، والعودة 1:00 بعد الظهر بعد حفل التتويج، ومعاها باقات إقامة للمشاركين والزوار.",
         "image": "",
         "video": "",
         "dates_en": "Friday 8 January 2027",
@@ -4938,8 +5443,124 @@
         "tags_en": [
           "Championship"
         ],
-        "about_en": "A full marathon starting at Hatshepsut Temple and running along the Nile in Luxor, with 5K, 12K and half marathon distances alongside it; the marathon is AIMS certified. The 34th edition is organised by Egyptian Marathon Events on Friday 8 January 2027.",
-        "org_url": "https://www.egyptianmarathon.com/"
+        "about_en": "The Egyptian Luxor Marathon is one of Egypt's oldest and best known long-distance races, with a course that runs along the Nile and through the heart of Luxor between temples and ancient sites. The 34th edition takes place on Friday 8 January 2027, starting at Hatshepsut Temple. There are four distances: an AIMS-certified full marathon, a half marathon, a 12K and a 5K, all on the same day within the same event. Entry is open to any runner with no qualifying criteria, subject to age: 8 for the 5K, 10 for the 12K, 16 for the half marathon and 21 for the full marathon, with age set by year of birth. There is a cut-off of 5:30 hours for the marathon and 4 hours for the other distances from the official start, timing uses the MyLaps system, results are published overall and by age group, and the top three in each distance for men and women receive special awards. Every participant receives a finisher medal, the official t-shirt, a bib with timing chip, hydration stations, a digital certificate, race photos and medical support. Fees rise by registration phase: in the late phase (1 December 2026 to 1 January 2027) the 5K is EGP 1,000, the 12K EGP 1,100, the 21K EGP 1,200 and the marathon EGP 2,000, while international participants pay EUR 80–100 depending on distance. Organisers run buses from pickup points in Luxor at 5:30 am, returning at 1:00 pm after the awards ceremony, with accommodation packages for runners and visitors.",
+        "org_url": "https://www.egyptianmarathon.com/",
+        "geo": "25.737841,32.607672",
+        "desc": "ماراثون الأقصر المصري 2027 (الدورة 34) يوم 8 يناير: ماراثون كامل معتمد من AIMS + نصف ماراثون و12 كم و5 كم، الانطلاق من معبد حتشبسوت.",
+        "desc_en": "34th Egyptian Luxor Marathon on 8 January 2027: an AIMS-certified full marathon plus half marathon, 12K and 5K, starting at Hatshepsut Temple.",
+        "extra_facts": [
+          [
+            "التاريخ",
+            "الجمعة 8 يناير 2027"
+          ],
+          [
+            "المسافات",
+            "42 كم (AIMS) + 21 كم + 12 كم + 5 كم"
+          ],
+          [
+            "الانطلاق",
+            "معبد حتشبسوت، الأقصر"
+          ],
+          [
+            "سن المشاركة",
+            "8 سنوات (5 كم) / 10 (12 كم) / 16 (نصف ماراثون) / 21 (ماراثون)"
+          ],
+          [
+            "الحد الزمني",
+            "5:30 ساعة للماراثون و4 ساعات لباقي المسافات"
+          ],
+          [
+            "رسوم المصريين (المرحلة الأخيرة)",
+            "5 كم 1000 جنيه / 12 كم 1100 / 21 كم 1200 / 42 كم 2000"
+          ],
+          [
+            "رسوم المشاركين الدوليين",
+            "80 – 100 يورو حسب المسافة"
+          ],
+          [
+            "باصات",
+            "انطلاق 5:30 صباحًا من نقاط التجمع، والعودة 1:00 بعد الظهر"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Date",
+            "Friday 8 January 2027"
+          ],
+          [
+            "Distances",
+            "42K (AIMS) + 21K + 12K + 5K"
+          ],
+          [
+            "Start",
+            "Hatshepsut Temple, Luxor"
+          ],
+          [
+            "Age limits",
+            "8 (5K) / 10 (12K) / 16 (half) / 21 (marathon)"
+          ],
+          [
+            "Cut-off",
+            "5:30 hours for the marathon, 4 hours for other distances"
+          ],
+          [
+            "Egyptian fees (late phase)",
+            "5K EGP 1,000 / 12K 1,100 / 21K 1,200 / 42K 2,000"
+          ],
+          [
+            "International fees",
+            "EUR 80 – 100 depending on distance"
+          ],
+          [
+            "Buses",
+            "Depart 5:30 am from pickup points, return 1:00 pm"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "صفحة ماراثون الأقصر على موقع Egyptian Marathon",
+            "url": "https://www.egyptianmarathon.com/events/EgyptianLuxorMarathon2027",
+            "label_en": "Luxor Marathon page on the Egyptian Marathon website"
+          }
+        ],
+        "ticket": [
+          {
+            "name": "5 كم",
+            "name_en": "5K",
+            "price": 1000,
+            "currency": "EGP",
+            "valid_from": "2026-12-01",
+            "availability": "https://schema.org/InStock",
+            "url": "https://www.egyptianmarathon.com/events/EgyptianLuxorMarathon2027"
+          },
+          {
+            "name": "12 كم",
+            "name_en": "12K",
+            "price": 1100,
+            "currency": "EGP",
+            "valid_from": "2026-12-01",
+            "availability": "https://schema.org/InStock",
+            "url": "https://www.egyptianmarathon.com/events/EgyptianLuxorMarathon2027"
+          },
+          {
+            "name": "نصف ماراثون 21 كم",
+            "name_en": "Half marathon 21K",
+            "price": 1200,
+            "currency": "EGP",
+            "valid_from": "2026-12-01",
+            "availability": "https://schema.org/InStock",
+            "url": "https://www.egyptianmarathon.com/events/EgyptianLuxorMarathon2027"
+          },
+          {
+            "name": "ماراثون 42 كم",
+            "name_en": "Marathon 42K",
+            "price": 2000,
+            "currency": "EGP",
+            "valid_from": "2026-12-01",
+            "availability": "https://schema.org/InStock",
+            "url": "https://www.egyptianmarathon.com/events/EgyptianLuxorMarathon2027"
+          }
+        ]
       },
       {
         "slug": "saqqara-half-marathon-2027",
@@ -5965,12 +6586,12 @@
         "last_verified": "2026-12-18",
         "note": "سباق 5 كم غير محدد بوقت والمشاركة مجانية؛ الانطلاق 8:40 صباحًا والتسجيل من 7:00",
         "image": "",
-        "about": "سباق مجتمعي 5 كم غير محدد بوقت على كورنيش النيل في المنيا، يوم السبت 26 ديسمبر 2026، بتنظيم Egyptian Marathon. السباق مجاني والتسجيل واخد الأكياس من 7 لـ8 صباحًا والانطلاق 8:40، والهدف رفع الوعي بمخاطر الاتجار بالبشر والهجرة غير الشرعية، ومعاه أنشطة وألعاب للعائلات.",
+        "about": "سباق ستيب تو سيفتي في المنيا جزء من حركة مجتمعية بتتنقل بين محافظات مصر وبتجمع الرياضة والثقافة والمجتمع في حدث واحد، ولهدفين: رفع الوعي بمخاطر الاتجار بالبشر والهجرة غير الشرعية، وتعريف المشاركين بمسارات الهجرة القانونية. السباق 5 كم غير محدد بوقت على كورنيش النيل في المنيا، يوم السبت 26 ديسمبر 2026، والمشاركة مجانية بالكامل. يوم السباق بيبدأ من 7:00 لـ8:00 صباحًا بتسجيل الحضور واستلام الأكياس، وبعدها من 8:10 لـ8:20 إحماء وتنبيهات أخيرة وتوجه Participants لخط الانطلاق، والانطلاق الفعلي 8:40 صباحًا. الهدايا محدودة وبتتوزع بأسبقية الحضور يوم الفعالية. بجانب الجري فيه ألعاب وتحديات تفاعلية وأنشطة للعائلات وتجارب ثقافية بتحكي تراث المنيا، وجوائز وتذكارات للمشاركين. الفعالية مناسبة للعائلات وللمشاركين الجدد لأنها غير محددة بوقت وغير تنافسية، وبتنظمها Egyptian Marathon.",
         "dates_en": "Saturday 26 December 2026",
         "venue_en": "Nile Corniche, ElMinya",
         "org_en": "Egyptian Marathon",
         "source_label_en": "Race page on the organiser's official website",
-        "about_en": "A community 5K untimed run along the Nile Corniche in ElMinya on Saturday 26 December 2026, organised by Egyptian Marathon. Entry is free, kit pickup runs from 7 to 8 am and the run starts at 8:40, with the aim of raising awareness of human trafficking and irregular migration, alongside family activities and games.",
+        "about_en": "Step to Safety in ElMinya is part of a nationwide community movement that moves between Egyptian governorates and brings sport, culture and community together in one event, with two aims: raising awareness of human trafficking and the dangers of irregular migration, and introducing participants to legal migration pathways. The race is an untimed 5K along the Nile Corniche in ElMinya on Saturday 26 December 2026, and entry is completely free. Event day starts with registration and kit pickup from 7:00 to 8:00 am, followed by a warm-up and final announcements from 8:10 to 8:20 as runners head to the start line; the run itself starts at 8:40 am. Gifts are limited and handed out first come, first served on the day. Alongside the run there are interactive games and challenges, family activities, cultural experiences about ElMinya's heritage, prizes and souvenirs for participants. The event suits families and first-time runners because it is untimed and non-competitive, and it is organised by Egyptian Marathon.",
         "tags": [
           "سباق",
           "جري"
@@ -5978,6 +6599,84 @@
         "tags_en": [
           "Race",
           "Running"
+        ],
+        "geo": "28.104593,30.755364",
+        "desc": "سباق ستيب تو سيفتي المنيا 26 ديسمبر 2026: 5 كم غير محدد بوقت على كورنيش النيل، مجاني، الانطلاق 8:40 صباحًا بتنظيم Egyptian Marathon.",
+        "desc_en": "Step to Safety ElMinya on 26 December 2026: a free untimed 5K on the Nile Corniche, starting 8:40 am, organised by Egyptian Marathon.",
+        "extra_facts": [
+          [
+            "التاريخ",
+            "السبت 26 ديسمبر 2026"
+          ],
+          [
+            "المسافة",
+            "5 كم غير محدد بوقت"
+          ],
+          [
+            "المكان",
+            "كورنيش النيل، المنيا"
+          ],
+          [
+            "المشاركة",
+            "مجانية بالكامل"
+          ],
+          [
+            "تسجيل الحضور واستلام الأكياس",
+            "7:00 – 8:00 صباحًا"
+          ],
+          [
+            "الإحماء والتوجه لخط الانطلاق",
+            "8:10 – 8:20 صباحًا"
+          ],
+          [
+            "الانطلاق",
+            "8:40 صباحًا"
+          ],
+          [
+            "المنظم",
+            "Egyptian Marathon"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Date",
+            "Saturday 26 December 2026"
+          ],
+          [
+            "Distance",
+            "Untimed 5K"
+          ],
+          [
+            "Venue",
+            "Nile Corniche, ElMinya"
+          ],
+          [
+            "Entry",
+            "Completely free"
+          ],
+          [
+            "Registration and kit pickup",
+            "7:00 – 8:00 am"
+          ],
+          [
+            "Warm-up and start line",
+            "8:10 – 8:20 am"
+          ],
+          [
+            "Start",
+            "8:40 am"
+          ],
+          [
+            "Organiser",
+            "Egyptian Marathon"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "صفحة السباق على موقع Egyptian Marathon",
+            "url": "https://www.egyptianmarathon.com/events/SteptoSafety2026-ElMinya",
+            "label_en": "Race page on the Egyptian Marathon website"
+          }
         ]
       },
       {
