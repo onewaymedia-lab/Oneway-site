@@ -584,7 +584,7 @@ html[data-theme="light"] .ow-contact-img .ow-cl{top:20px;bottom:auto;inset-inlin
 .ev-eb { color: var(--ow-gold); font-weight: 700; font-size: 15px; }
 .ev-en { color: var(--ow-mute); font-size: 17px; text-align: right; }
 .ev-sum { color: var(--ow-mute); font-size: 17px; max-width: 820px; }
-.ev-hero { position: relative; height: 240px; overflow: hidden; border-radius: 14px; margin-bottom: 14px; background: #1a0a0d; }
+.ev-hero { position: relative; height: 240px; overflow: hidden; border-radius: 14px; margin-bottom: 0; background: #1a0a0d; }
 .ev-hero img { width: 100%; height: 100%; object-fit: cover; display: block; }
 .ev-hero:after { content: ""; position: absolute; inset-inline: 0; bottom: -1px; height: 55%; background: linear-gradient(to bottom, transparent, var(--ow-bg)); }
 .ev-facts { display: grid; grid-template-columns: 1fr 1fr; border: 1px solid var(--ow-line, #2a2a2a); background: var(--ow-alt); border-radius: 12px; overflow: hidden; margin-top: 20px; }
@@ -692,7 +692,7 @@ html[data-theme="light"] .ow-pg { border-color: #e4e4e7; color: #111 !important;
 .ev-hcrumb { position: static; z-index: auto; margin: 12px 0 0 !important; max-width: 100%; background: none; color: var(--ow-mute) !important; text-shadow: none; }
 .ev-hcrumb a { color: var(--ow-mute) !important; text-decoration: none; }
 .ev-hcrumb a:hover, .ev-hcrumb a:focus-visible { color: var(--ow-red, #e11d2e) !important; }
-@media (max-width: 719px) { .ev-hcrumb { font-size: 12px !important; line-height: 1.45; margin: 8px 0 0 !important; } }
+@media (max-width: 719px) { .ev-hcrumb { font-size: 12px !important; line-height: 1.45; margin: 6px 0 0 !important; } }
 .ev-hcrumb + .ev-eb { margin-top: 10px !important; }
 @media (min-width: 641px) { .ev-facts { position: relative; } .ev-facts:before { content: ""; position: absolute; top: 0; bottom: 0; left: 50%; width: 1px; background: linear-gradient(to bottom, transparent, rgba(255,255,255,.45) 25%, rgba(255,255,255,.45) 75%, transparent); pointer-events: none; } html[data-theme="light"] .ev-facts:before { background: linear-gradient(to bottom, transparent, #c4c4cc 25%, #c4c4cc 75%, transparent); } }
 

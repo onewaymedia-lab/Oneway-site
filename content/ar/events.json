@@ -5261,17 +5261,17 @@
         "dates": "الجمعة 18 ديسمبر 2026",
         "date_status": "confirmed",
         "venue": "مدينة الشيخ زايد، الجيزة",
-        "org": "وزارة الشباب والرياضة ومجلس أبوظبي الرياضي وERTH أبوظبي",
+        "org": "إرث أبوظبي ومجلس أبوظبي الرياضي ووزارة الشباب والرياضة المصرية ومؤسسة أهل مصر",
         "source_label": "موقع سباق زايد الخيري",
         "source_url": "https://zayedcharityrun.com/cairo/",
-        "last_verified": "2026-12-13",
-        "note": "المسافات الرسمية لنسخة 2026 مش معلنة",
-        "about": "سباق خيري بينطلق من مدينة الشيخ زايد وريعه لمستشفى أهل مصر لعلاج الحروق. الدورة 11 يوم الجمعة 18 ديسمبر 2026، وفئات الكراسي المتحركة متأكدة، لكن المسافات الرسمية لنسخة 2026 لسه مش معلنة على الموقع. نسخة 2025 كانت 10 كم جري و5 كم بارا و5 كم كراسي متحركة (حسب تقرير صحفي).",
+        "last_verified": "2026-12-19",
+        "note": "أُقيمت النسخة 11 في 18 ديسمبر 2026؛ الدورة القادمة (12) ميعادها لسه ما اتعلنش.",
+        "about": "النسخة الـ11 من سباق زايد الخيري أُقيمت يوم الجمعة 18 ديسمبر 2026 في مدينة الشيخ زايد بالجيزة، تحت رعاية الرئيس عبد الفتاح السيسي، بمشاركة نحو 40 ألف مشارك ومشاركة، وبإجمالي جوائز 20 مليون جنيه، وريع النسخة بالكامل لمستشفى أهل مصر لعلاج الحروق. ينظم السباق إرث أبوظبي ومجلس أبوظبي الرياضي ووزارة الشباب والرياضة المصرية ومؤسسة أهل مصر، برعاية «لِعماد»، وبمشاركة الهلال الأحمر الإماراتي والمصري وهيئة الإسعاف المصرية واللجنة الطبية العليا. اشتملت النسخة على ثلاث فئات: سباق 10 كم، وسباق كراسي متحركة 5 كم لأصحاب الهمم (هواة)، وسباق كراسي متحركة 5 كم للمحترفين، للرجال والسيدات. التسجيل فتح 10 نوفمبر 2026 برسوم 350 جنيه للمصريين و2130 جنيه للأجانب. النسخة دي بتوافق 25 سنة على انطلاق السباق سنة 2001، ومصر محطة فيه من 2014. الدورة القادمة (12) ميعادها لسه ما اتعلنش.",
         "image": "",
         "video": "",
         "dates_en": "Friday 18 December 2026",
         "venue_en": "Sheikh Zayed City, Giza",
-        "org_en": "Ministry of Youth and Sports, Abu Dhabi Sports Council and ERTH Abu Dhabi",
+        "org_en": "ERTH Abu Dhabi, Abu Dhabi Sports Council, the Egyptian Ministry of Youth and Sports and the Ahl Masr Foundation",
         "source_label_en": "Zayed Charity Run website",
         "tags": [
           "بطولة"
@@ -5279,8 +5279,126 @@
         "tags_en": [
           "Championship"
         ],
-        "about_en": "A charity run starting in Sheikh Zayed City, with proceeds going to the Ahl Masr burns hospital. The 11th edition is on Friday 18 December 2026, and wheelchair categories are confirmed, but the 2026 distances are not published on the site yet. The 2025 edition was 10K running, 5K para and 5K wheelchair (per a press report).",
-        "org_url": "https://zayedcharityrun.com/"
+        "about_en": "The 11th edition of the Zayed Charity Run was held on Friday 18 December 2026 in Sheikh Zayed City, Giza, under the patronage of President Abdel Fattah El-Sisi, with about 40,000 participants, EGP 20 million in prize money, and the full proceeds going to the Ahl Masr Hospital for burn treatment. It is organised by ERTH Abu Dhabi, Abu Dhabi Sports Council, the Egyptian Ministry of Youth and Sports and the Ahl Masr Foundation, sponsored by Li'mad, with the Emirati and Egyptian Red Crescent, the Egyptian Ambulance Authority and the Supreme Medical Committee taking part. The edition had three categories: a 10 km race, a 5 km wheelchair race for people of determination (amateurs) and a 5 km wheelchair race for professionals, for men and women. Registration opened on 10 November 2026 at EGP 350 for Egyptians and EGP 2,130 for foreigners. This edition marks 25 years since the race began in 2001; Egypt has hosted it since 2014. The next edition (12) has not been announced yet.",
+        "org_url": "https://zayedcharityrun.com/",
+        "extra_facts": [
+          [
+            "الحالة",
+            "أُقيمت في 18 ديسمبر 2026 — الدورة القادمة (12) ميعادها لسه ما اتعلنش"
+          ],
+          [
+            "الفئات والمسافات",
+            "10 كم جري + 5 كم كراسي متحركة (هواة) + 5 كم كراسي متحركة (محترفين) — رجال وسيدات"
+          ],
+          [
+            "الجوائز",
+            "20 مليون جنيه إجمالي الجوائز المالية"
+          ],
+          [
+            "المشاركون",
+            "نحو 40 ألف مشارك ومشاركة"
+          ],
+          [
+            "رسوم الاشتراك",
+            "350 جنيه للمصريين و2130 جنيه للأجانب (تشمل تيشيرت السباق ورقم السباق وشريحة تتبع)"
+          ],
+          [
+            "التسجيل",
+            "فتح 10 نوفمبر 2026 على zayedcharity.run حتى اكتمال الأعداد"
+          ],
+          [
+            "المستفيد",
+            "مستشفى أهل مصر لعلاج الحروق — ريع النسخة بالكامل"
+          ],
+          [
+            "الخدمات الطبية",
+            "9 سيارات إسعاف مجهزة موزعة على نقاط التغطية بطول المسار"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "بيان مجلس أبوظبي الرياضي (17 ديسمبر 2026)",
+            "url": "https://adsc.ae/ar/media-center/press-releases/%D8%A7%D9%84%D8%A5%D8%B9%D9%84%D8%A7%D9%86-%D8%B9%D9%86-%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84-%D8%A7%D9%84%D9%86%D8%B3%D8%AE%D8%A9-%D8%A7%D9%84%D9%8011-%D9%85%D9%86-%D8%B3%D8%A8%D8%A7%D9%82-%D8%B2%D8%A7%D9%8A%D8%AF-%D8%A7%D9%84%D8%AE%D9%8A%D8%B1%D9%8A-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1/",
+            "label_en": "Abu Dhabi Sports Council press release (17 December 2026)"
+          },
+          {
+            "label": "وكالة أنباء الإمارات (وام) — 17 ديسمبر 2026",
+            "url": "https://www.wam.ae/ar/article/c3spmqg-",
+            "label_en": "Emirates News Agency (WAM), 17 December 2026"
+          },
+          {
+            "label": "وزارة الشباب والرياضة المصرية — المؤتمر الصحفي",
+            "url": "https://www.emys.gov.eg/ar/news/%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D8%B4%D8%A8%D8%A7%D8%A8-%D9%88%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9-%D9%8A%D8%B4%D9%87%D8%AF-%D8%A7%D9%84%D9%85%D8%A4%D8%AA%D9%85%D8%B1-%D8%A7%D9%84%D8%B5%D8%AD%D9%81%D9%8A-%D9%84%D9%84%D8%A5%D8%B9%D9%84%D8%A7%D9%86-%D8%B9%D9%86-%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84-%D8%A7%D9%84%D9%86%D8%B3%D8%AE%D8%A9-%D8%A7%D9%84%D8%AD%D8%A7%D8%AF%D9%8A%D8%A9-%D8%B9%D8%B4%D8%B1%D8%A9-%D9%85%D9%86-%D8%B3%D8%A8%D8%A7%D9%82-%D8%B2%D8%A7%D9%8A%D8%AF-%D8%A7%D9%84%D8%AE%D9%8A%D8%B1%D9%8A-%D9%88%D8%AA%D8%AE%D8%B5%D9%8A%D8%B5-%D9%83%D8%A7%D9%85%D9%84-%D8%B9%D8%A7%D8%A6%D8%AF%D8%A7%D8%AA%D9%87-%D9%84%D8%AF%D8%B9%D9%85-%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%89-%D8%A3%D9%87%D9%84-%D9%85%D8%B5%D8%B1-%D9%84%D8%B9%D9%84%D8%A7%D8%AC-%D8%A7%D9%84%D8%AD%D8%B1%D9%88%D9%82",
+            "label_en": "Egyptian Ministry of Youth and Sports press conference"
+          },
+          {
+            "label": "الاتحاد — 40 ألف مشارك (18 ديسمبر 2026)",
+            "url": "https://www.aletihad.ae/news/%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A/4713033/",
+            "label_en": "Al-Etihad: 40,000 participants (18 December 2026)"
+          },
+          {
+            "label": "اتحاد شباب تحيا مصر — رسوم الاشتراك ورابط التسجيل",
+            "url": "https://tahyamisryu.com/news/sbaq-zayd-alkhyry",
+            "label_en": "Tahya Misr Youth Union — entry fees and registration link"
+          }
+        ],
+        "ticket": [
+          {
+            "name": "مصريون",
+            "name_en": "Egyptians",
+            "price": 350,
+            "currency": "EGP",
+            "valid_from": "2026-11-10",
+            "availability": "https://schema.org/SoldOut",
+            "url": "https://zayedcharity.run/ar"
+          },
+          {
+            "name": "أجانب",
+            "name_en": "Foreigners",
+            "price": 2130,
+            "currency": "EGP",
+            "valid_from": "2026-11-10",
+            "availability": "https://schema.org/SoldOut",
+            "url": "https://zayedcharity.run/en"
+          }
+        ],
+        "geo": "30.0269144,31.0197623",
+        "desc": "سباق زايد الخيري 2026 في مدينة الشيخ زايد: أقيم 18 ديسمبر بمشاركة 40 ألف متسابق وجوائز 20 مليون جنيه لدعم مستشفى أهل مصر.",
+        "extra_facts_en": [
+          [
+            "Status",
+            "Held on 18 December 2026 — the next edition (12) has not been announced yet"
+          ],
+          [
+            "Categories and distances",
+            "10 km run + 5 km wheelchair race (amateurs) + 5 km wheelchair race (professionals), for men and women"
+          ],
+          [
+            "Prizes",
+            "EGP 20 million in total prize money"
+          ],
+          [
+            "Participants",
+            "About 40,000 participants"
+          ],
+          [
+            "Entry fees",
+            "EGP 350 for Egyptians and EGP 2,130 for foreigners (includes the race t-shirt, race number and tracking chip)"
+          ],
+          [
+            "Registration",
+            "Opened on 10 November 2026 at zayedcharity.run until places filled"
+          ],
+          [
+            "Beneficiary",
+            "Ahl Masr Hospital for burn treatment — the full proceeds of the edition"
+          ],
+          [
+            "Medical cover",
+            "9 equipped ambulances at coverage points along the route"
+          ]
+        ],
+        "desc_en": "Zayed Charity Run 2026 in Sheikh Zayed City: held on 18 December with 40,000 runners and EGP 20m in prizes for the Ahl Masr burns hospital."
       },
       {
         "slug": "el-gouna-half-marathon-2026",
