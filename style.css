@@ -887,3 +887,23 @@ html[data-theme="light"] .ev-card:hover b, html[data-theme="light"] .ev-card:foc
    The English/Arabic switch button (.ow-lang) keeps its own style. */
 .ow-foot .ow-fnav a:not(.ow-lang):hover,
 .ow-foot .ow-fnav a:not(.ow-lang):focus-visible { color: var(--ow-red, #e11d2e); }
+
+/* Events search box inside the menu */
+.ow-msearch { padding: 6px 6px 8px; }
+.ow-ms-in { width: 100%; box-sizing: border-box; min-height: 44px; border-radius: 12px; border: 1px solid #3a3a3a; background: #1d1d1f; color: #fff; padding: 0 14px; font: inherit; font-size: 15px; }
+.ow-ms-in::placeholder { color: #9a9aa2; }
+.ow-ms-in:focus-visible { outline: 3px solid #e11d2e; outline-offset: 1px; border-color: #e11d2e; }
+.ow-ms-res { display: none; }
+.ow-ms-res[data-open] { display: block; max-height: 264px; overflow: auto; margin-top: 6px; }
+.ow-ms-r { display: block; padding: 8px 12px; border-radius: 10px; color: #fff; text-decoration: none; }
+.ow-ms-r:hover, .ow-ms-r:focus-visible { background: #e11d2e; color: #fff; }
+.ow-ms-r b { display: block; font-size: 14.5px; font-weight: 700; line-height: 1.4; }
+.ow-ms-r small { display: block; font-size: 12.5px; color: #b9b9c0; margin-top: 2px; }
+.ow-ms-r:hover small, .ow-ms-r:focus-visible small { color: #fff; }
+.ow-ms-none { margin: 8px 4px 4px; font-size: 13px; color: #b9b9c0; }
+html[data-theme="light"] .ow-ms-in { background: #fff; color: #111; border-color: #d8d8de; }
+html[data-theme="light"] .ow-ms-in::placeholder { color: #6b6b73; }
+html[data-theme="light"] .ow-ms-r { color: #111; }
+html[data-theme="light"] .ow-ms-r small, html[data-theme="light"] .ow-ms-none { color: #5a5a62; }
+html[data-theme="light"] .ow-ms-r:hover, html[data-theme="light"] .ow-ms-r:focus-visible { color: #fff; }
+html[data-theme="light"] .ow-ms-r:hover small, html[data-theme="light"] .ow-ms-r:focus-visible small { color: #fff; }
