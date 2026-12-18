@@ -917,3 +917,5 @@ html[data-theme="light"] .ow-ms-r:hover small, html[data-theme="light"] .ow-ms-r
 .ow-dsearch.is-open .ow-ds-panel { display: block; }
 html[data-theme="light"] .ow-ds-btn { background: #fff; color: #111; border-color: #d8d8de; }
 html[data-theme="light"] .ow-ds-panel { background: #fff; border-color: #e2e2e8; box-shadow: 0 16px 40px rgba(0,0,0,.18); }
+/* result rows inside the menu must stack (the menu link rule sets display:flex) */
+.ow-menu nav a.ow-ms-r { display: block; min-height: 0; padding: 8px 12px; font-size: inherit; }
