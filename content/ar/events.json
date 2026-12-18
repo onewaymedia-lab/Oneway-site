@@ -2972,7 +2972,7 @@
         "source_url": "https://www.aeedc.com",
         "last_verified": "2026-12-04",
         "note": "",
-        "about": "مؤتمر ومعرض طب الأسنان، وبيوصف نفسه بأكبر مؤتمر علمي سنوي ومعرض لطب الأسنان في العالم. بيضم مؤتمر علمي ومعرض ومنصة Dental Business Hub للقاءات بين صناع القرار والموردين، والموقع الرسمي بيذكر إنه بيجمع أكتر من 80 ألف متخصص من 192 دولة.",
+        "about": "AEEDC دبي هو أكبر مؤتمر ومعرض علمي سنوي لطب الأسنان في العالم، وبيتقام في مركز دبي التجاري العالمي من 19 لـ21 يناير 2027. المؤتمر بيجمع أطباء الأسنان وأخصائيي التقويم والجراحة والفم والأسنان وأساتذة الجامعات وطلبة الدراسات العليا من عشرات الدول، وبيقدم محاضرات وورش عمل وكورسات معتمدة في التخصصات المختلفة. المعرض المصاحب بيعرض أجهزة ومستلزمات ومواد طب الأسنان من الشركات العالمية، وده بيخليه أهم موعد في السنة لشركات القطاع في الشرق الأوسط. التنظيم من INDEX Conferences & Exhibitions، والتسجيل والتذاكر والبرنامج العلمي من الموقع الرسمي.",
         "image": "",
         "video": "",
         "dates_en": "19 – 21 January 2027",
@@ -2987,8 +2987,70 @@
           "UAE",
           "Dubai"
         ],
-        "about_en": "A dental conference and exhibition that describes itself as the largest annual scientific dental conference and exhibition in the world. It includes a scientific conference, an exhibition and the Dental Business Hub for meetings between decision-makers and suppliers. The official website says it connects more than 80,000 professionals from 192 countries.",
-        "org_url": "https://www.index.ae/"
+        "about_en": "AEEDC Dubai is the largest annual scientific dental conference and exhibition in the world, held at Dubai World Trade Centre from 19 to 21 January 2027. It brings dentists, orthodontists, oral and maxillofacial surgeons, academics and postgraduate students from dozens of countries together, with lectures, workshops and accredited courses across specialties. The accompanying exhibition presents dental equipment, supplies and materials from international companies, making it the region's key annual appointment for the sector. It is organised by INDEX Conferences & Exhibitions, with registration, tickets and the scientific programme on the official site.",
+        "org_url": "https://www.index.ae/",
+        "geo": "25.227616,55.288793",
+        "desc": "AEEDC دبي 2027: أكبر مؤتمر ومعرض سنوي لطب الأسنان في العالم، 19–21 يناير في مركز دبي التجاري العالمي.",
+        "desc_en": "AEEDC Dubai 2027: the largest annual scientific dental conference and exhibition in the world, 19–21 January at Dubai World Trade Centre.",
+        "extra_facts": [
+          [
+            "التواريخ",
+            "19 – 21 يناير 2027"
+          ],
+          [
+            "المكان",
+            "مركز دبي التجاري العالمي، دبي"
+          ],
+          [
+            "التخصص",
+            "طب الأسنان — مؤتمر ومعرض"
+          ],
+          [
+            "الجمهور",
+            "أطباء أسنان وأخصائيون وأكاديميون وطلبة دراسات عليا"
+          ],
+          [
+            "المنظم",
+            "INDEX Conferences & Exhibitions"
+          ],
+          [
+            "التسجيل",
+            "من خلال الموقع الرسمي"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Dates",
+            "19 – 21 January 2027"
+          ],
+          [
+            "Venue",
+            "Dubai World Trade Centre, Dubai"
+          ],
+          [
+            "Specialty",
+            "Dentistry — conference and exhibition"
+          ],
+          [
+            "Audience",
+            "Dentists, specialists, academics and postgraduate students"
+          ],
+          [
+            "Organiser",
+            "INDEX Conferences & Exhibitions"
+          ],
+          [
+            "Registration",
+            "Through the official website"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "الموقع الرسمي لـAEEDC دبي",
+            "url": "https://www.aeedc.com",
+            "label_en": "AEEDC Dubai official website"
+          }
+        ]
       },
       {
         "slug": "dubai-derma-2027",
@@ -3071,7 +3133,7 @@
         "source_url": "https://www.dwtc.com/en/events/intersec-global-2027/",
         "last_verified": "2026-12-04",
         "note": "",
-        "about": "معرض للأمن والسلامة والدفاع، للمتخصصين فقط، وبينظمه Messe Frankfurt Middle East. حسب حسابه الرسمي، دورة 2027 فيها خمسة مجالات للمنتجات وأكتر من 200 متحدث من مجتمع الأمن والسلامة والمرونة.",
+        "about": "إنترسيك جلوبال هو المعرض الدولي للأمن والسلامة والدفاع في دبي، وبيتقام في مركز دبي التجاري العالمي من 12 لـ14 يناير 2027 في القاعات من 1 لـ8 وقاعات الشيخ سعيد والشيخ مكتوم والشيخ راشد وقاعة الملتقى وساحة المعرض. المعرض للعاملين في القطاع فقط (Trade Only)، وبيغطي أنظمة المراقبة والأمن السيبراني ومكافحة الحرائق والسلامة الصناعية ومعدات الحماية والدفاع، وبيجمع المصنعين والموزعين والمشترين الحكوميين والخاصين. المنظم Messe Frankfurt Middle East، والتسجيل من خلال الموقع الرسمي للمركز أو المنظم.",
         "image": "",
         "video": "",
         "dates_en": "12 – 14 January 2027",
@@ -3086,8 +3148,62 @@
           "UAE",
           "Dubai"
         ],
-        "about_en": "An exhibition for security, safety and defence, open to trade visitors only and organised by Messe Frankfurt Middle East. According to its official account, the 2027 edition covers five product domains and features more than 200 speakers from the safety, security and resilience community.",
-        "org_url": "https://messefrankfurt.com/"
+        "about_en": "Intersec Global is the international security, safety and defence exhibition in Dubai, held at Dubai World Trade Centre from 12 to 14 January 2027 across Halls 1 to 8 plus the Sheikh Saeed, Sheikh Maktoum and Sheikh Rashid halls, the Al Multaqua Ballroom and the Exhibition Plaza. It is trade-only and covers surveillance systems, cybersecurity, firefighting, industrial safety, protective equipment and defence, bringing manufacturers, distributors and government and private buyers together. It is organised by Messe Frankfurt Middle East, with registration through the official venue or organiser website.",
+        "org_url": "https://messefrankfurt.com/",
+        "geo": "25.227616,55.288793",
+        "desc": "إنترسيك جلوبال 2027 للأمن والسلامة والدفاع في مركز دبي التجاري العالمي 12–14 يناير، للعاملين في القطاع فقط.",
+        "desc_en": "Intersec Global 2027 for security, safety and defence at Dubai World Trade Centre, 12–14 January, trade only.",
+        "extra_facts": [
+          [
+            "التواريخ",
+            "12 – 14 يناير 2027"
+          ],
+          [
+            "المكان",
+            "مركز دبي التجاري العالمي — القاعات 1–8 والقاعات الفرعية"
+          ],
+          [
+            "النوع",
+            "معرض تجاري للعاملين في القطاع فقط"
+          ],
+          [
+            "القطاع",
+            "الأمن والسلامة والدفاع"
+          ],
+          [
+            "المنظم",
+            "Messe Frankfurt Middle East"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Dates",
+            "12 – 14 January 2027"
+          ],
+          [
+            "Venue",
+            "Dubai World Trade Centre — Halls 1–8 and side halls"
+          ],
+          [
+            "Type",
+            "Trade-only exhibition"
+          ],
+          [
+            "Sector",
+            "Security, safety and defence"
+          ],
+          [
+            "Organiser",
+            "Messe Frankfurt Middle East"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "صفحة المعرض على موقع مركز دبي التجاري العالمي",
+            "url": "https://www.dwtc.com/en/events/intersec-global-2027/",
+            "label_en": "Event page on the Dubai World Trade Centre website"
+          }
+        ]
       },
       {
         "slug": "light-intelligent-building-middle-east-2027",
@@ -3236,7 +3352,7 @@
         "source_url": "https://www.gulfood.com/",
         "last_verified": "2026-12-04",
         "note": "",
-        "about": "معرض عالمي لتوريد الأغذية والمشروبات، وبيوصف نفسه بأكبر معرض في العالم في المجال ده. دورة 2027 هي الدورة الـ32، وبتتقام في موقعين: مركز دبي التجاري العالمي ومركز دبي للمعارض. الدخول للمتخصصين فقط، وممنوع دخول أقل من 18 سنة.",
+        "about": "جلفود هو أكبر معرض لتوريد الأغذية والمشروبات في العالم، ودورة 2027 بتتقام في مركز دبي التجاري العالمي على 5 أيام عمل من 15 لـ19 مارس 2027. المعرض مقسوم على 12 قطاعًا متخصصًا يغطوا سلسلة توريد الأغذية كاملة: من الأغذية الطازجة والمجمدة والألبان واللحوم للتوابل والمشروبات والحلويات ومعدات التصنيع والتعبئة والتغليف. أرقام الموقع الرسمي للنسخة الحالية: أكثر من 8500 عارض عالمي، وأكثر من 1.5 مليون منتج مبتكر، ومشاركة من 195 دولة. المعرض موجه للمستوردين والموزعين وتجار التجزئة والجملة والفنادق والمطاعم والمصانع، وده المكان اللي بيتم فيه التعاقد على إمدادات السنة كلها. المنظم inD، والتسجيل والتفاصيل من الموقع الرسمي.",
         "image": "",
         "video": "",
         "dates_en": "15 – 19 March 2027",
@@ -3251,7 +3367,85 @@
           "UAE",
           "Dubai"
         ],
-        "about_en": "A global food and beverage sourcing show that describes itself as the world's biggest in its field. The 2027 edition is the 32nd and runs across two venues, Dubai World Trade Centre and Dubai Exhibition Centre. Admission is for trade and business visitors only, and visitors under 18 are not admitted."
+        "about_en": "Gulfood is the world's biggest F&B sourcing show, and the 2027 edition runs at Dubai World Trade Centre over five trading days from 15 to 19 March 2027. It is split into 12 dedicated sectors covering the full food supply chain: fresh and frozen food, dairy, meat, spices, beverages, confectionery, and processing, packaging and handling equipment. Figures published on the official site for this edition: more than 8,500 global exhibitors, more than 1.5 million innovative products, and participation from 195 countries. The show targets importers, distributors, retailers, wholesalers, hotels, restaurants and manufacturers, and it is where much of the year's supply is contracted. It is organised by inD, with registration and details on the official site.",
+        "geo": "25.227616,55.288793",
+        "desc": "جلفود 2027 في مركز دبي التجاري العالمي 15–19 مارس: أكبر معرض لتوريد الأغذية في العالم، 8500+ عارض و195 دولة.",
+        "desc_en": "Gulfood 2027 at Dubai World Trade Centre, 15–19 March: the world's biggest F&B sourcing show, 8,500+ exhibitors and 195 countries.",
+        "extra_facts": [
+          [
+            "التواريخ",
+            "15 – 19 مارس 2027"
+          ],
+          [
+            "المكان",
+            "مركز دبي التجاري العالمي، دبي"
+          ],
+          [
+            "المدة",
+            "5 أيام عمل"
+          ],
+          [
+            "القطاعات",
+            "12 قطاعًا متخصصًا في الأغذية والمشروبات"
+          ],
+          [
+            "العارضون",
+            "أكثر من 8500 عارض عالمي"
+          ],
+          [
+            "الدول",
+            "195 دولة"
+          ],
+          [
+            "المنتج",
+            "أكثر من 1.5 مليون منتج مبتكر"
+          ],
+          [
+            "المنظم",
+            "inD"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Dates",
+            "15 – 19 March 2027"
+          ],
+          [
+            "Venue",
+            "Dubai World Trade Centre, Dubai"
+          ],
+          [
+            "Duration",
+            "5 trading days"
+          ],
+          [
+            "Sectors",
+            "12 dedicated F&B sectors"
+          ],
+          [
+            "Exhibitors",
+            "8,500+ global exhibitors"
+          ],
+          [
+            "Countries",
+            "195"
+          ],
+          [
+            "Products",
+            "1.5 million+ innovative products"
+          ],
+          [
+            "Organiser",
+            "inD"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "الموقع الرسمي لجلفود",
+            "url": "https://www.gulfood.com/",
+            "label_en": "Gulfood official website"
+          }
+        ]
       },
       {
         "slug": "arabplast-2027",
@@ -3268,7 +3462,7 @@
         "source_url": "https://www.arabplast.info/",
         "last_verified": "2026-12-04",
         "note": "",
-        "about": "معرض دولي للبلاستيك وإعادة التدوير والبتروكيماويات والتغليف والمطاط، وبيتعمل كل سنتين. دورة 2027 هي الدورة الدولية الـ18، وبتركز على الابتكار والاستدامة والاقتصاد الدائري. الموقع الرسمي بيذكر في آخر دورة أكتر من 27 ألف زائر مهني من 141 دولة.",
+        "about": "أراب بلاست هو معرض صناعات البلاستيك وإعادة التدوير والبتروكيماويات والتعبئة والمطاط في الشرق الأوسط، ودورته الـ18 بتتقام في مركز دبي التجاري العالمي من 24 لـ26 مارس 2027 في القاعات من 1 لـ8 والجناح. المعرض بيغطي خطوط الإنتاج والماكينات والمواد الخام ومعدات إعادة التدوير والتعبئة والتغليف، وبيجمع المصنّعين والموردين والمشترين من المنطقة وخارجها. تركيز النسخة الحالية على الابتكار والاستدامة والاقتصاد الدائري، وده انعكاس للضغط المتزايد على مصانع القطاع في المنطقة لتقليل الهدر ورفع نسبة إعادة التدوير. المنظم الفجر للمعلومات والخدمات (Al Fajer Information & Services)، والتسجيل وحجز الأجنحة من الموقع الرسمي.",
         "image": "",
         "video": "",
         "dates_en": "24 – 26 March 2027",
@@ -3283,8 +3477,70 @@
           "UAE",
           "Dubai"
         ],
-        "about_en": "An international exhibition for plastics, recycling, petrochemicals, packaging and rubber, held every two years. The 2027 show is the 18th international edition and focuses on innovation, sustainability and the circular economy. The official website cites 27,776+ trade visitors from 141 countries.",
-        "org_url": "https://www.alfajer.com/"
+        "about_en": "ArabPlast is the Middle East exhibition for the plastics, recycling, petrochemicals, packaging and rubber industries, and its 18th edition runs at Dubai World Trade Centre from 24 to 26 March 2027 across Halls 1 to 8 and the Pavilion. The show covers production lines, machinery, raw materials, recycling equipment and packaging, bringing manufacturers, suppliers and buyers from the region and beyond together. This edition focuses on innovation, sustainability and the circular economy, reflecting growing pressure on the region's factories to cut waste and raise recycling rates. It is organised by Al Fajer Information & Services, with registration and stand booking on the official site.",
+        "org_url": "https://www.alfajer.com/",
+        "geo": "25.227616,55.288793",
+        "desc": "أراب بلاست 2027 (الدورة 18) في مركز دبي التجاري العالمي 24–26 مارس: البلاستيك وإعادة التدوير والبتروكيماويات والتعبئة.",
+        "desc_en": "ArabPlast 2027 (18th edition) at Dubai World Trade Centre, 24–26 March: plastics, recycling, petrochemicals and packaging.",
+        "extra_facts": [
+          [
+            "التواريخ",
+            "24 – 26 مارس 2027"
+          ],
+          [
+            "المكان",
+            "مركز دبي التجاري العالمي — القاعات 1–8 والجناح"
+          ],
+          [
+            "الدورة",
+            "الـ18"
+          ],
+          [
+            "القطاعات",
+            "البلاستيك والمطاط والبتروكيماويات والتعبئة وإعادة التدوير"
+          ],
+          [
+            "التركيز",
+            "الابتكار والاستدامة والاقتصاد الدائري"
+          ],
+          [
+            "المنظم",
+            "الفجر للمعلومات والخدمات (Al Fajer)"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Dates",
+            "24 – 26 March 2027"
+          ],
+          [
+            "Venue",
+            "Dubai World Trade Centre — Halls 1–8 and the Pavilion"
+          ],
+          [
+            "Edition",
+            "18th"
+          ],
+          [
+            "Sectors",
+            "Plastics, rubber, petrochemicals, packaging and recycling"
+          ],
+          [
+            "Focus",
+            "Innovation, sustainability and the circular economy"
+          ],
+          [
+            "Organiser",
+            "Al Fajer Information & Services"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "الموقع الرسمي لأراب بلاست",
+            "url": "https://www.arabplast.info/",
+            "label_en": "ArabPlast official website"
+          }
+        ]
       },
       {
         "slug": "arabian-travel-market-2027",
@@ -3301,7 +3557,7 @@
         "source_url": "https://www.dwtc.com/en/events/arabian-travel-market-2027/",
         "last_verified": "2026-12-04",
         "note": "",
-        "about": "معرض للسياحة والسفر في الشرق الأوسط للمتخصصين فقط، وبيذكر الموقع الرسمي إنه بيجمع أكتر من 2000 عارض وأكتر من 40 ألف زائر. الدورة الـ34 في 2027 بشعار «Travel without boundaries».",
+        "about": "سوق السفر العربي (ATM) هو واحد من أكبر معارض السياحة في العالم وأهم موعد في أجندة دبي، وبيتقام في مركز دبي التجاري العالمي من 3 لـ6 مايو 2027 في القاعات من 1 لـ8 وقاعات الشيخ سعيد والزعبيل وترايد سنتر أرينا والجناح. المعرض للعاملين في القطاع فقط (Trade Only)، وبيجمع الوجهات السياحية وشركات الطيران والفنادق وشركات التقنية ومحترفي السياحة لإبرام الصفقات ومناقشة مستقبل القطاع. أرقام النسخة السابقة على موقع المركز: أكثر من 2800 شركة عارضة، وأكثر من 55 ألف زائر من 166 دولة، وأكثر من 200 متحدث خبير. المنظم Reed Exhibitions، والتسجيل والبرنامج من خلال موقع المركز الرسمي.",
         "image": "",
         "video": "",
         "dates_en": "3 – 6 May 2027",
@@ -3316,8 +3572,78 @@
           "UAE",
           "Dubai"
         ],
-        "about_en": "A travel and tourism trade exhibition for the Middle East, open to trade visitors only. The official website says it brings together more than 2,000 exhibitors and 40,000+ visitors. The 34th edition in 2027 has the theme \"Travel without boundaries\".",
-        "org_url": "https://www.rxglobal.com/"
+        "about_en": "The Arabian Travel Market (ATM) is one of the world's largest tourism exhibitions and a highlight of Dubai's calendar, held at Dubai World Trade Centre from 3 to 6 May 2027 across Halls 1 to 8 plus Sheikh Saeed Halls, Za'abeel Halls, the Trade Centre Arena and the Pavilion. It is trade-only and brings destinations, airlines, hotels, technology firms and tourism professionals together to do business and shape the sector's future. Figures for the previous edition on the venue's site: more than 2,800 exhibiting companies, more than 55,000 visitors from 166 countries, and more than 200 expert speakers. It is organised by Reed Exhibitions, with registration and programme details through the official venue website.",
+        "org_url": "https://www.rxglobal.com/",
+        "geo": "25.227616,55.288793",
+        "desc": "سوق السفر العربي 2027 في مركز دبي التجاري العالمي 3–6 مايو: معرض تجاري للسياحة والطيران والفنادق بمشاركة 166 دولة.",
+        "desc_en": "Arabian Travel Market 2027 at Dubai World Trade Centre, 3–6 May: a trade-only tourism, aviation and hospitality show with 166 countries.",
+        "extra_facts": [
+          [
+            "التواريخ",
+            "3 – 6 مايو 2027"
+          ],
+          [
+            "المكان",
+            "مركز دبي التجاري العالمي — القاعات 1–8 وقاعات الشيخ سعيد والزعبيل"
+          ],
+          [
+            "النوع",
+            "معرض تجاري للعاملين في القطاع فقط"
+          ],
+          [
+            "القطاع",
+            "السياحة والسفر والطيران والضيافة"
+          ],
+          [
+            "العارضون",
+            "أكثر من 2800 شركة (النسخة السابقة)"
+          ],
+          [
+            "الزوار",
+            "أكثر من 55 ألف من 166 دولة (النسخة السابقة)"
+          ],
+          [
+            "المنظم",
+            "Reed Exhibitions"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Dates",
+            "3 – 6 May 2027"
+          ],
+          [
+            "Venue",
+            "Dubai World Trade Centre — Halls 1–8 plus Sheikh Saeed and Za'abeel halls"
+          ],
+          [
+            "Type",
+            "Trade-only exhibition"
+          ],
+          [
+            "Sector",
+            "Travel, tourism, aviation and hospitality"
+          ],
+          [
+            "Exhibitors",
+            "2,800+ companies (previous edition)"
+          ],
+          [
+            "Visitors",
+            "55,000+ from 166 countries (previous edition)"
+          ],
+          [
+            "Organiser",
+            "Reed Exhibitions"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "صفحة المعرض على موقع مركز دبي التجاري العالمي",
+            "url": "https://www.dwtc.com/en/events/arabian-travel-market-2027/",
+            "label_en": "Event page on the Dubai World Trade Centre website"
+          }
+        ]
       },
       {
         "slug": "middle-east-energy-2027",
