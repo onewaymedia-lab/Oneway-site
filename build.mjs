@@ -345,7 +345,61 @@ function buildLang(lang) {
     const t = tag.replace(/\s(target|rel)="[^"]*"/gi, '');
     return t.slice(0, -1) + ` target="_blank" rel="nofollow noopener noreferrer">`;
   });
-  const w = (rel, content) => { const f = path.join(outDir, rel); fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, (typeof content === 'string' && rel.endsWith('.html')) ? optimizeImages(extLinks(lang === 'ar' ? autoLink(content, rel, (DATA.ar.d.autolinks || [])) : content)) : content); };
+  // Add a title to every <a> that has none (tooltip + SEO), built from the link's own label.
+  const unEnt = (v) => String(v == null ? '' : v)
+    .replace(/&nbsp;/g, ' ').replace(/&quot;/g, '"').replace(/&#0*39;|&#x27;/gi, "'")
+    .replace(/&lt;/g, '<').replace(/&gt;/g, '>')
+    .replace(/&#(\d+);/g, (m, d) => String.fromCharCode(+d))
+    .replace(/&amp;/g, '&');
+  const tagTxt = (h) => unEnt(String(h).replace(/<svg[\s\S]*?<\/svg>/gi, ' ').replace(/<[^>]*>/g, ' ')).replace(/\s+/g, ' ').trim();
+  const attrOf = (attrs, n) => { const x = attrs.match(new RegExp('\\s' + n + '\\s*=\\s*"([^"]*)"', 'i')); return x ? x[1] : ''; };
+  const tagEnd = (html, i) => { let q = ''; for (let k = i + 1; k < html.length; k++) { const ch = html[k]; if (q) { if (ch === q) q = ''; } else if (ch === '"' || ch === "'") q = ch; else if (ch === '>') return k; } return -1; };
+  const linkTitle = (attrs, inner) => {
+    const href = attrOf(attrs, 'href'), cls = attrOf(attrs, 'class'), aria = attrOf(attrs, 'aria-label'), hl = attrOf(attrs, 'hreflang');
+    const isEn = lang === 'en';
+    let title = '';
+    if (/ow-lang/.test(cls) && hl) title = hl === 'ar' ? (isEn ? 'Arabic version of this page' : 'النسخة العربية من هذه الصفحة') : (isEn ? 'English version of this page' : 'النسخة الإنجليزية من هذه الصفحة');
+    else if (/ow-brand/.test(cls)) title = isEn ? 'OneWay Media — home page' : 'ون واي ميديا — الصفحة الرئيسية';
+    else if (/ow-share-b/.test(cls)) { const l = tagTxt(inner) || 'X'; title = isEn ? `Share on ${l}` : `شارك على ${l}`; }
+    else if (/ow-ytlink|ow-fblink/.test(cls)) title = /drive\.google/i.test(href) ? (isEn ? 'Watch the video on Google Drive' : 'مشاهدة الفيديو على جوجل درايف') : /facebook/i.test(href) ? (isEn ? 'Watch the video on Facebook' : 'مشاهدة الفيديو على فيسبوك') : (isEn ? 'Watch the video on YouTube' : 'مشاهدة الفيديو على يوتيوب');
+    else if (/ow-pg/.test(cls) && /^\d+$/.test(tagTxt(inner))) title = isEn ? `Page ${tagTxt(inner)}` : `صفحة ${tagTxt(inner)}`;
+    if (!title) { const b = inner.match(/<b[^>]*>([\s\S]*?)<\/b>/i); if (b) title = tagTxt(b[1]); }
+    if (!title) title = tagTxt(inner);
+    if (!title && aria) title = unEnt(aria);
+    if (!title) { const im = inner.match(/<img\b[^>]*\salt\s*=\s*"([^"]*)"/i); if (im && im[1].trim()) title = unEnt(im[1]); }
+    if (!title) {
+      if (/^tel:/.test(href)) title = isEn ? 'Call us' : 'اتصال تليفوني';
+      else if (/wa\.me|whatsapp/i.test(href)) title = isEn ? 'Chat with OneWay Media on WhatsApp' : 'محادثة واتساب مع ون واي ميديا';
+      else if (/^mailto:/.test(href)) title = isEn ? 'Send us an email' : 'ابعتلنا إيميل';
+      else if (/^#/.test(href)) title = isEn ? 'Jump to section' : 'انتقال للقسم';
+      else title = isEn ? 'Link' : 'لينك';
+    }
+    if (/ow-side-soc|ow-social/.test(cls) && title) title = isEn ? `${title} — OneWay Media` : `${title} — ون واي ميديا`;
+    return title.replace(/\s+/g, ' ').trim().slice(0, 150);
+  };
+  const withTitles = (html) => {
+    const keep = [];
+    const stripped = String(html).replace(/<(script|style)\b[\s\S]*?<\/\1>/gi, (m) => { keep.push(m); return '\u0000' + (keep.length - 1) + '\u0000'; });
+    let out = '', i = 0;
+    for (;;) {
+      const j = stripped.indexOf('<a', i);
+      if (j < 0) { out += stripped.slice(i); break; }
+      const nx = stripped[j + 2] || '';
+      if (!/[\s>]/.test(nx)) { out += stripped.slice(i, j + 2); i = j + 2; continue; }
+      const te = tagEnd(stripped, j);
+      if (te < 0) { out += stripped.slice(i); break; }
+      const attrs = stripped.slice(j + 2, te);
+      out += stripped.slice(i, j);
+      if (/\stitle\s*=/i.test(attrs)) { out += stripped.slice(j, te + 1); i = te + 1; continue; }
+      const close = stripped.toLowerCase().indexOf('</a>', te);
+      if (close < 0) { out += stripped.slice(j, te + 1); i = te + 1; continue; }
+      const inner = stripped.slice(te + 1, close);
+      out += '<a' + attrs + ` title="${esc(linkTitle(attrs, inner))}">` + inner + '</a>';
+      i = close + 4;
+    }
+    return out.replace(/\u0000(\d+)\u0000/g, (m, n) => keep[+n]);
+  };
+  const w = (rel, content) => { const f = path.join(outDir, rel); fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, (typeof content === 'string' && rel.endsWith('.html')) ? withTitles(optimizeImages(extLinks(lang === 'ar' ? autoLink(content, rel, (DATA.ar.d.autolinks || [])) : content))) : content); };
   const url = (p) => P + p;
   // <title> builder: keep the title inside ~60 characters, dropping the tail phrase first and the brand last
   const clipT = (t, max = 60) => { const str = String(t || '').replace(/\s+/g, ' ').trim(); if (str.length <= max) return str; const cut = str.slice(0, max - 1); const sp = cut.lastIndexOf(' '); return (sp > max * 0.55 ? cut.slice(0, sp) : cut).replace(/[\s–\-:،,|]+$/, '') + '…'; };
@@ -954,7 +1008,7 @@ ${menuJs}
       const about = i.about && String(i.about).trim() ? i.about : aboutGen;
       const q = [[`إمتى ${i.name}؟`, i.dates], [`أين يقام ${i.name}؟`, venue], [`هل ون واي ميديا هي منظمة ${i.name}؟`, 'لا، إحنا فريق تصوير مستقل يقدر يغطي مشاركتك، وما عندناش علاقة تنظيمية بالفعالية.'], ex ? [`هل يقدر فريق ون واي ميديا يصوّر مشاركتي في ${i.name}؟`, 'يقدر، ابعتلنا أيام حضورك على واتساب ونأكد لك التصوير.'] : [`هل يقدر فريق ون واي ميديا يصوّر ${i.name}؟`, 'يقدر، ابعتلنا اسم ناديك أو اتحادك وأيام المنافسات على واتساب ونأكد لك التصوير.']];
       const cta = cf ? [`منظم أو مشارك في ${/^(مؤتمر|المؤتمر)/.test(i.name) ? i.name : 'مؤتمر ' + i.name}؟ محتاج تصوير أو بث مباشر؟`, 'احجز تغطية مؤتمرك مع ون واي ميديا. ابعتلنا اسم المؤتمر وأيامه، ونأكد لك التصوير على واتساب'] : ex ? [`عندك جناح في ${i.name}؟ محتاج تصوير؟ بث مباشر؟ تصوير فيديو؟ تصوير فوتو؟`, 'احجز تصوير جناحك مع ون واي ميديا. ابعتلنا أيام حضورك ورقم جناحك، ونأكد لك التصوير على واتساب'] : [`نادي أو اتحاد أو أكاديمية في ${i.name}؟ محتاج تصوير؟ بث مباشر؟ تصوير فيديو؟ تصوير فوتو؟`, 'احجز تصوير مشاركتك مع ون واي ميديا. ابعتلنا اسم ناديك وأيام المنافسات، ونأكد لك التصوير على واتساب'];
-      const heroSrc = i.image && fileOk(i.image) ? i.image : (ex ? (i.kind === 'g' ? '/uploads/events-hero-exhibitions.jpg' : '/uploads/events-hero-exhibitions-eg.jpg') : '/uploads/events-hero-championships.jpg'); const img = heroSrc && fileOk(heroSrc) ? `<div class="ev-hero"><img src="${esc(heroSrc)}" alt="${i.image && fileOk(i.image) ? esc(i.name) : ''}" loading="eager" decoding="async"></div>` : '';
+      const heroSrc = i.image && fileOk(i.image) ? i.image : (ex ? (i.kind === 'g' ? '/uploads/events-hero-exhibitions.jpg' : '/uploads/events-hero-exhibitions-eg.jpg') : '/uploads/events-hero-championships.jpg'); const heroAlt = i.image && fileOk(i.image) ? `${i.name} — صورة الفعالية` : (ex ? (i.kind === 'g' ? 'زوار وأجنحة عرض في معرض ومؤتمر بالخليج — صورة عامة من ون واي ميديا' : 'قاعة معارض ومؤتمرات في مصر بأجنحة عرض — صورة عامة من ون واي ميديا') : 'منافسات بطولة رياضية في مصر — صورة عامة من ون واي ميديا'); const img = heroSrc && fileOk(heroSrc) ? `<div class="ev-hero"><img src="${esc(heroSrc)}" alt="${esc(heroAlt)}" loading="eager" decoding="async"></div>` : '';
       const shUrl = `${SITE}${url(p)}`, eU = encodeURIComponent(shUrl), eT = encodeURIComponent(h1);
       const shB = [['facebook', `https://www.facebook.com/sharer/sharer.php?u=${eU}`, 'فيسبوك', '#1877f2', ''], ['x', `https://twitter.com/intent/tweet?url=${eU}&text=${eT}`, 'إكس', '#000000', ';border:1px solid #444'], ['whatsapp', `https://wa.me/?text=${encodeURIComponent(h1 + ' ' + shUrl)}`, 'واتساب', '#25d366', ''], ['telegram', `https://t.me/share/url?url=${eU}&text=${eT}`, 'تليجرام', '#26a5e4', ''], ['messenger', `fb-messenger://share?link=${eU}`, 'ماسنجر', '#0084ff', ';background:linear-gradient(45deg,#00b2ff,#0068ff)']];
       const shBox = `<div class="ow-share"><span class="ow-share-t">شارك الفعالية</span><span class="ow-share-row">${shB.map(([ic, u, nm, col, ex]) => `<a class="ow-share-b" href="${u}" target="_blank" rel="nofollow noopener noreferrer" aria-label="${nm}" title="${nm}" style="background:${col}${ex}">${SOCIAL_ICONS[ic]}</a>`).join('')}</span></div>`;
@@ -1081,7 +1135,7 @@ ${menuJs}
       const q = [[`When is ${nm}?`, i.dates_en], [`Where is ${nm} held?`, venue], [`Is OneWay Media the organizer of ${nm}?`, 'No. We are an independent coverage team that can cover your participation, and we have no organizing role in the event.'], ex ? [`Can OneWay Media cover my participation in ${nm}?`, 'Yes. Send us your attendance days on WhatsApp and we will confirm the coverage.'] : [`Can OneWay Media cover ${nm}?`, 'Yes. Send us your club or federation name and the competition days on WhatsApp and we will confirm the coverage.']];
       const cta = cf ? [`Organizing or attending ${nm}? Need filming or live streaming?`, 'Book coverage of your conference with OneWay Media. Send us the conference name and its days, and we confirm on WhatsApp'] : ex ? [`Have a booth at ${nm}? Need photo, video or live streaming?`, 'Book coverage of your booth with OneWay Media. Send us your attendance days and booth number, and we confirm on WhatsApp'] : [`A club, federation or academy at ${nm}? Need photo, video or live streaming?`, 'Book coverage of your participation with OneWay Media. Send us your club name and the competition days, and we confirm on WhatsApp'];
       const heroSrc = i.image && fileOk(i.image) ? i.image : (ex ? '/uploads/events-hero-exhibitions-en.jpg' : '/uploads/events-hero-championships-en.jpg');
-      const img = heroSrc && fileOk(heroSrc) ? `<div class="ev-hero"><img src="${esc(heroSrc)}" alt="${i.image && fileOk(i.image) ? esc(i.name_en || i.name) : ''}" loading="eager" decoding="async"></div>` : '';
+      const heroAlt = i.image && fileOk(i.image) ? `${i.name_en || i.name} — event photo` : (ex ? 'Exhibition hall with stands in Egypt — general photo by OneWay Media' : 'Sports championship in Egypt — general photo by OneWay Media'); const img = heroSrc && fileOk(heroSrc) ? `<div class="ev-hero"><img src="${esc(heroSrc)}" alt="${esc(heroAlt)}" loading="eager" decoding="async"></div>` : '';
       const shUrl = `${SITE}${url(p)}`, eU = encodeURIComponent(shUrl), eT = encodeURIComponent(h1);
       const shB = [['facebook', `https://www.facebook.com/sharer/sharer.php?u=${eU}`, 'Facebook', '#1877f2', ''], ['x', `https://twitter.com/intent/tweet?url=${eU}&text=${eT}`, 'X', '#000000', ';border:1px solid #444'], ['whatsapp', `https://wa.me/?text=${encodeURIComponent(h1 + ' ' + shUrl)}`, 'WhatsApp', '#25d366', ''], ['telegram', `https://t.me/share/url?url=${eU}&text=${eT}`, 'Telegram', '#26a5e4', ''], ['messenger', `fb-messenger://share?link=${eU}`, 'Messenger', '#0084ff', ';background:linear-gradient(45deg,#00b2ff,#0068ff)']];
       const shBox = `<div class="ow-share"><span class="ow-share-t">Share this event</span><span class="ow-share-row">${shB.map(([ic, u, n2, col, x2]) => `<a class="ow-share-b" href="${u}" target="_blank" rel="nofollow noopener noreferrer" aria-label="${n2}" title="${n2}" style="background:${col}${x2}">${SOCIAL_ICONS[ic]}</a>`).join('')}</span></div>`;
