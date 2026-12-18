@@ -138,9 +138,14 @@ for (const lang of LANGS) {
 }
 // Arabic is the single source for entry. English only overrides prose; shared data always comes from Arabic,
 // and empty English prose falls back to the Arabic text so no blanks appear.
-const SHARED = [/^hero\.eyebrow$/, /^hero\.image$/, /^about\.image$/, /^works\.\d+\.(photos|videos|type)$/, /^services\.\d+\.icon$/, /^videos\.\d+\.(url|youtube|facebook|drive)$/, /^packages\.\d+\.(price|hot)$/, /^clients$/, /^sections\./, /^socials\.\d+\.url$/, /^settings\.(articlesContactImage|mapCoords|whatsapp|phone|email|map|siteUrl)$/, /^logo\.image$/, /^favicon$/, /^seo\.shareImage$/];
+const SHARED = [/^hero\.eyebrow$/, /^hero\.image$/, /^about\.image$/, /^works\.\d+\.(videos|type)$/, /^services\.\d+\.icon$/, /^videos\.\d+\.(url|youtube|facebook|drive)$/, /^packages\.\d+\.(price|hot)$/, /^clients$/, /^sections\./, /^socials\.\d+\.url$/, /^settings\.(articlesContactImage|mapCoords|whatsapp|phone|email|map|siteUrl)$/, /^logo\.image$/, /^favicon$/, /^seo\.shareImage$/];
 const isShared = (p) => SHARED.some((r) => r.test(p));
 const mergeEn = (a, e, p = '') => {
+  // album photos: the image list is shared from Arabic, but each photo's alt is prose and comes from English
+  if (/^works\.\d+\.photos$/.test(p)) {
+    const arA = Array.isArray(a) ? a : [], enA = Array.isArray(e) ? e : [];
+    return arA.map((x, i) => (enA[i] && String(enA[i].alt || '').trim() ? { ...x, alt: enA[i].alt } : x));
+  }
   if (isShared(p)) return a;
   if (Array.isArray(a)) return a.map((x, i) => mergeEn(x, Array.isArray(e) ? e[i] : undefined, `${p}${p ? '.' : ''}${i}`));
   if (a && typeof a === 'object') { const o = {}; for (const k of Object.keys(a)) o[k] = mergeEn(a[k], e && typeof e === 'object' ? e[k] : undefined, `${p}${p ? '.' : ''}${k}`); return o; }
