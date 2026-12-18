@@ -882,3 +882,8 @@ html[data-theme="light"] .ev-card:hover b, html[data-theme="light"] .ev-card:foc
 .sb-grid .ev-sb-list a { color: var(--ow-ink); text-decoration: none; font-size: 15px; line-height: 1.55; display: block; }
 .sb-grid .ev-sb-list a:hover { color: #ff5a67; }
 .sb-grid .ev-sb-more { color: var(--ow-gold); }
+
+/* Footer columns ("عن الموقع" and "الأقسام الرئيسية"): one rule, brand red on hover in both themes.
+   The English/Arabic switch button (.ow-lang) keeps its own style. */
+.ow-foot .ow-fnav a:not(.ow-lang):hover,
+.ow-foot .ow-fnav a:not(.ow-lang):focus-visible { color: var(--ow-red, #e11d2e); }
