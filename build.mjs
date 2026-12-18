@@ -473,9 +473,9 @@ function buildLang(lang) {
   const albumCard = (x) => {
     const ph = (x.photos || []).filter((p) => p && String(p.image || '').trim());
     if (!ph.length) return `<div class="ow-album-empty"><h4 class="ow-cat">${esc(x.name)}</h4><div class="ow-tiles3">${[0, 1, 2].map(() => `<div class="ow-tile"><span>${esc(x.name)}</span><small>${esc(s.photoHere)}</small></div>`).join('')}</div></div>`;
-    const hid = ph.slice(1).map((p) => `<img data-lb="1" hidden alt="" loading="lazy" src="${esc(thumbOf(p.image))}" data-full="${esc(p.image)}" ${imgFb}>`).join('');
+    const hid = ph.slice(1).map((p) => `<img data-lb="1" hidden alt="${esc(String(p.alt || '').trim())}" loading="lazy" src="${esc(thumbOf(p.image))}" data-full="${esc(p.image)}" ${imgFb}>`).join('');
     const view = lang === 'ar' ? 'اضغط لعرض الألبوم' : 'Tap to open the album';
-    return `<figure class="ow-album ow-album-${ALBUM_LAYOUT}"><img class="ow-albumcov" role="button" tabindex="0" data-lb="1" loading="lazy" decoding="async" src="${esc(thumbOf(ph[0].image))}" data-full="${esc(ph[0].image)}" ${imgFb} alt="${esc(x.name)}${esc(s.workAlt)}">${hid}<figcaption><b>${esc(x.name)}</b><small>${phWord(ph.length)} · ${view}</small></figcaption></figure>`;
+    return `<figure class="ow-album ow-album-${ALBUM_LAYOUT}"><img class="ow-albumcov" role="button" tabindex="0" data-lb="1" loading="lazy" decoding="async" src="${esc(thumbOf(ph[0].image))}" data-full="${esc(ph[0].image)}" ${imgFb} alt="${esc(String(ph[0].alt || '').trim() || (x.name + s.workAlt))}">${hid}<figcaption><b>${esc(x.name)}</b><small>${phWord(ph.length)} · ${view}</small></figcaption></figure>`;
   };
   const liveHead = lang === 'ar' ? 'خدمة البث المباشر' : 'Live streaming service';
   const vidsHead = lang === 'ar' ? 'خدمة تصوير الفيديو' : 'Videography service';
@@ -493,8 +493,8 @@ function buildLang(lang) {
   const hasPh = (x) => (x.photos || []).some((p) => p && String(p.image || '').trim());
   const ringAlbums = albumSrc.filter(hasPh);
   const ringHint = lang === 'ar' ? 'اسحب لتحريك الصور' : 'Drag to move the photos';
-  const ringCell = (x) => { const items = (x.photos || []).filter((p) => p && String(p.image || '').trim()); const sl = []; while (sl.length < 10) { sl.push({ src: items[sl.length % items.length].image, dup: sl.length >= items.length }); } const nm = String(x.name || '').trim();
-    return `<div class="ow-ringcell"><div class="ow-ring3d" data-ring tabindex="0" role="group" aria-label="${esc(nm || ringHint)}"><div class="ow-ring-stage"><div class="ow-ring-spin">${sl.map((p) => `<button type="button" class="ow-ring-s" data-a="0"${p.dup ? ' aria-hidden="true" tabindex="-1" data-dup="1"' : ''} aria-label="${esc(nm)}"><img loading="lazy" decoding="async" draggable="false" src="${esc(thumbOf(p.src))}" data-full="${esc(p.src)}" ${imgFb} alt=""></button>`).join('')}</div></div>${nm ? `<div class="ow-ring-name">${esc(nm)}</div>` : ''}<div class="ow-ring-hint"><span aria-hidden="true">&#8249;</span> ${esc(ringHint)} <span aria-hidden="true">&#8250;</span></div></div><div class="ow-ring-src" hidden>${albumCard(x)}</div></div>`; };
+  const ringCell = (x) => { const items = (x.photos || []).filter((p) => p && String(p.image || '').trim()); const sl = []; while (sl.length < 10) { const it = items[sl.length % items.length]; sl.push({ src: it.image, alt: String(it.alt || '').trim(), dup: sl.length >= items.length }); } const nm = String(x.name || '').trim();
+    return `<div class="ow-ringcell"><div class="ow-ring3d" data-ring tabindex="0" role="group" aria-label="${esc(nm || ringHint)}"><div class="ow-ring-stage"><div class="ow-ring-spin">${sl.map((p) => `<button type="button" class="ow-ring-s" data-a="0"${p.dup ? ' aria-hidden="true" tabindex="-1" data-dup="1"' : ''} aria-label="${esc(nm)}"><img loading="lazy" decoding="async" draggable="false" src="${esc(thumbOf(p.src))}" data-full="${esc(p.src)}" ${imgFb} alt="${esc(p.alt || '')}"></button>`).join('')}</div></div>${nm ? `<div class="ow-ring-name">${esc(nm)}</div>` : ''}<div class="ow-ring-hint"><span aria-hidden="true">&#8249;</span> ${esc(ringHint)} <span aria-hidden="true">&#8250;</span></div></div><div class="ow-ring-src" hidden>${albumCard(x)}</div></div>`; };
   const ringGrid = albumSrc.filter(hasPh).map(ringCell).join('');
   const phGrid = albumSrc.filter((x) => !hasPh(x)).map(albumCard).filter(Boolean).join('');
   const ringHtml = (ringGrid ? `<div class="ow-ringgrid">${ringGrid}</div>` : '') + (phGrid ? `<div class="ow-ringgrid ow-ringgrid-ph">${phGrid}</div>` : '');
