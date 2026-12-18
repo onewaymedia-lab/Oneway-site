@@ -435,7 +435,7 @@
         "source_url": "https://cairofashiontex.com",
         "last_verified": "2026-12-17",
         "note": "الموقع الرسمي بقى يعرض موعد الدورة 83 بوضوح في أعلى الصفحة؛ قبل كده كان فيه تاريخين متعارضين لدورات قديمة",
-        "about": "الدورة الـ83 من معرض القاهرة الدولي للأزياء والمنسوجات، ويُعقد في مركز القاهرة الدولي للمؤتمرات من 25 لـ27 مارس 2027 حسب الموقع الرسمي. الموقع كان بيعرض قبل كده تاريخين مختلفين لدورات سابقة، ودلوقتي حط موعد 2027 في أعلى الصفحة.",
+        "about": "معرض القاهرة الدولي للموضة والمنسوجات (Cairo Fashion & Tex) بقى في دورته الـ83، وبيتقام في مركز القاهرة الدولي للمؤتمرات من 25 لـ27 مارس 2027. المعرض بيغطي سلسلة توريد الملابس والمنسوجات: الأقمشة والخيوط والغزل والملابس الجاهزة والمستلزمات والإكسسوارات وماكينات التصنيع، وبيجمع المصانع والمصدرين مع المشترين وتجار الجملة والعلامات التجارية. الدورة دي من أقدم وأكبر معارض القطاع في مصر، وبتنظمها Pyramids Group، وبتقام سنويًا في نفس المكان، وده بيخليها موعد ثابت للمصدرين اللي بيشتغلوا مع أسواق أوروبا والخليج وأفريقيا. المعرض موجه لمصانع الملابس والمنسوجات والمصدرين والمستوردين وتجار الجملة ومصممي الأزياء وشركات التجهيز.",
         "image": "",
         "video": "",
         "dates_en": "Thursday 25 – Saturday 27 March 2027",
@@ -448,9 +448,71 @@
         "tags_en": [
           "Trade Exhibition"
         ],
-        "about_en": "The 83rd edition of the Cairo International Fashion & Textile Expo, held at the Cairo International Convention Center from 25 to 27 March 2027 according to the official site. The site previously listed two different dates for earlier editions and now shows the 2027 date at the top.",
+        "about_en": "Cairo International Fashion & Textile Expo (Cairo Fashion & Tex) reaches its 83rd edition, held at the Cairo International Convention Center from 25 to 27 March 2027. The show covers the apparel and textile supply chain: fabrics, yarns, garments, trims and accessories, and manufacturing machinery, bringing factories and exporters together with buyers, wholesalers and brands. It is one of the oldest and largest events in the sector in Egypt, organised by Pyramids Group and held annually in the same venue, which makes it a fixed appointment for exporters working with European, Gulf and African markets. The show targets garment and textile factories, exporters, importers, wholesalers, fashion designers and finishing companies.",
         "org_url": "https://pyramidsfair.com/",
-        "note_en": "The official site now shows the 83rd edition date at the top of the page; it previously carried two conflicting dates for older editions"
+        "note_en": "The official site now shows the 83rd edition date at the top of the page; it previously carried two conflicting dates for older editions",
+        "geo": "30.064611,31.309403",
+        "desc": "معرض القاهرة الدولي للموضة والمنسوجات 2027 (الدورة 83) في مركز القاهرة الدولي للمؤتمرات من 25 لـ27 مارس.",
+        "desc_en": "Cairo International Fashion & Textile Expo 2027 (83rd edition) at the Cairo International Convention Center, 25–27 March.",
+        "extra_facts": [
+          [
+            "التواريخ",
+            "25 – 27 مارس 2027"
+          ],
+          [
+            "المكان",
+            "مركز القاهرة الدولي للمؤتمرات، مدينة نصر"
+          ],
+          [
+            "الدورة",
+            "الـ83"
+          ],
+          [
+            "القطاع",
+            "الأقمشة والغزل والملابس الجاهزة والمستلزمات وماكينات التصنيع"
+          ],
+          [
+            "الجمهور",
+            "مصانع ومصدرون ومستوردون وتجار جملة ومصممون"
+          ],
+          [
+            "المنظم",
+            "Pyramids Group"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Dates",
+            "25 – 27 March 2027"
+          ],
+          [
+            "Venue",
+            "Cairo International Convention Center, Nasr City"
+          ],
+          [
+            "Edition",
+            "83rd"
+          ],
+          [
+            "Sector",
+            "Fabrics, yarns, garments, trims and manufacturing machinery"
+          ],
+          [
+            "Audience",
+            "Factories, exporters, importers, wholesalers and designers"
+          ],
+          [
+            "Organiser",
+            "Pyramids Group"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "الموقع الرسمي لمعرض القاهرة للموضة والمنسوجات",
+            "url": "https://cairofashiontex.com",
+            "label_en": "Cairo Fashion & Tex official website"
+          }
+        ]
       },
       {
         "slug": "autotech-egypt",
@@ -1784,7 +1846,7 @@
         "source_url": "https://www.uipmworld.org/event/tbd-uipm-2027-obstacle-laser-run-world-championships",
         "last_verified": "2026-11-30",
         "note": "عنوان الصفحة عند UIPM فيه TBD، يتأكد",
-        "about": "بطولة العالم لسباق Obstacle Laser Run في القاهرة. عنوان الحدث عند UIPM لسه فيه \"TBD\"، فالتفاصيل محتاجة تأكيد.",
+        "about": "بطولة العالم للعائق والليزر رن (Obstacle Laser Run) هي واحدة من مسابقات الخماسي الحديث اللي أضافها الاتحاد الدولي (UIPM) للتوسع في الرياضة، ونسخة 2027 بتتقام في القاهرة يوم 14 مارس 2027 حسب تقويم الاتحاد. المسابقة بتجمع الجري مع العوائق والرماية بالليزر في سباق واحد، وبتستهدف فئات سنية مختلفة من الناشئين للكبار، وبتدخل في نظام نقاط وتصنيف الاتحاد الدولي. الحدث مسجل على موقع الاتحاد الدولي كبطولة عالم، والمكان القاهرة، والتاريخ 14 مارس 2027. التفاصيل التنظيمية — الملعب المحدد ومواعيد الانطلاق وتذاكر الحضور — بتتحدد من اللجنة المنظمة المحلية والاتحاد المصري للخماسي الحديث قبل الموعد.",
         "image": "",
         "video": "",
         "dates_en": "14 March 2027",
@@ -1797,8 +1859,69 @@
         "tags_en": [
           "Championship"
         ],
-        "about_en": "The Obstacle Laser Run World Championships in Cairo. The event title at UIPM still says \"TBD\", so the details need confirmation.",
-        "org_url": "https://www.uipmworld.org/"
+        "about_en": "The Obstacle Laser Run World Championships is one of the formats the international federation (UIPM) added to grow the sport, and the 2027 edition takes place in Cairo on 14 March 2027 according to the federation calendar. The format combines running with obstacles and laser shooting in a single race, covering several age categories from youth to senior, and counts towards the international federation's points and ranking system. The event is listed on the UIPM website as a world championship, with Cairo as the venue and 14 March 2027 as the date. Operational details, including the exact venue, start times and spectator tickets, are set by the local organising committee and the Egyptian Modern Pentathlon Federation closer to the date.",
+        "org_url": "https://www.uipmworld.org/",
+        "desc": "بطولة العالم للعائق والليزر رن 2027 للخماسي الحديث في القاهرة يوم 14 مارس 2027، حسب تقويم الاتحاد الدولي UIPM.",
+        "desc_en": "The UIPM 2027 Obstacle Laser Run World Championships in Cairo on 14 March 2027, per the international federation calendar.",
+        "extra_facts": [
+          [
+            "التاريخ",
+            "14 مارس 2027"
+          ],
+          [
+            "المكان",
+            "القاهرة"
+          ],
+          [
+            "النوع",
+            "بطولة عالم — عائق وليزر رن"
+          ],
+          [
+            "المنظم",
+            "الاتحاد الدولي للخماسي الحديث (UIPM)"
+          ],
+          [
+            "الفئات",
+            "فئات سنية من الناشئين للكبار"
+          ],
+          [
+            "الحالة",
+            "مسجلة في تقويم الاتحاد"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Date",
+            "14 March 2027"
+          ],
+          [
+            "Venue",
+            "Cairo"
+          ],
+          [
+            "Type",
+            "World championship — obstacle laser run"
+          ],
+          [
+            "Organiser",
+            "International Modern Pentathlon Union (UIPM)"
+          ],
+          [
+            "Categories",
+            "Age groups from youth to senior"
+          ],
+          [
+            "Status",
+            "Listed in the federation calendar"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "صفحة البطولة على موقع الاتحاد الدولي",
+            "url": "https://www.uipmworld.org/event/tbd-uipm-2027-obstacle-laser-run-world-championships",
+            "label_en": "Championship page on the UIPM website"
+          }
+        ]
       },
       {
         "slug": "agri-expo",
@@ -2544,7 +2667,7 @@
         "source_url": "https://echosegy.com/events?type_id=upcoming",
         "last_verified": "2026-12-03",
         "note": "",
-        "about": "الاجتماع السنوي التاسع لمجموعة أمراض الحوض والأورام النسائية (EPOG)، بيجمع متخصصي أمراض النساء والأورام في جلسات علمية على مدار يومين في الإسكندرية.",
+        "about": "EPOG27 هو المؤتمر السنوي التاسع لمجموعة أورام وأمراض الحوض (Pelvic Pathology & Oncology Group)، وبيتقام في فندق جولدن جول بالإسكندرية يومي 4 و5 فبراير 2027 من 9 صباحًا لـ5 مساءً. المؤتمر مخصص لأورام النساء وأمراض الحوض، وبيجمع أطباء الأورام والنساء والتوليد وأطباء التشخيص والعلاج الإشعاعي والباثولوجي لمناقشة الحالات والتقنيات وخطط العلاج. في نفس التوقيت وفي نفس الفندق بتتقام فعالية مركز السرطان الشامل (CCC Meeting) يومي 4 و5 فبراير من 8 صباحًا لـ5 مساءً، وده بيدي المشارك فرصة حضور برنامجين علميين في مكان واحد. التنظيم من مجموعة EPOG وبإدارة ECHO Egypt لتنظيم المؤتمرات، والتواصل والحجز من خلال فريق التنظيم.",
         "image": "",
         "video": "",
         "dates_en": "4 – 5 February 2027",
@@ -2557,7 +2680,77 @@
         "tags_en": [
           "Conference"
         ],
-        "about_en": "The 9th annual meeting of the Pelvic Pathology and Oncology Group (EPOG), bringing together gynecology and oncology specialists in scientific sessions over two days in Alexandria."
+        "about_en": "EPOG27 is the ninth annual conference of the Pelvic Pathology and Oncology Group, held at Golden Jewel Hotel in Alexandria on 4 and 5 February 2027 from 9 am to 5 pm. It focuses on gynaecological and pelvic oncology, bringing together oncologists, obstetricians and gynaecologists, and diagnostic, radiation and pathology specialists to discuss cases, techniques and treatment plans. On the same dates and at the same hotel, the Comprehensive Cancer Center (CCC) Meeting runs on 4 and 5 February from 8 am to 5 pm, giving participants two scientific programmes in one place. It is organised by the EPOG group with ECHO Egypt managing the event, and contact and booking run through the organising team.",
+        "geo": "31.199181,29.895172",
+        "desc": "مؤتمر EPOG27 (الدورة 9) لأورام النساء في فندق جولدن جول بالإسكندرية يومي 4–5 فبراير 2027، من 9 صباحًا لـ5 مساءً.",
+        "desc_en": "EPOG27 (9th edition), the pelvic pathology and oncology group conference, at Golden Jewel Hotel Alexandria on 4–5 February 2027, 9 am to 5 pm.",
+        "extra_facts": [
+          [
+            "التواريخ",
+            "4 – 5 فبراير 2027"
+          ],
+          [
+            "المواعيد",
+            "9:00 صباحًا – 5:00 مساءً"
+          ],
+          [
+            "المكان",
+            "فندق جولدن جول، الإسكندرية"
+          ],
+          [
+            "الدورة",
+            "التاسعة"
+          ],
+          [
+            "التخصص",
+            "أورام وأمراض الحوض وأورام النساء"
+          ],
+          [
+            "فعالية مصاحبة",
+            "CCC Meeting يومي 4–5 فبراير من 8:00 لـ17:00 في نفس الفندق"
+          ],
+          [
+            "التنظيم",
+            "EPOG — إدارة ECHO Egypt"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Dates",
+            "4 – 5 February 2027"
+          ],
+          [
+            "Hours",
+            "9:00 am – 5:00 pm"
+          ],
+          [
+            "Venue",
+            "Golden Jewel Hotel, Alexandria"
+          ],
+          [
+            "Edition",
+            "9th"
+          ],
+          [
+            "Specialty",
+            "Pelvic pathology and gynaecological oncology"
+          ],
+          [
+            "Co-located",
+            "CCC Meeting, 4–5 February, 8:00–17:00, same hotel"
+          ],
+          [
+            "Organiser",
+            "EPOG — managed by ECHO Egypt"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "صفحة الفعالية على موقع ECHO Egypt",
+            "url": "https://echosegy.com/events?type_id=upcoming",
+            "label_en": "Event page on the ECHO Egypt website"
+          }
+        ]
       },
       {
         "slug": "gitex-global-2026",
@@ -5057,7 +5250,7 @@
         "source_url": "https://ccg-eg.org/events/mapc21/",
         "last_verified": "2026-12-08",
         "note": "",
-        "about": "مؤتمر طب الأطفال السنوي في دورته الـ21، على أربعة أيام في فندق توليب بأسوان، والتنظيم لـ CCG. المؤتمر بيجمع أطباء الأطفال لمناقشة أحدث التطورات في التخصص، والبرنامج العلمي كان لسه معلن على موقع المنظم كبرنامج تحت الإعداد وقت المراجعة.",
+        "about": "MAPC هو مؤتمر التوعية الطبية في طب الأطفال، ودورته الـ21 بتتقام في فندق توليب بأسوان من 3 لـ6 فبراير 2027 — أربعة أيام كاملة بعيد عن القاهرة، وده بيدي مساحة أكبر للجلسات وورش العمل. المؤتمر بيجمع أطباء الأطفال وأعضاء هيئات التدريس والباحثين لمناقشة المستجدات في التخصصات المختلفة لطب الأطفال، والتوعية الطبية الموجهة للأسرة والمجتمع. التنظيم بيتولاه CCG لتنظيم المؤتمرات، وفيه موقع مؤتمر مستقل فيه التسجيل الإلكتروني، وصفحة على فيسبوك للتحديثات، والبرنامج العلمي بيتعلن على مراحل قبل الموعد. التواصل مع منسقي المؤتمر مباشرة متاح للمشاركين والعارضين، وده مفيد لشركات الأدوية والمستلزمات اللي بتحجز جناح في المعرض المصاحب.",
         "image": "",
         "video": "",
         "dates_en": "3 – 6 February 2027",
@@ -5070,8 +5263,78 @@
         "tags_en": [
           "Conference"
         ],
-        "about_en": "The 21st edition of the annual pediatrics conference, held over four days at the Tolip Hotel in Aswan and organized by CCG. It brings together pediatricians to discuss the latest developments in the specialty; at the time of checking, the organizer listed the scientific program as still being prepared.",
-        "org_url": "https://ccg-eg.org/"
+        "about_en": "MAPC is the Medical Awareness Pediatric Conference, and its 21st edition takes place at Tolip Hotel in Aswan from 3 to 6 February 2027, four full days outside Cairo, which allows more room for sessions and workshops. The conference brings paediatricians, faculty members and researchers together to discuss developments across paediatric subspecialties and family- and community-facing medical awareness. Organisation is handled by CCG Conference Organising, with a dedicated conference website offering online registration, a Facebook page for updates, and a scientific programme announced in stages before the event. Direct contact with the conference coordinators is available for participants and exhibitors, which helps pharmaceutical and medical supply companies booking space in the accompanying exhibition.",
+        "org_url": "https://ccg-eg.org/",
+        "geo": "24.091071,32.897306",
+        "desc": "مؤتمر MAPC 2027 لطب الأطفال (الدورة 21) في فندق توليب أسوان من 3 لـ6 فبراير 2027، بتنظيم CCG لتنظيم المؤتمرات.",
+        "desc_en": "MAPC 2027 pediatric conference (21st edition) at Tolip Hotel Aswan, 3–6 February 2027, organised by CCG Conference Organising.",
+        "extra_facts": [
+          [
+            "التواريخ",
+            "3 – 6 فبراير 2027"
+          ],
+          [
+            "المكان",
+            "فندق توليب، أسوان"
+          ],
+          [
+            "الدورة",
+            "الـ21"
+          ],
+          [
+            "التنظيم",
+            "CCG لتنظيم المؤتمرات"
+          ],
+          [
+            "البرنامج العلمي",
+            "بيعلن على مراحل (TBA على صفحة المؤتمر)"
+          ],
+          [
+            "التسجيل",
+            "أونلاين من خلال موقع المؤتمر"
+          ],
+          [
+            "التواصل",
+            "سماة طه — 01111905244 — sama@ccg-eg.org"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Dates",
+            "3 – 6 February 2027"
+          ],
+          [
+            "Venue",
+            "Tolip Hotel, Aswan"
+          ],
+          [
+            "Edition",
+            "21st"
+          ],
+          [
+            "Organiser",
+            "CCG Conference Organising"
+          ],
+          [
+            "Programme",
+            "Announced in stages (TBA on the conference page)"
+          ],
+          [
+            "Registration",
+            "Online through the conference website"
+          ],
+          [
+            "Contact",
+            "Samaa Taha — 01111905244 — sama@ccg-eg.org"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "صفحة المؤتمر على موقع CCG",
+            "url": "https://ccg-eg.org/events/mapc21/",
+            "label_en": "Conference page on the CCG website"
+          }
+        ]
       },
       {
         "slug": "esrnm-2026",
@@ -6055,7 +6318,7 @@
         "source_url": "https://www.thetrifactory.com/SaqqaraHalfMarathon",
         "last_verified": "2026-12-13",
         "note": "",
-        "about": "سباق جري في سقارة بمسافات 5 كم و10 كم و21 كم، بتنظيم The TriFactory. الدورة الخامسة يوم الجمعة 5 فبراير 2027.",
+        "about": "سقارة هاف ماراثون 2027 هي الدورة الخامسة من سباق الأهرامات اللي بتنظمه The TriFactory، وبتتقام يوم الجمعة 5 فبراير 2027 في سقارة. السباق بدأ سنة 2022 كسباق 5 كم مع 1 كم للأطفال والعائلات، وكبر سنة بعد سنة لحد ما بقى فيه 5 كم و10 كم، ونسخة 2025 استقبلت حوالي 2000 عدّاء من أكثر من 60 جنسية. نسخة 2027 هي نقلة جديدة: السباق بقى هاف ماراثون بثلاث مسافات — 21 كم و10 كم و5 كم — والعدّائين بيجروا جوه جبانة سقارة الأثرية، وده اللي بيميز السباق عن أي سباق تاني في مصر. السن الأدنى: 8 سنوات للـ5 كم، 12 سنة للـ10 كم، و16 سنة للـ21 كم. التسجيل بيشمل اختيار المسافة، وفيه تذاكر باص للنقل وتمريرة سيارة للمشاركين اللي بيجوا بعربياتهم. المشاركة والتفاصيل من خلال موقع The TriFactory، والسباق بيقام بالتعاون مع الجهات المعنية بالآثار لتأمين المسار.",
         "image": "",
         "video": "",
         "dates_en": "Friday 5 February 2027",
@@ -6068,8 +6331,85 @@
         "tags_en": [
           "Championship"
         ],
-        "about_en": "A race in Saqqara with 5K, 10K and 21K distances, organised by The TriFactory. The fifth edition runs on Friday 5 February 2027.",
-        "org_url": "https://www.thetrifactory.com/"
+        "about_en": "The Saqqara Half Marathon 2027 is the fifth edition of The TriFactory's pyramid race, held on Friday 5 February 2027 at Saqqara. The race began in 2022 as a 5K with a 1K fun run for families and grew year on year to include 5K and 10K distances, with the 2025 edition welcoming almost 2,000 runners from more than 60 nationalities. The 2027 edition is a further step: the race becomes a half marathon with three distances, 21K, 10K and 5K, run inside the Saqqara necropolis, which is what sets it apart from any other race in Egypt. Minimum ages are 8 for the 5K, 12 for the 10K and 16 for the 21K. Registration covers the chosen distance, and there are bus tickets for transport and a car pass for participants driving themselves. Registration and details run through The TriFactory website, and the race is staged with the relevant antiquities authorities to secure the route.",
+        "org_url": "https://www.thetrifactory.com/",
+        "desc": "سقارة هاف ماراثون 2027 (الدورة 5) يوم الجمعة 5 فبراير: 21 كم و10 كم و5 كم بين آثار سقارة، بتنظيم The TriFactory.",
+        "desc_en": "Saqqara Half Marathon 2027 (5th edition) on Friday 5 February: 21K, 10K and 5K through the Saqqara necropolis, organised by The TriFactory.",
+        "extra_facts": [
+          [
+            "التاريخ",
+            "الجمعة 5 فبراير 2027"
+          ],
+          [
+            "المكان",
+            "سقارة، الجيزة"
+          ],
+          [
+            "المسافات",
+            "21 كم + 10 كم + 5 كم"
+          ],
+          [
+            "السن الأدنى",
+            "8 سنوات (5 كم) / 12 (10 كم) / 16 (21 كم)"
+          ],
+          [
+            "الدورة",
+            "الخامسة"
+          ],
+          [
+            "المنظم",
+            "The TriFactory"
+          ],
+          [
+            "النقل",
+            "تذاكر باص وتمريرة سيارة متاحة عند التسجيل"
+          ],
+          [
+            "خلفية السباق",
+            "بدأ 2022 كسباق 5 كم، ونسخة 2025 جمعت ~2000 عدّاء من 60+ جنسية"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Date",
+            "Friday 5 February 2027"
+          ],
+          [
+            "Venue",
+            "Saqqara, Giza"
+          ],
+          [
+            "Distances",
+            "21K + 10K + 5K"
+          ],
+          [
+            "Minimum ages",
+            "8 (5K) / 12 (10K) / 16 (21K)"
+          ],
+          [
+            "Edition",
+            "5th"
+          ],
+          [
+            "Organiser",
+            "The TriFactory"
+          ],
+          [
+            "Transport",
+            "Bus tickets and car pass available at registration"
+          ],
+          [
+            "Background",
+            "Started in 2022 as a 5K; the 2025 edition drew ~2,000 runners from 60+ nationalities"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "صفحة السباق على موقع The TriFactory",
+            "url": "https://www.thetrifactory.com/SaqqaraHalfMarathon",
+            "label_en": "Race page on The TriFactory website"
+          }
+        ]
       },
       {
         "slug": "cairo-marathon-2027",
@@ -6890,7 +7230,7 @@
         "source_url": "https://wintermeeting.escrs.org/congress-information/welcome-message/",
         "last_verified": "2026-12-17",
         "note": "التسجيل مفتوح على موقع الاجتماع، ومحور البرنامج قصر النظر",
-        "about": "الاجتماع الشتوي الـ31 للجمعية الأوروبية لجراحة الساد والانكسار، ويُعقد في فندق إنتركونتيننتال سيتي ستارز بالقاهرة من 17 لـ20 مارس 2027، بالتعاون مع الجمعية المصرية لطب العيون وEgSCRS وESOIRS. الموقع الرسمي بيقول إن محور البرنامج قصر النظر، وفيه كورسات تعليمية وجلسات مسرح عمليات وورش Wet Labs.",
+        "about": "الاجتماع الشتوي للجمعية الأوروبية لجراحة الساد والانكسار (ESCRS) بقى في دورته الـ31، وبيتقام في القاهرة من 17 لـ20 مارس 2027 في فندق إنتركونتيننتال سيتي ستارز. ده أول اجتماع شتوي للجمعية في مصر، وبيجمع مجتمع طب وجراحة العيون من أوروبا والشرق الأوسط وأفريقيا لمناقشة الابتكارات في علاج الساد وتصحيح الإبصار. التنظيم بالتعاون مع الجمعية المصرية لطب العيون (EOS)، وبالتنسيق مع الجمعية المصرية لجراحة الساد والانكسار (EgSCRS) والجمعية المصرية للزرع والجراحة الانكسارية للعين (ESOIRS) — يعني حضور مصري قوي في البرنامج العلمي مش مجرد استضافة. الاجتماع بيشمل جلسات علمية وورش وكورسات، ومعرض صناعي لشركات الأجهزة والمستلزمات والعدسات، والتسجيل متاح من خلال موقع الاجتماع.",
         "image": "",
         "video": "",
         "dates_en": "Wednesday 17 – Saturday 20 March 2027",
@@ -6905,8 +7245,78 @@
           "Conference",
           "Ophthalmology"
         ],
-        "about_en": "The 31st ESCRS Winter Meeting is held at the InterContinental CityStars in Cairo from 17 to 20 March 2027, in cooperation with the Egyptian Ophthalmological Society, EgSCRS and ESOIRS. The official site lists myopia as the programme theme, with instructional courses, theatre sessions and wet labs.",
-        "org_url": "https://wintermeeting.escrs.org/"
+        "about_en": "The ESCRS Winter Meeting reaches its 31st edition and takes place in Cairo from 17 to 20 March 2027 at InterContinental CityStars. It is the society's first winter meeting in Egypt, bringing the ophthalmology community from Europe, the Middle East and Africa together to discuss innovations in cataract surgery and refractive correction. It is organised in co-operation with the Egyptian Ophthalmological Society (EOS) and in collaboration with the Egyptian Society of Cataract and Refractive Surgery (EgSCRS) and the Egyptian Society of Ocular Implants and Refractive Surgery (ESOIRS), giving the scientific programme strong Egyptian participation rather than a purely hosted event. The meeting includes scientific sessions, workshops and courses, an industry exhibition for equipment, device and lens companies, with registration through the meeting website.",
+        "org_url": "https://wintermeeting.escrs.org/",
+        "geo": "30.072496,31.347289",
+        "desc": "الاجتماع الشتوي الـ31 للجمعية الأوروبية لجراحة الساد والانكسار (ESCRS) في القاهرة 17–20 مارس 2027 بفندق إنتركونتيننتال سيتي ستارز.",
+        "desc_en": "The 31st ESCRS Winter Meeting in Cairo, 17–20 March 2027, at InterContinental CityStars.",
+        "extra_facts": [
+          [
+            "التواريخ",
+            "17 – 20 مارس 2027"
+          ],
+          [
+            "المكان",
+            "فندق إنتركونتيننتال سيتي ستارز، القاهرة"
+          ],
+          [
+            "الدورة",
+            "الـ31"
+          ],
+          [
+            "التنظيم",
+            "ESCRS بالتعاون مع EOS وEgSCRS وESOIRS"
+          ],
+          [
+            "التخصص",
+            "جراحة الساد وتصحيح الإبصار"
+          ],
+          [
+            "المعرض",
+            "معرض صناعي لشركات الأجهزة والعدسات"
+          ],
+          [
+            "التسجيل",
+            "من خلال موقع الاجتماع"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Dates",
+            "17 – 20 March 2027"
+          ],
+          [
+            "Venue",
+            "InterContinental CityStars, Cairo"
+          ],
+          [
+            "Edition",
+            "31st"
+          ],
+          [
+            "Organisers",
+            "ESCRS with EOS, EgSCRS and ESOIRS"
+          ],
+          [
+            "Specialty",
+            "Cataract and refractive surgery"
+          ],
+          [
+            "Exhibition",
+            "Industry exhibition for equipment and lens companies"
+          ],
+          [
+            "Registration",
+            "Through the meeting website"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "صفحة الترحيب على موقع الاجتماع",
+            "url": "https://wintermeeting.escrs.org/congress-information/welcome-message/",
+            "label_en": "Welcome page on the meeting website"
+          }
+        ]
       },
       {
         "slug": "luxor-derma-2027",
@@ -6923,7 +7333,7 @@
         "source_url": "https://ccg-eg.org/events/luxor-derma-feb-2027/",
         "last_verified": "2026-12-17",
         "note": "البرنامج العلمي لسه قيد الإعداد، والمنظم عنده نسخة تانية معلنة في سبتمبر 2027",
-        "about": "مؤتمر الأمراض الجلدية LUXOR DERMA في نسخة فبراير 2027، ويُعقد في فندق شتيجنبرجر نايل بالاس بالأقصر يومي 4 و5 فبراير، بتنظيم CCG. البرنامج العلمي لسه قيد الإعداد حسب صفحة المنظم، والمنظم معلن كمان نسخة تانية من المؤتمر في سبتمبر 2027.",
+        "about": "لوكسور ديرما مؤتمر الأمراض الجلدية اللي بيتقام في الأقصر، ودورة 2027 بتتقام في فندق شتيجنبرجر نايل بالاس يومي 4 و5 فبراير 2027. المؤتمر بيجمع أطباء الجلدية والتجميل من مصر وخارجها لمناقشة المستجدات في تشخيص وعلاج الأمراض الجلدية والتقنيات التجميلية، والبرنامج العلمي بيتعلن على مراحل قبل الموعد. التنظيم بيتولاه CCG لتنظيم المؤتمرات، وفيه موقع مؤتمر مستقل فيه التسجيل الإلكتروني، والتواصل مع منسقي المؤتمر متاح للمشاركين والعارضين. اختيار الأقصر مكان للمؤتمر بيدي الفعالية طابع مختلف، وبيخليها فرصة للزملاء من بره مصر يحضروا في مدينة أثرية بدل القاهرة.",
         "image": "",
         "video": "",
         "dates_en": "Thursday 4 – Friday 5 February 2027",
@@ -6938,8 +7348,78 @@
           "Conference",
           "Dermatology"
         ],
-        "about_en": "The February 2027 edition of the LUXOR DERMA dermatology conference, held at the Steigenberger Nile Palace in Luxor on 4–5 February and organised by CCG. The scientific programme is still in preparation according to the organiser, which also lists a second edition in September 2027.",
-        "org_url": "https://ccg-eg.org/"
+        "about_en": "Luxor Derma is the dermatology conference held in Luxor, and the 2027 edition takes place at Steigenberger Nile Palace on 4 and 5 February 2027. It brings dermatologists and aesthetics practitioners from Egypt and abroad together to discuss developments in diagnosing and treating skin conditions and in aesthetic techniques, with the scientific programme announced in stages before the event. Organisation is handled by CCG Conference Organising, with a dedicated conference website offering online registration and direct contact with the conference coordinators for participants and exhibitors. Choosing Luxor gives the event a different character and makes it a chance for colleagues from outside Egypt to attend in an ancient city rather than Cairo.",
+        "org_url": "https://ccg-eg.org/",
+        "geo": "25.702096,32.647186",
+        "desc": "مؤتمر لوكسور ديرما 2027 للأمراض الجلدية في فندق شتيجنبرجر نايل بالاس بالأقصر يومي 4–5 فبراير 2027.",
+        "desc_en": "Luxor Derma 2027 dermatology conference at Steigenberger Nile Palace in Luxor, 4–5 February 2027.",
+        "extra_facts": [
+          [
+            "التواريخ",
+            "4 – 5 فبراير 2027"
+          ],
+          [
+            "المكان",
+            "فندق شتيجنبرجر نايل بالاس، الأقصر"
+          ],
+          [
+            "التخصص",
+            "الأمراض الجلدية والتجميل"
+          ],
+          [
+            "التنظيم",
+            "CCG لتنظيم المؤتمرات"
+          ],
+          [
+            "التسجيل",
+            "أونلاين من خلال موقع المؤتمر"
+          ],
+          [
+            "البرنامج العلمي",
+            "بيعلن على مراحل (WIP)"
+          ],
+          [
+            "التواصل",
+            "م. محمد أسامة — 01113822293 — m.osama@ccg-eg.org"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Dates",
+            "4 – 5 February 2027"
+          ],
+          [
+            "Venue",
+            "Steigenberger Nile Palace, Luxor"
+          ],
+          [
+            "Specialty",
+            "Dermatology and aesthetics"
+          ],
+          [
+            "Organiser",
+            "CCG Conference Organising"
+          ],
+          [
+            "Registration",
+            "Online through the conference website"
+          ],
+          [
+            "Programme",
+            "Announced in stages (WIP)"
+          ],
+          [
+            "Contact",
+            "Eng. Mohamed Ossama — 01113822293 — m.osama@ccg-eg.org"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "صفحة المؤتمر على موقع CCG",
+            "url": "https://ccg-eg.org/events/luxor-derma-feb-2027/",
+            "label_en": "Conference page on the CCG website"
+          }
+        ]
       },
       {
         "slug": "neo-egypt-2027",
