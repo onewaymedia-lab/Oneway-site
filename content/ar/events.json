@@ -5766,17 +5766,17 @@
         "type": "champ",
         "dates": "الجمعة 20 أغسطس – الجمعة 3 سبتمبر 2027",
         "date_status": "confirmed",
-        "venue": "القاهرة (الملاعب والصالات لسه ما اتعلنتش)",
+        "venue": "القاهرة — 15 منشأة رياضية في 6 محافظات (أسماء الملاعب لسه ما اتعلنتش)",
         "org": "وزارة الشباب والرياضة المصرية واللجنة العليا المنظمة",
         "source_label": "بيان وزارة الشباب والرياضة عن اجتماع اللجنة العليا",
         "source_url": "https://www.emys.gov.eg/en/news/Egyptian-Prime-Minister-Chairs-Supreme-Committee-Meeting-for-14th-African-Games-Cairo-2027",
-        "last_verified": "2026-12-17",
-        "note": "15 يوم من المنافسات، حوالي 10 آلاف لاعب من 50 دولة، 40 رياضة أولمبية وغير أولمبية وبارالمبية؛ الملاعب لسه ما اتعلنتش",
-        "about": "الدورة الـ14 للألعاب الأفريقية، وبتستضيفها القاهرة من 20 أغسطس لـ3 سبتمبر 2027 على مدى 15 يوم. وزارة الشباب والرياضة أعلنت إن الدورة هتجمع حوالي 10 آلاف لاعب من 50 دولة في 40 رياضة أولمبية وغير أولمبية وبارالمبية، وإنها أكبر حدث متعدد الرياضات تستضيفه مصر من 1991. الملاعب والصالات لسه ما اتعلنتش.",
+        "last_verified": "2026-12-18",
+        "note": "15 يوم من المنافسات، حوالي 10 آلاف لاعب من 50 دولة، 40 رياضة أولمبية وغير أولمبية وبارالمبية، من بينها ألعاب مؤهلة لأولمبياد 2028؛ المنافسات على 15 منشأة رياضية في 6 محافظات وقريتين رياضيتين وبمشاركة حوالي 2000 متطوع؛ الشعار والتميمة الرسمية «نور» اتعلنوا في 15 ديسمبر 2026؛ أسماء الملاعب لسه ما اتعلنتش",
+        "about": "الدورة الـ14 للألعاب الأفريقية، وبتستضيفها القاهرة من 20 أغسطس لـ3 سبتمبر 2027 على مدى 15 يوم. وزارة الشباب والرياضة أعلنت إن الدورة هتجمع حوالي 10 آلاف لاعب من 50 دولة في 40 رياضة أولمبية وغير أولمبية وبارالمبية، من بينها ألعاب مؤهلة لأولمبياد لوس أنجلوس 2028، وإنها أكبر حدث متعدد الرياضات تستضيفه مصر من 1991. وفي 15 ديسمبر 2026 أعلن رئيس الوزراء الشعار والتميمة الرسمية للدورة باسم «نور» في العاصمة الإدارية الجديدة، وأعلنت الوزارة إن المنافسات هتقام على 15 منشأة رياضية موزعة على 6 محافظات، بالإضافة لقريتين رياضيتين وبمشاركة حوالي 2000 متطوع. أسماء الملاعب والصالات لسه ما اتعلنتش.",
         "image": "",
         "video": "",
         "dates_en": "Friday 20 August – Friday 3 September 2027",
-        "venue_en": "Cairo (venues not announced yet)",
+        "venue_en": "Cairo — 15 sports facilities across 6 governorates (venues not named yet)",
         "org_en": "Egyptian Ministry of Youth and Sports and the supreme organising committee",
         "source_label_en": "Ministry of Youth and Sports statement on the organising committee meeting",
         "tags": [
@@ -5787,8 +5787,15 @@
           "Championship",
           "African Games"
         ],
-        "about_en": "The 14th African Games, hosted by Cairo from 20 August to 3 September 2027 over 15 days. The Ministry of Youth and Sports said the Games will bring about 10,000 athletes from 50 countries across 40 Olympic, non-Olympic and Paralympic sports, the largest multi-sport event Egypt has hosted since 1991. Venues are not announced yet.",
-        "org_url": "https://www.emys.gov.eg/"
+        "about_en": "The 14th African Games, hosted by Cairo from 20 August to 3 September 2027 over 15 days. The Ministry of Youth and Sports said the Games will bring about 10,000 athletes from 50 countries across 40 Olympic, non-Olympic and Paralympic sports, including events that qualify for the Los Angeles 2028 Olympics, and that it is the largest multi-sport event Egypt has hosted since 1991. On 15 December 2026 the Prime Minister unveiled the Games' official logo and mascot, named Nour, at the New Administrative Capital, and the Ministry said the competitions will be held at 15 sports facilities across 6 governorates, with two athletes' villages and about 2,000 volunteers. Venue names have not been announced yet.",
+        "org_url": "https://www.emys.gov.eg/",
+        "sources": [
+          {
+            "label": "بيان مركز المعلومات ودعم اتخاذ القرار عن إعلان الشعار والتميمة (15 ديسمبر 2026)",
+            "label_en": "IDSC report on the logo and mascot unveiling (15 December 2026)",
+            "url": "https://eip.gov.eg/IDSC/News/View.aspx?ID=22975"
+          }
+        ]
       },
       {
         "slug": "issf-world-championship-shotgun-2027",
