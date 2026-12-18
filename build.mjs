@@ -759,7 +759,12 @@ ${menuJs}
     if (!i || !/^(confirmed|secondary)$/.test(String(i.date_status || ''))) return null;
     const raw = String((lang === 'en' ? i.dates_en : i.dates) || '');
     if (/لم يتم تحديد|not announced|انعقدت/i.test(raw)) return null;
-    const str = raw.split(/[()（]/)[0].trim();
+    // the published date string carries weekday names for some events ("الجمعة 20 أغسطس – الجمعة 3 سبتمبر 2027",
+    // "Thursday 25 – Saturday 27 March 2027"); they sit between the two dates and break every range pattern,
+    // which silently fell through to the single-date rule and made startDate = endDate = the last day.
+    const WD_AR = /(^|\s)(السبت|الأحد|الاحد|الاثنين|الإثنين|الثلاثاء|الأربعاء|الاربعاء|الخميس|الجمعة|الجمعه)(?=\s|$)/g;
+    const WD_EN = /(^|\s)(monday|tuesday|wednesday|thursday|friday|saturday|sunday)(?=\s|$)/gi;
+    const str = raw.split(/[()（]/)[0].replace(WD_AR, ' ').replace(WD_EN, ' ').replace(/\s+/g, ' ').trim();
     const MON = EV_MON[lang === 'en' ? 'en' : 'ar'];
     const mk = (t) => MON.findIndex((m) => String(t).toLowerCase().includes(m.toLowerCase()));
     const pad = (n) => String(n).padStart(2, '0');
@@ -771,7 +776,13 @@ ${menuJs}
     m = str.match(/(?<!\d)(\d{1,2})\s*[–-]\s*(\d{1,2})\s+([^\d]+?)\s+(\d{4})/);
     if (m && mk(m[3]) >= 0) return { start: iso(m[4], mk(m[3]), +m[1]), end: iso(m[4], mk(m[3]), +m[2]) };
     m = str.match(/(?<!\d)(\d{1,2})\s+([^\d]+?)\s+(\d{4})/);
-    if (m && mk(m[2]) >= 0) return { start: iso(m[3], mk(m[2]), +m[1]), end: iso(m[3], mk(m[2]), +m[1]) };
+    if (m && mk(m[2]) >= 0) {
+      const one = iso(m[3], mk(m[2]), +m[1]);
+      // a date written as a start only ("من 20 أغسطس 2027", "from 20 August 2027") has no known end: ship
+      // startDate alone rather than inventing an endDate that is wrong
+      const openEnded = /^(من|يبدأ|بدءا|بدءًا|starting|from|starts)\b/i.test(str);
+      return { start: one, end: openEnded ? null : one };
+    }
     return null;
   };
   // country comes from the site's own section taxonomy (Egypt sections vs the Gulf section); the city is only
@@ -789,7 +800,7 @@ ${menuJs}
   const evLd = (i, p, lang, about, heroSrc, country) => {
     const iso = evIso(i, lang), place = evPlace(i, lang, country);
     const o = { '@context': 'https://schema.org', '@type': 'Event', name: lang === 'en' ? (i.name_en || i.name) : i.name, url: SITE + url(p), inLanguage: lang === 'en' ? 'en' : 'ar-EG', eventStatus: 'https://schema.org/EventScheduled', eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode' };
-    if (iso) { o.startDate = iso.start; o.endDate = iso.end; }
+    if (iso) { o.startDate = iso.start; if (iso.end) o.endDate = iso.end; }
     if (place) o.location = place;
     if (about) o.description = about;
     if (heroSrc && fileOk(heroSrc)) o.image = [SITE + heroSrc];
