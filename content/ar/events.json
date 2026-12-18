@@ -5822,6 +5822,102 @@
         ],
         "about_en": "The ISSF World Championship in the shotgun disciplines, hosted by Cairo from 23 September to 2 October 2027 according to the International Shooting Sport Federation calendar. The ISSF awarded Cairo the championship in July 2025, and Cairo hosted ISSF World Cups from 2021 to 2024. The exact venue is not announced yet.",
         "org_url": "https://www.issf-sports.org/"
+      },
+      {
+        "slug": "step-to-safety-elminya-2026",
+        "name": "سباق ستيب تو سيفتي – المنيا 2026 (Step to Safety)",
+        "name_en": "Step to Safety ElMinya 2026",
+        "kind": "s",
+        "group": "s-endure",
+        "type": "champ",
+        "dates": "السبت 26 ديسمبر 2026",
+        "date_status": "confirmed",
+        "venue": "كورنيش النيل، المنيا",
+        "org": "Egyptian Marathon",
+        "org_url": "https://www.egyptianmarathon.com/",
+        "source_label": "صفحة السباق على الموقع الرسمي للمنظم",
+        "source_url": "https://www.egyptianmarathon.com/events/SteptoSafety2026-ElMinya",
+        "last_verified": "2026-12-18",
+        "note": "سباق 5 كم غير محدد بوقت والمشاركة مجانية؛ الانطلاق 8:40 صباحًا والتسجيل من 7:00",
+        "image": "",
+        "about": "سباق مجتمعي 5 كم غير محدد بوقت على كورنيش النيل في المنيا، يوم السبت 26 ديسمبر 2026، بتنظيم Egyptian Marathon. السباق مجاني والتسجيل واخد الأكياس من 7 لـ8 صباحًا والانطلاق 8:40، والهدف رفع الوعي بمخاطر الاتجار بالبشر والهجرة غير الشرعية، ومعاه أنشطة وألعاب للعائلات.",
+        "dates_en": "Saturday 26 December 2026",
+        "venue_en": "Nile Corniche, ElMinya",
+        "org_en": "Egyptian Marathon",
+        "source_label_en": "Race page on the organiser's official website",
+        "about_en": "A community 5K untimed run along the Nile Corniche in ElMinya on Saturday 26 December 2026, organised by Egyptian Marathon. Entry is free, kit pickup runs from 7 to 8 am and the run starts at 8:40, with the aim of raising awareness of human trafficking and irregular migration, alongside family activities and games.",
+        "tags": [
+          "سباق",
+          "جري"
+        ],
+        "tags_en": [
+          "Race",
+          "Running"
+        ]
+      },
+      {
+        "slug": "mansoura-pediatric-2027",
+        "name": "المؤتمر العلمي السنوي الـ33 لقسم طب الأطفال بجامعة المنصورة 2027",
+        "name_en": "33rd Annual Scientific Conference of the Mansoura Pediatric Department 2027",
+        "kind": "x",
+        "group": "g-health",
+        "type": "conf",
+        "dates": "الأربعاء 27 – الخميس 28 يناير 2027",
+        "date_status": "confirmed",
+        "venue": "مركز مؤتمرات مستشفى الأطفال الجامعي، جامعة المنصورة",
+        "org": "CCG لتنظيم المؤتمرات",
+        "org_url": "https://ccg-eg.org/",
+        "source_label": "صفحة المؤتمر على موقع المنظم CCG",
+        "source_url": "https://ccg-eg.org/events/mpd33/",
+        "last_verified": "2026-12-18",
+        "note": "البرنامج العلمي لسه قيد الإعداد (WIP)",
+        "image": "",
+        "about": "المؤتمر العلمي السنوي الـ33 لقسم طب الأطفال بجامعة المنصورة، ويُعقد في مركز مؤتمرات مستشفى الأطفال الجامعي بالمنصورة يومي 27 و28 يناير 2027، بتنظيم CCG. البرنامج العلمي لسه قيد الإعداد حسب صفحة المنظم.",
+        "dates_en": "Wednesday 27 – Thursday 28 January 2027",
+        "venue_en": "Mansoura University Children's Hospital Convention Center",
+        "org_en": "CCG conferences and events",
+        "source_label_en": "Event page on the organiser's CCG website",
+        "about_en": "The 33rd annual scientific conference of the Mansoura pediatric department, held at the Mansoura University Children's Hospital Convention Center on 27–28 January 2027 and organised by CCG. The scientific programme is still in preparation according to the organiser's page.",
+        "tags": [
+          "مؤتمر",
+          "طب الأطفال"
+        ],
+        "tags_en": [
+          "Conference",
+          "Pediatrics"
+        ]
+      },
+      {
+        "slug": "luxor-derma-2027-sep",
+        "name": "مؤتمر لوكسور ديرما 2027 – نسخة سبتمبر (LUXOR DERMA)",
+        "name_en": "LUXOR DERMA 2027 – September edition",
+        "kind": "x",
+        "group": "g-health",
+        "type": "conf",
+        "dates": "الخميس 2 – الجمعة 3 سبتمبر 2027",
+        "date_status": "confirmed",
+        "venue": "فندق إنتركونتيننتال سيتي ستارز، القاهرة",
+        "org": "CCG لتنظيم المؤتمرات",
+        "org_url": "https://ccg-eg.org/",
+        "source_label": "صفحة المؤتمر على موقع المنظم CCG",
+        "source_url": "https://ccg-eg.org/events/luxor-derma-sep-2027/",
+        "last_verified": "2026-12-18",
+        "note": "دي النسخة التانية من المؤتمر في 2027؛ نسخة فبراير بتتعمل في الأقصر يومي 4 – 5 فبراير",
+        "image": "",
+        "about": "نسخة سبتمبر من مؤتمر الأمراض الجلدية LUXOR DERMA، وتُعقد في فندق إنتركونتيننتال سيتي ستارز بالقاهرة يومي 2 و3 سبتمبر 2027، بتنظيم CCG. دي النسخة التانية في نفس السنة، بعد نسخة فبراير في الأقصر.",
+        "dates_en": "Thursday 2 – Friday 3 September 2027",
+        "venue_en": "InterContinental CityStars, Cairo",
+        "org_en": "CCG conferences and events",
+        "source_label_en": "Event page on the organiser's CCG website",
+        "about_en": "The September edition of the LUXOR DERMA dermatology conference, held at the InterContinental CityStars in Cairo on 2–3 September 2027 and organised by CCG. It is the second edition that year, after the February one in Luxor.",
+        "tags": [
+          "مؤتمر",
+          "جلدية"
+        ],
+        "tags_en": [
+          "Conference",
+          "Dermatology"
+        ]
       }
     ]
   }
