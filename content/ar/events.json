@@ -3153,9 +3153,9 @@
         "org": "INDEX Conferences & Exhibitions",
         "source_label": "الموقع الرسمي للمعرض",
         "source_url": "https://www.dubaiderma.com",
-        "last_verified": "2026-12-04",
+        "last_verified": "2026-12-19",
         "note": "",
-        "about": "مؤتمر ومعرض للأمراض الجلدية والليزر والتجميل، وبيوصف نفسه بأهم حدث علمي للعناية بالبشرة في الشرق الأوسط وشمال أفريقيا وشبه القارة الهندية. الدورة 25 بتجمع حدثين كبار في حدث واحد، والموقع الرسمي بيذكر أكتر من 25 ألف زائر وأكتر من 1800 علامة تجارية دولية وأكتر من 340 متحدث من 115 دولة. الكورس التحضيري من 3 لـ 6 أبريل.",
+        "about": "دبي ديرما 2027 هو مؤتمر ومعرض دبي العالمي للأمراض الجلدية والليزر، ودورته الـ26 بتتقام في مركز دبي التجاري العالمي من 6 لـ8 أبريل 2027، وبالتزامن معه الدورة الـ14 لمؤتمر الجلدية الآسيوي (Asian Dermatology Congress). الفعالية منصة تجارية وعلمية لمنطقة الشرق الأوسط وشمال أفريقيا وشبه القارة الهندية: معرض لأجهزة ومستحضرات ومستلزمات الجلدية والليزر، ومؤتمر علمي بجلسات متخصصة، وكورسات قبل المؤتمر في الجلدية وجلدية الأمراض، وكورس زمالة AADA. الجمهور: أطباء الجلدية والتجميل والعيادات ووكلاء الأجهزة والمستحضرات. التنظيم INDEX Conferences & Exhibitions.",
         "image": "",
         "video": "",
         "dates_en": "6 – 8 April 2027",
@@ -3170,8 +3170,78 @@
           "UAE",
           "Dubai"
         ],
-        "about_en": "A dermatology, laser and aesthetics conference and exhibition that describes itself as the leading scientific skincare event in the Middle East, North Africa and the Indian Subcontinent. The 25th edition brings two leading events together, and the official website cites 25,000+ visitors, 1,800+ international brands and 340+ speakers from 115 countries. The pre-conference course runs 3 – 6 April.",
-        "org_url": "https://www.index.ae/"
+        "about_en": "Dubai Derma 2027 is the Dubai World Dermatology and Laser Conference & Exhibition, and its 26th edition runs at Dubai World Trade Centre from 6 to 8 April 2027, alongside the 14th Asian Dermatology Congress. It is a commercial and scientific platform for the Middle East, North Africa and the Indian subcontinent: an exhibition of dermatology and laser devices, products and supplies, a scientific conference with specialised sessions, pre-conference courses in dermatology and dermatopathology, and an AADA fellowship course. The audience is dermatologists, aesthetic physicians, clinics, and device and product distributors. It is organised by INDEX Conferences & Exhibitions.",
+        "org_url": "https://www.dubaiderma.com/",
+        "desc": "دبي ديرما 2027 في DWTC 6–8 أبريل: الدورة 26 لمؤتمر ومعرض الجلدية والليزر، ومعاه مؤتمر الجلدية الآسيوي الـ14.",
+        "desc_en": "Dubai Derma 2027 at DWTC, 6-8 April: the 26th dermatology and laser conference and exhibition, alongside the 14th Asian Dermatology Congress.",
+        "geo": "25.227616,55.288793",
+        "extra_facts": [
+          [
+            "التواريخ",
+            "6 – 8 أبريل 2027"
+          ],
+          [
+            "المكان",
+            "مركز دبي التجاري العالمي (DWTC)، دبي"
+          ],
+          [
+            "الدورة",
+            "السادسة والعشرون"
+          ],
+          [
+            "الفعالية المصاحبة",
+            "مؤتمر الجلدية الآسيوي (الدورة 14)"
+          ],
+          [
+            "قبل المؤتمر",
+            "كورسات جلدية وجلدية الأمراض وكورس زمالة AADA"
+          ],
+          [
+            "الأسواق",
+            "الشرق الأوسط وشمال أفريقيا وشبه القارة الهندية"
+          ],
+          [
+            "المنظم",
+            "INDEX Conferences & Exhibitions"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Dates",
+            "6 – 8 April 2027"
+          ],
+          [
+            "Venue",
+            "Dubai World Trade Centre (DWTC), Dubai"
+          ],
+          [
+            "Edition",
+            "26th"
+          ],
+          [
+            "Co-located",
+            "Asian Dermatology Congress (14th)"
+          ],
+          [
+            "Pre-conference",
+            "Dermatology and dermatopathology courses, AADA fellowship course"
+          ],
+          [
+            "Markets",
+            "MENA and the Indian subcontinent"
+          ],
+          [
+            "Organiser",
+            "INDEX Conferences & Exhibitions"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "الموقع الرسمي للفعالية",
+            "url": "https://www.dubaiderma.com/",
+            "label_en": "Official event website"
+          }
+        ]
       },
       {
         "slug": "world-green-economy-summit-2027",
@@ -4014,9 +4084,9 @@
         "org": "dmg events",
         "source_label": "الموقع الرسمي للمعرض",
         "source_url": "https://www.thehotelshow.com/",
-        "last_verified": "2026-12-04",
+        "last_verified": "2026-12-19",
         "note": "",
-        "about": "معرض للضيافة في الشرق الأوسط وشمال أفريقيا، بيربط أصحاب القرار في الفنادق والمطاعم ومراكز العافية واللياقة بالموردين العالميين. الموقع الرسمي بيذكر أكتر من 10 آلاف زائر وأكتر من 300 عارض و155 متحدث. تأجل لـ1 – 3 يونيو 2027 حسب إعلان الجهة المنظمة.",
+        "about": "ذا هوتيل شو دبي 2027 هو أكبر معرض لتجهيزات وتشغيل الفنادق في الشرق الأوسط وشمال أفريقيا، وبيتقام في مركز دبي التجاري العالمي من 1 لـ3 يونيو 2027. الموقع الرسمي بيعلن 10 آلاف+ زائر و300+ عارض و155 متحدثًا. المعرض بيجمع مشتريين وصناع قرار من الفنادق والمطاعم والمنتجعات ومراكز العافية واللياقة مع موردين عالميين في التكنولوجيا والتصميم الداخلي والأغذية والمشروبات والتشغيل. وده المكان اللي بيتم فيه التعاقد على تجهيزات المشروعات الفندقية الجديدة والتجديدات في المنطقة. التنظيم dmg events.",
         "image": "",
         "video": "",
         "dates_en": "1 – 3 June 2027",
@@ -4031,8 +4101,78 @@
           "UAE",
           "Dubai"
         ],
-        "about_en": "A hospitality show for the Middle East and North Africa, connecting decision-makers from hotels, restaurants, wellness clinics and fitness centres with global suppliers. The official website cites 10,000+ visitors, 300+ exhibitors and 155 speakers. According to the organizer's announcement, it was postponed to 1 – 3 June 2027.",
-        "org_url": "https://www.dmgevents.com/"
+        "about_en": "The Hotel Show Dubai 2027 is MENA's leading hospitality supply and operations event and runs at Dubai World Trade Centre from 1 to 3 June 2027. The official site lists 10,000+ visitors, 300+ exhibitors and 155 speakers. It connects buyers and decision-makers from hotels, restaurants, resorts, wellness clinics and fitness centres with global suppliers in technology, interiors, F&B and operations, and it is where equipment and supplies for new hotel projects and refurbishments in the region are sourced. It is organised by dmg events.",
+        "org_url": "https://www.thehotelshow.com/",
+        "desc": "ذا هوتيل شو دبي 2027 في DWTC 1–3 يونيو: 300+ عارض و10 آلاف زائر و155 متحدثًا لتجهيزات وتشغيل الفنادق في الشرق الأوسط.",
+        "desc_en": "The Hotel Show Dubai 2027 at DWTC, 1-3 June: 300+ exhibitors, 10,000+ visitors and 155 speakers for hospitality supply and operations in MENA.",
+        "geo": "25.227616,55.288793",
+        "extra_facts": [
+          [
+            "التواريخ",
+            "1 – 3 يونيو 2027"
+          ],
+          [
+            "المكان",
+            "مركز دبي التجاري العالمي (DWTC)، دبي"
+          ],
+          [
+            "العارضون",
+            "أكثر من 300 عارض"
+          ],
+          [
+            "الزوار",
+            "أكثر من 10 آلاف زائر"
+          ],
+          [
+            "المتحدثون",
+            "155 متحدثًا"
+          ],
+          [
+            "التغطية",
+            "تكنولوجيا، تصميم داخلي، أغذية ومشروبات، تشغيل فندقي"
+          ],
+          [
+            "المنظم",
+            "dmg events"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Dates",
+            "1 – 3 June 2027"
+          ],
+          [
+            "Venue",
+            "Dubai World Trade Centre (DWTC), Dubai"
+          ],
+          [
+            "Exhibitors",
+            "300+"
+          ],
+          [
+            "Visitors",
+            "10,000+"
+          ],
+          [
+            "Speakers",
+            "155"
+          ],
+          [
+            "Coverage",
+            "Technology, interiors, F&B, hotel operations"
+          ],
+          [
+            "Organiser",
+            "dmg events"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "الموقع الرسمي للمعرض",
+            "url": "https://www.thehotelshow.com/",
+            "label_en": "Official exhibition website"
+          }
+        ]
       },
       {
         "slug": "gisec-global-2027",
@@ -4967,9 +5107,9 @@
         "org": "أفييشن ويك نتورك (Aviation Week Network)",
         "source_label": "الموقع الرسمي للمعرض",
         "source_url": "https://mromiddleeast.aviationweek.com/",
-        "last_verified": "2026-12-06",
+        "last_verified": "2026-12-19",
         "note": "",
-        "about": "معرض ومؤتمر لصيانة وإصلاح وعمرة الطائرات، ويقام معه معرض تصاميم وتجهيزات كابينة الطائرة. وبيستهدف: شركات الطيران، شركات الصيانة والإصلاح، موردو قطع الغيار والتجهيزات.",
+        "about": "إم آر أو ميدل إيست 2027 معرض صيانة وإصلاح وتجديد الطائرات في الشرق الأوسط، وبيتقام معه في نفس المكان معرض Aircraft Interiors Middle East المتخصص في تجهيزات وتصميم مقصورات الطائرات، في مركز دبي التجاري العالمي يومي 2–3 فبراير 2027. المعرض هو نقطة تجمع سوق خدمات الطيران بعد البيع في المنطقة: شركات الطيران وورش الصيانة وموردو قطع الغيار والخدمات الهندسية والتجهيزات الداخلية. حسب الموقع الرسمي، دورة 2026 كانت الأكبر في تاريخ المعرض بحضور قياسي وقاعة أكبر. التنظيم Aviation Week Network، والتسجيل والتفاصيل من الموقع الرسمي.",
         "image": "",
         "video": "",
         "dates_en": "2 – 3 February 2027",
@@ -4984,8 +5124,70 @@
           "UAE",
           "Dubai"
         ],
-        "about_en": "Aviation maintenance, repair and overhaul exhibition and conference, co-located with the aircraft interiors show AIME. Intended for: Airlines, MRO providers, parts and equipment suppliers.",
-        "org_url": "https://aviationweek.com/"
+        "about_en": "MRO Middle East 2027 is the region's aviation maintenance, repair and overhaul event and runs alongside Aircraft Interiors Middle East, which covers cabin interiors and fittings, at Dubai World Trade Centre on 2-3 February 2027. It is the meeting point for the Middle East's aviation aftermarket: airlines, maintenance shops, parts and services suppliers, engineering firms and interiors specialists. According to the official site, the 2026 edition was the biggest yet, with record attendance and an expanded hall. It is organised by Aviation Week Network, with registration and details on the official site.",
+        "org_url": "https://mromiddleeast.aviationweek.com/",
+        "desc": "إم آر أو ميدل إيست 2027 في DWTC دبي 2–3 فبراير: صيانة وإصلاح الطائرات ومعرض تجهيزات المقصورات AIME في نفس المكان.",
+        "desc_en": "MRO Middle East 2027 at DWTC Dubai, 2-3 February: aviation maintenance and repair alongside the Aircraft Interiors Middle East show.",
+        "geo": "25.227616,55.288793",
+        "extra_facts": [
+          [
+            "التواريخ",
+            "2 – 3 فبراير 2027"
+          ],
+          [
+            "المكان",
+            "مركز دبي التجاري العالمي (DWTC)، دبي"
+          ],
+          [
+            "المدة",
+            "يومان"
+          ],
+          [
+            "الفعالية المصاحبة",
+            "Aircraft Interiors Middle East (AIME)"
+          ],
+          [
+            "الجمهور",
+            "شركات الطيران وورش الصيانة وموردو قطع الغيار والتجهيزات"
+          ],
+          [
+            "المنظم",
+            "Aviation Week Network"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Dates",
+            "2 – 3 February 2027"
+          ],
+          [
+            "Venue",
+            "Dubai World Trade Centre (DWTC), Dubai"
+          ],
+          [
+            "Duration",
+            "2 days"
+          ],
+          [
+            "Co-located",
+            "Aircraft Interiors Middle East (AIME)"
+          ],
+          [
+            "Audience",
+            "Airlines, MRO shops, parts and interiors suppliers"
+          ],
+          [
+            "Organiser",
+            "Aviation Week Network"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "الموقع الرسمي للمعرض",
+            "url": "https://mromiddleeast.aviationweek.com/",
+            "label_en": "Official exhibition website"
+          }
+        ]
       },
       {
         "slug": "diflex-2026",
@@ -5066,9 +5268,9 @@
         "org": "Strategic Marketing & Exhibitions",
         "source_label": "الموقع الرسمي للمعرض",
         "source_url": "https://ipscongress.com/",
-        "last_verified": "2026-12-06",
+        "last_verified": "2026-12-19",
         "note": "",
-        "about": "الدورة 23 من منصة استثمار عقاري متوافقة مع رؤية دائرة الأراضي والأملاك في دبي. وبيستهدف: المطوّرون والمستثمرون والمؤسسات المالية وشركات التسويق العقاري.",
+        "about": "المعرض الدولي للعقارات IPS 2027 بيقام في مركز دبي التجاري العالمي من 12 لـ14 أبريل 2027، وبيوصف نفسه بأكبر معرض عقاري في المنطقة. الموقع الرسمي بيعلن أرقام النسخة السابقة: 48,740 زائرًا و280 عارضًا ومشاركة من 176 دولة، وتعاملات وصفقات بأكتر من 500 مليون درهم، على 22 دورة. المعرض مقسوم لمناطق متخصصة: IPS Real Estate للعقارات، وIPS Future Cities للمدن المستقبلية، وIPS Startups & Proptech للشركات الناشئة وتقنيات العقارات، وIPS Design للتصميم، وIPS Services للخدمات. الجمهور: المطورون والوسطاء والمستثمرون وشركات إدارة الأملاك ومزودو الحلول التقنية للقطاع العقاري. التنظيم Strategic Marketing & Exhibitions.",
         "image": "",
         "video": "",
         "dates_en": "12 – 14 April 2027",
@@ -5083,8 +5285,86 @@
           "UAE",
           "Dubai"
         ],
-        "about_en": "23rd edition of a real estate investment platform aligned with the Dubai Land Department. Intended for: Developers, investors, financial institutions and property marketers.",
-        "org_url": "https://strategic.ae/"
+        "about_en": "The International Property Show (IPS) 2027 runs at Dubai World Trade Centre from 12 to 14 April 2027 and describes itself as the largest real estate show in the region. The official site cites the previous edition's figures: 48,740 visitors, 280 exhibitors and 176 participating countries, with more than AED 500 million in transactions and deals, across 22 editions. The show is split into dedicated zones: IPS Real Estate, IPS Future Cities, IPS Startups & Proptech, IPS Design and IPS Services. The audience is developers, brokers, investors, property managers and proptech providers. It is organised by Strategic Marketing & Exhibitions.",
+        "org_url": "https://ipscongress.com/",
+        "desc": "المعرض الدولي للعقارات IPS 2027 في DWTC 12–14 أبريل: 280 عارضًا و48,740 زائرًا من 176 دولة، ومناطق للمدن المستقبلية والبروبتك.",
+        "desc_en": "International Property Show (IPS) 2027 at DWTC, 12-14 April: 280 exhibitors, 48,740 visitors from 176 countries, with future cities and proptech zones.",
+        "geo": "25.227616,55.288793",
+        "extra_facts": [
+          [
+            "التواريخ",
+            "12 – 14 أبريل 2027"
+          ],
+          [
+            "المكان",
+            "مركز دبي التجاري العالمي (DWTC)، دبي"
+          ],
+          [
+            "الدورات",
+            "22 دورة"
+          ],
+          [
+            "العارضون",
+            "280 عارضًا (النسخة السابقة)"
+          ],
+          [
+            "الزوار",
+            "48,740 زائرًا (النسخة السابقة)"
+          ],
+          [
+            "الدول",
+            "176 دولة"
+          ],
+          [
+            "التعاملات",
+            "أكثر من 500 مليون درهم"
+          ],
+          [
+            "المناطق",
+            "عقارات، مدن مستقبلية، شركات ناشئة وبروبتك، تصميم، خدمات"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Dates",
+            "12 – 14 April 2027"
+          ],
+          [
+            "Venue",
+            "Dubai World Trade Centre (DWTC), Dubai"
+          ],
+          [
+            "Editions",
+            "22"
+          ],
+          [
+            "Exhibitors",
+            "280 (previous edition)"
+          ],
+          [
+            "Visitors",
+            "48,740 (previous edition)"
+          ],
+          [
+            "Countries",
+            "176"
+          ],
+          [
+            "Deals",
+            "AED 500+ million"
+          ],
+          [
+            "Zones",
+            "Real estate, future cities, startups and proptech, design, services"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "الموقع الرسمي للمعرض",
+            "url": "https://ipscongress.com/",
+            "label_en": "Official exhibition website"
+          }
+        ]
       },
       {
         "slug": "cabsat-2027",
@@ -5099,9 +5379,9 @@
         "org": "مركز دبي التجاري العالمي (DWTC)",
         "source_label": "الموقع الرسمي للمعرض",
         "source_url": "https://cabsat.com/",
-        "last_verified": "2026-12-06",
+        "last_verified": "2026-12-19",
         "note": "",
-        "about": "أكبر معرض للإعلام والبث والأقمار الصناعية وأنظمة الصوت والصورة الاحترافية في الشرق الأوسط وأفريقيا وجنوب آسيا. وبيستهدف: قنوات وشركات الإنتاج والبث، مزوّدو التقنيات والاستوديوهات، وشركات الصوت والصورة الاحترافية.",
+        "about": "كابسات 2027 هو أكبر معرض للإعلام والبث وتقنيات الصوت والصورة الاحترافية في الشرق الأوسط وأفريقيا وجنوب آسيا، ودورته الـ34 بتتقام في مركز دبي للمعارض بمدينة إكسبو دبي من 4 لـ6 مايو 2027. المعرض انتقل لمكانه الجديد في إكسبو سيتي من دورة 2026. محاوره بتبدأ من إنشاء المحتوى والسرد القصصي والإنتاج الافتراضي (كاميرات وإضاءة وصوت ومحركات فورية وشاشات LED)، وتقنيات الإعلام والسحابة وسير العمل عبر IP، وصولًا لتقنيات البث والصوت والصورة الاحترافية. الجمهور: محطات التلفزيون والإنتاج واستوديوهات البث ومنصات المحتوى وشركات الاتصالات ومزودو الحلول. التنظيم مركز دبي التجاري العالمي.",
         "image": "",
         "video": "",
         "dates_en": "4 – 6 May 2027",
@@ -5116,8 +5396,69 @@
           "UAE",
           "Dubai"
         ],
-        "about_en": "The MEASA region's media, broadcast, satellite and professional AV exhibition. Intended for: Broadcasters, production companies, technology providers, studios and Pro AV integrators.",
-        "org_url": "https://www.dwtc.com/"
+        "about_en": "CABSAT 2027 is the MEASA region's leading event for media, broadcast and pro AV, and its 34th edition runs at Dubai Exhibition Centre in Expo City Dubai from 4 to 6 May 2027. The show moved to its new home in Expo City from the 2026 edition. Its pillars start from content creation, storytelling and virtual production (cameras, lighting, audio, real-time engines and LED volumes), through media technology, cloud and IP workflows, to broadcast and pro AV. The audience is TV stations, production houses, broadcast studios, content platforms, telcos and solution providers. It is organised by Dubai World Trade Centre.",
+        "org_url": "https://cabsat.com/",
+        "desc": "كابسات 2027 في مركز دبي للمعارض بإكسبو سيتي 4–6 مايو: الدورة 34 لأكبر معرض إعلام وبث وPro AV في المنطقة.",
+        "desc_en": "CABSAT 2027 at Dubai Exhibition Centre, Expo City, 4-6 May: the 34th edition of the region's leading media, broadcast and pro AV event.",
+        "extra_facts": [
+          [
+            "التواريخ",
+            "4 – 6 مايو 2027"
+          ],
+          [
+            "المكان",
+            "مركز دبي للمعارض، مدينة إكسبو دبي"
+          ],
+          [
+            "الدورة",
+            "الرابعة والثلاثون"
+          ],
+          [
+            "المحاور",
+            "إنشاء المحتوى والإنتاج الافتراضي، السحابة وسير العمل عبر IP، تقنيات البث والصوت والصورة الاحترافية"
+          ],
+          [
+            "الأسواق",
+            "الشرق الأوسط وأفريقيا وجنوب آسيا"
+          ],
+          [
+            "المنظم",
+            "مركز دبي التجاري العالمي"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Dates",
+            "4 – 6 May 2027"
+          ],
+          [
+            "Venue",
+            "Dubai Exhibition Centre, Expo City Dubai"
+          ],
+          [
+            "Edition",
+            "34th"
+          ],
+          [
+            "Pillars",
+            "Content creation and virtual production, cloud and IP workflows, broadcast and pro AV"
+          ],
+          [
+            "Markets",
+            "Middle East, Africa and South Asia"
+          ],
+          [
+            "Organiser",
+            "Dubai World Trade Centre"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "الموقع الرسمي للمعرض",
+            "url": "https://cabsat.com/",
+            "label_en": "Official exhibition website"
+          }
+        ]
       },
       {
         "slug": "forex-expo-dubai-2027",
