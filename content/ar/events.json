@@ -8435,6 +8435,102 @@
           "Conference",
           "Dermatology"
         ]
+      },
+      {
+        "slug": "alnoor-alshefaa-2027",
+        "name": "المؤتمر السنوي الـ9 لمستشفى النور والشفاء 2027",
+        "name_en": "9th Annual Conference of Al Noor & Al Shefaa Hospital 2027",
+        "kind": "x",
+        "group": "g-health",
+        "type": "conf",
+        "dates": "الخميس 21 يناير 2027",
+        "date_status": "confirmed",
+        "venue": "طنطا، الغربية",
+        "org": "CCG لتنظيم المؤتمرات",
+        "org_url": "https://ccg-eg.org/",
+        "source_label": "صفحة المؤتمر على موقع المنظم CCG",
+        "source_url": "https://ccg-eg.org/events/nsh9/",
+        "last_verified": "2026-12-19",
+        "note": "البرنامج العلمي لسه قيد الإعداد (WIP)، وصفحة المنظم بتذكر المدينة بس من غير اسم قاعة",
+        "image": "",
+        "about": "المؤتمر السنوي الـ9 لمستشفى النور والشفاء، ويُعقد في طنطا بمحافظة الغربية يوم الخميس 21 يناير 2027، بتنظيم CCG. البرنامج العلمي لسه قيد الإعداد، وصفحة المنظم بتحدد المدينة من غير اسم القاعة.",
+        "dates_en": "Thursday 21 January 2027",
+        "venue_en": "Tanta, Gharbia",
+        "org_en": "CCG conferences and events",
+        "source_label_en": "Event page on the organiser's CCG website",
+        "about_en": "The 9th annual conference of Al Noor & Al Shefaa Hospital, held in Tanta in Gharbia governorate on Thursday 21 January 2027 and organised by CCG. The scientific programme is still in preparation and the organiser's page names the city without a hall.",
+        "tags": [
+          "مؤتمر",
+          "طب"
+        ],
+        "tags_en": [
+          "Conference",
+          "Medicine"
+        ]
+      },
+      {
+        "slug": "dk-pediatric-2027",
+        "name": "مؤتمر جمعية أطباء الأطفال بـ DK 2027 – الدورة 15",
+        "name_en": "15th DK Pediatric Association Conference 2027",
+        "kind": "x",
+        "group": "g-health",
+        "type": "conf",
+        "dates": "الخميس 1 – الجمعة 2 أبريل 2027",
+        "date_status": "confirmed",
+        "venue": "مركز الحوار للمؤتمرات، المنصورة",
+        "org": "CCG لتنظيم المؤتمرات",
+        "org_url": "https://ccg-eg.org/",
+        "source_label": "صفحة المؤتمر على موقع المنظم CCG",
+        "source_url": "https://ccg-eg.org/events/dkpa15/",
+        "last_verified": "2026-12-19",
+        "note": "البرنامج العلمي لسه مش منشور (TBA)",
+        "image": "",
+        "about": "الدورة الـ15 من مؤتمر جمعية أطباء الأطفال بـ DK، ويُعقد في مركز الحوار للمؤتمرات بالمنصورة يومي 1 و2 أبريل 2027، بتنظيم CCG. البرنامج العلمي لسه مش منشور على صفحة المؤتمر.",
+        "dates_en": "Thursday 1 – Friday 2 April 2027",
+        "venue_en": "El Hawar Conference Center, Mansoura",
+        "org_en": "CCG conferences and events",
+        "source_label_en": "Event page on the organiser's CCG website",
+        "about_en": "The 15th edition of the DK Pediatric Association conference, held at the El Hawar Conference Center in Mansoura on 1–2 April 2027 and organised by CCG. The scientific programme is not published on the event page yet.",
+        "tags": [
+          "مؤتمر",
+          "طب الأطفال"
+        ],
+        "tags_en": [
+          "Conference",
+          "Pediatrics"
+        ]
+      },
+      {
+        "slug": "port-said-pediatric-2027",
+        "name": "مؤتمر بورسعيد لطب الأطفال 2027 – الدورة 13",
+        "name_en": "13th Port Said Pediatric Conference 2027",
+        "kind": "x",
+        "group": "g-health",
+        "type": "conf",
+        "dates": "الأربعاء 28 – الجمعة 30 أبريل 2027",
+        "date_status": "confirmed",
+        "venue": "فندق جراند، بورسعيد",
+        "org": "CCG لتنظيم المؤتمرات",
+        "org_url": "https://ccg-eg.org/",
+        "source_label": "صفحة المؤتمر على موقع المنظم CCG",
+        "source_url": "https://ccg-eg.org/events/psp13/",
+        "last_verified": "2026-12-19",
+        "note": "البرنامج العلمي لسه مش منشور (TBA)",
+        "image": "",
+        "about": "الدورة الـ13 من مؤتمر بورسعيد لطب الأطفال، ويُعقد في فندق جراند ببورسعيد من 28 لـ30 أبريل 2027، بتنظيم CCG. البرنامج العلمي لسه مش منشور على صفحة المؤتمر.",
+        "dates_en": "Wednesday 28 – Friday 30 April 2027",
+        "venue_en": "Grand Hotel, Port Said",
+        "org_en": "CCG conferences and events",
+        "source_label_en": "Event page on the organiser's CCG website",
+        "about_en": "The 13th edition of the Port Said pediatric conference, held at the Grand Hotel in Port Said from 28 to 30 April 2027 and organised by CCG. The scientific programme is not published on the event page yet.",
+        "tags": [
+          "مؤتمر",
+          "طب الأطفال"
+        ],
+        "tags_en": [
+          "Conference",
+          "Pediatrics"
+        ]
       }
     ]
   }
