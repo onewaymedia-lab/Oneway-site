@@ -2937,9 +2937,9 @@
         "org": "World Health Expo",
         "source_label": "الموقع الرسمي للمعرض",
         "source_url": "https://www.worldhealthexpo.com/events/healthcare/dubai/",
-        "last_verified": "2026-12-04",
+        "last_verified": "2026-12-19",
         "note": "",
-        "about": "معرض ومؤتمر عالمي للرعاية الصحية، وهو الاسم الجديد لمعرض أراب هيلث. دورة 2027 بتتقام في موقعين: مركز دبي للمعارض في إكسبو سيتي ومركز دبي التجاري العالمي، وبتوصل الزيارات المهنية فيها لأكتر من 235 ألف زيارة حسب الموقع الرسمي. بتتعمل ضمن أسبوع الرعاية الصحية العالمي مع WHX Tech (26 – 28 يناير) وWHX Leaders (26 يناير).",
+        "about": "وورلد هيلث إكسبو دبي 2027 (المعروف قبل كده باسم أراب هيلث) هو أكبر تجمع للرعاية الصحية في المنطقة، وبيتقام من 25 لـ28 يناير 2027 في مركز دبي للمعارض بإكسبو سيتي ومركز دبي التجاري العالمي. الموقع الرسمي بيعلن 90 ألف+ متخصص في الرعاية الصحية و4200+ عارض ومشاركة من 195+ دولة، وأكتر من 235 ألف زيارة مهنية على المكانين، والفعالية بقالها أكتر من 50 سنة. المعرض تحت رعاية وزارة الصحة ووقاية المجتمع الإماراتية، وبيغطي الأجهزة الطبية والتشخيص والمستلزمات والرعاية الرقمية. وبيتعمل ضمن أسبوع الرعاية الصحية العالمي مع WHX Tech (26 – 28 يناير) وWHX Leaders (26 يناير). تذكرة الستاندرد بـ279 درهم وبيدي دخول المعرضين على المكانين.",
         "image": "",
         "video": "",
         "dates_en": "25 – 28 January 2027",
@@ -2954,8 +2954,96 @@
           "UAE",
           "Dubai"
         ],
-        "about_en": "A global healthcare exhibition and conference, the new name of Arab Health. The 2027 edition runs across two venues, Dubai Exhibition Centre in Expo City and Dubai World Trade Centre, and the official website cites more than 235,000 professional visits. It is part of World Healthcare Week, alongside WHX Tech (26 – 28 January) and WHX Leaders (26 January).",
-        "org_url": "https://www.worldhealthexpo.com/"
+        "about_en": "World Health Expo Dubai 2027, formerly Arab Health, is the region's largest healthcare gathering and runs from 25 to 28 January 2027 at Dubai Exhibition Centre in Expo City and Dubai World Trade Centre. The official site lists 90,000+ healthcare professionals, 4,200+ exhibitors and 195+ countries, with more than 235,000 professional visits across the two venues, and the event is more than 50 years old. It is held under the patronage of the UAE Ministry of Health and Prevention and covers medical devices, diagnostics, supplies and digital health. It sits inside World Healthcare Week alongside WHX Tech (26-28 January) and WHX Leaders (26 January). A standard ticket is AED 279 and gives access to both shows at both venues.",
+        "org_url": "https://www.worldhealthexpo.com/",
+        "desc": "وورلد هيلث إكسبو دبي 2027 (أراب هيلث سابقًا) 25–28 يناير في إكسبو سيتي وDWTC: 4200+ عارض و90 ألف متخصص من 195 دولة.",
+        "desc_en": "World Health Expo Dubai 2027 (formerly Arab Health), 25-28 January at Expo City and DWTC: 4,200+ exhibitors and 90,000 healthcare professionals.",
+        "ticket": [
+          {
+            "name": "تذكرة ستاندرد (المعارض على المكانين)",
+            "name_en": "Standard ticket (both venues)",
+            "price": 279,
+            "currency": "AED",
+            "valid_from": "2026-12-19",
+            "availability": "https://schema.org/InStock",
+            "url": "https://www.worldhealthexpo.com/events/healthcare/dubai/"
+          }
+        ],
+        "extra_facts": [
+          [
+            "التواريخ",
+            "25 – 28 يناير 2027"
+          ],
+          [
+            "المكان",
+            "مركز دبي للمعارض (إكسبو سيتي) ومركز دبي التجاري العالمي، دبي"
+          ],
+          [
+            "العارضون",
+            "أكثر من 4200 عارض"
+          ],
+          [
+            "المتخصصون",
+            "أكثر من 90 ألف متخصص"
+          ],
+          [
+            "الدول",
+            "195+ دولة"
+          ],
+          [
+            "الزيارات المهنية",
+            "أكثر من 235 ألف زيارة"
+          ],
+          [
+            "التذكرة",
+            "279 درهم (ستاندرد، دخول المعرضين)"
+          ],
+          [
+            "الرعاية",
+            "وزارة الصحة ووقاية المجتمع الإماراتية"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Dates",
+            "25 – 28 January 2027"
+          ],
+          [
+            "Venue",
+            "Dubai Exhibition Centre (Expo City) and Dubai World Trade Centre, Dubai"
+          ],
+          [
+            "Exhibitors",
+            "4,200+"
+          ],
+          [
+            "Professionals",
+            "90,000+"
+          ],
+          [
+            "Countries",
+            "195+"
+          ],
+          [
+            "Professional visits",
+            "235,000+"
+          ],
+          [
+            "Ticket",
+            "AED 279 (standard, both shows)"
+          ],
+          [
+            "Patronage",
+            "UAE Ministry of Health and Prevention"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "صفحة الفعالية على الموقع الرسمي",
+            "url": "https://www.worldhealthexpo.com/events/healthcare/dubai/",
+            "label_en": "Event page on the official website"
+          }
+        ]
       },
       {
         "slug": "aeedc-dubai-2027",
@@ -3218,9 +3306,9 @@
         "org": "Messe Frankfurt Middle East",
         "source_label": "بيان المنظم الرسمي",
         "source_url": "https://light-middle-east.ae.messefrankfurt.com/dubai/en/press/2026/2026/110320262.html",
-        "last_verified": "2026-12-04",
+        "last_verified": "2026-12-19",
         "note": "",
-        "about": "معرض للإضاءة وأتمتة المباني والمنازل الذكية، للمتخصصين فقط. دورة 2027 هي الدورة رقم 20، وحسب بيان المنظم بتجمع المبتكرين العالميين في الإضاءة وأتمتة المباني والمنزل الذكي. ممنوع دخول أقل من 18 سنة.",
+        "about": "لايت + إنتليجنت بلدنج ميدل إيست 2027 بيقام في مركز دبي التجاري العالمي من 12 لـ14 يناير 2027، ودورة 2027 هي العشرين في تاريخ المعرض. المعرض بيجمع تقنيات المساحات الذكية: الإضاءة والهندسة الكهربائية والبيت الذكي وأنظمة المباني والتحكم، موزعة على 6 قطاعات منتجات، بمشاركة عارضين دوليين وإقليميين وأكتر من 100 متحدث. وبيتعمل على هامشه عروض حية وإطلاق منتجات وورش عملية. الدخول للمتخصصين فقط، وممنوع دخول أقل من 18 سنة. الجمهور المستهدف: المهندسون والمعماريون والمقاولون ومديرو المشروعات ومشتريات الفنادق والمولات والمشروعات العقارية. التنظيم Messe Frankfurt Middle East، والتفاصيل والتسجيل من الموقع الرسمي.",
         "image": "",
         "video": "",
         "dates_en": "12 – 14 January 2027",
@@ -3235,8 +3323,78 @@
           "UAE",
           "Dubai"
         ],
-        "about_en": "An exhibition for lighting, building automation and smart home technologies, open to trade visitors only. The 2027 show is the 20th edition, and the organizer's press release says it gathers global innovators in lighting, building automation and smart home. Visitors under 18 are not admitted.",
-        "org_url": "https://messefrankfurt.com/"
+        "about_en": "Light + Intelligent Building Middle East 2027 runs at Dubai World Trade Centre from 12 to 14 January 2027, and the 2027 edition is the 20th in the show's history. It brings together the technologies behind intelligent spaces, from lighting and electrical engineering to smart home and building automation and control, across 6 product sectors, with international and regional exhibitors and more than 100 speakers. Live product demonstrations, launches and hands-on workshops run alongside the exhibition. Admission is for trade visitors only, and under-18s are not admitted. The show targets engineers, architects, contractors, project managers, and hotel, mall and real-estate procurement teams. It is organised by Messe Frankfurt Middle East, with details and registration on the official site.",
+        "org_url": "https://messefrankfurt.com/",
+        "desc": "لايت + إنتليجنت بلدنج ميدل إيست 2027 في DWTC دبي 12–14 يناير: الدورة 20، 6 قطاعات للإضاءة وأنظمة المباني، و100+ متحدث.",
+        "desc_en": "Light + Intelligent Building Middle East 2027 at DWTC Dubai, 12-14 January: the 20th edition, 6 lighting and building-technology sectors, 100+ speakers.",
+        "geo": "25.227616,55.288793",
+        "extra_facts": [
+          [
+            "التواريخ",
+            "12 – 14 يناير 2027"
+          ],
+          [
+            "المكان",
+            "مركز دبي التجاري العالمي (DWTC)، دبي"
+          ],
+          [
+            "الدورة",
+            "العشرون"
+          ],
+          [
+            "القطاعات",
+            "6 قطاعات منتجات"
+          ],
+          [
+            "المتحدثون",
+            "أكثر من 100 متحدث"
+          ],
+          [
+            "الأنشطة",
+            "عروض حية وإطلاق منتجات وورش عملية"
+          ],
+          [
+            "المنظم",
+            "Messe Frankfurt Middle East"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Dates",
+            "12 – 14 January 2027"
+          ],
+          [
+            "Venue",
+            "Dubai World Trade Centre (DWTC), Dubai"
+          ],
+          [
+            "Edition",
+            "20th"
+          ],
+          [
+            "Sectors",
+            "6 product sectors"
+          ],
+          [
+            "Speakers",
+            "100+"
+          ],
+          [
+            "On-site",
+            "Live demos, product launches and workshops"
+          ],
+          [
+            "Organiser",
+            "Messe Frankfurt Middle East"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "الموقع الرسمي للمعرض",
+            "url": "https://light-middle-east.ae.messefrankfurt.com/dubai/en.html",
+            "label_en": "Official exhibition website"
+          }
+        ]
       },
       {
         "slug": "gulf-print-pack-2027",
@@ -3251,9 +3409,9 @@
         "org": "إنفورما الشرق الأوسط (Informa Middle East)",
         "source_label": "الموقع الرسمي للمعرض",
         "source_url": "https://www.gulfprintpack.com/",
-        "last_verified": "2026-12-04",
+        "last_verified": "2026-12-19",
         "note": "",
-        "about": "معرض تكنولوجيا الطباعة والتغليف، وبيوصف نفسه بأهم معرض في المنطقة للطابعين ومقدمي خدمات الطباعة ومشتري الطباعة. دورة 2027 هي الخامسة عشرة، وبتغطي الطباعة التجارية والليبلز والتغليف واللوحات واللافتات والمنسوجات المطبوعة رقميًا. الموقع الرسمي بيذكر أكتر من 8 آلاف متخصص وأكتر من 250 عارض. (على موقع مركز دبي التجاري العالمي اسمه Gulf Pack & Gulf Print.)",
+        "about": "جلف برنت آند باك 2027 هو أكبر معرض لتقنيات الطباعة والتعبئة والتغليف في الشرق الأوسط وشمال أفريقيا، ودورته الـ15 بتتقام في قاعات زعبيل 4–6 بمركز دبي التجاري العالمي من 12 لـ14 يناير 2027. الموقع الرسمي بيعلن أكتر من 250 عارضًا وأكتر من 8000 متخصص في الصناعة، والمعرض موجه لشركات الطباعة ومقدمي خدمات الطباعة ومشتري الطباعة. بيغطي الطباعة التجارية والكتب والصور والليبلز والتعبئة والتغليف والبريد المباشر والبوسترات والبانرات والمنسوجات المطبوعة وجرافيكس العرض، وبيتعمل على هامشه عروض حية للماكينات والمواد والبرمجيات. (على موقع مركز دبي التجاري العالمي اسمه Gulf Pack & Gulf Print.) التسجيل والتفاصيل من الموقع الرسمي.",
         "image": "",
         "video": "",
         "dates_en": "12 – 14 January 2027",
@@ -3268,8 +3426,70 @@
           "UAE",
           "Dubai"
         ],
-        "about_en": "A print and packaging technology trade show that describes itself as the leading one in the region for printers, print service providers and print buyers. The 2027 show is the 15th edition and covers commercial printing, labels, packaging, posters, banners and digitally printed textiles. The official website cites 8,000+ professionals and 250+ exhibitors. (The Dubai World Trade Centre lists it as Gulf Pack & Gulf Print.)",
-        "org_url": "https://www.informamarkets.com/"
+        "about_en": "Gulf Print & Pack 2027 is the Middle East and North Africa's leading print and packaging technology trade show, and its 15th edition runs in Zabeel Halls 4-6 at Dubai World Trade Centre from 12 to 14 January 2027. The official site lists more than 250 exhibitors and 8,000+ industry professionals, and the show is aimed at printers, print service providers and print buyers. It covers commercial printing, photobooks, labels, packaging, direct mail, posters, banners, digitally printed textiles and display graphics, with live demonstrations of machinery, materials and software. (Dubai World Trade Centre lists it as Gulf Pack & Gulf Print.) Registration and details are on the official site.",
+        "org_url": "https://www.informamarkets.com/",
+        "desc": "جلف برنت آند باك 2027 في DWTC دبي 12–14 يناير: الدورة 15، 250+ عارض و8000+ متخصص في الطباعة والتعبئة والتغليف.",
+        "desc_en": "Gulf Print & Pack 2027 at DWTC Dubai, 12-14 January: the 15th edition, 250+ exhibitors and 8,000+ print and packaging professionals.",
+        "geo": "25.227616,55.288793",
+        "extra_facts": [
+          [
+            "التواريخ",
+            "12 – 14 يناير 2027"
+          ],
+          [
+            "المكان",
+            "قاعات زعبيل 4–6، مركز دبي التجاري العالمي"
+          ],
+          [
+            "الدورة",
+            "الخامسة عشرة"
+          ],
+          [
+            "العارضون",
+            "أكثر من 250 عارضًا"
+          ],
+          [
+            "الزوار المتخصصون",
+            "أكثر من 8000 متخصص"
+          ],
+          [
+            "التغطية",
+            "طباعة تجارية، ليبلز، تعبئة وتغليف، منسوجات مطبوعة، جرافيكس عرض"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Dates",
+            "12 – 14 January 2027"
+          ],
+          [
+            "Venue",
+            "Zabeel Halls 4-6, Dubai World Trade Centre"
+          ],
+          [
+            "Edition",
+            "15th"
+          ],
+          [
+            "Exhibitors",
+            "250+"
+          ],
+          [
+            "Trade visitors",
+            "8,000+"
+          ],
+          [
+            "Coverage",
+            "Commercial print, labels, packaging, printed textiles, display graphics"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "الموقع الرسمي للمعرض",
+            "url": "https://www.gulfprintpack.com/",
+            "label_en": "Official exhibition website"
+          }
+        ]
       },
       {
         "slug": "world-of-coffee-dubai-2027",
@@ -3317,9 +3537,9 @@
         "org": "Hyve Group",
         "source_label": "الموقع الرسمي للمعرض",
         "source_url": "https://middleeast.breakbulk.com/home",
-        "last_verified": "2026-12-04",
+        "last_verified": "2026-12-19",
         "note": "",
-        "about": "معرض ومؤتمر لمجتمع الشحن العام وبضائع المشاريع في المنطقة. دورة 2027 بشعار «Connecting the Middle East's New Era of Project Opportunity»، وبتتوسع لقاعة 4 فتبقى أكبر بنسبة 21%، وفيها باقة Premium Pass جديدة، حسب الموقع الرسمي.",
+        "about": "بريك بولك ميدل إيست 2027 في مركز دبي التجاري العالمي يومي 2–3 فبراير 2027، وهو التجمع الإقليمي لقطاع الشحن الثقيل وشحن المشروعات (project cargo)، وشعاره «Connecting the Middle East's New Era of Project Opportunity». الموقع الرسمي بيعلن 13 ألف+ متخصص في الصناعة، و400+ شاحن عالمي، و250+ عارض، ومشاركة من 125+ دولة، والدورة دي بتتوسع لقاعة 4 فتبقى أكبر بنسبة 21%، وفيها باقة Premium Pass جديدة. المعرض بيجمع مالكي المشروعات وشركات اللوجستيات والمتخصصين في نقل المعدات الضخمة وشركات الشحن والتفريغ لمناقشة المشروعات الجديدة والمخاطر وفرص السوق في المنطقة. التنظيم Hyve Group، والتسجيل مفتوح من الموقع الرسمي.",
         "image": "",
         "video": "",
         "dates_en": "2 – 3 February 2027",
@@ -3334,8 +3554,78 @@
           "UAE",
           "Dubai"
         ],
-        "about_en": "An exhibition and conference for the project cargo and breakbulk community in the region. The 2027 edition has the theme \"Connecting the Middle East's New Era of Project Opportunity\", expands into Hall 4 to be 21% larger, and adds a new Premium Pass, according to the official website.",
-        "org_url": "https://hyve.group/"
+        "about_en": "Breakbulk Middle East 2027 runs at Dubai World Trade Centre on 2-3 February 2027 and is the region's meeting point for the project cargo and breakbulk industry, under the theme 'Connecting the Middle East's New Era of Project Opportunity'. The official site lists 13,000+ industry professionals, 400+ global shippers, 250+ exhibitors and 125+ countries, and this edition expands into Hall 4 to be 21% larger, with a new Premium Pass. It brings together project owners, logistics companies, heavy-lift specialists and freight handlers to discuss new projects, risks and market opportunity in the region. It is organised by Hyve Group, with registration open on the official site.",
+        "org_url": "https://hyve.group/",
+        "desc": "بريك بولك ميدل إيست 2027 في DWTC دبي 2–3 فبراير: 250+ عارض و13 ألف متخصص في الشحن الثقيل وشحن المشروعات من 125 دولة.",
+        "desc_en": "Breakbulk Middle East 2027 at DWTC Dubai, 2-3 February: 250+ exhibitors and 13,000+ project cargo and breakbulk professionals from 125 countries.",
+        "geo": "25.227616,55.288793",
+        "extra_facts": [
+          [
+            "التواريخ",
+            "2 – 3 فبراير 2027"
+          ],
+          [
+            "المكان",
+            "مركز دبي التجاري العالمي (DWTC)، دبي"
+          ],
+          [
+            "العارضون",
+            "أكثر من 250 عارضًا"
+          ],
+          [
+            "المتخصصون",
+            "أكثر من 13 ألف متخصص"
+          ],
+          [
+            "الشاحنون",
+            "أكثر من 400 شاحن عالمي"
+          ],
+          [
+            "الدول",
+            "125+ دولة"
+          ],
+          [
+            "المنظم",
+            "Hyve Group"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Dates",
+            "2 – 3 February 2027"
+          ],
+          [
+            "Venue",
+            "Dubai World Trade Centre (DWTC), Dubai"
+          ],
+          [
+            "Exhibitors",
+            "250+"
+          ],
+          [
+            "Professionals",
+            "13,000+"
+          ],
+          [
+            "Global shippers",
+            "400+"
+          ],
+          [
+            "Countries",
+            "125+"
+          ],
+          [
+            "Organiser",
+            "Hyve Group"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "الموقع الرسمي للمعرض",
+            "url": "https://middleeast.breakbulk.com/",
+            "label_en": "Official exhibition website"
+          }
+        ]
       },
       {
         "slug": "gulfood-2027",
@@ -3978,9 +4268,9 @@
         "org": "منظمة القمة العالمية للحكومات (World Governments Summit)",
         "source_label": "الموقع الرسمي للمعرض",
         "source_url": "https://www.worldgovernmentssummit.org/events/summits/2027",
-        "last_verified": "2026-12-04",
+        "last_verified": "2026-12-19",
         "note": "",
-        "about": "قمة بتجمع الحكومات والمنظمات الدولية وقادة الفكر والقطاع الخاص. الموقع الرسمي بيحدد موعد دورة 2027 من 1 لـ 3 فبراير في دبي. الدورة السابقة كانت من 3 لـ 5 فبراير 2026 في مدينة جميرا بدبي بشعار «Shaping Future Governments».",
+        "about": "القمة العالمية للحكومات 2027 بتتقام في دبي من 1 لـ3 فبراير 2027 تحت شعار «تشكيل حكومات المستقبل». القمة منظمة عالمية غير هادفة للربح بتشتغل على أجندة الجيل الجاي من الحكومات، وبتجمع الحكومات والمنظمات الدولية وقادة الفكر وقادة القطاع الخاص للتعاون الدولي وطرح حلول مبتكرة للتحديات المستقبلية. أجندة 2027 بتركز على محاور منها الحوكمة العالمية والقيادة الفعالة ورفاهية المجتمع وبناء القدرات. الدورة السابقة كانت من 3 لـ5 فبراير 2026 في مدينة جميرا بدبي بنفس الشعار. القمة مش معرضًا تجاريًا بالمعنى التقليدي، لكنها منصة إعلامية كبيرة فيها جلسات رئيسية ومؤتمرات صحفية وحضور رسمي رفيع، وده اللي بيخليها مناسبة لتغطية إعلامية كاملة: بث مباشر للجلسات وتصوير ولقاءات.",
         "image": "",
         "video": "",
         "dates_en": "1 – 3 February 2027",
@@ -3995,8 +4285,69 @@
           "UAE",
           "Dubai"
         ],
-        "about_en": "A summit that brings together governments, international organizations, thought leaders and the private sector. The official website sets the 2027 edition for 1 – 3 February in Dubai. The previous edition ran 3 – 5 February 2026 at Madinat Jumeirah, Dubai, under the theme \"Shaping Future Governments\".",
-        "org_url": "https://www.worldgovernmentssummit.org/"
+        "about_en": "The World Governments Summit 2027 takes place in Dubai from 1 to 3 February 2027 under the theme 'Shaping Future Governments'. It is a global non-profit organisation working on the next generation of government agenda, bringing together governments, international organisations, thought leaders and private-sector leaders for international cooperation and innovative solutions to future challenges. The 2027 agenda focuses on themes including global governance and effective leadership, societal wellbeing and capacity building. The previous edition ran 3-5 February 2026 at Madinat Jumeirah, Dubai, under the same theme. It is not a conventional trade show but a large media platform with keynote sessions, press conferences and senior official attendance, which makes it well suited to full media coverage: live streaming of sessions, filming and interviews.",
+        "org_url": "https://www.worldgovernmentssummit.org/",
+        "desc": "القمة العالمية للحكومات 2027 في دبي 1–3 فبراير: حكومات ومنظمات دولية وقطاع خاص تحت شعار «تشكيل حكومات المستقبل».",
+        "desc_en": "World Governments Summit 2027 in Dubai, 1-3 February: governments, international organisations and the private sector under the theme 'Shaping Future Governments'.",
+        "extra_facts": [
+          [
+            "التواريخ",
+            "1 – 3 فبراير 2027"
+          ],
+          [
+            "المكان",
+            "دبي، الإمارات"
+          ],
+          [
+            "الشعار",
+            "تشكيل حكومات المستقبل"
+          ],
+          [
+            "المحاور",
+            "الحوكمة العالمية، القيادة الفعالة، رفاهية المجتمع، بناء القدرات"
+          ],
+          [
+            "الطبيعة",
+            "قمة حكومية دولية (غير هادفة للربح)"
+          ],
+          [
+            "المنظم",
+            "منظمة القمة العالمية للحكومات"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Dates",
+            "1 – 3 February 2027"
+          ],
+          [
+            "Venue",
+            "Dubai, UAE"
+          ],
+          [
+            "Theme",
+            "Shaping Future Governments"
+          ],
+          [
+            "Themes",
+            "Global governance, effective leadership, societal wellbeing, capacity building"
+          ],
+          [
+            "Type",
+            "International government summit (non-profit)"
+          ],
+          [
+            "Organiser",
+            "World Governments Summit organization"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "صفحة القمة 2027 على الموقع الرسمي",
+            "url": "https://www.worldgovernmentssummit.org/events/summits/2027",
+            "label_en": "WGS 2027 page on the official website"
+          }
+        ]
       },
       {
         "slug": "dubai-international-boat-show-2027",
