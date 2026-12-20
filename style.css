@@ -610,6 +610,7 @@ html[data-theme="light"] .ev-facts { border-color: #e4e4e7; }
 @media (max-width: 640px) { .ev-facts, .ev-cov, .ev-list { grid-template-columns: 1fr; } .ev-cta p { font-size: 17px; } }
 .ev { max-width: 1000px; margin: 0 auto; }
 .ev a:not(.ev-card):not(.ow-btn) { color: var(--ow-gold); } html[data-theme="light"] .ev a:not(.ev-card):not(.ow-btn) { color: #c4121f; }
+.ev .ev-ver a:hover, .ev .ev-ver a:focus-visible { color: var(--ow-ink); }
 .ow-al, .ow-article a.ow-al, .ev a.ow-al { color: #ff5a67; text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; font-weight: 600; } html[data-theme="light"] .ow-article a.ow-al, html[data-theme="light"] .ev a.ow-al, html[data-theme="light"] .ow-al { color: #c4121f; }
 html[data-theme="light"] .ow-logo-i img:not([src^="data:image/svg"]) { filter: brightness(0); opacity:.8 }
 .ow-clients .ow-logo-i{border:0;background:transparent;flex:0 0 190px;height:84px}
