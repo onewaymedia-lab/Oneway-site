@@ -1236,6 +1236,8 @@ const REDIRECTS = [
   ['/en/events/lift-city-expo/', '/en/events/lift-city-expo-egypt-2027/'],
   ['/events/workspace-expo-2027/', '/events/the-design-show/'],
   ['/en/events/workspace-expo-2027/', '/en/events/the-design-show/'],
+  ['/events/middle-east-lighting-expo-2026/', '/events/middle-east-lighting-expo-2027/'],
+  ['/en/events/middle-east-lighting-expo-2026/', '/en/events/middle-east-lighting-expo-2027/'],
 ];
 fs.writeFileSync('dist/_redirects', REDIRECTS.map(([a, b]) => `${a} ${b} 301`).join('\n') + '\n');
 fs.writeFileSync('dist/robots.txt', `User-agent: *\nAllow: /\nDisallow: /admin/\nDisallow: /content/\n\nSitemap: ${SITE}/sitemap.xml\n`);
