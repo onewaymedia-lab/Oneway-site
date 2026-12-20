@@ -610,7 +610,6 @@ html[data-theme="light"] .ev-facts { border-color: #e4e4e7; }
 @media (max-width: 640px) { .ev-facts, .ev-cov, .ev-list { grid-template-columns: 1fr; } .ev-cta p { font-size: 17px; } }
 .ev { max-width: 1000px; margin: 0 auto; }
 .ev a:not(.ev-card):not(.ow-btn) { color: var(--ow-gold); } html[data-theme="light"] .ev a:not(.ev-card):not(.ow-btn) { color: #c4121f; }
-.ev .ev-ver a:hover, .ev .ev-ver a:focus-visible { color: var(--ow-ink); }
 .ow-al, .ow-article a.ow-al, .ev a.ow-al { color: #ff5a67; text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; font-weight: 600; } html[data-theme="light"] .ow-article a.ow-al, html[data-theme="light"] .ev a.ow-al, html[data-theme="light"] .ow-al { color: #c4121f; }
 html[data-theme="light"] .ow-logo-i img:not([src^="data:image/svg"]) { filter: brightness(0); opacity:.8 }
 .ow-clients .ow-logo-i{border:0;background:transparent;flex:0 0 190px;height:84px}
@@ -923,3 +922,8 @@ html[data-theme="light"] .ow-ds-btn { background: #fff; color: #111; border-colo
 html[data-theme="light"] .ow-ds-panel { background: #fff; border-color: #e2e2e8; box-shadow: 0 16px 40px rgba(0,0,0,.18); }
 /* result rows inside the menu must stack (the menu link rule sets display:flex) */
 .ow-menu nav a.ow-ms-r { display: block; min-height: 0; padding: 8px 12px; font-size: inherit; }
+
+/* links inside event pages and article bodies: red by default, white on hover */
+.ev a:not(.ev-card):not(.ow-btn):not(.ow-share-b):hover, .ev a:not(.ev-card):not(.ow-btn):not(.ow-share-b):focus-visible,
+.ow-article a:not(.ow-share-b):hover, .ow-article a:not(.ow-share-b):focus-visible { color: var(--ow-ink); }
+.ow-article .ow-crumb a:hover, .ow-article .ow-crumb a:focus-visible { color: var(--ow-mute); }
