@@ -259,6 +259,7 @@ const hreflangTags = (p) => {
 fs.rmSync('dist', { recursive: true, force: true });
 fs.mkdirSync('dist', { recursive: true });
 fs.copyFileSync('style.css', 'dist/style.css');
+if (fs.existsSync('favicon.ico')) fs.copyFileSync('favicon.ico', 'dist/favicon.ico');
 for (const dir of ['content', 'admin', 'uploads']) if (fs.existsSync(dir)) fs.cpSync(dir, path.join('dist', dir), { recursive: true });
 
 // ---------- lightweight photo thumbnails ----------
