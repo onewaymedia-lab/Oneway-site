@@ -10620,6 +10620,97 @@
             "label_en": "Festival official website"
           }
         ]
+      },
+      {
+        "slug": "aswan-women-film-festival",
+        "name": "مهرجان أسوان الدولي لأفلام المرأة",
+        "name_en": "Aswan International Women Film Festival (AIWFF)",
+        "kind": "x",
+        "group": "g-food",
+        "type": "conf",
+        "real_type": "festival",
+        "dates": "لم يتم تحديد الميعاد الرسمي حتى الآن — آخر دورة 20 – 25 أبريل 2026",
+        "dates_en": "Next edition not announced — last held 20 – 25 April 2026",
+        "date_status": "unconfirmed",
+        "venue": "أسوان، مصر",
+        "venue_en": "Aswan, Egypt",
+        "org": "مهرجان أسوان الدولي لأفلام المرأة",
+        "org_en": "Aswan International Women Film Festival",
+        "org_url": "https://www.aiwff.org/",
+        "source_label": "الموقع الرسمي للمهرجان",
+        "source_label_en": "Festival official website",
+        "source_url": "https://www.aiwff.org/en/",
+        "last_verified": "2026-12-20",
+        "note": "دورة 2027: لم يتم تحديد الميعاد.",
+        "about": "مهرجان أسوان الدولي لأفلام المرأة اتعمل أول مرة سنة 2017، وهو أول مهرجان سينمائي مصري سنوي بيتخصص في الأعمال اللي بتناقش قضايا المرأة وبيحتفل بتجاربها ويدعم صانعات الأفلام في مصر والشرق الأوسط وشمال أفريقيا. المهرجان مش عروض أفلام بس: عنده برنامج ورش لصناعة الفيلم للشباب في أسوان، وبيتعمل بإيد محترفين في الصناعة، وخرج منه أفلام قصيرة من إنتاج المشاركين وصلت لمهرجانات دولية وإقليمية. كل الجلسات والعروض مفتوحة لجمهور أسوان وجنوب الوادي، وبتحضرها أعداد كبيرة من السكان المحليين. آخر دورة اتعلنت هي العاشرة واتعملت من 20 لـ25 أبريل 2026، والموقع الرسمي لسه معلنش موعد دورة 2027. مناسب لتغطية إعلامية كاملة: تصوير العروض والورش ولقاءات مع صانعات الأفلام.",
+        "about_en": "The Aswan International Women Film Festival was established in 2017 and is the first annual Egyptian film festival focused on cinematic works representing women's issues, celebrating their success stories and supporting female filmmakers in Egypt and the MENA region. It is more than screenings: it runs a filmmaking workshop programme for young people in Aswan, led by industry professionals, and short films produced by participants have gone on to international and regional festivals. All seminars and screenings are open to the public of Aswan and the south of the valley, with large local audiences attending. The last announced edition was the 10th, held from 20 to 25 April 2026, and the official site has not yet announced the 2027 dates. It suits full media coverage: filming screenings and workshops and interviews with filmmakers.",
+        "desc": "مهرجان أسوان الدولي لأفلام المرأة: أول مهرجان مصري متخصص في قضايا المرأة، آخر دورة 20–25 أبريل 2026، وموعد 2027 لسه ما اتعلنش.",
+        "desc_en": "Aswan International Women Film Festival: Egypt's first festival focused on women's cinema. Last edition 20-25 April 2026; 2027 dates not announced.",
+        "tags": [
+          "مؤتمر"
+        ],
+        "tags_en": [
+          "Conference"
+        ],
+        "extra_facts": [
+          [
+            "الموعد",
+            "لم يتحدد رسميًا — آخر دورة 20 – 25 أبريل 2026"
+          ],
+          [
+            "دورة 2027",
+            "لم يتم تحديد الميعاد"
+          ],
+          [
+            "المكان",
+            "أسوان، مصر"
+          ],
+          [
+            "التأسيس",
+            "2017"
+          ],
+          [
+            "التخصص",
+            "أفلام وقضايا المرأة ودعم صانعات الأفلام"
+          ],
+          [
+            "الأنشطة",
+            "عروض وجلسات مفتوحة للجمهور + ورش صناعة فيلم للشباب"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Dates",
+            "Not announced — last edition 20 – 25 April 2026"
+          ],
+          [
+            "2027 edition",
+            "Date not set"
+          ],
+          [
+            "Venue",
+            "Aswan, Egypt"
+          ],
+          [
+            "Founded",
+            "2017"
+          ],
+          [
+            "Focus",
+            "Women's cinema and supporting female filmmakers"
+          ],
+          [
+            "Activities",
+            "Public screenings and seminars + filmmaking workshops for youth"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "الموقع الرسمي للمهرجان",
+            "url": "https://www.aiwff.org/en/",
+            "label_en": "Festival official website"
+          }
+        ]
       }
     ]
   }
