@@ -5159,19 +5159,19 @@
         "kind": "g",
         "group": "g-gulf",
         "type": "trade",
-        "dates": "11 – 13 مايو 2027",
-        "date_status": "confirmed",
-        "venue": "مركز دبي التجاري العالمي، دبي",
+        "dates": "لم يتم تحديد الميعاد الرسمي حتى الآن — آخر دورة 12 – 14 أكتوبر 2026",
+        "date_status": "unconfirmed",
+        "venue": "لم يتم تحديد مكان دورة 2027 — آخر دورة في مركز دبي التجاري العالمي، دبي",
         "org": "RX",
         "source_label": "الموقع الرسمي للمعرض",
         "source_url": "https://www.theairportshow.com/",
-        "last_verified": "2026-12-06",
-        "note": "",
-        "about": "معرض متخصص في البنية التحتية للمطارات وتشغيلها وأمنها وتجربة المسافر، ويقام معه منتدى قادة المطارات العالمي ومؤتمر المرأة في الطيران الشرق الأوسط. وبيستهدف: مشغلو المطارات، شركات الطيران، شركات الخدمات الأرضية، موردو معدات المطارات، هيئات الطيران المدني.",
+        "last_verified": "2026-12-20",
+        "note": "الموعد والمكان الرسميان لدورة 2027 لم يُعلنا؛ الصفحة تعرض بيانات آخر دورة فقط.",
+        "about": "معرض متخصص في البنية التحتية للمطارات وتشغيلها وأمنها وتجربة المسافر، وبيتقام معه منتدى قادة المطارات العالمي ومؤتمر المرأة في الطيران الشرق الأوسط. الدورة 25 اتعملت في مركز دبي التجاري العالمي من 12 لـ14 أكتوبر 2026، والموقع الرسمي لسه بيعرض بيانات الدورة دي ومعلنش موعد دورة 2027 ولا مكانها لحد الآن. وبيستهدف: مشغلو المطارات، شركات الطيران، شركات الخدمات الأرضية، موردو معدات المطارات، هيئات الطيران المدني.",
         "image": "",
         "video": "",
-        "dates_en": "11 – 13 May 2027",
-        "venue_en": "Dubai World Trade Centre, Dubai, UAE",
+        "dates_en": "Next edition not announced — last held 12 – 14 October 2026",
+        "venue_en": "2027 venue not announced — last held at Dubai World Trade Centre, Dubai",
         "org_en": "RX",
         "source_label_en": "Official website",
         "tags": [
@@ -5182,7 +5182,7 @@
           "UAE",
           "Dubai"
         ],
-        "about_en": "B2B exhibition for airport infrastructure, operations, security and passenger experience; co-located with the Global Airport Leaders' Forum and the Women in Aviation Middle East Conference. Intended for: Airport operators, airlines, ground handlers, airport equipment suppliers and civil aviation authorities.",
+        "about_en": "B2B exhibition for airport infrastructure, operations, security and passenger experience, co-located with the Global Airport Leaders' Forum and the Women in Aviation Middle East Conference. The 25th edition was held at Dubai World Trade Centre from 12 to 14 October 2026, and the official site still shows that edition's details with no 2027 date or venue announced so far. Intended for: airport operators, airlines, ground handlers, airport equipment suppliers and civil aviation authorities.",
         "org_url": "https://rxglobal.com/"
       },
       {
@@ -7262,10 +7262,10 @@
         "venue": "مركز القاهرة الدولي للمؤتمرات (CICC)، القاعات 1 و2 و3",
         "org": "الجمعية التعاونية لصناعات الطباعة (TAG)",
         "source_label": "الموقع الرسمي للمعرض",
-        "source_url": "https://technoprintexpo.com/",
-        "last_verified": "2026-12-10",
+        "source_url": "https://technoprintexpo.com/fact-sheet/",
+        "last_verified": "2026-12-20",
         "note": "",
-        "about": "المعرض الدولي الـ14 للطباعة والتعبئة والتغليف والورق والإعلان والملصقات، وبيتقام على تلات أيام في مركز القاهرة الدولي للمؤتمرات في القاعات 1 و2 و3 بمساحة إجمالية 8500 متر مربع، من 10 لـ 12 يونيو 2027. التنظيم من الجمعية التعاونية لصناعات الطباعة (TAG) بعد 13 دورة سابقة.",
+        "about": "تكنوبرنت إكسبو 2027 هو الدورة الـ14 للمعرض الدولي لصناعات الطباعة والتعبئة والتغليف والإعلان في مصر، وبيتقام في مركز القاهرة الدولي للمؤتمرات بقاعات 1 و2 و3 من 10 لـ12 يونيو 2027. الموقع الرسمي بيعلن مساحة إجمالية 8500 متر مربع، ومواعيد الزيارة من 10 صباحًا لـ9 مساءً على مدار الأيام الثلاثة. الدخول لتجّار العمل والزوار المهنيين فقط، وممنوع دخول أقل من 16 سنة. الجمهور: شركات الطباعة والنشر والتغليف ووكالات الإعلان ومصممو الجرافيك ومشتريات المطابع والموزعون وموردو الماكينات والمواد. التنظيم جمعية الصناعات الطباعية التعاونية (TAG)، والتفاصيل من الموقع الرسمي.",
         "image": "",
         "video": "",
         "dates_en": "10 – 12 June 2027",
@@ -7278,8 +7278,78 @@
         "tags_en": [
           "Exhibition"
         ],
-        "about_en": "The 14th international exhibition for printing, packaging, paper, advertising and labelling, running over three days at the Cairo International Convention Center in Halls 1, 2 and 3 across a gross area of 8,500 square metres, from 10 to 12 June 2027. Organized by the Printing Industries Co-operative Association (TAG) after thirteen previous editions.",
-        "org_url": "https://tagegypt.net/"
+        "about_en": "TechnoPrint Expo 2027 is the 14th edition of the international exhibition for printing, packaging and advertising industries in Egypt, and runs at Cairo International Convention Centre in Halls 1, 2 and 3 from 10 to 12 June 2027. The official fact sheet lists a gross area of 8,500 sqm and show hours from 10:00 to 21:00 across all three days. Admission is for trade and business visitors only, and under-16s are not admitted. The audience is printing, publishing and packaging companies, advertising agencies, graphic designers, print procurement teams, distributors, and machinery and materials suppliers. It is organised by the Printing Industries CO-OP Association (TAG), with details on the official site.",
+        "org_url": "https://technoprintexpo.com/",
+        "desc": "تكنوبرنت إكسبو 2027 في CICC القاهرة 10–12 يونيو: الدورة 14 لمعرض الطباعة والتعبئة والإعلان على 8500 متر مربع.",
+        "desc_en": "TechnoPrint Expo 2027 at CICC Cairo, 10-12 June: the 14th printing, packaging and advertising show, on 8,500 sqm.",
+        "extra_facts": [
+          [
+            "التواريخ",
+            "10 – 12 يونيو 2027"
+          ],
+          [
+            "المكان",
+            "مركز القاهرة الدولي للمؤتمرات (CICC)، القاعات 1–3"
+          ],
+          [
+            "الدورة",
+            "الرابعة عشرة"
+          ],
+          [
+            "المساحة",
+            "8500 متر مربع"
+          ],
+          [
+            "مواعيد الزيارة",
+            "10 صباحًا – 9 مساءً"
+          ],
+          [
+            "الدخول",
+            "تجاري فقط، 16+"
+          ],
+          [
+            "المنظم",
+            "جمعية الصناعات الطباعية التعاونية (TAG)"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Dates",
+            "10 – 12 June 2027"
+          ],
+          [
+            "Venue",
+            "CICC, Halls 1-3, Cairo"
+          ],
+          [
+            "Edition",
+            "14th"
+          ],
+          [
+            "Area",
+            "8,500 sqm"
+          ],
+          [
+            "Show hours",
+            "10:00 – 21:00"
+          ],
+          [
+            "Admission",
+            "Trade only, 16+"
+          ],
+          [
+            "Organiser",
+            "Printing Industries CO-OP Association (TAG)"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "الموقع الرسمي — صفحة الحقائق",
+            "url": "https://technoprintexpo.com/fact-sheet/",
+            "label_en": "Official website — fact sheet"
+          }
+        ],
+        "geo": "30.064611,31.309403"
       },
       {
         "slug": "cardioegypt-2026",
@@ -9640,6 +9710,377 @@
         "tags_en": [
           "Conference",
           "Pediatrics"
+        ]
+      },
+      {
+        "kind": "x",
+        "type": "trade",
+        "date_status": "confirmed",
+        "image": "",
+        "video": "",
+        "note": "",
+        "source_label": "الموقع الرسمي للمعرض",
+        "source_label_en": "Official exhibition website",
+        "last_verified": "2026-12-20",
+        "slug": "smart-life-expo-2027",
+        "name": "معرض سمارت لايف إكسبو 2027 (Smart Life Expo)",
+        "name_en": "Smart Life Expo 2027",
+        "group": "g-tech",
+        "dates": "8 – 10 يوليو 2027",
+        "dates_en": "8 – 10 July 2027",
+        "venue": "مركز القاهرة الدولي للمؤتمرات (CICC)، مدينة نصر، القاهرة",
+        "venue_en": "Cairo International Convention Centre (CICC), Nasr City, Cairo",
+        "org": "Optimum Events",
+        "org_en": "Optimum Events",
+        "org_url": "https://smartlifeexpo.com/",
+        "source_url": "https://smartlifeexpo.com/",
+        "about": "سمارت لايف إكسبو 2027 أول معرض في مصر متخصص في حلول المنزل الذكي وأتمتة المباني وأنظمة الأمن والحياة المتصلة، وبيتقام في مركز القاهرة الدولي للمؤتمرات من 8 لـ10 يوليو 2027 على مدى ثلاثة أيام. الموقع الرسمي بيعلن 70+ عارضًا و5000+ زائر على مساحة 2750+ متر مربع. المعرض بيجمع الإضاءة الذكية وأتمتة المنزل والترفيه المنزلي والأمن الذكي تحت سقف واحد، وفيه غرف كاملة مجهزة بتجارب حية مش مجرد معروضات على استاندات. الجمهور: المطورون العقاريون والمقاولون ومصممو الداخلية والمنازل الذكية والموزعون ومحلات التجزئة ومهندسو الأنظمة ومشتريات الفنادق والمشروعات. التنظيم Optimum Events، والتسجيل والتفاصيل من الموقع الرسمي.",
+        "about_en": "Smart Life Expo 2027 is Egypt's first exhibition dedicated to smart home solutions, building automation, security systems and connected living, and runs at Cairo International Convention Centre from 8 to 10 July 2027 over three days. The official site lists 70+ exhibitors, 5,000+ visitors and 2,750+ sqm of space. It brings smart lighting, home automation, home entertainment and smart security under one roof, with fully fitted rooms offering live experiences rather than static stands. The audience is real-estate developers, contractors, interior and smart-home designers, distributors, retailers, systems engineers, and hotel and project procurement. It is organised by Optimum Events, with registration and details on the official site.",
+        "desc": "سمارت لايف إكسبو 2027 في CICC القاهرة 8–10 يوليو: أول معرض للمنزل الذكي وأتمتة المباني والأمن، 70+ عارضًا و5000 زائر.",
+        "desc_en": "Smart Life Expo 2027 at CICC Cairo, 8-10 July: Egypt's first smart home, building automation and security show, 70+ exhibitors and 5,000 visitors.",
+        "tags": [
+          "معرض تجاري"
+        ],
+        "tags_en": [
+          "Trade Exhibition"
+        ],
+        "geo": "30.064611,31.309403",
+        "extra_facts": [
+          [
+            "التواريخ",
+            "8 – 10 يوليو 2027"
+          ],
+          [
+            "المكان",
+            "مركز القاهرة الدولي للمؤتمرات (CICC)، مدينة نصر"
+          ],
+          [
+            "المدة",
+            "3 أيام"
+          ],
+          [
+            "العارضون",
+            "70+ عارضًا"
+          ],
+          [
+            "الزوار",
+            "5000+ زائر"
+          ],
+          [
+            "المساحة",
+            "2750+ متر مربع"
+          ],
+          [
+            "التغطية",
+            "منزل ذكي، أتمتة مباني، أمن وأنظمة متصلة"
+          ],
+          [
+            "المنظم",
+            "Optimum Events"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Dates",
+            "8 – 10 July 2027"
+          ],
+          [
+            "Venue",
+            "Cairo International Convention Centre (CICC), Nasr City"
+          ],
+          [
+            "Duration",
+            "3 days"
+          ],
+          [
+            "Exhibitors",
+            "70+"
+          ],
+          [
+            "Visitors",
+            "5,000+"
+          ],
+          [
+            "Space",
+            "2,750+ sqm"
+          ],
+          [
+            "Coverage",
+            "Smart home, building automation, security and connected systems"
+          ],
+          [
+            "Organiser",
+            "Optimum Events"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "الموقع الرسمي للمعرض",
+            "url": "https://smartlifeexpo.com/",
+            "label_en": "Official exhibition website"
+          }
+        ]
+      },
+      {
+        "kind": "x",
+        "type": "trade",
+        "date_status": "confirmed",
+        "image": "",
+        "video": "",
+        "note": "",
+        "source_label": "الموقع الرسمي للمعرض",
+        "source_label_en": "Official exhibition website",
+        "last_verified": "2026-12-20",
+        "slug": "securex-2027",
+        "name": "سيكيوركس 2027 (SECUREX)",
+        "name_en": "SECUREX 2027",
+        "group": "g-tech",
+        "dates": "18 – 20 أبريل 2027",
+        "dates_en": "18 – 20 April 2027",
+        "venue": "مركز مصر للمعارض الدولية (EIEC)، القاهرة الجديدة",
+        "venue_en": "Egypt International Exhibition Center (EIEC), New Cairo",
+        "org": "SECUREX Expo",
+        "org_en": "SECUREX Expo",
+        "org_url": "https://securexexpo.com/",
+        "source_url": "https://securexexpo.com/",
+        "about": "سيكيوركس 2027 هو المعرض المتخصص في صناعة الأمن في المنطقة، وبيتقام في مركز مصر للمعارض الدولية بالقاهرة الجديدة من 18 لـ20 أبريل 2027. المعرض بيغطي الأمن المادي والأمن الرقمي وأمن البنية التحتية الحيوية في مكان واحد، وبيجمع مزودي التكنولوجيا ومتكاملي الأنظمة وصناع القرار والمستخدمين النهائيين. الجمهور المستهدف حسب الموقع الرسمي: الجهات الحكومية والسلطات العامة، ومتكاملو أنظمة الأمن، وشركات التكنولوجيا والبرمجيات، ومشغلو البنية التحتية الحيوية، والمقاولون ومديرو المرافق، والاستشاريون وأصحاب المشروعات. وده بيخليه مناسب لتغطية إعلامية كاملة: تصوير الأجنحة والبث المباشر للجلسات واللقاءات مع العارضين.",
+        "about_en": "SECUREX 2027 is the region's dedicated security exhibition and runs at Egypt International Exhibition Center in New Cairo from 18 to 20 April 2027. It covers physical security, digital security and critical-infrastructure security in one place, connecting technology providers, system integrators, decision-makers and end users. According to the official site, attendees span government and public authorities, security system integrators, technology and software providers, critical-infrastructure operators, contractors and facility managers, and consultants and project owners. That mix makes it well suited to full media coverage: filming the stands, live streaming sessions and interviews with exhibitors.",
+        "desc": "سيكيوركس 2027 في EIEC القاهرة الجديدة 18–20 أبريل: المعرض المتخصص في الأمن المادي والرقمي وأمن البنية التحتية.",
+        "desc_en": "SECUREX 2027 at EIEC New Cairo, 18-20 April: the region's dedicated exhibition for physical, digital and critical-infrastructure security.",
+        "tags": [
+          "معرض تجاري"
+        ],
+        "tags_en": [
+          "Trade Exhibition"
+        ],
+        "geo": "30.013845,31.385266",
+        "extra_facts": [
+          [
+            "التواريخ",
+            "18 – 20 أبريل 2027"
+          ],
+          [
+            "المكان",
+            "مركز مصر للمعارض الدولية (EIEC)، القاهرة الجديدة"
+          ],
+          [
+            "التغطية",
+            "أمن مادي ورقمي وأمن بنية تحتية حيوية"
+          ],
+          [
+            "الجمهور",
+            "جهات حكومية، متكاملو أنظمة، شركات تقنية، مشغلو بنية تحتية، مقاولون ومديرو مرافق، استشاريون"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Dates",
+            "18 – 20 April 2027"
+          ],
+          [
+            "Venue",
+            "Egypt International Exhibition Center (EIEC), New Cairo"
+          ],
+          [
+            "Coverage",
+            "Physical, digital and critical-infrastructure security"
+          ],
+          [
+            "Audience",
+            "Government, integrators, technology providers, infrastructure operators, contractors and facility managers, consultants"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "الموقع الرسمي للمعرض",
+            "url": "https://securexexpo.com/",
+            "label_en": "Official exhibition website"
+          }
+        ]
+      },
+      {
+        "kind": "x",
+        "type": "trade",
+        "date_status": "confirmed",
+        "image": "",
+        "video": "",
+        "note": "",
+        "source_label": "الموقع الرسمي للمعرض",
+        "source_label_en": "Official exhibition website",
+        "last_verified": "2026-12-20",
+        "slug": "metals-steel-egypt-2027",
+        "name": "معرض مصر للمعادن والصلب 2027 (Metal & Steel Egypt)",
+        "name_en": "Metal & Steel Egypt 2027",
+        "group": "g-industry",
+        "dates": "4 – 6 سبتمبر 2027",
+        "dates_en": "4 – 6 September 2027",
+        "venue": "مركز مصر للمعارض الدولية (EIEC)، القاهرة الجديدة",
+        "venue_en": "Egypt International Exhibition Center (EIEC), New Cairo",
+        "org": "Metal & Steel Egypt",
+        "org_en": "Metal & Steel Egypt",
+        "org_url": "https://www.metalsteeleggy.com/",
+        "source_url": "https://www.metalsteeleggy.com/",
+        "about": "معرض مصر للمعادن والصلب 2027 هو معرض متخصص في صناعة الصلب والمعادن وتشكيلها، وبيتقام في مركز مصر للمعارض الدولية بالقاهرة الجديدة من 4 لـ6 سبتمبر 2027 على مدى ثلاثة أيام. المعرض بيجمع مصنّعي الحديد والصلب وموردي الماكينات ومعدات التشكيل واللحام والقطع والتشطيب وخدمات الاختبار، والجمهور المستهدف فيه مصانع الصلب والدرفلة والمسبوكات ومقاولو الإنشاءات المعدنية ومشتريات المشروعات ومهندسو الإنتاج والجودة. المعرض منصة للتعاقدات ومشروعات التوسع الصناعي في السوق المصري، والتفاصيل والتسجيل من الموقع الرسمي.",
+        "about_en": "Metal & Steel Egypt 2027 is the exhibition dedicated to the steel and metals industry and metal forming, and runs at Egypt International Exhibition Center in New Cairo from 4 to 6 September 2027 over three days. It brings together iron and steel producers with suppliers of machinery, forming, welding, cutting and finishing equipment and testing services. The audience is steel and rolling mills, foundries, structural-steel contractors, project procurement teams, and production and quality engineers. The show is a platform for contracts and industrial expansion projects in the Egyptian market, with details and registration on the official site.",
+        "desc": "معرض مصر للمعادن والصلب 2027 في EIEC القاهرة الجديدة 4–6 سبتمبر: صناعة الصلب وتشكيل المعادن ومعداتها.",
+        "desc_en": "Metal & Steel Egypt 2027 at EIEC New Cairo, 4-6 September: the steel industry, metal forming and equipment exhibition.",
+        "tags": [
+          "معرض تجاري"
+        ],
+        "tags_en": [
+          "Trade Exhibition"
+        ],
+        "geo": "30.013845,31.385266",
+        "extra_facts": [
+          [
+            "التواريخ",
+            "4 – 6 سبتمبر 2027"
+          ],
+          [
+            "المكان",
+            "مركز مصر للمعارض الدولية (EIEC)، القاهرة الجديدة"
+          ],
+          [
+            "المدة",
+            "3 أيام"
+          ],
+          [
+            "التغطية",
+            "حديد وصلب، ماكينات تشكيل ولحام وقطع، اختبارات وتشطيب"
+          ],
+          [
+            "الجمهور",
+            "مصانع الصلب والدرفلة والمسبوكات ومقاولو الإنشاءات المعدنية"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Dates",
+            "4 – 6 September 2027"
+          ],
+          [
+            "Venue",
+            "Egypt International Exhibition Center (EIEC), New Cairo"
+          ],
+          [
+            "Duration",
+            "3 days"
+          ],
+          [
+            "Coverage",
+            "Steel, forming, welding and cutting machinery, testing and finishing"
+          ],
+          [
+            "Audience",
+            "Steel mills, rolling mills, foundries, structural-steel contractors"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "الموقع الرسمي للمعرض",
+            "url": "https://www.metalsteeleggy.com/",
+            "label_en": "Official exhibition website"
+          }
+        ]
+      },
+      {
+        "kind": "x",
+        "type": "conf",
+        "date_status": "confirmed",
+        "image": "",
+        "video": "",
+        "note": "",
+        "source_label": "الموقع الرسمي للمنتدى",
+        "source_label_en": "Official forum website",
+        "last_verified": "2026-12-20",
+        "slug": "efmf-2027",
+        "name": "منتدى إدارة المرافق المصري 2027 (EFMF)",
+        "name_en": "Egypt Facility Management Forum (EFMF) 2027",
+        "group": "g-build",
+        "dates": "11 – 12 مايو 2027",
+        "dates_en": "11 – 12 May 2027",
+        "venue": "فندق رويال مكسيم بالاس كمبينسكي، القاهرة الجديدة",
+        "venue_en": "Royal Maxim Palace Kempinski, New Cairo",
+        "org": "IT Events",
+        "org_en": "IT Events",
+        "org_url": "https://efmf.me/",
+        "source_url": "https://efmf.me/",
+        "about": "منتدى إدارة المرافق المصري 2027 هو أكبر حدث لإدارة المرافق في الشرق الأوسط وأفريقيا حسب موقعه الرسمي، وبيتقام في فندق رويال مكسيم بالاس كمبينسكي بالقاهرة الجديدة يومي 11 و12 مايو 2027. دورة 2027 هي الثامنة، وشعارها #MaximizeAssetValue، وبتغطي منظومة إدارة المرافق كاملة من خلال جلسات وندوات ومنطقة معارض. الجمهور: الملاك والمطورون ومقدمو خدمات إدارة المرافق وقادة التكنولوجيا والموردون والخبراء والمتخصصون، في وقت بقى فيه قطاع إدارة المرافق نقطة ساخنة مع المشروعات والمدن الجديدة زي العاصمة الإدارية. التنظيم IT Events، والتفاصيل والتسجيل من الموقع الرسمي.",
+        "about_en": "The Egypt Facility Management Forum 2027 is the largest facility management event in the MEA region according to its official site, and runs at Royal Maxim Palace Kempinski in New Cairo on 11 and 12 May 2027. The 2027 edition is the eighth, under the banner #MaximizeAssetValue, and covers the whole facility management ecosystem through seminars and an exhibition area. The audience is owners, developers, facility management service providers, technology leaders, suppliers, experts and professionals, at a time when facility management has become a hot topic with new projects and cities such as the New Administrative Capital. It is organised by IT Events, with details and registration on the official site.",
+        "desc": "منتدى إدارة المرافق المصري 2027 في رويال مكسيم بالاس 11–12 مايو: الدورة 8، أكبر حدث لإدارة المرافق في الشرق الأوسط وأفريقيا.",
+        "desc_en": "Egypt Facility Management Forum 2027 at Royal Maxim Palace, 11-12 May: the 8th edition, the MEA region's largest facility management event.",
+        "tags": [
+          "مؤتمر"
+        ],
+        "tags_en": [
+          "Conference"
+        ],
+        "extra_facts": [
+          [
+            "التواريخ",
+            "11 – 12 مايو 2027"
+          ],
+          [
+            "المكان",
+            "فندق رويال مكسيم بالاس كمبينسكي، القاهرة الجديدة"
+          ],
+          [
+            "الدورة",
+            "الثامنة"
+          ],
+          [
+            "الشعار",
+            "#MaximizeAssetValue"
+          ],
+          [
+            "التغطية",
+            "جلسات وندوات ومنطقة معارض لإدارة المرافق"
+          ],
+          [
+            "الجمهور",
+            "ملاك ومطورون ومقدمو خدمات وتقنية وموردون وخبراء"
+          ],
+          [
+            "المنظم",
+            "IT Events"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Dates",
+            "11 – 12 May 2027"
+          ],
+          [
+            "Venue",
+            "Royal Maxim Palace Kempinski, New Cairo"
+          ],
+          [
+            "Edition",
+            "8th"
+          ],
+          [
+            "Theme",
+            "#MaximizeAssetValue"
+          ],
+          [
+            "Format",
+            "Seminars plus an exhibition area"
+          ],
+          [
+            "Audience",
+            "Owners, developers, service providers, technology, suppliers, experts"
+          ],
+          [
+            "Organiser",
+            "IT Events"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "الموقع الرسمي للمنتدى",
+            "url": "https://efmf.me/",
+            "label_en": "Official forum website"
+          }
         ]
       }
     ]
