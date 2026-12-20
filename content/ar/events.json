@@ -10350,6 +10350,276 @@
             "label_en": "University official website"
           }
         ]
+      },
+      {
+        "slug": "ismailia-film-festival-2027",
+        "name": "مهرجان الإسماعيلية الدولي للأفلام التسجيلية والقصيرة 2027 (الدورة 27)",
+        "name_en": "Ismailia International Film Festival for Documentary and Short Films 2027 (27th edition)",
+        "kind": "x",
+        "group": "g-food",
+        "type": "conf",
+        "dates": "23 – 29 أبريل 2027",
+        "dates_en": "23 – 29 April 2027",
+        "date_status": "confirmed",
+        "venue": "الإسماعيلية، مصر",
+        "venue_en": "Ismailia, Egypt",
+        "org": "مهرجان الإسماعيلية الدولي للأفلام التسجيلية والقصيرة",
+        "org_en": "Ismailia International Film Festival",
+        "org_url": "https://ismailiafilmfest.com/",
+        "source_label": "الموقع الرسمي للمهرجان",
+        "source_label_en": "Festival official website",
+        "source_url": "https://ismailiafilmfest.com/",
+        "last_verified": "2026-12-20",
+        "note": "",
+        "about": "مهرجان الإسماعيلية الدولي للأفلام التسجيلية والقصيرة بيفتح دورته الـ27 من 23 لـ29 أبريل 2027، ورئيس المهرجان الناقد السينمائي عصام زكريا. المهرجان من أقدم وأهم مهرجانات الفيلم التسجيلي والقصير في مصر والمنطقة، وبيستقبل أفلام من مصر والعالم في مسابقات رسمية، وبيتعمل على هامشه ورش ولقاءات مع صناع الأفلام. باب التقديم للدورة الجديدة مفتوح لحد آخر فبراير 2027 حسب إعلان المهرجان في ديسمبر 2026. الجمهور: صناع الأفلام التسجيلية والقصيرة، المنتجون والموزعون، طلاب السينما، والنقاد والصحفيين. وده حدث بيستاهل تغطية إعلامية كاملة: تصوير الافتتاح والختام، لقاءات مع المخرجين، وتغطية الندوات والورش.",
+        "about_en": "The Ismailia International Film Festival for Documentary and Short Films opens its 27th edition from 23 to 29 April 2027, headed by film critic Essam Zakaria. It is one of Egypt's oldest and most established documentary and short film festivals, welcoming films from Egypt and around the world into official competitions, with workshops and meetings with filmmakers alongside the screenings. Submissions for the new edition are open until the end of February 2027, according to the festival's December 2026 announcement. The audience is documentary and short filmmakers, producers and distributors, film students, critics and journalists. It is an event that merits full media coverage: filming the opening and closing, interviews with directors, and coverage of the talks and workshops.",
+        "desc": "مهرجان الإسماعيلية الدولي للأفلام التسجيلية والقصيرة 2027: الدورة 27 من 23 لـ29 أبريل، والتقديم مفتوح لحد آخر فبراير.",
+        "desc_en": "Ismailia International Film Festival for Documentary and Short Films 2027: 27th edition, 23-29 April, submissions open until end of February.",
+        "tags": [
+          "مؤتمر"
+        ],
+        "tags_en": [
+          "Conference"
+        ],
+        "extra_facts": [
+          [
+            "التواريخ",
+            "23 – 29 أبريل 2027"
+          ],
+          [
+            "المكان",
+            "الإسماعيلية، مصر"
+          ],
+          [
+            "الدورة",
+            "السابعة والعشرون"
+          ],
+          [
+            "رئيس المهرجان",
+            "الناقد عصام زكريا"
+          ],
+          [
+            "آخر موعد للتقديم",
+            "نهاية فبراير 2027"
+          ],
+          [
+            "الجمهور",
+            "صناع الأفلام التسجيلية والقصيرة وطلاب السينما والنقاد"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Dates",
+            "23 – 29 April 2027"
+          ],
+          [
+            "Venue",
+            "Ismailia, Egypt"
+          ],
+          [
+            "Edition",
+            "27th"
+          ],
+          [
+            "President",
+            "Critic Essam Zakaria"
+          ],
+          [
+            "Submission deadline",
+            "End of February 2027"
+          ],
+          [
+            "Audience",
+            "Documentary and short filmmakers, film students, critics"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "الموقع الرسمي للمهرجان",
+            "url": "https://ismailiafilmfest.com/",
+            "label_en": "Festival official website"
+          }
+        ]
+      },
+      {
+        "slug": "imsa-2027",
+        "name": "المؤتمر الدولي للأساليب والأنظمة والتطبيقات الذكية 2027 (IMSA)",
+        "name_en": "International Conference on Methods, Systems and Applications of Intelligent Systems (IMSA) 2027",
+        "kind": "x",
+        "group": "g-tech",
+        "type": "conf",
+        "dates": "10 – 11 يوليو 2027",
+        "dates_en": "10 – 11 July 2027",
+        "date_status": "confirmed",
+        "venue": "جامعة MSA، السادس من أكتوبر، مصر",
+        "venue_en": "MSA University, 6th of October City, Egypt",
+        "org": "كلية علوم الحاسب – جامعة MSA",
+        "org_en": "Faculty of Computer Science, MSA University",
+        "org_url": "https://imsa.msa.edu.eg/",
+        "source_label": "الموقع الرسمي للمؤتمر",
+        "source_label_en": "Conference official website",
+        "source_url": "https://imsa.msa.edu.eg/ar",
+        "last_verified": "2026-12-20",
+        "note": "",
+        "about": "المؤتمر الدولي للأساليب والأنظمة والتطبيقات الذكية IMSA 2027 هو النسخة الخامسة من مؤتمر علمي تستضيفه كلية علوم الحاسب بجامعة MSA في السادس من أكتوبر يومي 10 و11 يوليو 2027. المؤتمر متخصص في أبحاث الذكاء الاصطناعي وتعلم الآلة وعلوم البيانات والرؤية الحاسوبية ومعالجة اللغات، وبيستقبل أوراقًا أصلية بتحكيم علمي مزدوج التعمية، والأوراق المقبولة بتتنشر في وقائع المؤتمر. المواعيد الرسمية: آخر موعد لتقديم الأوراق 15 أبريل 2027، الإخطار بالقبول 30 مايو، النسخة النهائية 10 يونيو، والتسجيل 15 يونيو. الجمهور: باحثون وأعضاء هيئات تدريس وطلاب دراسات عليا وممثلو شركات التقنية. مناسب لتغطية إعلامية للجلسات والجلسات الافتتاحية واللقاءات البحثية.",
+        "about_en": "IMSA 2027, the International Conference on Methods, Systems and Applications of Intelligent Systems, is the fifth edition of an academic conference hosted by the Faculty of Computer Science at MSA University in 6th of October City on 10 and 11 July 2027. It focuses on artificial intelligence, machine learning, data science, computer vision and language processing, accepts original papers under double-blind peer review, and publishes accepted papers in the conference proceedings. Official dates: paper submission deadline 15 April 2027, acceptance notification 30 May, camera-ready 10 June, registration 15 June. The audience is researchers, faculty, postgraduate students and technology company representatives. It suits media coverage of the sessions, opening ceremony and research interviews.",
+        "desc": "مؤتمر IMSA 2027 في جامعة MSA يومي 10–11 يوليو: النسخة الخامسة لأبحاث الذكاء الاصطناعي وتعلم الآلة، وآخر موعد للأوراق 15 أبريل.",
+        "desc_en": "IMSA 2027 at MSA University, 10-11 July: the fifth edition for AI, machine learning and data science research, papers due 15 April.",
+        "tags": [
+          "مؤتمر"
+        ],
+        "tags_en": [
+          "Conference"
+        ],
+        "extra_facts": [
+          [
+            "التواريخ",
+            "10 – 11 يوليو 2027"
+          ],
+          [
+            "المكان",
+            "جامعة MSA، السادس من أكتوبر"
+          ],
+          [
+            "النسخة",
+            "الخامسة"
+          ],
+          [
+            "التخصصات",
+            "ذكاء اصطناعي، تعلم آلة، علوم بيانات، رؤية حاسوبية، معالجة لغات"
+          ],
+          [
+            "آخر موعد للأوراق",
+            "15 أبريل 2027"
+          ],
+          [
+            "التحكيم",
+            "مزدوج التعمية، والنشر في وقائع المؤتمر"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Dates",
+            "10 – 11 July 2027"
+          ],
+          [
+            "Venue",
+            "MSA University, 6th of October City"
+          ],
+          [
+            "Edition",
+            "5th"
+          ],
+          [
+            "Topics",
+            "AI, machine learning, data science, computer vision, language processing"
+          ],
+          [
+            "Paper deadline",
+            "15 April 2027"
+          ],
+          [
+            "Review",
+            "Double-blind, papers published in proceedings"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "الموقع الرسمي للمؤتمر",
+            "url": "https://imsa.msa.edu.eg/ar",
+            "label_en": "Conference official website"
+          }
+        ]
+      },
+      {
+        "slug": "auc-tahrir-culturefest-2027",
+        "name": "مهرجان التحرير الثقافي 2027 – الجامعة الأمريكية (AUC Tahrir CultureFest)",
+        "name_en": "AUC Tahrir CultureFest 2027",
+        "kind": "x",
+        "group": "g-food",
+        "type": "conf",
+        "dates": "15 – 17 أبريل 2027",
+        "dates_en": "15 – 17 April 2027",
+        "date_status": "confirmed",
+        "venue": "حرم الجامعة الأمريكية بميدان التحرير، القاهرة",
+        "venue_en": "AUC Tahrir Square campus, Cairo",
+        "org": "الجامعة الأمريكية بالقاهرة",
+        "org_en": "The American University in Cairo",
+        "org_url": "https://www.aucegypt.edu/",
+        "source_label": "الموقع الرسمي للمهرجان",
+        "source_label_en": "Festival official website",
+        "source_url": "https://tahrirculturefest.aucegypt.edu/",
+        "last_verified": "2026-12-20",
+        "note": "",
+        "about": "مهرجان التحرير الثقافي 2027 بتنظيم الجامعة الأمريكية بالقاهرة، وبيتقام في حرم الجامعة بميدان التحرير من 15 لـ17 أبريل 2027، وموضوع الدورة دي «أفريقيا 360» اللي بيسلط الضوء على ثقافة القارة وإبداعها ووجهات نظرها المتنوعة. المهرجان بيجمع فنانين ومفكرين ومؤدين وأصوات ثقافية من مصر وأفريقيا والعالم، وبيقدم برنامجًا ثقافيًا وفنيًا وفكريًا للكبار والصغار، من المعارض والورش للجلسات النقاشية والعروض. الجمهور: الجمهور العام والمهتمون بالثقافة والفنون والطلاب والباحثون، وكمان المؤسسات الثقافية والرعاة. مناسب لتغطية إعلامية للعروض والجلسات ولقاءات مع الفنانين والمشاركين.",
+        "about_en": "AUC Tahrir CultureFest 2027 is organised by the American University in Cairo and runs at its Tahrir Square campus from 15 to 17 April 2027, with this edition themed 'Africa 360', spotlighting the continent's culture, creativity and diverse perspectives. The festival brings together artists, thinkers, performers and cultural voices from Egypt, across Africa and beyond, with a cultural, artistic and intellectual programme for all ages, from exhibitions and workshops to panel discussions and performances. The audience is the general public, arts and culture enthusiasts, students and researchers, as well as cultural institutions and sponsors. It suits media coverage of performances, sessions and interviews with artists and participants.",
+        "desc": "مهرجان التحرير الثقافي 2027 في الجامعة الأمريكية 15–17 أبريل: موضوع الدورة «أفريقيا 360» بفعاليات فنية وفكرية.",
+        "desc_en": "AUC Tahrir CultureFest 2027 at AUC Tahrir Square, 15-17 April: this edition themed 'Africa 360' with arts and talks.",
+        "tags": [
+          "مؤتمر"
+        ],
+        "tags_en": [
+          "Conference"
+        ],
+        "extra_facts": [
+          [
+            "التواريخ",
+            "15 – 17 أبريل 2027"
+          ],
+          [
+            "المكان",
+            "حرم الجامعة الأمريكية بميدان التحرير، القاهرة"
+          ],
+          [
+            "الموضوع",
+            "أفريقيا 360"
+          ],
+          [
+            "المحتوى",
+            "برنامج ثقافي وفني وفكري للكبار والصغار"
+          ],
+          [
+            "الجمهور",
+            "جمهور عام ومهتمون بالفنون وطلاب ومؤسسات ثقافية"
+          ],
+          [
+            "المنظم",
+            "الجامعة الأمريكية بالقاهرة"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Dates",
+            "15 – 17 April 2027"
+          ],
+          [
+            "Venue",
+            "AUC Tahrir Square campus, Cairo"
+          ],
+          [
+            "Theme",
+            "Africa 360"
+          ],
+          [
+            "Content",
+            "Cultural, artistic and intellectual programme for all ages"
+          ],
+          [
+            "Audience",
+            "General public, arts enthusiasts, students, cultural institutions"
+          ],
+          [
+            "Organiser",
+            "The American University in Cairo"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "الموقع الرسمي للمهرجان",
+            "url": "https://tahrirculturefest.aucegypt.edu/",
+            "label_en": "Festival official website"
+          }
+        ]
       }
     ]
   }
