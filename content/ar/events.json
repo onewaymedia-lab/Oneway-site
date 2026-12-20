@@ -9569,12 +9569,12 @@
         "last_verified": "2026-12-19",
         "note": "البرنامج العلمي لسه مش منشور (TBA)",
         "image": "",
-        "about": "الدورة الـ15 من مؤتمر جمعية أطباء الأطفال بـ DK، ويُعقد في مركز الحوار للمؤتمرات بالمنصورة يومي 1 و2 أبريل 2027، بتنظيم CCG. البرنامج العلمي لسه مش منشور على صفحة المؤتمر.",
+        "about": "الدورة الـ15 من مؤتمر جمعية أطباء الأطفال بـ DK، بتنظيم CCG في مركز الحوار للمؤتمرات بالمنصورة يومي 1 و2 أبريل 2027. المؤتمر متخصص في طب الأطفال، والبرنامج العلمي لسه ما اتنشرش على صفحة المنظم (TBA)، فمفيش تفاصيل معلنة عن الجلسات أو ورش العمل أو قائمة العارضين لحد دلوقتي. الصفحة الرسمية للمؤتمر على موقع CCG هي المصدر المتاح، وأي تحديث للبرنامج أو للعارضين هيظهر هناك الأول.",
         "dates_en": "Thursday 1 – Friday 2 April 2027",
         "venue_en": "El Hawar Conference Center, Mansoura",
         "org_en": "CCG conferences and events",
         "source_label_en": "Event page on the organiser's CCG website",
-        "about_en": "The 15th edition of the DK Pediatric Association conference, held at the El Hawar Conference Center in Mansoura on 1–2 April 2027 and organised by CCG. The scientific programme is not published on the event page yet.",
+        "about_en": "The 15th edition of the DK Pediatric Association conference, organised by CCG at the El Hawar Conference Center in Mansoura on 1-2 April 2027. The conference focuses on pediatrics, and the scientific programme is not published on the organiser's page yet (TBA), so there are no announced session, workshop or exhibitor details at this point. The official CCG event page is the available source, and any programme or exhibitor update will appear there first.",
         "tags": [
           "مؤتمر",
           "طب الأطفال"
@@ -9582,6 +9582,70 @@
         "tags_en": [
           "Conference",
           "Pediatrics"
+        ],
+        "extra_facts": [
+          [
+            "المنظم",
+            {
+              "text": "CCG لتنظيم المؤتمرات",
+              "url": "https://ccg-eg.org/"
+            }
+          ],
+          [
+            "حالة البرنامج العلمي",
+            "لم يُنشر بعد على صفحة المنظم"
+          ],
+          [
+            "المدينة",
+            "المنصورة، الدقهلية"
+          ],
+          [
+            "نوع الفعالية",
+            "مؤتمر طبي متخصص في طب الأطفال"
+          ],
+          [
+            "التغطية المتاحة",
+            "تصوير فوتوغرافي وفيديو وريلز، وبث مباشر للجلسات"
+          ],
+          [
+            "التسجيل والاستفسارات",
+            {
+              "text": "صفحة المؤتمر على موقع المنظم",
+              "url": "https://ccg-eg.org/events/dkpa15/"
+            }
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Organiser",
+            {
+              "text": "CCG conferences and events",
+              "url": "https://ccg-eg.org/"
+            }
+          ],
+          [
+            "Scientific programme",
+            "Not published on the organiser's page yet"
+          ],
+          [
+            "City",
+            "Mansoura, Dakahlia"
+          ],
+          [
+            "Event type",
+            "Medical conference specialising in pediatrics"
+          ],
+          [
+            "Coverage available",
+            "Photography, video and reels, plus live streaming of the sessions"
+          ],
+          [
+            "Registration and enquiries",
+            {
+              "text": "Event page on the organiser's site",
+              "url": "https://ccg-eg.org/events/dkpa15/"
+            }
+          ]
         ]
       },
       {
@@ -9601,12 +9665,12 @@
         "last_verified": "2026-12-19",
         "note": "البرنامج العلمي لسه مش منشور (TBA)",
         "image": "",
-        "about": "الدورة الـ13 من مؤتمر بورسعيد لطب الأطفال، ويُعقد في فندق جراند ببورسعيد من 28 لـ30 أبريل 2027، بتنظيم CCG. البرنامج العلمي لسه مش منشور على صفحة المؤتمر.",
+        "about": "الدورة الـ13 من مؤتمر بورسعيد لطب الأطفال، بتنظيم CCG في فندق جراند ببورسعيد من 28 لـ30 أبريل 2027. المؤتمر متخصص في طب الأطفال، والبرنامج العلمي لسه ما اتنشرش على صفحة المنظم (TBA)، فمفيش تفاصيل معلنة عن الجلسات أو ورش العمل أو قائمة العارضين لحد دلوقتي. الصفحة الرسمية للمؤتمر على موقع CCG هي المصدر المتاح، وأي تحديث للبرنامج أو للعارضين هيظهر هناك الأول.",
         "dates_en": "Wednesday 28 – Friday 30 April 2027",
         "venue_en": "Grand Hotel, Port Said",
         "org_en": "CCG conferences and events",
         "source_label_en": "Event page on the organiser's CCG website",
-        "about_en": "The 13th edition of the Port Said pediatric conference, held at the Grand Hotel in Port Said from 28 to 30 April 2027 and organised by CCG. The scientific programme is not published on the event page yet.",
+        "about_en": "The 13th edition of the Port Said pediatric conference, organised by CCG at the Grand Hotel in Port Said from 28 to 30 April 2027. The conference focuses on pediatrics, and the scientific programme is not published on the organiser's page yet (TBA), so there are no announced session, workshop or exhibitor details at this point. The official CCG event page is the available source, and any programme or exhibitor update will appear there first.",
         "tags": [
           "مؤتمر",
           "طب الأطفال"
@@ -9614,6 +9678,78 @@
         "tags_en": [
           "Conference",
           "Pediatrics"
+        ],
+        "extra_facts": [
+          [
+            "المنظم",
+            {
+              "text": "CCG لتنظيم المؤتمرات",
+              "url": "https://ccg-eg.org/"
+            }
+          ],
+          [
+            "حالة البرنامج العلمي",
+            "لم يُنشر بعد على صفحة المنظم"
+          ],
+          [
+            "المدينة",
+            "بورسعيد"
+          ],
+          [
+            "نوع الفعالية",
+            "مؤتمر طبي متخصص في طب الأطفال"
+          ],
+          [
+            "التغطية المتاحة",
+            "تصوير فوتوغرافي وفيديو وريلز، وبث مباشر للجلسات"
+          ],
+          [
+            "دورات سابقة",
+            "صور دورات 2020 – 2025 منشورة على صفحة المنظم"
+          ],
+          [
+            "التسجيل والاستفسارات",
+            {
+              "text": "صفحة المؤتمر على موقع المنظم",
+              "url": "https://ccg-eg.org/events/psp13/"
+            }
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Organiser",
+            {
+              "text": "CCG conferences and events",
+              "url": "https://ccg-eg.org/"
+            }
+          ],
+          [
+            "Scientific programme",
+            "Not published on the organiser's page yet"
+          ],
+          [
+            "City",
+            "Port Said"
+          ],
+          [
+            "Event type",
+            "Medical conference specialising in pediatrics"
+          ],
+          [
+            "Coverage available",
+            "Photography, video and reels, plus live streaming of the sessions"
+          ],
+          [
+            "Previous editions",
+            "Photos from the 2020 – 2025 editions are published on the organiser's page"
+          ],
+          [
+            "Registration and enquiries",
+            {
+              "text": "Event page on the organiser's site",
+              "url": "https://ccg-eg.org/events/psp13/"
+            }
+          ]
         ]
       },
       {
