@@ -10711,6 +10711,727 @@
             "label_en": "Festival official website"
           }
         ]
+      },
+      {
+        "slug": "mepcon-2026",
+        "name": "مؤتمر الشرق الأوسط الدولي السابع والعشرون لنظم القوى الكهربائية (MEPCON 2026)",
+        "name_en": "MEPCON 2026 (27th International Middle East Power Systems Conference)",
+        "kind": "x",
+        "group": "g-health",
+        "type": "conf",
+        "dates": "21 – 23 ديسمبر 2026",
+        "dates_en": "21 – 23 December 2026",
+        "date_status": "confirmed",
+        "venue": "لم يتم تحديد المكان",
+        "venue_en": "Alexandria, Egypt",
+        "org": "الجامعة المصرية اليابانية للعلوم والتكنولوجيا (E-JUST)",
+        "org_en": "Egypt-Japan University of Science and Technology (E-JUST)",
+        "org_url": "https://www.ejust.edu.eg/",
+        "source_label": "قائمة مؤتمرات جمعية PSMA (IEEE)",
+        "source_label_en": "Official website",
+        "source_url": "https://www.psma.com/node/8384",
+        "last_verified": "2026-12-20",
+        "note": "",
+        "about": "MEPCON هو مؤتمر الشرق الأوسط الدولي لنظم القوى الكهربائية، وتُعقد دورته السابعة والعشرون من 21 إلى 23 ديسمبر 2026 في الإسكندرية، وتستضيفه الجامعة المصرية اليابانية للعلوم والتكنولوجيا، والمؤتمر مدرج في قوائم مؤتمرات IEEE.\n\nالمؤتمر من أقدم وأعرق المؤتمرات الهندسية المتخصصة في المنطقة، ويجمع باحثين وأكاديميين ومهندسين وخبراء صناعة لتبادل المعرفة وعرض أحدث ما وصل إليه البحث في أنظمة الطاقة الكهربائية. البرنامج المعتاد يغطي توليد الطاقة ونقلها وتوزيعها، وحماية الشبكات، وإلكترونيات القوى، والتحكم، ودمج مصادر الطاقة المتجددة في الشبكة، وتخزين الطاقة، والجودة والموثوقية، وهي موضوعات أصبحت أكثر إلحاحًا مع التوسع في الطاقة الشمسية والرياح وربطها بشبكات قديمة التصميم.\n\nالمؤتمر يهم أساتذة وطلاب الدراسات العليا في الهندسة الكهربائية، ومهندسي شركات الكهرباء والطاقة، والشركات العاملة في المعدات والحلول الذكية للشبكات.\n\nالتفاصيل الكاملة للبرنامج والمشاركة تُعلن عبر الجامعة المضيفة والجهات المنظمة. البيانات المنشورة هنا مأخوذة من قائمة المؤتمرات التي تنشرها جمعية PSMA، وتشمل المواعيد والمدينة. ويقام المؤتمر في مدينة الإسكندرية حيث تستضيفه الجامعة المصرية اليابانية، ولم يُعلن بعد مكان القاعة المحدد.",
+        "about_en": "MEPCON 2026, the 27th International Middle East Power Systems Conference, runs from 21 to 23 December 2026 in Alexandria, hosted by Egypt-Japan University of Science and Technology (E-JUST) and listed among IEEE conferences. It is one of the region's longest-running engineering conferences dedicated to electrical power systems, bringing together researchers, academics, engineers and industry experts to exchange knowledge and present the latest work on power systems, generation, transmission, protection and grid operation. Sessions combine peer-reviewed papers with industry talks on the practical side of running and modernising power networks. It is a strong fit for conference filming, session live streaming and speaker interviews.",
+        "desc": "الدورة 27 لمؤتمر الشرق الأوسط الدولي لنظم القوى الكهربائية MEPCON 2026 بالإسكندرية، 21–23 ديسمبر 2026، بمشاركة الجامعة المصرية اليابانية.",
+        "desc_en": "الدورة 27 لمؤتمر الشرق الأوسط الدولي لنظم القوى الكهربائية MEPCON 2026 بالإسكندرية، 21–23 ديسمبر 2026، بمشاركة الجامعة المصرية اليابانية.",
+        "tags": [
+          "مؤتمر"
+        ],
+        "tags_en": [
+          "Conference"
+        ],
+        "extra_facts": [
+          [
+            "الدورة",
+            "السابعة والعشرون"
+          ],
+          [
+            "المواعيد",
+            "21 – 23 ديسمبر 2026"
+          ],
+          [
+            "المدينة",
+            "الإسكندرية"
+          ],
+          [
+            "المضيف",
+            "الجامعة المصرية اليابانية للعلوم والتكنولوجيا (E-JUST)"
+          ],
+          [
+            "التصنيف",
+            "مؤتمر مدرج في قوائم IEEE"
+          ],
+          [
+            "المحور",
+            "نظم القوى الكهربائية والطاقة"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "الدورة",
+            "السابعة والعشرون"
+          ],
+          [
+            "المواعيد",
+            "21 – 23 ديسمبر 2026"
+          ],
+          [
+            "المدينة",
+            "الإسكندرية"
+          ],
+          [
+            "المضيف",
+            "الجامعة المصرية اليابانية للعلوم والتكنولوجيا (E-JUST)"
+          ],
+          [
+            "التصنيف",
+            "مؤتمر مدرج في قوائم IEEE"
+          ],
+          [
+            "المحور",
+            "نظم القوى الكهربائية والطاقة"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "قائمة مؤتمرات جمعية PSMA (IEEE)",
+            "url": "https://www.psma.com/node/8384",
+            "label_en": "Official source"
+          }
+        ]
+      },
+      {
+        "slug": "icbas-5-azhar-2026",
+        "name": "المؤتمر الدولي الخامس للعلوم الأساسية والتطبيقية – «العلوم البينية وتقنيات المستقبل»",
+        "name_en": "5th International Conference on Basic and Applied Sciences (ICBAS 2026)",
+        "kind": "x",
+        "group": "g-health",
+        "type": "conf",
+        "dates": "15 ديسمبر 2026",
+        "dates_en": "15 December 2026",
+        "date_status": "confirmed",
+        "venue": "مركز الأزهر للمؤتمرات، مدينة نصر، القاهرة",
+        "venue_en": "Al-Azhar Conference Centre, Nasr City, Cairo",
+        "org": "كلية العلوم للبنات بالقاهرة – جامعة الأزهر",
+        "org_en": "Al-Azhar University, Faculty of Science for Girls (Cairo)",
+        "org_url": "https://www.azhar.edu.eg/",
+        "source_label": "تقرير صحفي – اليوم السابع",
+        "source_label_en": "Official website",
+        "source_url": "https://www.youm7.com/story/2026/11/5/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%A7%D9%84%D8%A3%D8%B2%D9%87%D8%B1-%D8%AA%D9%86%D8%B8%D9%85-%D9%85%D8%A4%D8%AA%D9%85%D8%B1%D8%A7-%D8%AF%D9%88%D9%84%D9%8A%D8%A7-15-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-%D8%AD%D9%88%D9%84-%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85-%D8%A7%D9%84%D8%A8%D9%8A%D9%86%D9%8A%D8%A9/7601332",
+        "last_verified": "2026-12-20",
+        "note": "",
+        "about": "المؤتمر الدولي الخامس للعلوم الأساسية والتطبيقية تنظّمه كلية العلوم للبنات بالقاهرة بجامعة الأزهر، وتُعقد دورته الحالية يوم 15 ديسمبر 2026 بمركز الأزهر للمؤتمرات في مدينة نصر، تحت عنوان «العلوم البينية وتقنيات المستقبل».\n\nالاختيار المتكرر لعنوان يتعلق بالعلوم البينية يعكس واقع البحث اليوم: كثير من الأسئلة العلمية لم تعد تُحل داخل قسم واحد، فالكيمياء تحتاج الفيزياء، والأحياء تحتاج الحوسبة، والطب يحتاج الإحصاء والهندسة. وبناءً على ذلك يعرض المؤتمر أبحاثًا تجمع بين العلوم الأساسية وتطبيقاتها التقنية، ويناقش كيف تنتقل النتائج المعملية إلى تقنيات قابلة للاستخدام.\n\nالمؤتمر يُعقد برعاية شيخ الأزهر ورئيس الجامعة ونوابه، وهو ما يعكس اهتمام الجامعة بالبحث العلمي فيها، ويستقبل باحثين وأكاديميين من داخل الجامعة وخارجها.\n\nالحضور موجّه لأعضاء هيئات التدريس وطلاب الدراسات العليا في كليات العلوم والصيدلة والهندسة والزراعة، وللباحثين في المراكز العلمية. تفاصيل البرنامج والمشاركة أُعلنت عبر الجامعة، والموعد والمكان مؤكدان وفق التغطية الصحفية المنشورة في نوفمبر 2026. ويقام المؤتمر في مركز الأزهر للمؤتمرات بمدينة نصر، وهو المركز الذي تستضيف فيه الجامعة مؤتمراتها الكبرى ويتسع لعدد كبير من الحاضرين.",
+        "about_en": "The 5th International Conference on Basic and Applied Sciences is organised by the Faculty of Science for Girls in Cairo, Al-Azhar University, and is held on 15 December 2026 at the Al-Azhar Conference Centre in Nasr City under the theme 'Interdisciplinary Sciences and Future Technologies'. The theme reflects how today's research questions cross departmental lines: chemistry needs physics, biology needs computing, and medicine needs statistics and engineering. The conference brings together researchers from Egypt and abroad in plenary sessions and specialised tracks, under the patronage of the Grand Imam of Al-Azhar and the university president. It suits filming of the opening session, sessions and researcher interviews.",
+        "desc": "المؤتمر الدولي الخامس للعلوم الأساسية والتطبيقية بكلية العلوم للبنات جامعة الأزهر، 15 ديسمبر 2026 بمركز الأزهر للمؤتمرات في مدينة نصر.",
+        "desc_en": "المؤتمر الدولي الخامس للعلوم الأساسية والتطبيقية بكلية العلوم للبنات جامعة الأزهر، 15 ديسمبر 2026 بمركز الأزهر للمؤتمرات في مدينة نصر.",
+        "tags": [
+          "مؤتمر"
+        ],
+        "tags_en": [
+          "Conference"
+        ],
+        "extra_facts": [
+          [
+            "الدورة",
+            "الخامسة"
+          ],
+          [
+            "الموعد",
+            "15 ديسمبر 2026"
+          ],
+          [
+            "المكان",
+            "مركز الأزهر للمؤتمرات، مدينة نصر"
+          ],
+          [
+            "المنظم",
+            "كلية العلوم للبنات بالقاهرة – جامعة الأزهر"
+          ],
+          [
+            "الشعار",
+            "العلوم البينية وتقنيات المستقبل"
+          ],
+          [
+            "الرعاية",
+            "شيخ الأزهر ورئيس الجامعة"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "الدورة",
+            "الخامسة"
+          ],
+          [
+            "الموعد",
+            "15 ديسمبر 2026"
+          ],
+          [
+            "المكان",
+            "مركز الأزهر للمؤتمرات، مدينة نصر"
+          ],
+          [
+            "المنظم",
+            "كلية العلوم للبنات بالقاهرة – جامعة الأزهر"
+          ],
+          [
+            "الشعار",
+            "العلوم البينية وتقنيات المستقبل"
+          ],
+          [
+            "الرعاية",
+            "شيخ الأزهر ورئيس الجامعة"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "تقرير صحفي – اليوم السابع",
+            "url": "https://www.youm7.com/story/2026/11/5/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%A7%D9%84%D8%A3%D8%B2%D9%87%D8%B1-%D8%AA%D9%86%D8%B8%D9%85-%D9%85%D8%A4%D8%AA%D9%85%D8%B1%D8%A7-%D8%AF%D9%88%D9%84%D9%8A%D8%A7-15-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-%D8%AD%D9%88%D9%84-%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85-%D8%A7%D9%84%D8%A8%D9%8A%D9%86%D9%8A%D8%A9/7601332",
+            "label_en": "Official source"
+          }
+        ]
+      },
+      {
+        "slug": "phdc-global-congress-2027",
+        "name": "المؤتمر العالمي للسكان والصحة والتنمية البشرية (PHDC)",
+        "name_en": "Global Congress on Population, Health and Development (PHDC)",
+        "kind": "x",
+        "group": "g-health",
+        "type": "conf",
+        "dates": "17 ديسمبر 2026",
+        "dates_en": "17 December 2026",
+        "date_status": "confirmed",
+        "venue": "أكاديمية الأميرة فاطمة للتعليم الطبي، العباسية، القاهرة",
+        "venue_en": "Princess Fatma Academy for Medical Education, Abbassia, Cairo",
+        "org": "وزارة الصحة والسكان – المجموعة الوزارية للتنمية البشرية",
+        "org_en": "Ministry of Health and Population",
+        "org_url": "https://www.globalphdc.com/",
+        "source_label": "تقرير صحفي – الهيئة الوطنية للإعلام",
+        "source_label_en": "Official website",
+        "source_url": "https://www.maspero.eg/egypt/2026/12/17/1014949/%D8%A7%D9%86%D8%B7%D9%84%D8%A7%D9%82-%D9%81%D8%B9%D8%A7%D9%84%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D8%B3%D8%AE%D8%A9-%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%D8%A9-%D9%85%D9%86-%D8%A7%D9%84%D9%85%D8%A4%D8%AA%D9%85%D8%B1-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A-%D9%84%D9%84%D8%B3%D9%83%D8%A7%D9%86-%D9%88%D8%A7%D9%84%D8%B5%D8%AD%D8%A9-%D9%88%D8%A7%D9%84%D8%AA%D9%86%D9%85%D9%8A%D8%A9-2026",
+        "last_verified": "2026-12-20",
+        "note": "دورة 2027: لم يتم تحديد الميعاد",
+        "about": "المؤتمر العالمي للسكان والصحة والتنمية البشرية PHDC هو الحدث السنوي الذي تنظمه وزارة الصحة والسكان بالتعاون مع المجموعة الوزارية للتنمية البشرية، وتُعقد نسخه في القاهرة بحضور رسمي رفيع.\n\nانطلقت الدورة الرابعة صباح الخميس 17 ديسمبر 2026 بمقر أكاديمية الأميرة فاطمة بالعباسية، تحت رعاية وحضور وزير الصحة والسكان، وبمشاركة خبراء ومسؤولين وممثلي وسائل الإعلام. والمؤتمر يربط بين ثلاثة ملفات تُطرح عادة منفصلة: السكان، والصحة، والتنمية البشرية، على أساس أن النمو السكاني لا يُفهم إلا مع مستوى الخدمات الصحية وفرص التعليم والتشغيل.\n\nالبرنامج المعتاد للحدث يتناول تنظيم الأسرة وصحة الأم والطفل، والتحول الرقمي في الخدمات الصحية، والاستثمار في رأس المال البشري، ودور القطاع الخاص والمبادرات الحكومية في التنمية. ويشارك فيه ممثلون عن الوزارات والمنظمات الدولية والجامعات وشركات القطاع الصحي.\n\nالمؤتمر موجّه للعاملين في الصحة العامة والسياسات السكانية والباحثين والجهات الدولية. دورة 2027 لم يُعلن موعدها رسميًا بعد، والبيانات المنشورة هنا هي بيانات آخر دورة حقيقية، وستُحدَّث أول ما يُعلن الموعد. ويُعقد المؤتمر في مقر أكاديمية الأميرة فاطمة بالعباسية، وهو مقر تدريبي طبي معروف في القاهرة تستضيف فيه الوزارة فعالياتها الكبرى.",
+        "about_en": "The Global Congress on Population, Health and Development (PHDC) is the annual event organised by the Ministry of Health and Population with the ministerial group for human development, held in Cairo with senior official attendance. The fourth edition opened on Thursday 17 December 2026 at the Princess Fatma Academy for Medical Education in Abbassia, under the patronage and in the presence of the Minister of Health, with experts, officials and media. The congress links three files usually handled separately: population, health and human development. No date has been announced yet for the 2027 edition, and the page will be updated once it is.",
+        "desc": "المؤتمر العالمي للسكان والصحة والتنمية البشرية PHDC: بيانات الدورة الرابعة (17 ديسمبر 2026، أكاديمية الأميرة فاطمة) وموعد دورة 2027.",
+        "desc_en": "المؤتمر العالمي للسكان والصحة والتنمية البشرية PHDC: بيانات الدورة الرابعة (17 ديسمبر 2026، أكاديمية الأميرة فاطمة) وموعد دورة 2027.",
+        "tags": [
+          "مؤتمر"
+        ],
+        "tags_en": [
+          "Conference"
+        ],
+        "extra_facts": [
+          [
+            "آخر دورة",
+            "الرابعة – انطلقت 17 ديسمبر 2026"
+          ],
+          [
+            "مكان آخر دورة",
+            "أكاديمية الأميرة فاطمة بالعباسية، القاهرة"
+          ],
+          [
+            "الرعاية",
+            "وزير الصحة والسكان"
+          ],
+          [
+            "المنظم",
+            "وزارة الصحة والسكان والمجموعة الوزارية للتنمية البشرية"
+          ],
+          [
+            "دورة 2027",
+            "لم يتم تحديد الميعاد رسميًا"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "آخر دورة",
+            "الرابعة – انطلقت 17 ديسمبر 2026"
+          ],
+          [
+            "مكان آخر دورة",
+            "أكاديمية الأميرة فاطمة بالعباسية، القاهرة"
+          ],
+          [
+            "الرعاية",
+            "وزير الصحة والسكان"
+          ],
+          [
+            "المنظم",
+            "وزارة الصحة والسكان والمجموعة الوزارية للتنمية البشرية"
+          ],
+          [
+            "دورة 2027",
+            "لم يتم تحديد الميعاد رسميًا"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "تقرير صحفي – الهيئة الوطنية للإعلام",
+            "url": "https://www.maspero.eg/egypt/2026/12/17/1014949/%D8%A7%D9%86%D8%B7%D9%84%D8%A7%D9%82-%D9%81%D8%B9%D8%A7%D9%84%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D8%B3%D8%AE%D8%A9-%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%D8%A9-%D9%85%D9%86-%D8%A7%D9%84%D9%85%D8%A4%D8%AA%D9%85%D8%B1-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A-%D9%84%D9%84%D8%B3%D9%83%D8%A7%D9%86-%D9%88%D8%A7%D9%84%D8%B5%D8%AD%D8%A9-%D9%88%D8%A7%D9%84%D8%AA%D9%86%D9%85%D9%8A%D8%A9-2026",
+            "label_en": "Official source"
+          }
+        ]
+      },
+      {
+        "slug": "aeas-53rd-annual-conference-2026",
+        "name": "المؤتمر السنوي الـ53 لجمعية العلماء المصريين الأمريكيين (AEAS 2026)",
+        "name_en": "53rd Annual Conference of the Association of Egyptian American Scholars (AEAS 2026)",
+        "kind": "x",
+        "group": "g-food",
+        "type": "conf",
+        "dates": "22 – 24 ديسمبر 2026",
+        "dates_en": "22 – 24 December 2026",
+        "date_status": "confirmed",
+        "venue": "جامعة النيل، مدينة الشيخ زايد، الجيزة",
+        "venue_en": "Nile University, Sheikh Zayed City, Giza",
+        "org": "جمعية العلماء المصريين الأمريكيين (AEAS) بالتعاون مع جامعة النيل",
+        "org_en": "Association of Egyptian American Scholars (AEAS) with Nile University",
+        "org_url": "https://www.nu.edu.eg/",
+        "source_label": "بيان رسمي – جامعة العلمين الدولية (راعي جلسة البوسترات)",
+        "source_label_en": "Official website",
+        "source_url": "https://aiu.edu.eg/showcase-your-research-and-compete-for-valuable-cash-prizes-at-aeas-2026/",
+        "last_verified": "2026-12-20",
+        "note": "",
+        "about": "المؤتمر السنوي الثالث والخمسون لجمعية العلماء المصريين الأمريكيين يقام هذا العام في جامعة النيل بالشيخ زايد، من 22 إلى 24 ديسمبر 2026، تحت رعاية وزير التعليم العالي والبحث العلمي.\n\nالجمعية تجمع علماء وباحثين مصريين يعملون في الولايات المتحدة وكندا، والمؤتمر السنوي هو الفرصة التي يلتقون فيها بزملائهم داخل مصر وبالطلاب والباحثين الشباب. البرنامج يقوم على تبادل نتائج الأبحاث في مجالات الصحة والتكنولوجيا والاقتصاد وغيرها، وعلى بناء تعاون بحثي حقيقي بين الجامعات المصرية ونظيراتها في أمريكا وكندا.\n\nمن أبرز ما في الدورة الحالية جلسة البوسترات الطلابية التي ترعاها جامعة العلمين الدولية بالشراكة مع الجمعية، وتتيح لطلاب الجامعات عرض أبحاثهم ومشروعاتهم أمام علماء من الخارج، مع جوائز نقدية. وشرط المشاركة في هذه الجلسة أن يكون البحث أو المشروع ناتجًا عن تعاون بحثي دولي، وهو شرط يدفع الطلاب إلى العمل مع جامعات ومؤسسات خارج مصر.\n\nالمؤتمر يهم أعضاء هيئات التدريس وطلاب الدراسات العليا والطلاب المتفوقين، وكذلك المؤسسات التي تبحث عن شراكات بحثية مع جامعات أمريكية وكندية.",
+        "about_en": "The 53rd annual conference of the Association of Egyptian American Scholars (AEAS) is held this year at Nile University in Sheikh Zayed from 22 to 24 December 2026, under the patronage of the Minister of Higher Education and Scientific Research. AEAS brings together Egyptian scientists and researchers working in the United States and Canada, and the annual conference is where they meet colleagues inside Egypt and young researchers. The programme is built on exchanging research results in health, technology, economics and other fields, with a student poster session sponsored by Alamein International University. It suits filming sessions, the poster hall and interviews with researchers.",
+        "desc": "المؤتمر السنوي الـ53 لجمعية العلماء المصريين الأمريكيين AEAS 2026 بجامعة النيل، 22–24 ديسمبر 2026، مع جلسة بوسترات طلابية وجوائز بحثية.",
+        "desc_en": "المؤتمر السنوي الـ53 لجمعية العلماء المصريين الأمريكيين AEAS 2026 بجامعة النيل، 22–24 ديسمبر 2026، مع جلسة بوسترات طلابية وجوائز بحثية.",
+        "tags": [
+          "مؤتمر"
+        ],
+        "tags_en": [
+          "Conference"
+        ],
+        "extra_facts": [
+          [
+            "الدورة",
+            "الثالثة والخمسون"
+          ],
+          [
+            "المواعيد",
+            "22 – 24 ديسمبر 2026"
+          ],
+          [
+            "المكان",
+            "جامعة النيل، الشيخ زايد، الجيزة"
+          ],
+          [
+            "الرعاية",
+            "وزير التعليم العالي والبحث العلمي"
+          ],
+          [
+            "جلسة الطلاب",
+            "بوسترات بحثية برعاية جامعة العلمين الدولية"
+          ],
+          [
+            "المشاركون",
+            "باحثون وعلماء من الولايات المتحدة وكندا ومصر"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "الدورة",
+            "الثالثة والخمسون"
+          ],
+          [
+            "المواعيد",
+            "22 – 24 ديسمبر 2026"
+          ],
+          [
+            "المكان",
+            "جامعة النيل، الشيخ زايد، الجيزة"
+          ],
+          [
+            "الرعاية",
+            "وزير التعليم العالي والبحث العلمي"
+          ],
+          [
+            "جلسة الطلاب",
+            "بوسترات بحثية برعاية جامعة العلمين الدولية"
+          ],
+          [
+            "المشاركون",
+            "باحثون وعلماء من الولايات المتحدة وكندا ومصر"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "بيان رسمي – جامعة العلمين الدولية (راعي جلسة البوسترات)",
+            "url": "https://aiu.edu.eg/showcase-your-research-and-compete-for-valuable-cash-prizes-at-aeas-2026/",
+            "label_en": "Official source"
+          }
+        ]
+      },
+      {
+        "slug": "asu-employment-partnership-conference-2026",
+        "name": "المؤتمر الدولي الثاني «الشراكة مع قطاع الأعمال من أجل التوظيف»",
+        "name_en": "2nd International Conference on Business Partnership for Employment",
+        "kind": "x",
+        "group": "g-food",
+        "type": "conf",
+        "dates": "26 ديسمبر 2026",
+        "dates_en": "26 December 2026",
+        "date_status": "confirmed",
+        "venue": "نادي دار الحرس الجمهوري، القاهرة",
+        "venue_en": "Republican Guard Club, Cairo",
+        "org": "كلية التجارة – جامعة عين شمس",
+        "org_en": "Faculty of Commerce, Ain Shams University",
+        "org_url": "https://bus.asu.edu.eg/",
+        "source_label": "الموقع الرسمي لكلية التجارة – جامعة عين شمس",
+        "source_label_en": "Official website",
+        "source_url": "https://bus.asu.edu.eg/ar/news-details/461/index.html",
+        "last_verified": "2026-12-20",
+        "note": "",
+        "about": "كلية التجارة بجامعة عين شمس تنظم الدورة الثانية من مؤتمرها الدولي «الشراكة مع قطاع الأعمال من أجل التوظيف» يوم 26 ديسمبر 2026 بنادي دار الحرس الجمهوري في القاهرة، تحت رعاية رئاسة مجلس الوزراء والبنك المركزي المصري ووزارة التعليم العالي والبحث العلمي.\n\nالمؤتمر ينطلق من مشكلة يعرفها كل من تخرّج في السنوات الأخيرة: الفجوة بين ما تدرّسه الجامعة وما يحتاجه سوق العمل فعلًا. ولذلك لا يكتفي المؤتمر بجلسات نقاش، بل يستهدف الخروج بوثيقة تنفيذية للتوظيف، تُحدد فيها أدوار الجامعات والشركات والجهات الحكومية في تدريب الطلاب وتأهيلهم وربطهم بفرص العمل.\n\nالحضور يضم ممثلين عن الوزارات والبنك المركزي ورجال الأعمال وممثلي الشركات والجامعات، إلى جانب أكاديميين وخبراء في الموارد البشرية. وهو حدث يهم مسؤولي التوظيف والتدريب في الشركات، ومسؤولي شؤون الطلاب في الجامعات، والطلاب أنفسهم.\n\nيوم واحد، لكنه مبني على ترتيبات وشراكات سابقة بين الكلية والقطاع الخاص. التفاصيل الكاملة والبرنامج منشورة على موقع كلية التجارة الرسمي، وهو مصدرنا في الموعد والمكان. والمؤتمر يقام في يوم واحد فقط، لكنه ثمرة ترتيبات وشراكات سابقة بين الكلية والجهات الراعية، ولهذا يحضر ممثلون رسميون من الوزارات والبنك المركزي إلى جانب رجال الأعمال.",
+        "about_en": "The Faculty of Commerce at Ain Shams University holds the second edition of its international conference 'Business Partnership for Employment' on 26 December 2026 at the Republican Guard Club in Cairo, under the patronage of the Prime Minister's office, the Central Bank of Egypt and the Ministry of Higher Education. The conference starts from a problem every recent graduate knows: the gap between what universities teach and what the labour market actually needs. Rather than stopping at discussion sessions, it aims to produce an executive document for employment and to connect universities with employers. It suits filming the main sessions, panel discussions and interviews with employers and university leaders.",
+        "desc": "مؤتمر كلية التجارة جامعة عين شمس الدولي الثاني للشراكة مع قطاع الأعمال من أجل التوظيف، 26 ديسمبر 2026 بنادي دار الحرس الجمهوري بالقاهرة.",
+        "desc_en": "مؤتمر كلية التجارة جامعة عين شمس الدولي الثاني للشراكة مع قطاع الأعمال من أجل التوظيف، 26 ديسمبر 2026 بنادي دار الحرس الجمهوري بالقاهرة.",
+        "tags": [
+          "مؤتمر"
+        ],
+        "tags_en": [
+          "Conference"
+        ],
+        "extra_facts": [
+          [
+            "الدورة",
+            "الثانية"
+          ],
+          [
+            "الموعد",
+            "26 ديسمبر 2026"
+          ],
+          [
+            "المكان",
+            "نادي دار الحرس الجمهوري، القاهرة"
+          ],
+          [
+            "المنظم",
+            "كلية التجارة – جامعة عين شمس"
+          ],
+          [
+            "الرعاية",
+            "رئاسة مجلس الوزراء والبنك المركزي ووزارة التعليم العالي"
+          ],
+          [
+            "المخرج المستهدف",
+            "وثيقة تنفيذية للتوظيف"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "الدورة",
+            "الثانية"
+          ],
+          [
+            "الموعد",
+            "26 ديسمبر 2026"
+          ],
+          [
+            "المكان",
+            "نادي دار الحرس الجمهوري، القاهرة"
+          ],
+          [
+            "المنظم",
+            "كلية التجارة – جامعة عين شمس"
+          ],
+          [
+            "الرعاية",
+            "رئاسة مجلس الوزراء والبنك المركزي ووزارة التعليم العالي"
+          ],
+          [
+            "المخرج المستهدف",
+            "وثيقة تنفيذية للتوظيف"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "الموقع الرسمي لكلية التجارة – جامعة عين شمس",
+            "url": "https://bus.asu.edu.eg/ar/news-details/461/index.html",
+            "label_en": "Official source"
+          }
+        ]
+      },
+      {
+        "slug": "cairo-calligraphy-forum-2026",
+        "name": "ملتقى القاهرة الدولي لفنون الخط العربي 2026",
+        "name_en": "Cairo International Forum for Arabic Calligraphy 2026",
+        "kind": "x",
+        "group": "g-food",
+        "type": "trade",
+        "real_type": "festival",
+        "dates": "25 ديسمبر 2026",
+        "dates_en": "25 December 2026",
+        "date_status": "confirmed",
+        "venue": "المسرح الصغير، دار الأوبرا المصرية، الزمالك، القاهرة",
+        "venue_en": "Small Theatre, Cairo Opera House, Zamalek, Cairo",
+        "org": "صندوق التنمية الثقافية – وزارة الثقافة، بالتعاون مع الجمعية المصرية للخط العربي",
+        "org_en": "Cultural Development Fund, Ministry of Culture, with the Egyptian Society for Arabic Calligraphy",
+        "org_url": "https://www.cdf.gov.eg/khate/",
+        "source_label": "الموقع الرسمي لدار الأوبرا المصرية",
+        "source_label_en": "Official website",
+        "source_url": "https://www.cairoopera.org/%D8%A7%D9%84%D8%AD%D9%81%D9%84%D8%A7%D8%AA/%D9%85%D9%84%D8%AA%D9%82%D9%89-%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%89-%D9%84%D9%81%D9%86%D9%88%D9%86-%D8%A7%D9%84%D8%AE%D8%B7-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%89-25-12-2026/",
+        "last_verified": "2026-12-20",
+        "note": "",
+        "about": "ملتقى سنوي يحتفي بالحرف العربي، وتستضيفه دار الأوبرا المصرية على مسرحها الصغير في مساء 25 ديسمبر 2026. ينظمه صندوق التنمية الثقافية بوزارة الثقافة مع الجمعية المصرية للخط العربي، ويجمع في مكان واحد خطاطين من مدارس مختلفة، وفنانين تشكيليين يستخدمون الحرف في أعمالهم، ومصممين وطلبة كليات الفنون. الفكرة التي يقوم عليها الملتقى أن الخط العربي فن قائم بذاته، لا مجرد زخرفة تُضاف إلى عمل آخر، وأنه يتجدد كل عام بأعمال ومدارس جديدة.\n\nللمشاركين فيه، الملتقى فرصة للاحتكاك المباشر مع جمهور يعرف قيمة الحرف، ومع مؤسسات ثقافية وأكاديمية تعمل في المجال نفسه. وللزائر، ليلة واحدة في الأوبرا تكفي ليتعرف على تجارب مختلفة في خط الثلث والديواني والنسخ، وأعمال تجمع بين الحرف والتكوين المعاصر.\n\nالفعالية داخل قاعة مسرحية، والطابع العام لها ثقافي أكثر منه تجاريًا، والدخول والتذاكر يتبعان دار الأوبرا المصرية. ويأتي الملتقى ضمن برنامج الأوبرا السنوي الذي يستقبل معارض ومهرجانات على مدار العام.\n\nويشهد الملتقى حضورًا من أكاديميات الفنون والجهات الثقافية ومدارس تعليم الخط، وهو ما يجعله موعدًا لمن يبحث عن تعاون في معرض أو ورشة أو إصدار فني. ولمن يعمل في المتاحف والمراكز الثقافية، فهو فرصة لرؤية الأعمال الجديدة قبل أن تنتقل إلى قاعات أخرى.",
+        "about_en": "The Cairo International Forum for Arabic Calligraphy is an annual event celebrating the Arabic letter, hosted by the Cairo Opera House on its small stage on the evening of 25 December 2026. It is organised by the Cultural Development Fund at the Ministry of Culture with the Egyptian Society for Arabic Calligraphy, and brings together calligraphers from different schools, visual artists who use the letter in their work, designers and art students. The forum is built on the idea that Arabic calligraphy is an art in its own right rather than decoration added to another work, and that it renews itself every year with new works and schools. It suits filming the exhibition, the performances and artist interviews.",
+        "desc": "ملتقى القاهرة الدولي لفنون الخط العربي 2026 في المسرح الصغير بدار الأوبرا المصرية، الجمعة 25 ديسمبر 2026 الساعة 8 مساءً. الموعد والمكان والجهة المنظمة.",
+        "desc_en": "ملتقى القاهرة الدولي لفنون الخط العربي 2026 في المسرح الصغير بدار الأوبرا المصرية، الجمعة 25 ديسمبر 2026 الساعة 8 مساءً. الموعد والمكان والجهة المنظمة.",
+        "tags": [
+          "معرض تجاري"
+        ],
+        "tags_en": [
+          "Trade Exhibition"
+        ],
+        "extra_facts": [
+          [
+            "الموعد",
+            "الجمعة 25 ديسمبر 2026"
+          ],
+          [
+            "التوقيت",
+            "الثامنة مساءً"
+          ],
+          [
+            "المكان",
+            "المسرح الصغير – دار الأوبرا المصرية، الزمالك"
+          ],
+          [
+            "الجهة المنظمة",
+            "صندوق التنمية الثقافية بوزارة الثقافة مع الجمعية المصرية للخط العربي"
+          ],
+          [
+            "النوع",
+            "ملتقى ومعرض لفنون الخط العربي"
+          ],
+          [
+            "الحضور",
+            "خطاطون وفنانون تشكيليون ومصممون وطلبة كليات الفنون"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "الموعد",
+            "الجمعة 25 ديسمبر 2026"
+          ],
+          [
+            "التوقيت",
+            "الثامنة مساءً"
+          ],
+          [
+            "المكان",
+            "المسرح الصغير – دار الأوبرا المصرية، الزمالك"
+          ],
+          [
+            "الجهة المنظمة",
+            "صندوق التنمية الثقافية بوزارة الثقافة مع الجمعية المصرية للخط العربي"
+          ],
+          [
+            "النوع",
+            "ملتقى ومعرض لفنون الخط العربي"
+          ],
+          [
+            "الحضور",
+            "خطاطون وفنانون تشكيليون ومصممون وطلبة كليات الفنون"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "الموقع الرسمي لدار الأوبرا المصرية",
+            "url": "https://www.cairoopera.org/%D8%A7%D9%84%D8%AD%D9%81%D9%84%D8%A7%D8%AA/%D9%85%D9%84%D8%AA%D9%82%D9%89-%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%89-%D9%84%D9%81%D9%86%D9%88%D9%86-%D8%A7%D9%84%D8%AE%D8%B7-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%89-25-12-2026/",
+            "label_en": "Official source"
+          }
+        ]
+      },
+      {
+        "slug": "master-2027",
+        "name": "مؤتمر MASTER 2027 – النمذجة والعلوم التطبيقية والتكنولوجيا والابتكار الهندسي",
+        "name_en": "MASTER 2027 – 1st International Conference on Modeling, Applied Sciences, Technology & Engineering Innovation",
+        "kind": "x",
+        "group": "g-health",
+        "type": "conf",
+        "dates": "27 – 28 يناير 2027",
+        "dates_en": "27 – 28 January 2027",
+        "date_status": "confirmed",
+        "venue": "جامعة النيل، مدينة الشيخ زايد، الجيزة",
+        "venue_en": "Nile University, Sheikh Zayed City, Giza",
+        "org": "جامعة النيل",
+        "org_en": "Nile University",
+        "org_url": "https://www.nu.edu.eg/",
+        "source_label": "صفحة الحدث الرسمية – جامعة النيل",
+        "source_label_en": "Official website",
+        "source_url": "https://www.nu.edu.eg/events/master-2027",
+        "last_verified": "2026-12-20",
+        "note": "",
+        "about": "مؤتمر MASTER 2027 هو المؤتمر الدولي الأول للنمذجة والعلوم التطبيقية والتكنولوجيا والابتكار الهندسي، وتستضيفه جامعة النيل في مقرها بالشيخ زايد يومي 27 و28 يناير 2027، بتنظيم من الجامعة نفسها وبإمكانية حضور هجين لمن لا يستطيع الوصول إلى القاهرة.\n\nالمؤتمر يجمع باحثين من مجالات سريعة التطور تحت سقف واحد: الذكاء الاصطناعي وتعلم الآلة والأنظمة الذكية، النمذجة الحسابية والمحاكاة والرياضيات التطبيقية، علم البيانات والبيانات الضخمة والنمذجة المدفوعة بالبيانات، معلومات وحساب الكم، والتقنيات الناشئة والتطبيقات البينية. هذا التنوع مقصود، لأن كثيرًا من المشكلات الهندسية الحديثة لا تُحل داخل تخصص واحد.\n\nالأوراق المقبولة تُنشر في IEEE Xplore مع تغطية مفهرسة في Scopus ضمن نطاق IEEE وجودة النشر، وهي نقطة مهمة لمن يقدّم بحثًا يحتاج توثيقًا أكاديميًا معتمدًا. رسوم التسجيل مخفضة مقارنة بمؤتمرات مماثلة، وهناك خصم خاص للمشاركين من الدول منخفضة الدخل، إلى جانب برنامج اجتماعي وثقافي يتيح للحاضرين من الخارج التعرف على مصر.\n\nالمؤتمر موجّه لطلاب الدراسات العليا والباحثين وأعضاء هيئات التدريس والمهندسين في الشركات. الدورة الأولى تعني أن الفرصة سانحة لمن يريد أن يكون من أوائل من نشروا فيها.",
+        "about_en": "MASTER 2027 is the first international conference on modelling, applied sciences, technology and engineering innovation, hosted by Nile University at its Sheikh Zayed campus on 27 and 28 January 2027, organised by the university with a hybrid attendance option for those who cannot travel to Cairo. It brings fast-moving fields under one roof: artificial intelligence and machine learning, intelligent systems, computational modelling and simulation, applied mathematics, data science and engineering innovation. Accepted papers are published in IEEE Xplore, and the organisers offer reduced fees with a special discount for researchers from low-income countries. It suits filming sessions, the poster area and interviews with researchers.",
+        "desc": "مؤتمر MASTER 2027 الدولي الأول للنمذجة والعلوم التطبيقية والابتكار الهندسي بجامعة النيل، 27–28 يناير 2027. المواعيد والمكان وشروط النشر.",
+        "desc_en": "مؤتمر MASTER 2027 الدولي الأول للنمذجة والعلوم التطبيقية والابتكار الهندسي بجامعة النيل، 27–28 يناير 2027. المواعيد والمكان وشروط النشر.",
+        "tags": [
+          "مؤتمر"
+        ],
+        "tags_en": [
+          "Conference"
+        ],
+        "extra_facts": [
+          [
+            "الدورة",
+            "الأولى"
+          ],
+          [
+            "المواعيد",
+            "27 – 28 يناير 2027"
+          ],
+          [
+            "المكان",
+            "جامعة النيل، الشيخ زايد، الجيزة"
+          ],
+          [
+            "طريقة الحضور",
+            "حضوري وهجين"
+          ],
+          [
+            "النشر",
+            "الأوراق المقبولة تُنشر في IEEE Xplore"
+          ],
+          [
+            "آخر موعد للأوراق",
+            "15 نوفمبر 2026"
+          ],
+          [
+            "الرسوم",
+            "مخفضة عالميًا، مع خصم خاص للباحثين من الدول منخفضة الدخل"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "الدورة",
+            "الأولى"
+          ],
+          [
+            "المواعيد",
+            "27 – 28 يناير 2027"
+          ],
+          [
+            "المكان",
+            "جامعة النيل، الشيخ زايد، الجيزة"
+          ],
+          [
+            "طريقة الحضور",
+            "حضوري وهجين"
+          ],
+          [
+            "النشر",
+            "الأوراق المقبولة تُنشر في IEEE Xplore"
+          ],
+          [
+            "آخر موعد للأوراق",
+            "15 نوفمبر 2026"
+          ],
+          [
+            "الرسوم",
+            "مخفضة عالميًا، مع خصم خاص للباحثين من الدول منخفضة الدخل"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "صفحة الحدث الرسمية – جامعة النيل",
+            "url": "https://www.nu.edu.eg/events/master-2027",
+            "label_en": "Official source"
+          }
+        ]
+      },
+      {
+        "slug": "svu-basic-sciences-sustainable-development-2027",
+        "name": "المؤتمر الدولي السادس للعلوم الأساسية والتنمية المستدامة",
+        "name_en": "6th International Conference on Basic Sciences and Sustainable Development",
+        "kind": "x",
+        "group": "g-food",
+        "type": "conf",
+        "dates": "31 يناير – 2 فبراير 2027",
+        "dates_en": "31 January – 2 February 2027",
+        "date_status": "confirmed",
+        "venue": "كلية العلوم، جامعة جنوب الوادي، قنا",
+        "venue_en": "Faculty of Science, South Valley University, Qena",
+        "org": "كلية العلوم – جامعة جنوب الوادي",
+        "org_en": "Faculty of Science, South Valley University",
+        "org_url": "https://www.svu.edu.eg/faculties/sci/",
+        "source_label": "الموقع الرسمي لكلية العلوم – جامعة جنوب الوادي",
+        "source_label_en": "Official website",
+        "source_url": "https://www.svu.edu.eg/faculties/sci/%d8%a7%d9%84%d9%85%d8%a4%d8%aa%d9%85%d8%b1-%d8%a7%d9%84%d8%af%d9%88%d9%84%d9%8a-%d8%a7%d9%84%d8%b3%d8%a7%d8%af%d8%b3-%d9%84%d9%84%d8%b9%d9%84%d9%88%d9%85-%d8%a7%d9%84%d8%a7%d8%b3%d8%a7%d8%b3%d9%8a/",
+        "last_verified": "2026-12-20",
+        "note": "",
+        "about": "كلية العلوم بجامعة جنوب الوادي في قنا تنظم الدورة السادسة من مؤتمرها الدولي للعلوم الأساسية والتنمية المستدامة، من 31 يناير إلى 2 فبراير 2027 داخل مقر الكلية.\n\nالمؤتمر يبني على فكرة أن العلوم الأساسية، من الكيمياء والفيزياء والرياضيات والأحياء والجيولوجيا، هي الأساس الذي تقف عليه التنمية، وأن ربط البحث العلمي باحتياجات المجتمع هو ما يحوّل النتائج إلى تطبيقات نافعة. لذلك يجمع باحثين وأكاديميين من مصر وخارجها في جلسات علمية تعرض أحدث ما وصل إليه البحث في العلوم الأساسية وتطبيقاتها، مع تركيز على المجالات التي تخدم التنمية المستدامة.\n\nالحدث موجه لطلاب الدراسات العليا وأعضاء هيئات التدريس والباحثين في كليات العلوم والهندسة والزراعة والطب، ولمن يعمل في مراكز البحث والمعامل. وهو كذلك من الفرص القليلة التي تجري في صعيد مصر وتتيح للباحثين هناك مشاركة دولية دون سفر طويل إلى القاهرة.\n\nثلاثة أيام في قنا، بحضور أكاديمي وعلمي، وبإشراف مباشر من الجامعة. تفاصيل البرنامج ومواعيد تقديم الأبحاث تُعلن على صفحة الكلية الرسمية، وهي المصدر الذي نعتمد عليه في المواعيد والمكان.",
+        "about_en": "The Faculty of Science at South Valley University in Qena organises the sixth edition of its international conference on basic sciences and sustainable development, from 31 January to 2 February 2027 at the faculty. The conference builds on the idea that basic sciences - chemistry, physics, mathematics, biology and geology - are the foundation development stands on, and that linking research to community needs is what turns results into useful applications. It brings together researchers and academics from Egypt and abroad in sessions covering basic and applied sciences and their role in sustainable development. It suits filming the opening session, scientific sessions and researcher interviews.",
+        "desc": "كلية العلوم بجامعة جنوب الوادي تنظم المؤتمر الدولي السادس للعلوم الأساسية والتنمية المستدامة من 31 يناير إلى 2 فبراير 2027 في قنا. التفاصيل كاملة.",
+        "desc_en": "كلية العلوم بجامعة جنوب الوادي تنظم المؤتمر الدولي السادس للعلوم الأساسية والتنمية المستدامة من 31 يناير إلى 2 فبراير 2027 في قنا. التفاصيل كاملة.",
+        "tags": [
+          "مؤتمر"
+        ],
+        "tags_en": [
+          "Conference"
+        ],
+        "extra_facts": [
+          [
+            "الدورة",
+            "السادسة"
+          ],
+          [
+            "المواعيد",
+            "31 يناير – 2 فبراير 2027"
+          ],
+          [
+            "المكان",
+            "كلية العلوم، جامعة جنوب الوادي، قنا"
+          ],
+          [
+            "المدة",
+            "ثلاثة أيام"
+          ],
+          [
+            "المنظم",
+            "كلية العلوم – جامعة جنوب الوادي"
+          ],
+          [
+            "المحور العام",
+            "العلوم الأساسية والتطبيقية ودورها في التنمية المستدامة"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "الدورة",
+            "السادسة"
+          ],
+          [
+            "المواعيد",
+            "31 يناير – 2 فبراير 2027"
+          ],
+          [
+            "المكان",
+            "كلية العلوم، جامعة جنوب الوادي، قنا"
+          ],
+          [
+            "المدة",
+            "ثلاثة أيام"
+          ],
+          [
+            "المنظم",
+            "كلية العلوم – جامعة جنوب الوادي"
+          ],
+          [
+            "المحور العام",
+            "العلوم الأساسية والتطبيقية ودورها في التنمية المستدامة"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "الموقع الرسمي لكلية العلوم – جامعة جنوب الوادي",
+            "url": "https://www.svu.edu.eg/faculties/sci/%d8%a7%d9%84%d9%85%d8%a4%d8%aa%d9%85%d8%b1-%d8%a7%d9%84%d8%af%d9%88%d9%84%d9%8a-%d8%a7%d9%84%d8%b3%d8%a7%d8%af%d8%b3-%d9%84%d9%84%d8%b9%d9%84%d9%88%d9%85-%d8%a7%d9%84%d8%a7%d8%b3%d8%a7%d8%b3%d9%8a/",
+            "label_en": "Official source"
+          }
+        ]
       }
     ]
   }
