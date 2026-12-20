@@ -10082,6 +10082,274 @@
             "label_en": "Official forum website"
           }
         ]
+      },
+      {
+        "slug": "wafidin-students-fair-2027",
+        "name": "معرض الطلاب الوافدين 2027 (الدورة الرابعة)",
+        "name_en": "Expatriate Students Fair 2027 (4th edition)",
+        "kind": "x",
+        "group": "g-food",
+        "type": "public",
+        "dates": "20 يناير 2027",
+        "dates_en": "20 January 2027",
+        "date_status": "confirmed",
+        "venue": "فندق تريومف لاكشري، القاهرة الجديدة",
+        "venue_en": "Triumph Luxury Hotel, New Cairo",
+        "org": "ZoneEd",
+        "org_en": "ZoneEd",
+        "org_url": "https://zone-ed.com/",
+        "source_label": "إعلان المنظم الرسمي",
+        "source_label_en": "Official organiser announcement",
+        "source_url": "https://www.linkedin.com/posts/zoneedcommunity_egypts-biggest-university-fair-for-expatriate-activity-7536411117800280066-EtMT",
+        "last_verified": "2026-12-20",
+        "about": "معرض الطلاب الوافدين 2027 هو أكبر معرض جامعات للطلاب الوافدين في مصر، ودورته الرابعة بتتقام يوم 20 يناير 2027 في فندق تريومف لاكشري بالقاهرة الجديدة، بتنظيم ZoneEd. المعرض بيجمع ممثلين عن أكتر من 30 جامعة مصرية في مكان واحد، وبيتاح للطالب الوافد يتعرف على الجامعات والبرامج الدراسية وشروط القبول وإجراءات التقديم والمستندات المطلوبة، وكمان خصومات وعروض خاصة على المصروفات للطلاب الوافدين. الجمهور: الطلاب الدوليون الراغبون في الدراسة الجامعية في مصر وأولياء أمورهم، وممثلو الجامعات ومكاتب القبول. وده حدث مناسب للتغطية الإعلامية: تصوير الأجنحة وتصوير لقاءات قصيرة مع ممثلي الجامعات.",
+        "about_en": "The Expatriate Students Fair 2027 is Egypt's biggest university fair for expatriate students, and its fourth edition takes place on 20 January 2027 at Triumph Luxury Hotel in New Cairo, organised by ZoneEd. It brings representatives of more than 30 Egyptian universities under one roof and gives expatriate students a direct look at universities, study programmes, admission requirements, application steps and the documents they need, along with special tuition discounts and offers for expatriate students. The audience is international students planning university study in Egypt and their parents, plus university representatives and admissions offices. It is a good fit for media coverage: filming the stands and short interviews with university representatives.",
+        "desc": "معرض الطلاب الوافدين 2027 في فندق تريومف لاكشري 20 يناير: 30+ جامعة مصرية للطلاب الدوليين، بتنظيم ZoneEd.",
+        "desc_en": "Expatriate Students Fair 2027 at Triumph Luxury Hotel, New Cairo, 20 January: 30+ Egyptian universities for international students, by ZoneEd.",
+        "tags": [
+          "معرض جمهور"
+        ],
+        "tags_en": [
+          "Public exhibition"
+        ],
+        "extra_facts": [
+          [
+            "التواريخ",
+            "20 يناير 2027"
+          ],
+          [
+            "المكان",
+            "فندق تريومف لاكشري، القاهرة الجديدة"
+          ],
+          [
+            "الدورة",
+            "الرابعة"
+          ],
+          [
+            "الجامعات المشاركة",
+            "أكثر من 30 جامعة مصرية"
+          ],
+          [
+            "الجمهور",
+            "طلاب وافدون وأولياء أمور وممثلو جامعات"
+          ],
+          [
+            "المنظم",
+            "ZoneEd"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Dates",
+            "20 January 2027"
+          ],
+          [
+            "Venue",
+            "Triumph Luxury Hotel, New Cairo"
+          ],
+          [
+            "Edition",
+            "4th"
+          ],
+          [
+            "Universities",
+            "30+"
+          ],
+          [
+            "Audience",
+            "Expatriate students, parents, university representatives"
+          ],
+          [
+            "Organiser",
+            "ZoneEd"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "إعلان المنظم الرسمي (LinkedIn)",
+            "url": "https://www.linkedin.com/posts/zoneedcommunity_egypts-biggest-university-fair-for-expatriate-activity-7536411117800280066-EtMT",
+            "label_en": "Official organiser announcement (LinkedIn)"
+          }
+        ]
+      },
+      {
+        "slug": "capital-law-international-conference-2027",
+        "name": "المؤتمر الدولي الثالث لكلية الحقوق بجامعة العاصمة 2027",
+        "name_en": "Capital University Faculty of Law 3rd International Conference 2027",
+        "kind": "x",
+        "group": "g-food",
+        "type": "conf",
+        "dates": "28 – 29 مارس 2027",
+        "dates_en": "28 – 29 March 2027",
+        "date_status": "confirmed",
+        "venue": "جامعة العاصمة، القاهرة",
+        "venue_en": "Capital University, Cairo",
+        "org": "كلية الحقوق – جامعة العاصمة",
+        "org_en": "Faculty of Law, Capital University",
+        "org_url": "https://capu.edu.eg/",
+        "source_label": "الموقع الرسمي لجامعة العاصمة",
+        "source_label_en": "Capital University official website",
+        "source_url": "https://capu.edu.eg/index.php/ar/news-blog-ar/%D8%A7%D9%84%D9%85%D8%A4%D8%AA%D9%85%D8%B1-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A-%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB-%D8%A8%D8%B9%D9%86%D9%88%D8%A7%D9%86-%D9%85%D8%AF%D9%89-%D8%AA%D8%A3%D8%AB%D9%8A%D8%B1-%D8%B9%D9%84%D9%85-%D8%A7%D9%84%D9%86%D9%81%D8%B3-%D8%A7%D9%84%D9%82%D8%B6%D8%A7%D8%A6%D9%8A-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%B9%D9%82%D9%8A%D8%AF%D8%A9-%D8%A7%D9%84%D9%81%D9%82%D9%87%D9%8A%D8%A9-%D9%84%D9%84%D9%82%D8%A7%D8%B6%D9%8A",
+        "last_verified": "2026-12-20",
+        "about": "المؤتمر الدولي الثالث لكلية الحقوق بجامعة العاصمة 2027 بيتقام يومي 28 و29 مارس 2027 في جامعة العاصمة بالقاهرة، تحت عنوان «مدى تأثير علم النفس القضائي على العقيدة الفقهية للقاضي». المؤتمر برعاية الدكتور السيد قنديل رئيس الجامعة والدكتورة أمل لطفي جاب الله عميد كلية الحقوق، وبإشراف الدكتور أسامة حمزة وكيل الكلية لشؤون خدمة المجتمع وتنمية البيئة ومقرر المؤتمر. وبيستهدف دعم البحث العلمي متعدد التخصصات والتكامل بين العلوم القانونية والإنسانية، ومناقشة أثر العوامل النفسية والمعرفية في تكوين القناعة القضائية وتطوير منظومة العدالة. الجمهور: أعضاء هيئات التدريس والباحثون والقضاة والمحامون وطلاب الدراسات العليا في القانون.",
+        "about_en": "The 3rd International Conference of the Faculty of Law at Capital University 2027 runs on 28 and 29 March 2027 at Capital University in Cairo under the title 'The impact of forensic psychology on the judge's jurisprudential conviction'. It is held under the patronage of Dr El-Sayed Kandil, university president, and Dr Amal Lotfy Gaballah, dean of the faculty, with Dr Osama Hamza, vice dean for community service and conference rapporteur, supervising. The conference supports interdisciplinary research and integration between legal and human sciences, and discusses how psychological and cognitive factors shape judicial conviction and the development of the justice system. The audience is academics, researchers, judges, lawyers and postgraduate law students.",
+        "desc": "المؤتمر الدولي الثالث لكلية الحقوق بجامعة العاصمة 28–29 مارس 2027: علم النفس القضائي وأثره على عقيدة القاضي.",
+        "desc_en": "Capital University Faculty of Law 3rd International Conference, 28-29 March 2027: forensic psychology and the judge's conviction.",
+        "tags": [
+          "مؤتمر"
+        ],
+        "tags_en": [
+          "Conference"
+        ],
+        "extra_facts": [
+          [
+            "التواريخ",
+            "28 – 29 مارس 2027"
+          ],
+          [
+            "المكان",
+            "جامعة العاصمة، القاهرة"
+          ],
+          [
+            "الدورة",
+            "الثالثة"
+          ],
+          [
+            "العنوان",
+            "مدى تأثير علم النفس القضائي على العقيدة الفقهية للقاضي"
+          ],
+          [
+            "الجمهور",
+            "أكاديميون وباحثون وقضاة ومحامون وطلاب دراسات عليا"
+          ],
+          [
+            "المنظم",
+            "كلية الحقوق – جامعة العاصمة"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Dates",
+            "28 – 29 March 2027"
+          ],
+          [
+            "Venue",
+            "Capital University, Cairo"
+          ],
+          [
+            "Edition",
+            "3rd"
+          ],
+          [
+            "Title",
+            "The impact of forensic psychology on the judge's jurisprudential conviction"
+          ],
+          [
+            "Audience",
+            "Academics, researchers, judges, lawyers, postgraduate students"
+          ],
+          [
+            "Organiser",
+            "Faculty of Law, Capital University"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "الموقع الرسمي لجامعة العاصمة",
+            "url": "https://capu.edu.eg/",
+            "label_en": "Capital University official website"
+          }
+        ]
+      },
+      {
+        "slug": "mti-media-conference-2026",
+        "name": "المؤتمر العلمي العاشر لكلية الإعلام بجامعة MTI 2026",
+        "name_en": "MTI Faculty of Mass Communication 10th Scientific Conference 2026",
+        "kind": "x",
+        "group": "g-food",
+        "type": "conf",
+        "dates": "لم يتم تحديد الميعاد الرسمي حتى الآن",
+        "dates_en": "Official dates not yet announced",
+        "date_status": "unconfirmed",
+        "venue": "لم يتم تحديد المكان الرسمي — الجامعة الحديثة للتكنولوجيا والمعلومات (MTI)، القاهرة",
+        "venue_en": "Venue not officially announced — Modern University for Technology and Information (MTI), Cairo",
+        "org": "كلية الإعلام – الجامعة الحديثة للتكنولوجيا والمعلومات (MTI)",
+        "org_en": "Faculty of Mass Communication, Modern University for Technology and Information (MTI)",
+        "org_url": "https://ar.mti.edu.eg/",
+        "source_label": "الموقع الرسمي للجامعة",
+        "source_label_en": "University official website",
+        "source_url": "https://ar.mti.edu.eg/635289",
+        "last_verified": "2026-12-20",
+        "note": "التاريخ المتداول 22–23 ديسمبر 2026 على أدلة الفعاليات، لكنه غير معلن رسميًا على موقع الجامعة.",
+        "about": "المؤتمر العلمي العاشر لكلية الإعلام بالجامعة الحديثة للتكنولوجيا والمعلومات (MTI) بيتقام تحت رعاية رئيس الجامعة، وموضوع دورة 2026 «الإعلام وإدارة الحروب والأزمات في العصر الرقمي». المؤتمر منصة أكاديمية بتناقش دور المنظومات الإعلامية في توجيه الرأي العام وإدارة المشهد الاتصالي وقت النزاعات والأزمات، وأثر الأدوات الرقمية والذكاء الاصطناعي ومنصات التواصل في هندسة الرسائل الإعلامية. وبيفتح باب المشاركة للباحثين والأكاديميين والخبراء من مصر والدول العربية بأوراق بحثية وجلسات علمية. الموقع الرسمي للجامعة نشر جلسات المؤتمر وحلقاته النقاشية، لكنه معلنش الموعد الرسمي ولا جدول الجلسات النهائي لحد الآن، وأي تحديث هيظهر على الصفحة دي أول ما يتعلن.",
+        "about_en": "The 10th scientific conference of the Faculty of Mass Communication at the Modern University for Technology and Information (MTI) is held under the patronage of the university president, and the 2026 edition is themed 'Media and the management of wars and crises in the digital age'. It is an academic platform discussing how media systems shape public opinion and the communications scene during conflicts and crises, and the role of digital tools, AI and social platforms in engineering media messages. It opens participation to researchers, academics and experts from Egypt and Arab countries with papers and scientific sessions. The university's official website has published the conference's sessions and panel discussions, but has not announced the official dates or the final programme so far; any update will appear on that page once announced.",
+        "desc": "المؤتمر العلمي العاشر لكلية الإعلام بجامعة MTI 2026: «الإعلام وإدارة الحروب والأزمات في العصر الرقمي». الموعد الرسمي لسه ما اتعلنش.",
+        "desc_en": "MTI Faculty of Mass Communication 10th Scientific Conference 2026: 'Media and the management of wars and crises in the digital age'. Official dates not yet announced.",
+        "tags": [
+          "مؤتمر"
+        ],
+        "tags_en": [
+          "Conference"
+        ],
+        "extra_facts": [
+          [
+            "الموعد",
+            "لم يتحدد رسميًا بعد"
+          ],
+          [
+            "المكان",
+            "لم يتحدد رسميًا — الجامعة الحديثة للتكنولوجيا والمعلومات (MTI)"
+          ],
+          [
+            "الدورة",
+            "العاشرة"
+          ],
+          [
+            "العنوان",
+            "الإعلام وإدارة الحروب والأزمات في العصر الرقمي"
+          ],
+          [
+            "الجمهور",
+            "باحثون وأكاديميون وخبراء إعلام من مصر والدول العربية"
+          ],
+          [
+            "المنظم",
+            "كلية الإعلام – جامعة MTI"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Dates",
+            "Not officially announced"
+          ],
+          [
+            "Venue",
+            "Not officially announced — MTI, Cairo"
+          ],
+          [
+            "Edition",
+            "10th"
+          ],
+          [
+            "Title",
+            "Media and the management of wars and crises in the digital age"
+          ],
+          [
+            "Audience",
+            "Researchers, academics and media experts from Egypt and Arab countries"
+          ],
+          [
+            "Organiser",
+            "Faculty of Mass Communication, MTI"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "الموقع الرسمي للجامعة",
+            "url": "https://ar.mti.edu.eg/635289",
+            "label_en": "University official website"
+          }
+        ]
       }
     ]
   }
