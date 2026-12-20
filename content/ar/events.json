@@ -9223,6 +9223,102 @@
           "Conference",
           "Pediatrics"
         ]
+      },
+      {
+        "slug": "pedia-forum-2027",
+        "name": "المؤتمر السنوي الـ10 لمنتدى بيديا 2027 (Pedia Forum)",
+        "name_en": "10th Annual Conference of Pedia Forum 2027",
+        "kind": "x",
+        "group": "g-health",
+        "type": "conf",
+        "dates": "الأربعاء 8 – السبت 11 سبتمبر 2027",
+        "date_status": "confirmed",
+        "venue": "الغردقة، البحر الأحمر",
+        "org": "CCG لتنظيم المؤتمرات",
+        "org_url": "https://ccg-eg.org/",
+        "source_label": "صفحة المؤتمر على موقع المنظم CCG",
+        "source_url": "https://ccg-eg.org/events/10pf/",
+        "last_verified": "2026-12-20",
+        "note": "البرنامج العلمي لسه مش منشور (TBA)، وصفحة المنظم بتذكر الغردقة من غير اسم فندق",
+        "image": "",
+        "about": "الدورة الـ10 من مؤتمر منتدى بيديا لطب الأطفال، ويُعقد في الغردقة من 8 لـ11 سبتمبر 2027، بتنظيم CCG. البرنامج العلمي لسه مش منشور، وصفحة المنظم بتحدد المدينة من غير اسم الفندق.",
+        "dates_en": "Wednesday 8 – Saturday 11 September 2027",
+        "venue_en": "Hurghada, Red Sea",
+        "org_en": "CCG conferences and events",
+        "source_label_en": "Event page on the organiser's CCG website",
+        "about_en": "The 10th edition of the Pedia Forum pediatric conference, held in Hurghada from 8 to 11 September 2027 and organised by CCG. The scientific programme is not published yet and the organiser's page names the city without a hotel.",
+        "tags": [
+          "مؤتمر",
+          "طب الأطفال"
+        ],
+        "tags_en": [
+          "Conference",
+          "Pediatrics"
+        ]
+      },
+      {
+        "slug": "epccc-esppcc-2027",
+        "name": "مؤتمر الرعاية الحرجة للأطفال 2027 – الدورة 19 وESPPCC الدورة 10",
+        "name_en": "19th Egyptian Pediatric Critical Care Congress & 10th ESPPCC Congress 2027",
+        "kind": "x",
+        "group": "g-health",
+        "type": "conf",
+        "dates": "الأربعاء 2 – الخميس 3 يونيو 2027",
+        "date_status": "confirmed",
+        "venue": "فندق جيوان، القاهرة",
+        "org": "CCG لتنظيم المؤتمرات",
+        "org_url": "https://ccg-eg.org/",
+        "source_label": "صفحة المؤتمر على موقع المنظم CCG",
+        "source_url": "https://ccg-eg.org/events/epccc19/",
+        "last_verified": "2026-12-20",
+        "note": "البرنامج العلمي لسه مش منشور (TBA)، والتسجيل مفتوح على موقع المؤتمر",
+        "image": "",
+        "about": "مؤتمر الرعاية الحرجة للأطفال في دورته الـ19 مع مؤتمر ESPPCC في دورته الـ10، ويُعقد في فندق جيوان بالقاهرة يومي 2 و3 يونيو 2027، بتنظيم CCG. البرنامج العلمي لسه مش منشور، والتسجيل مفتوح على موقع المؤتمر.",
+        "dates_en": "Wednesday 2 – Thursday 3 June 2027",
+        "venue_en": "Gewan Hotel, Cairo",
+        "org_en": "CCG conferences and events",
+        "source_label_en": "Event page on the organiser's CCG website",
+        "about_en": "The 19th Egyptian Pediatric Critical Care Congress alongside the 10th ESPPCC Congress, held at the Gewan Hotel in Cairo on 2–3 June 2027 and organised by CCG. The scientific programme is not published yet and registration is open on the congress site.",
+        "tags": [
+          "مؤتمر",
+          "طب الأطفال"
+        ],
+        "tags_en": [
+          "Conference",
+          "Pediatrics"
+        ]
+      },
+      {
+        "slug": "junior-master-classes-pediatric-nephrology-2027",
+        "name": "الكورس المتقدم الـ10 لأمراض كلى الأطفال 2027 (Junior Master Classes)",
+        "name_en": "10th Junior Master Classes in Pediatric Nephrology 2027",
+        "kind": "x",
+        "group": "g-health",
+        "type": "conf",
+        "dates": "الخميس 8 – السبت 10 أبريل 2027",
+        "date_status": "confirmed",
+        "venue": "فندق بيراميزا، القاهرة",
+        "org": "CCG لتنظيم المؤتمرات",
+        "org_url": "https://ccg-eg.org/",
+        "source_label": "صفحة الكورس على موقع المنظم CCG",
+        "source_url": "https://ccg-eg.org/events/espnt10/",
+        "last_verified": "2026-12-20",
+        "note": "البرنامج العلمي لسه مش منشور (TBA)",
+        "image": "",
+        "about": "الدورة الـ10 من الكورسات المتقدمة لأمراض كلى الأطفال، وتُعقد في فندق بيراميزا بالقاهرة من 8 لـ10 أبريل 2027، بتنظيم CCG. البرنامج العلمي لسه مش منشور على صفحة الكورس.",
+        "dates_en": "Thursday 8 – Saturday 10 April 2027",
+        "venue_en": "Pyramisa Hotel, Cairo",
+        "org_en": "CCG conferences and events",
+        "source_label_en": "Course page on the organiser's CCG website",
+        "about_en": "The 10th edition of the junior master classes in pediatric nephrology, held at the Pyramisa Hotel in Cairo from 8 to 10 April 2027 and organised by CCG. The scientific programme is not published on the course page yet.",
+        "tags": [
+          "مؤتمر",
+          "طب الأطفال"
+        ],
+        "tags_en": [
+          "Conference",
+          "Pediatrics"
+        ]
       }
     ]
   }
