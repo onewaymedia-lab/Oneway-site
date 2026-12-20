@@ -11432,6 +11432,780 @@
             "label_en": "Official source"
           }
         ]
+      },
+      {
+        "slug": "cairo-tex-2027",
+        "name": "المعرض الدولي للأقمشة والخيوط والملحقات – كايرو تكس 2027",
+        "name_en": "Cairo Tex 2027 – International Exhibition for Fabric, Yarn & Accessories",
+        "kind": "x",
+        "group": "g-tech",
+        "type": "trade",
+        "dates": "24 – 27 مارس 2027",
+        "dates_en": "24 – 27 March 2027",
+        "date_status": "confirmed",
+        "venue": "مركز القاهرة الدولي للمؤتمرات والمعارض (CICC)، مدينة نصر، القاهرة",
+        "venue_en": "Cairo International Convention Centre (CICC), Nasr City, Cairo",
+        "org": "فريق تنظيم Cairo Tex Expo",
+        "org_en": "Cairo Tex Expo organising team",
+        "org_url": "https://cairotexexpo.com/",
+        "source_label": "الموقع الرسمي للمعرض",
+        "source_label_en": "Official website",
+        "source_url": "https://cairotexexpo.com/",
+        "last_verified": "2026-12-20",
+        "note": "",
+        "about": "معرض تجاري متخصص في الأقمشة والغزول والملحقات ومستلزمات الإنتاج النسيجي، ويعقد دورته الثالثة والثمانين في 24 – 27 مارس 2027 بمركز القاهرة الدولي للمؤتمرات بمدينة نصر. المعرض معتمد من الاتحاد الدولي لصناعة المعارض، وهو ما يعني التزامًا بمعايير تنظيمية في البيانات والزوار والعارضين.\n\nالجمهور هنا مهني بالكامل: مصنعون وموردون ومصدرون ومستوردون وموزعون، وكلهم يبحثون عن خامة أو سعر أو مورد جديد يخدم موسم إنتاج كامل. ولذلك تُدار المفاوضات في القاعة على الكميات ومواعيد التسليم ومواصفات الخامة، وليس على قطعة معروضة للبيع.\n\nأهمية المعرض أنه يربط حلقة الإنتاج الأولى ببقية السلسلة: من يبيع الخيط يلتقي بمن يشتري القماش، ومن ينتج القماش يلتقي بمصنع الملابس والمصدر. وفي سوق مثل السوق المصري، حيث تتنافس المصانع على التصدير للأسواق الأوروبية والأميركية، يكون لقاء مورد موثوق في مكان واحد ميزة توفير حقيقية في الوقت والتكلفة.\n\nويقام المعرض في توقيت يسبق موسم إنتاج الربيع، وهو ما يمنح المشترين وقتًا لطلب العينات واعتمادها قبل بدء التصنيع. ولمن يخطط لتصدير ملابس إلى أوروبا أو الخليج، فإن مورد الخامة الموثوق هو أول خطوة في الجدول الزمني، وهذا ما يجعل زيارة المعرض قرارًا عمليًا لا رفاهية.",
+        "about_en": "Cairo Tex 2027 is a trade exhibition dedicated to fabrics, yarns, accessories and textile production supplies, and its 83rd edition runs from 24 to 27 March 2027 at the Cairo International Convention Centre in Nasr City. The show is certified by the international exhibition industry association, which means commitments on audited data, visitors and exhibitors. The audience is entirely professional: manufacturers, suppliers, exporters and sourcing teams in textiles and ready-made garments, along with machinery and accessories providers. It is where Egyptian mills and garment makers meet regional buyers and agree seasonal supply. It suits filming stands, fabric displays and short interviews with exhibitors.",
+        "desc": "المعرض الدولي للأقمشة والخيوط والملحقات كايرو تكس 2027 في مركز القاهرة الدولي للمؤتمرات، 24 – 27 مارس 2027. الدورة 83.",
+        "desc_en": "المعرض الدولي للأقمشة والخيوط والملحقات كايرو تكس 2027 في مركز القاهرة الدولي للمؤتمرات، 24 – 27 مارس 2027. الدورة 83.",
+        "tags": [
+          "معرض تجاري"
+        ],
+        "tags_en": [
+          "Trade Exhibition"
+        ],
+        "extra_facts": [
+          [
+            "الموعد",
+            "24 – 27 مارس 2027"
+          ],
+          [
+            "المكان",
+            "مركز القاهرة الدولي للمؤتمرات والمعارض (CICC)، مدينة نصر"
+          ],
+          [
+            "الدورة",
+            "الثالثة والثمانون"
+          ],
+          [
+            "القطاعات",
+            "الأقمشة والغزول والملحقات ومستلزمات الإنتاج النسيجي"
+          ],
+          [
+            "الاعتماد",
+            "معرض معتمد من الاتحاد الدولي لصناعة المعارض (UFI)"
+          ],
+          [
+            "الجمهور",
+            "المصنعون والموردون والمصدرون والمستوردون والموزعون"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Dates",
+            "24 – 27 March 2027"
+          ],
+          [
+            "Venue",
+            "CICC, Nasr City, Cairo"
+          ],
+          [
+            "Edition",
+            "83rd"
+          ],
+          [
+            "Sectors",
+            "Fabrics, yarns, accessories and textile production supplies"
+          ],
+          [
+            "Certification",
+            "Certified international trade exhibition"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "الموقع الرسمي للمعرض",
+            "url": "https://cairotexexpo.com/",
+            "label_en": "Official source"
+          }
+        ]
+      },
+      {
+        "slug": "franex-2027",
+        "name": "المعرض المصري السعودي الدولي للفرانشايز – فرانكس 2027",
+        "name_en": "FRANEX 2027 – Egyptian Saudi International Franchise Expo",
+        "kind": "x",
+        "group": "g-food",
+        "type": "trade",
+        "dates": "31 مايو – 2 يونيو 2027",
+        "dates_en": "31 May – 2 June 2027",
+        "date_status": "confirmed",
+        "venue": "مركز القاهرة الدولي للمؤتمرات والمعارض (CICC)، مدينة نصر، القاهرة",
+        "venue_en": "Cairo International Convention Centre (CICC), Nasr City, Cairo",
+        "org": "فريق تنظيم فرانكس (FRANEX)",
+        "org_en": "FRANEX organising team",
+        "org_url": "https://egyptfranchiseexpo.com/about-us/",
+        "source_label": "الموقع الرسمي للمعرض",
+        "source_label_en": "Official website",
+        "source_url": "https://egyptfranchiseexpo.com/",
+        "last_verified": "2026-12-20",
+        "note": "",
+        "about": "معرض متخصص في الفرانشايز، أي في بيع حق تشغيل علامة تجارية قائمة بنموذج عمل محدد. دورته الثانية تقام في 31 مايو – 2 يونيو 2027 بمركز القاهرة الدولي للمؤتمرات، بعد دورة أولى أقيمت في يوليو 2026.\n\nالفكرة التي يقوم عليها المعرض هي التوسع العابر للحدود بين مصر والسعودية: علامة مصرية ناجحة تريد فتح فروع في السعودية، وعلامة سعودية تريد الدخول إلى السوق المصري. ولذلك يضم المعرض أجنحة لعلامات في المطاعم والكافيهات والتجزئة والخدمات والتعليم، إلى جانب جهات تمويل ومستشارين في العقود والتشغيل.\n\nالزائر هنا مستثمر يبحث عن نموذج عمل جاهز، لا مشترٍ لمنتج. ولهذا تكون المقابلات في المعرض أطول وأعمق: دراسة جدوى، وحقوق امتياز، وتدريب، وموقع الفرع، وشروط التجديد. والجهات الحكومية المعنية بالمشروعات الصغيرة حاضرة لأن الفرانشايز أحد مساراتها لدعم رواد الأعمال.\n\nويحتاج العارض في هذا المعرض إلى مواد تشرح النموذج لا المنتج: عدد الفروع العاملة، ومتوسط العائد، والتكاليف، ومدة استرداد رأس المال. ولهذا تكون العروض التقديمية والاجتماعات المغلقة جزءًا أساسيًا من أيام المعرض، وليس الجناح وحده.",
+        "about_en": "FRANEX 2027 is the Egyptian Saudi international franchise expo, and its second edition runs from 31 May to 2 June 2027 at the Cairo International Convention Centre, after a first edition held in Cairo in July 2026. The idea behind the show is cross-border expansion between Egypt and Saudi Arabia: an Egyptian brand that wants branches in Saudi Arabia, and a Saudi brand that wants to enter Egypt, meeting franchise consultants, investors and master-franchise buyers in one hall. It covers food and beverage, retail, education, services and health concepts. It suits filming stands and interviews with brand owners and franchisees.",
+        "desc": "المعرض المصري السعودي الدولي للفرانشايز FRANEX 2027 في مركز القاهرة الدولي للمؤتمرات، 31 مايو – 2 يونيو 2027. الدورة الثانية.",
+        "desc_en": "المعرض المصري السعودي الدولي للفرانشايز FRANEX 2027 في مركز القاهرة الدولي للمؤتمرات، 31 مايو – 2 يونيو 2027. الدورة الثانية.",
+        "tags": [
+          "معرض تجاري"
+        ],
+        "tags_en": [
+          "Trade Exhibition"
+        ],
+        "extra_facts": [
+          [
+            "الموعد",
+            "31 مايو – 2 يونيو 2027"
+          ],
+          [
+            "المكان",
+            "مركز القاهرة الدولي للمؤتمرات والمعارض (CICC)، مدينة نصر"
+          ],
+          [
+            "الدورة",
+            "الثانية"
+          ],
+          [
+            "الدورة الأولى",
+            "1 – 3 يوليو 2026 في القاهرة"
+          ],
+          [
+            "المجال",
+            "الفرانشايز والعلامات التجارية الراغبة في التوسع بين مصر والسعودية"
+          ],
+          [
+            "الشراكة الحكومية",
+            "بمشاركة جهاز تنمية المشروعات المتوسطة والصغيرة ومتناهية الصغر"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Dates",
+            "31 May – 2 June 2027"
+          ],
+          [
+            "Venue",
+            "CICC, Nasr City, Cairo"
+          ],
+          [
+            "Edition",
+            "2nd"
+          ],
+          [
+            "First edition",
+            "1 – 3 July 2026, Cairo"
+          ],
+          [
+            "Focus",
+            "Franchising and brands expanding between Egypt and Saudi Arabia"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "الموقع الرسمي للمعرض",
+            "url": "https://egyptfranchiseexpo.com/",
+            "label_en": "Official source"
+          }
+        ]
+      },
+      {
+        "slug": "sports-expo-egypt-2027",
+        "name": "المعرض الدولي للرياضة – سبورتس إكسبو مصر 2027",
+        "name_en": "Sports Expo Egypt 2027",
+        "kind": "x",
+        "group": "g-food",
+        "type": "trade",
+        "dates": "2 – 4 يونيو 2027",
+        "dates_en": "2 – 4 June 2027",
+        "date_status": "confirmed",
+        "venue": "مركز مصر للمعارض الدولية (EIEC)، القاهرة الجديدة، القاهرة",
+        "venue_en": "Egypt International Exhibition Center (EIEC), New Cairo",
+        "org": "شركة دلتا كونكس (Delta Conex)",
+        "org_en": "Delta Conex",
+        "org_url": "https://sportsexpo.com.eg/",
+        "source_label": "الموقع الرسمي للمعرض",
+        "source_label_en": "Official website",
+        "source_url": "https://sportsexpo.com.eg/",
+        "last_verified": "2026-12-20",
+        "note": "",
+        "about": "معرض متخصص في المعدات والخدمات الرياضية، تقام دورته القادمة في 2 – 4 يونيو 2027 بمركز مصر للمعارض الدولية في القاهرة الجديدة، وتنظمه شركة دلتا كونكس. القاعة تجمع مصنعي وموردي المعدات الرياضية وأجهزة اللياقة والملاعب والتغذية الرياضية، إلى جانب الأندية ومراكز اللياقة والاتحادات التي تبحث عن تجهيز منشآتها.\n\nالقطاع الرياضي في مصر اتسع بسرعة خلال السنوات الماضية: صالات ومشاريع لياقة جديدة، وملاعب وأكاديميات، واستثمارات في البنية الرياضية. ومع هذا الاتساع صار قرار الشراء أكثر تعقيدًا، لأن النادي أو المركز يحتاج إلى مقارنة معدات وأسعار وخدمة صيانة وضمان في مكان واحد.\n\nالمعرض يقدم هذه المقارنة في قاعة واحدة، ويضم على هامشه جلسات عن إدارة المنشآت الرياضية والتسويق الرياضي. وهو يهم أيضًا العلامات الأجنبية التي تبحث عن موزع محلي، والموزعين الذين يبحثون عن وكالة جديدة، والشركات التي تقدم خدمات تشغيل وصيانة.\n\nويأتي المعرض في وقت تتوسع فيه مشروعات الرياضة واللياقة في مصر، من الأندية الخاصة إلى الملاعب والأكاديميات. ولهذا يحتاج العارض إلى عرض يحاكي استخدام المنتج في الصالة أو الملعب، لأن قرار الشراء هنا يعتمد على تجربة أكثر من اعتماده على ورقة المواصفات.",
+        "about_en": "Sports Expo Egypt 2027 is the exhibition for sports equipment and services, and its next edition runs from 2 to 4 June 2027 at the Egypt International Exhibition Center in New Cairo, organised by Delta Conex. The hall brings together manufacturers and suppliers of sports equipment, fitness machines, pitches and surfaces, sports nutrition and supplements, alongside clubs, fitness centres and federations equipping their facilities. Egypt's sports sector is expanding with new clubs, academies and government facilities, and the show is where that demand meets suppliers. It suits filming equipment demonstrations, stands and interviews with clubs and suppliers.",
+        "desc": "المعرض الدولي للرياضة سبورتس إكسبو مصر 2027 في مركز مصر للمعارض الدولية، 2 – 4 يونيو 2027. الموعد والمكان والقطاعات.",
+        "desc_en": "المعرض الدولي للرياضة سبورتس إكسبو مصر 2027 في مركز مصر للمعارض الدولية، 2 – 4 يونيو 2027. الموعد والمكان والقطاعات.",
+        "tags": [
+          "معرض تجاري"
+        ],
+        "tags_en": [
+          "Trade Exhibition"
+        ],
+        "extra_facts": [
+          [
+            "الموعد",
+            "2 – 4 يونيو 2027"
+          ],
+          [
+            "المكان",
+            "مركز مصر للمعارض الدولية (EIEC)، القاهرة الجديدة"
+          ],
+          [
+            "الجهة المنظمة",
+            "شركة دلتا كونكس"
+          ],
+          [
+            "القطاعات",
+            "المعدات الرياضية والأندية واللياقة والتغذية والملاعب والمكملات"
+          ],
+          [
+            "الدورة السابقة",
+            "يوليو 2026"
+          ],
+          [
+            "الجمهور",
+            "الأندية والصالات ومراكز اللياقة والاتحادات والموزعون والمستوردون"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Dates",
+            "2 – 4 June 2027"
+          ],
+          [
+            "Venue",
+            "EIEC, New Cairo"
+          ],
+          [
+            "Organiser",
+            "Delta Conex"
+          ],
+          [
+            "Sectors",
+            "Sports equipment, clubs, fitness, nutrition, pitches and supplements"
+          ],
+          [
+            "Previous edition",
+            "July 2026"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "الموقع الرسمي للمعرض",
+            "url": "https://sportsexpo.com.eg/",
+            "label_en": "Official source"
+          }
+        ]
+      },
+      {
+        "slug": "workspace-expo-egypt-2027",
+        "name": "معرض وورك سبيس إكسبو مصر 2027 – أثاث ومساحات العمل",
+        "name_en": "Workspace Expo Egypt 2027",
+        "kind": "x",
+        "group": "g-build",
+        "type": "trade",
+        "dates": "10 – 12 يونيو 2027",
+        "dates_en": "10 – 12 June 2027",
+        "date_status": "confirmed",
+        "venue": "مركز مصر للمعارض الدولية (EIEC)، القاهرة الجديدة، القاهرة",
+        "venue_en": "Egypt International Exhibition Center (EIEC), New Cairo",
+        "org": "فريق تنظيم Workspace Expo Egypt",
+        "org_en": "Workspace Expo Egypt organising team",
+        "org_url": "https://workspace-egypt.com/",
+        "source_label": "الموقع الرسمي للمعرض",
+        "source_label_en": "Official website",
+        "source_url": "https://workspace-egypt.com/venue/",
+        "last_verified": "2026-12-20",
+        "note": "",
+        "about": "معرض متخصص في تجهيز مساحات العمل: أثاث المكاتب، وأنظمة التقسيم، وحلول الصوت والإضاءة والتحكم، والتصميم الداخلي للمشروعات الإدارية. دورته القادمة في 10 – 12 يونيو 2027 بمركز مصر للمعارض الدولية في القاهرة الجديدة، بعد نسخة 2026 التي أقيمت في مايو بمركز القاهرة الدولي للمؤتمرات.\n\nالطلب على هذا القطاع يتحرك مع كل مشروع إداري جديد ومع كل شركة تنتقل إلى مقر أكبر أو تعيد تصميم مقرها. لكن الفرق أن المشتري هنا مؤسسة، لا فرد: شركة تبحث عن تجهيز مقر كامل، أو مطور يجهز مساحات مشتركة في برج إداري، أو مقاول يعمل على مشروع حكومي.\n\nولذلك تكون العروض في المعرض مصحوبة بمواصفات وضمانات ومدد توريد، وأحيانًا نماذج بالحجم الحقيقي داخل الجناح. المعرض يهم أيضًا مصممي الداخل الذين يحددون المواصفات قبل الشراء، وهو ما يجعل حضورهم مهمًا للعارض بقدر أهمية المشتري نفسه.\n\nويظهر في هذا القطاع تحول واضح نحو المساحات المرنة: مكاتب مشتركة، وقاعات اجتماعات قابلة للتغيير، وأنظمة حجز. وهي حلول تهم الشركات التي تريد تقليل المساحة الثابتة، وتحتاج إلى عرض بصري يوضح الفكرة قبل التنفيذ.",
+        "about_en": "Workspace Expo Egypt 2027 covers everything that goes into a workplace: office furniture, partitioning systems, audio, lighting and control solutions, and interior design for administrative projects. Its next edition runs from 10 to 12 June 2027 at the Egypt International Exhibition Center in New Cairo, after the 2026 edition held in May at the Cairo International Convention Centre. Demand in this sector moves with every new administrative project and with the shift to hybrid offices, which is why the show brings together furniture makers, fit-out contractors, technology providers and corporate procurement teams. It suits filming stands, live furniture setups and interviews with designers and suppliers.",
+        "desc": "معرض وورك سبيس إكسبو مصر 2027 لأثاث ومساحات العمل في مركز مصر للمعارض الدولية، 10 – 12 يونيو 2027. الموعد والمكان.",
+        "desc_en": "معرض وورك سبيس إكسبو مصر 2027 لأثاث ومساحات العمل في مركز مصر للمعارض الدولية، 10 – 12 يونيو 2027. الموعد والمكان.",
+        "tags": [
+          "معرض تجاري"
+        ],
+        "tags_en": [
+          "Trade Exhibition"
+        ],
+        "extra_facts": [
+          [
+            "الموعد",
+            "10 – 12 يونيو 2027"
+          ],
+          [
+            "المكان",
+            "مركز مصر للمعارض الدولية (EIEC)، القاهرة الجديدة"
+          ],
+          [
+            "القطاعات",
+            "أثاث المكاتب والتجهيزات وحلول المساحات الذكية والتصميم الداخلي للمشروعات الإدارية"
+          ],
+          [
+            "الدورة السابقة",
+            "14 – 16 مايو 2026 في مركز القاهرة الدولي للمؤتمرات"
+          ],
+          [
+            "الجمهور",
+            "الشركات والمطورون العقاريون ومصممو الداخل والمقاولون وموردو التجهيزات"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Dates",
+            "10 – 12 June 2027"
+          ],
+          [
+            "Venue",
+            "EIEC, New Cairo"
+          ],
+          [
+            "Sectors",
+            "Office furniture, fit-out, smart workspace solutions and interior design"
+          ],
+          [
+            "Previous edition",
+            "14 – 16 May 2026, CICC"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "الموقع الرسمي للمعرض",
+            "url": "https://workspace-egypt.com/venue/",
+            "label_en": "Official source"
+          }
+        ]
+      },
+      {
+        "slug": "firex-egypt-2027",
+        "name": "معرض فايركس مصر 2027 للحماية من الحرائق",
+        "name_en": "FIREX Egypt 2027",
+        "kind": "x",
+        "group": "g-industry",
+        "type": "trade",
+        "dates": "15 – 17 نوفمبر 2027",
+        "dates_en": "15 – 17 November 2027",
+        "date_status": "confirmed",
+        "venue": "مركز مصر للمعارض الدولية (EIEC)، محور المشير طنطاوي، الحي العاشر، القاهرة الجديدة",
+        "venue_en": "Egypt International Exhibition Center (EIEC), New Cairo",
+        "org": "إنفورما ماركتس (Informa Markets)",
+        "org_en": "Informa Markets",
+        "org_url": "https://www.firexegypt.com/",
+        "source_label": "الموقع الرسمي لمعرض فايركس مصر",
+        "source_label_en": "Official website",
+        "source_url": "https://www.firexegypt.com/ar/visit/when-and-where.html",
+        "last_verified": "2026-12-20",
+        "note": "",
+        "about": "معرض متخصص في أنظمة ومعدات الحماية من الحرائق، من أجهزة الكشف والإطفاء إلى أنظمة الرش الآلي والمواد المقاومة للحريق والبرمجيات التي تدير السلامة في المباني الكبيرة. دورته القادمة في 15 – 17 نوفمبر 2027 بمركز مصر للمعارض الدولية في القاهرة الجديدة، ويتزامن معه مؤتمر عن السلامة المتكاملة والابتكار.\n\nهذا القطاع ينمو مع كل مشروع جديد: مدن جديدة، مصانع، مستشفيات، مراكز بيانات، ومبانٍ إدارية. ولأن اللوائح المحلية تفرض متطلبات سلامة على هذه المشروعات، فإن المعرض يصبح مكانًا لمقارنة الحلول المعتمدة ومعرفة ما يتوافق مع الكود المصري، لا مجرد مكان لعرض منتجات.\n\nالجمهور المستهدف مهندسون ومقاولون ومديرو منشآت صناعية ومسؤولو سلامة في الجهات الحكومية والخاصة، وهم يزورون المعرض لاتخاذ قرارات شراء أو مواصفات مشروع. ولهذا تحتاج الشركات العارضة إلى توثيق ما تعرضه بلقطات وصور تصلح للعرض الفني والتسويق معًا.\n\nومن الموضوعات التي تظهر في نسخه الأخيرة: كشف الحرائق بالذكاء الاصطناعي، وأنظمة الإطفاء في مراكز البيانات والمخازن الكبيرة، والمواد المقاومة للحريق في المباني الشاهقة. وهي موضوعات تخص المقاول والمهندس الاستشاري بقدر ما تخص مسؤول السلامة في المصنع.",
+        "about_en": "FIREX Egypt 2027 is the exhibition for fire protection systems and equipment, from detection and extinguishing devices to automatic sprinkler systems, fire-resistant materials and the software that manages safety in large buildings. Its next edition runs from 15 to 17 November 2027 at the Egypt International Exhibition Center in New Cairo, alongside a conference on integrated safety and innovation. The sector grows with every serious construction and industrial project, and regulation keeps pushing demand for certified systems, which is what the show's exhibitors supply. It suits filming equipment demonstrations, the conference sessions and interviews with safety engineers and suppliers.",
+        "desc": "معرض فايركس مصر FIREX 2027 في مركز مصر للمعارض الدولية، 15 – 17 نوفمبر 2027. الموعد والمكان ومؤتمر السلامة المصاحب.",
+        "desc_en": "معرض فايركس مصر FIREX 2027 في مركز مصر للمعارض الدولية، 15 – 17 نوفمبر 2027. الموعد والمكان ومؤتمر السلامة المصاحب.",
+        "tags": [
+          "معرض تجاري"
+        ],
+        "tags_en": [
+          "Trade Exhibition"
+        ],
+        "extra_facts": [
+          [
+            "الموعد",
+            "15 – 17 نوفمبر 2027"
+          ],
+          [
+            "المكان",
+            "مركز مصر للمعارض الدولية (EIEC)، القاهرة الجديدة"
+          ],
+          [
+            "القطاع",
+            "أنظمة ومعدات الحماية من الحرائق والسلامة"
+          ],
+          [
+            "الفعالية المصاحبة",
+            "مؤتمر متخصص في السلامة المتكاملة والابتكار"
+          ],
+          [
+            "الجهة المنظمة",
+            "إنفورما ماركتس"
+          ],
+          [
+            "الجمهور",
+            "مهندسو السلامة والمقاولون والمنشآت الصناعية والجهات الحكومية"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Dates",
+            "15 – 17 November 2027"
+          ],
+          [
+            "Venue",
+            "EIEC, New Cairo"
+          ],
+          [
+            "Sector",
+            "Fire protection and safety systems and equipment"
+          ],
+          [
+            "Co-located",
+            "Conference on integrated safety and innovation"
+          ],
+          [
+            "Organiser",
+            "Informa Markets"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "الموقع الرسمي لمعرض فايركس مصر",
+            "url": "https://www.firexegypt.com/ar/visit/when-and-where.html",
+            "label_en": "Official source"
+          }
+        ]
+      },
+      {
+        "slug": "afa-33rd-fertilizer-conference-2027",
+        "name": "مؤتمر ومعرض الأسمدة السنوي الدولي الثالث والثلاثون (AFA 2027)",
+        "name_en": "33rd AFA International Annual Fertilizer Conference & Exhibition",
+        "kind": "x",
+        "group": "g-industry",
+        "type": "conf",
+        "dates": "2 – 4 فبراير 2027",
+        "dates_en": "2 – 4 February 2027",
+        "date_status": "confirmed",
+        "venue": "فندق إنتركونتيننتال القاهرة سميراميس، كورنيش النيل، القاهرة",
+        "venue_en": "InterContinental Cairo Semiramis, Nile Corniche, Cairo",
+        "org": "الاتحاد العربي للأسمدة (AFA)",
+        "org_en": "Arab Fertilizer Association (AFA)",
+        "org_url": "https://www.arabfertilizer.org/",
+        "source_label": "الموقع الرسمي للمؤتمر – الاتحاد العربي للأسمدة",
+        "source_label_en": "Official website",
+        "source_url": "https://annual.arabfertilizer.org/",
+        "last_verified": "2026-12-20",
+        "note": "",
+        "about": "مؤتمر ومعرض الأسمدة السنوي الدولي في دورته الثالثة والثلاثين يعود إلى القاهرة في فبراير 2027، وينظمه الاتحاد العربي للأسمدة في فندق إنتركونتيننتال سميراميس على كورنيش النيل. الدورة الجديدة تحمل شعار «تعزيز الأمن الغذائي في عصر عدم اليقين العالمي»، وهو اختيار يعكس ما يمر به سوق الأسمدة من تغيرات في مسارات التجارة وتقلب في أسعار الطاقة وضغط متزايد على سلاسل الإمداد، في وقت يتزايد فيه الطلب على الغذاء.\n\nالمؤتمر يجمع على مدى ثلاثة أيام منتجي الأسمدة وموزعيها وتجارها ومزودي خدمات الشحن واللوجستيات وشركاء التكنولوجيا وصناع القرار في المنطقة العربية وخارجها، في برنامج عمل يتناول الإنتاج والتداول والاستثمار في الطاقة والتحول نحو حلول أكثر كفاءة. وإلى جانب جلسات المؤتمر يقام معرض مصاحب بـ59 منصة عرض، ويستقبل الحدث أكثر من ألف مشارك متوقع و60 عارضًا، ما يجعله واحدًا من أكبر التجمعات السنوية المتخصصة في هذا القطاع بالمنطقة.\n\nالحدث مهم لمن يعمل في صناعة الأسمدة أو يبيع لها أو يشتري منها، وكذلك لشركات التعبئة والنقل والتحليل والمعدات التي تخدم المصانع. المشاركة تتطلب تسجيلًا مسبقًا، ورسوم المشارك الكامل تبدأ من 1800 دولار للأيام الثلاثة، وحجز المنصات مفتوح عبر الموقع الرسمي للمؤتمر.",
+        "about_en": "The 33rd AFA International Annual Fertilizer Conference & Exhibition returns to Cairo in February 2027, organised by the Arab Fertilizer Association at the InterContinental Cairo Semiramis on the Nile corniche. The edition is themed 'Strengthening food security in an era of global uncertainty', a choice that reflects what the fertilizer market is going through: shifting trade routes, volatile energy prices and mounting pressure on supply chains at a time of rising food demand. The conference brings producers, traders, technology providers and policymakers together over three days, with an exhibition of 60 exhibitors and 59 stands and more than 1,000 participants expected. Participation fees start at USD 1,800 for the full three days. It suits filming sessions, the exhibition floor and interviews with industry leaders.",
+        "desc": "الدورة 33 من مؤتمر ومعرض الأسمدة السنوي الدولي للاتحاد العربي للأسمدة، 2–4 فبراير 2027 بفندق إنتركونتيننتال سميراميس بالقاهرة. المواعيد والمكان والتفاصيل.",
+        "desc_en": "الدورة 33 من مؤتمر ومعرض الأسمدة السنوي الدولي للاتحاد العربي للأسمدة، 2–4 فبراير 2027 بفندق إنتركونتيننتال سميراميس بالقاهرة. المواعيد والمكان والتفاصيل.",
+        "tags": [
+          "مؤتمر"
+        ],
+        "tags_en": [
+          "Conference"
+        ],
+        "extra_facts": [
+          [
+            "الدورة",
+            "الثالثة والثلاثون"
+          ],
+          [
+            "المدة",
+            "ثلاثة أيام: 2 – 4 فبراير 2027"
+          ],
+          [
+            "المكان",
+            "إنتركونتيننتال القاهرة سميراميس على النيل"
+          ],
+          [
+            "شعار الدورة",
+            "تعزيز الأمن الغذائي في عصر عدم اليقين العالمي"
+          ],
+          [
+            "المشاركون",
+            "أكثر من 1000 مشارك متوقع"
+          ],
+          [
+            "العارضون",
+            "60 عارضًا و59 منصة عرض"
+          ],
+          [
+            "رسوم المشاركة",
+            "تبدأ من 1800 دولار للمشارك طوال الأيام الثلاثة"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Edition",
+            "33rd"
+          ],
+          [
+            "Dates",
+            "2 – 4 February 2027"
+          ],
+          [
+            "Venue",
+            "InterContinental Cairo Semiramis, Cairo"
+          ],
+          [
+            "Theme",
+            "Strengthening food security in an era of global uncertainty"
+          ],
+          [
+            "Participants",
+            "1,000+"
+          ],
+          [
+            "Exhibitors",
+            "60 exhibitors, 59 stands"
+          ],
+          [
+            "Fees",
+            "From USD 1,800 per participant for three days"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "الموقع الرسمي للمؤتمر – الاتحاد العربي للأسمدة",
+            "url": "https://annual.arabfertilizer.org/",
+            "label_en": "Official source"
+          }
+        ]
+      },
+      {
+        "slug": "moc-2026",
+        "name": "مؤتمر ومعرض البحر المتوسط للبترول والغاز (MOC 2026)",
+        "name_en": "MOC 2026 – Mediterranean Offshore Conference & Exhibition",
+        "kind": "x",
+        "group": "g-health",
+        "type": "conf",
+        "dates": "20 – 22 أكتوبر 2026",
+        "dates_en": "20 – 22 October 2026",
+        "date_status": "confirmed",
+        "venue": "لم يتم تحديد المكان",
+        "venue_en": "لم يتم تحديد المكان",
+        "org": "MOC – بدعم من إيجاس والجمعية المصرية للكيمياء وجانوبك وفرع SPE المصري",
+        "org_en": "MOC – بدعم من إيجاس والجمعية المصرية للكيمياء وجانوبك وفرع SPE المصري",
+        "org_url": "https://moc-egypt.com/",
+        "source_label": "الموقع الرسمي للمؤتمر – MOC Egypt",
+        "source_label_en": "Official website",
+        "source_url": "https://moc-egypt.com/",
+        "last_verified": "2026-12-20",
+        "note": "دورة 2027: لم يتم تحديد الميعاد",
+        "about": "مؤتمر ومعرض البحر المتوسط للبترول والغاز MOC أُقيم في الإسكندرية من 20 إلى 22 أكتوبر 2026، بدعم من الشركة القابضة للغازات الطبيعية (إيجاس) والجمعية المصرية للكيمياء وجانوبك وفرع جمعية مهندسي البترول SPE في مصر.\n\nMOC هو الحدث السنوي المتخصص في أنشطة البترول والغاز في البحر المتوسط، وهو ملف تحول في السنوات الأخيرة من منطقة هامشية إلى واحدة من أهم مناطق الاكتشافات الغازية في العالم، بعد حقول مثل ظهر وإيني في مصر وقبرص وإسرائيل. ولهذا يتناول المؤتمر الاستكشاف والإنتاج في المياه العميقة، وتطوير الحقول، وتقنيات الحفر، وسلامة العمليات البحرية، وإدارة المخاطر، إلى جانب التحول الطاقي ودور الغاز كوقود انتقالي.\n\nالمعرض المصاحب يضم شركات الخدمات البترولية والمعدات والتقنيات، ورعاية شركات كبرى مثل شيفرون ودانة غاز وإينرجيان وإكسون موبيل تعطي فكرة عن حجم الحضور.\n\nالمؤتمر يهم مهندسي البترول والجيولوجيين وشركات الخدمات والجهات الحكومية. الدورة انتهت، والمواعيد منشورة على الموقع الرسمي، أما قاعة الانعقاد فلم تُذكر فيه. ويقام المؤتمر في مدينة الإسكندرية، وهي المقر التقليدي للحدث بسبب موقعها على البحر المتوسط وقربها من مراكز العمليات البحرية للشركات العاملة في المياه العميقة.",
+        "about_en": "MOC, the Mediterranean Offshore Conference and Exhibition, took place in Alexandria from 20 to 22 October 2026, supported by EGAS, the Egyptian Chemical Society, Ganope and the Egyptian Section of the Society of Petroleum Engineers.\n\nMOC is the annual gathering dedicated to oil and gas activity in the Mediterranean, a region that has shifted in recent years from a marginal area to one of the world's most important gas provinces, following discoveries such as Zohr. The programme therefore covers exploration and production in deep water, field development, drilling technology, offshore safety and risk management, alongside the energy transition and the role of gas as a transitional fuel.\n\nThe accompanying exhibition brings together oilfield service companies, equipment suppliers and technology providers, and the presence of major sponsors such as Chevron, Dana Gas, Energean and ExxonMobil indicates the scale of participation.\n\nThe event serves petroleum engineers, geologists, service companies and government bodies working in the sector. This edition has ended; the dates are published on the official website, while the specific venue is not named there.",
+        "desc": "مؤتمر ومعرض البحر المتوسط للبترول والغاز MOC 2026 بالإسكندرية، 20–22 أكتوبر 2026، بدعم إيجاس وSPE ورعاية كبرى شركات الطاقة.",
+        "desc_en": "مؤتمر ومعرض البحر المتوسط للبترول والغاز MOC 2026 بالإسكندرية، 20–22 أكتوبر 2026، بدعم إيجاس وSPE ورعاية كبرى شركات الطاقة.",
+        "tags": [
+          "مؤتمر"
+        ],
+        "tags_en": [
+          "Conference"
+        ],
+        "extra_facts": [
+          [
+            "المواعيد",
+            "20 – 22 أكتوبر 2026"
+          ],
+          [
+            "المدينة",
+            "الإسكندرية"
+          ],
+          [
+            "الدعم",
+            "إيجاس والجمعية المصرية للكيمياء وجانوبك وSPE"
+          ],
+          [
+            "الرعاة",
+            "شيفرون ودانة غاز وإينرجيان وإكسون موبيل"
+          ],
+          [
+            "المحتوى",
+            "مؤتمر علمي ومعرض مصاحب"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Dates",
+            "20 – 22 October 2026"
+          ],
+          [
+            "City",
+            "Alexandria"
+          ],
+          [
+            "Supported by",
+            "EGAS, Egyptian Chemical Society, Ganope and SPE Egyptian Section"
+          ],
+          [
+            "Sponsors",
+            "Chevron, Dana Gas, Energean and ExxonMobil"
+          ],
+          [
+            "Format",
+            "Scientific conference with accompanying exhibition"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "الموقع الرسمي للمؤتمر – MOC Egypt",
+            "url": "https://moc-egypt.com/",
+            "label_en": "Official source"
+          }
+        ]
+      },
+      {
+        "slug": "bionat-9-2026",
+        "name": "مؤتمر ومعرض BioNat التاسع للعلوم البيولوجية والمتقدمة",
+        "name_en": "BioNat-9 | 2026 – 9th Euro-Mediterranean Conference & Expo of Biological and Advanced Sciences",
+        "kind": "x",
+        "group": "g-health",
+        "type": "conf",
+        "dates": "9 سبتمبر 2026",
+        "dates_en": "9 September 2026",
+        "date_status": "confirmed",
+        "venue": "لم يتم تحديد المكان",
+        "venue_en": "لم يتم تحديد المكان",
+        "org": "BioNat",
+        "org_en": "BioNat",
+        "org_url": "https://www.bionats.org/",
+        "source_label": "الموقع الرسمي للمؤتمر – BioNat",
+        "source_label_en": "Official website",
+        "source_url": "https://www.bionats.org/",
+        "last_verified": "2026-12-20",
+        "note": "دورة 2027: لم يتم تحديد الميعاد",
+        "about": "BioNat-9 هو المؤتمر والمعرض التاسع للعلوم البيولوجية والمتقدمة في منطقة الأورومتوسطي، وأُقيم في القاهرة في 9 سبتمبر 2026.\n\nالحدث يقدم نفسه كمنصة علمية وثقافية وتعليمية في الوقت نفسه، وبرنامجه موزع على ثلاثة برامج متوازية، إلى جانب أنشطة متعددة: حفل افتتاح، ومتحدثون بارزون، ومعرض، وجلسات بوسترات ومسابقة للبوسترات، وجلسات للموضوعات الناشئة، وجلسات للرعاة، وورش عمل مكثفة، ولقاءات مع الخبراء، وأنشطة اجتماعية. هذا التنوع مقصود، لأن المؤتمر يستهدف شبكة واسعة من الباحثين والطلاب والشركات في العلوم البيولوجية والتطبيقية.\n\nموضوعاته تدور حول البيولوجيا الجزيئية والتقنيات الحيوية والعلوم الصيدلانية والزراعية والبيئية، وهي مجالات تتقاطع فيها الجامعات مع شركات الأدوية والتكنولوجيا الحيوية.\n\nالمؤتمر يهم الباحثين وطلاب الدراسات العليا وأعضاء هيئات التدريس في كليات العلوم والصيدلة والزراعة والطب، وشركات التكنولوجيا الحيوية. الدورة انتهت، والموعد والمكان منشوران على الموقع الرسمي، مع ملاحظة أن القاعة المحددة غير مذكورة فيه. ويُعقد المؤتمر في القاهرة، وهو ما يجعله سهل الوصول للباحثين القادمين من دول المتوسط وأفريقيا والخليج في الوقت نفسه، ويمنحه فرصة أكبر لجذب مشاركين من خارج المنطقة.",
+        "about_en": "BioNat-9 is the ninth Euro-Mediterranean Conference and Expo of Biological and Advanced Sciences, held in Cairo on 9 September 2026.\n\nThe event presents itself as a scientific, cultural and educational platform at once, with its programme spread across three parallel tracks alongside a wide set of activities: an opening ceremony, prominent speakers, an exhibition, poster sessions and a poster competition, sessions on emerging topics, sponsor sessions, intensive workshops, meet-the-expert meetings and social activities. That variety is deliberate, because the conference targets a broad network of researchers, students and companies in biological and applied sciences.\n\nIts topics revolve around molecular biology, biotechnology, pharmaceutical, agricultural and environmental sciences, fields where universities intersect with pharmaceutical and biotech companies.\n\nThe conference serves researchers, postgraduate students and faculty members in science, pharmacy, agriculture and medicine, as well as biotechnology companies. This edition has ended; the date and city are published on the official website, which does not name the specific venue.",
+        "desc": "مؤتمر ومعرض BioNat التاسع للعلوم البيولوجية والمتقدمة في القاهرة، 9 سبتمبر 2026، بثلاثة برامج علمية وورش مكثفة ومسابقة بوسترات.",
+        "desc_en": "مؤتمر ومعرض BioNat التاسع للعلوم البيولوجية والمتقدمة في القاهرة، 9 سبتمبر 2026، بثلاثة برامج علمية وورش مكثفة ومسابقة بوسترات.",
+        "tags": [
+          "مؤتمر"
+        ],
+        "tags_en": [
+          "Conference"
+        ],
+        "extra_facts": [
+          [
+            "الدورة",
+            "التاسعة"
+          ],
+          [
+            "الموعد",
+            "9 سبتمبر 2026"
+          ],
+          [
+            "المدينة",
+            "القاهرة"
+          ],
+          [
+            "البرامج",
+            "ثلاثة برامج علمية متوازية"
+          ],
+          [
+            "الأنشطة",
+            "محاضرات وجلسات بوسترات وورش مكثفة ومعرض"
+          ],
+          [
+            "الطابع",
+            "علمي وثقافي وتعليمي"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Edition",
+            "9th"
+          ],
+          [
+            "Date",
+            "9 September 2026"
+          ],
+          [
+            "City",
+            "Cairo"
+          ],
+          [
+            "Programmes",
+            "Three parallel scientific programmes"
+          ],
+          [
+            "Activities",
+            "Lectures, poster sessions, intensive workshops and an exhibition"
+          ],
+          [
+            "Character",
+            "Scientific, cultural and educational"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "الموقع الرسمي للمؤتمر – BioNat",
+            "url": "https://www.bionats.org/",
+            "label_en": "Official source"
+          }
+        ]
+      },
+      {
+        "slug": "ocmu-14-2026",
+        "name": "المؤتمر الدولي الرابع عشر لمركز الأورام بجامعة المنصورة",
+        "name_en": "14th International Conference of the Oncology Center, Mansoura University",
+        "kind": "x",
+        "group": "g-health",
+        "type": "conf",
+        "dates": "24 – 25 سبتمبر 2026",
+        "dates_en": "24 – 25 September 2026",
+        "date_status": "confirmed",
+        "venue": "فندق توليب الفرسان، الإسماعيلية",
+        "venue_en": "فندق توليب الفرسان، الإسماعيلية",
+        "org": "مركز الأورام – جامعة المنصورة",
+        "org_en": "مركز الأورام – جامعة المنصورة",
+        "org_url": "https://www.mansoura.edu.eg/",
+        "source_label": "الصفحة الرسمية للمؤتمر – CCG",
+        "source_label_en": "Official website",
+        "source_url": "https://ccg-eg.org/events/ocmu14/",
+        "last_verified": "2026-12-20",
+        "note": "دورة 2027: لم يتم تحديد الميعاد",
+        "about": "المؤتمر الدولي الرابع عشر لمركز الأورام بجامعة المنصورة أُقيم في فندق توليب الفرسان بالإسماعيلية يومي 24 و25 سبتمبر 2026، بتنظيم من مركز الأورام بالجامعة.\n\nمركز الأورام بجامعة المنصورة من أكبر مراكز علاج السرطان في الدلتا، ومؤتمره السنوي هو اللقاء الذي يجمع أطباء الأورام في الجامعة مع زملائهم من مراكز أخرى في مصر والخارج. البرنامج يتناول ما يتغير في علاج الأورام: البروتوكولات الحديثة في العلاج الكيميائي والمناعي، والعلاج الإشعاعي وتقنياته الدقيقة، والجراحة والأورام الصلبة، والطب الدقيق والاختبارات الجينية التي تحدد العلاج المناسب للمريض، وإدارة الأعراض والرعاية التلطيفية.\n\nالمؤتمر يعقد على يومين، وهو ما يجعل البرنامج مكثفًا ويحتاج حضورًا من البداية، ويستهدف أطباء الأورام والجراحين وأطباء الأشعة والباثولوجي والصيدلة الإكلينيكية والتمريض المتخصص.\n\nالحضور كذلك من الباحثين وطلاب الدراسات العليا، إلى جانب شركات الأدوية والمستلزمات. الدورة انتهت، والمواعيد والمكان منشوران على الصفحة الرسمية للمؤتمر التي يديرها منظم المؤتمرات الطبية CCG. ويُعقد المؤتمر في فندق توليب الفرسان بالإسماعيلية، وهو مكان يتسع للحضور ويوفر قاعات متوازية للجلسات العلمية والمعرض المصاحب.",
+        "about_en": "The 14th International Conference of the Oncology Center at Mansoura University was held at the Tolip El Forsan Hotel in Ismailia on 24 and 25 September 2026, organised by the university's Oncology Center.\n\nThe Oncology Center at Mansoura is one of the largest cancer treatment centres in the Delta, and its annual conference brings the university's oncologists together with colleagues from other centres in Egypt and abroad. The programme addresses what is changing in cancer care: modern chemotherapy and immunotherapy protocols, radiotherapy and its precision techniques, surgery and solid tumours, precision medicine and the genetic testing that determines which treatment suits a patient, and symptom management and palliative care.\n\nThe conference runs over two days, which makes the programme dense and requires attendance from the first session. It serves oncologists, surgeons, radiologists, pathologists, clinical pharmacists and specialised nursing staff, as well as researchers, postgraduate students, and pharmaceutical and medical supply companies.\n\nThis edition has ended. The dates and venue are published on the conference's official page, managed by the medical conference organiser CCG.",
+        "desc": "المؤتمر الدولي الرابع عشر لمركز الأورام بجامعة المنصورة بفندق توليب الفرسان في الإسماعيلية، 24–25 سبتمبر 2026.",
+        "desc_en": "المؤتمر الدولي الرابع عشر لمركز الأورام بجامعة المنصورة بفندق توليب الفرسان في الإسماعيلية، 24–25 سبتمبر 2026.",
+        "tags": [
+          "مؤتمر"
+        ],
+        "tags_en": [
+          "Conference"
+        ],
+        "extra_facts": [
+          [
+            "الدورة",
+            "الرابعة عشرة"
+          ],
+          [
+            "المواعيد",
+            "24 – 25 سبتمبر 2026"
+          ],
+          [
+            "المكان",
+            "فندق توليب الفرسان، الإسماعيلية"
+          ],
+          [
+            "المنظم",
+            "مركز الأورام – جامعة المنصورة"
+          ],
+          [
+            "المدة",
+            "يومان"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Edition",
+            "14th"
+          ],
+          [
+            "Dates",
+            "24 – 25 September 2026"
+          ],
+          [
+            "Venue",
+            "Tolip El Forsan Hotel, Ismailia"
+          ],
+          [
+            "Organiser",
+            "Oncology Center, Mansoura University"
+          ],
+          [
+            "Duration",
+            "Two days"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "الصفحة الرسمية للمؤتمر – CCG",
+            "url": "https://ccg-eg.org/events/ocmu14/",
+            "label_en": "Official source"
+          }
+        ]
       }
     ]
   }
