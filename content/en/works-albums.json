@@ -409,6 +409,212 @@
       "photos_bulk": []
     },
     {
+      "name": "Egypt ORL",
+      "photos": [
+        {
+          "image": "/uploads/egypt-orl-01.jpg",
+          "alt": "A speaker at the podium of the Egypt ORL conference"
+        },
+        {
+          "image": "/uploads/egypt-orl-02.jpg",
+          "alt": "The session chairpersons on stage at the Egypt ORL conference"
+        },
+        {
+          "image": "/uploads/egypt-orl-03.jpg",
+          "alt": "A wide frame of the stage and hall at the Egypt ORL conference"
+        },
+        {
+          "image": "/uploads/egypt-orl-04.jpg",
+          "alt": "The chairpersons on stage in front of the presentation screen at the Egypt ORL conference"
+        },
+        {
+          "image": "/uploads/egypt-orl-05.jpg",
+          "alt": "A speaker at the podium in front of the main screen at the Egypt ORL conference"
+        },
+        {
+          "image": "/uploads/egypt-orl-06.jpg",
+          "alt": "A close frame of the speaker at the podium at the Egypt ORL conference"
+        },
+        {
+          "image": "/uploads/egypt-orl-07.jpg",
+          "alt": "A speaker at the podium beside the conference banner at the Egypt ORL conference"
+        },
+        {
+          "image": "/uploads/egypt-orl-08.jpg",
+          "alt": "A speaker at the podium with the screen behind him at the Egypt ORL conference"
+        },
+        {
+          "image": "/uploads/egypt-orl-09.jpg",
+          "alt": "Attendees at the registration desk at the Egypt ORL conference"
+        },
+        {
+          "image": "/uploads/egypt-orl-10.jpg",
+          "alt": "Registration on a laptop at the Egypt ORL conference"
+        },
+        {
+          "image": "/uploads/egypt-orl-11.jpg",
+          "alt": "An attendee following the session in the hall at the Egypt ORL conference"
+        },
+        {
+          "image": "/uploads/egypt-orl-12.jpg",
+          "alt": "A sponsor team at their stand at the Egypt ORL conference"
+        },
+        {
+          "image": "/uploads/egypt-orl-13.jpg",
+          "alt": "A second sponsor team at their stand at the Egypt ORL conference"
+        },
+        {
+          "image": "/uploads/egypt-orl-14.jpg",
+          "alt": "A sponsor team at their stand at the Egypt ORL conference"
+        },
+        {
+          "image": "/uploads/egypt-orl-15.jpg",
+          "alt": "A sponsor team with visitors at their stand at the Egypt ORL conference"
+        }
+      ],
+      "photos_bulk": []
+    },
+    {
+      "name": "Reportage Egypt",
+      "photos": [
+        {
+          "image": "/uploads/reportage-egypt-01.jpg",
+          "alt": "The entrance of the Reportage Egypt real-estate development expo"
+        },
+        {
+          "image": "/uploads/reportage-egypt-02.jpg",
+          "alt": "Visitors looking at a project model at the Reportage Egypt expo"
+        },
+        {
+          "image": "/uploads/reportage-egypt-03.jpg",
+          "alt": "A close frame of two visitors following the details of a project model at the Reportage Egypt event"
+        },
+        {
+          "image": "/uploads/reportage-egypt-04.jpg",
+          "alt": "Participants discussing a project model at the Reportage Egypt event"
+        },
+        {
+          "image": "/uploads/reportage-egypt-05.jpg",
+          "alt": "Visitors pointing at details of a project model at the Reportage Egypt expo"
+        },
+        {
+          "image": "/uploads/reportage-egypt-06.jpg",
+          "alt": "Two visitors following a project model at the Reportage Egypt expo"
+        },
+        {
+          "image": "/uploads/reportage-egypt-07.jpg",
+          "alt": "Visitors with a project representative looking at the model at the Reportage Egypt event"
+        },
+        {
+          "image": "/uploads/reportage-egypt-08.jpg",
+          "alt": "Visitors following a project model at the Reportage Egypt stand"
+        },
+        {
+          "image": "/uploads/reportage-egypt-09.jpg",
+          "alt": "A close frame of a project model at the Reportage Egypt expo"
+        },
+        {
+          "image": "/uploads/reportage-egypt-10.jpg",
+          "alt": "A work meeting over a laptop at the Reportage Egypt event"
+        },
+        {
+          "image": "/uploads/reportage-egypt-11.jpg",
+          "alt": "A meeting at a display table at the Reportage Egypt event"
+        },
+        {
+          "image": "/uploads/reportage-egypt-12.jpg",
+          "alt": "A discussion between attendees at a table at the Reportage Egypt event"
+        },
+        {
+          "image": "/uploads/reportage-egypt-13.jpg",
+          "alt": "A meeting with visitors at a display table at the Reportage Egypt event"
+        },
+        {
+          "image": "/uploads/reportage-egypt-14.jpg",
+          "alt": "Two visitors talking beside a project model at the Reportage Egypt expo"
+        },
+        {
+          "image": "/uploads/reportage-egypt-15.jpg",
+          "alt": "A family talking with a project representative at a display table at the Reportage Egypt event"
+        },
+        {
+          "image": "/uploads/reportage-egypt-16.jpg",
+          "alt": "A project representative explaining the model to visitors at the Reportage Egypt event"
+        },
+        {
+          "image": "/uploads/reportage-egypt-17.jpg",
+          "alt": "A meeting at a display table with a laptop at the Reportage Egypt event"
+        },
+        {
+          "image": "/uploads/reportage-egypt-18.jpg",
+          "alt": "Visitors following the details of a project model at the Reportage Egypt expo"
+        },
+        {
+          "image": "/uploads/reportage-egypt-19.jpg",
+          "alt": "A wide frame of the Reportage Egypt stand and its model in the hall"
+        },
+        {
+          "image": "/uploads/reportage-egypt-20.jpg",
+          "alt": "A work meeting over a laptop at a display table at the Reportage Egypt event"
+        },
+        {
+          "image": "/uploads/reportage-egypt-21.jpg",
+          "alt": "Visitors looking at the model at the Reportage Egypt stand"
+        },
+        {
+          "image": "/uploads/reportage-egypt-22.jpg",
+          "alt": "A general frame of the hall at the Reportage Egypt event"
+        },
+        {
+          "image": "/uploads/reportage-egypt-23.jpg",
+          "alt": "Visitors following the details of the model at the Reportage Egypt event"
+        }
+      ],
+      "photos_bulk": []
+    },
+    {
+      "name": "Startup Power",
+      "photos": [
+        {
+          "image": "/uploads/startup-power-01.jpg",
+          "alt": "Attendees on stage at the Startup Power event, conference photography"
+        },
+        {
+          "image": "/uploads/startup-power-02.jpg",
+          "alt": "An interview with a guest at the Startup Power event during the conference coverage"
+        },
+        {
+          "image": "/uploads/startup-power-03.jpg",
+          "alt": "A TV interview with one of the speakers at the Startup Power event"
+        },
+        {
+          "image": "/uploads/startup-power-04.jpg",
+          "alt": "A speaker giving his talk from the podium at the Startup Power event"
+        },
+        {
+          "image": "/uploads/startup-power-05.jpg",
+          "alt": "The audience standing in the hall at the Startup Power event"
+        },
+        {
+          "image": "/uploads/startup-power-06.jpg",
+          "alt": "A second frame of the participants on stage at the Startup Power event"
+        },
+        {
+          "image": "/uploads/startup-power-07.jpg",
+          "alt": "A closer frame from the interview at the Startup Power event"
+        },
+        {
+          "image": "/uploads/startup-power-08.jpg",
+          "alt": "Another close frame from the interview at the Startup Power event"
+        },
+        {
+          "image": "/uploads/startup-power-09.jpg",
+          "alt": "A side angle of the speaker at the podium at the Startup Power event"
+        }
+      ],
+      "photos_bulk": []
+    },
+    {
       "name": "DMG Company",
       "photos": [
         {
