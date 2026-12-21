@@ -22860,6 +22860,510 @@
             "label_en": "Official source"
           }
         ]
+      },
+      {
+        "slug": "iosco-51-annual-meeting-2026",
+        "name": "الاجتماع السنوي الحادي والخمسون للمنظمة الدولية لهيئات الأوراق المالية (IOSCO)",
+        "name_en": "51st IOSCO Annual Meeting",
+        "kind": "x",
+        "group": "g-food",
+        "type": "conf",
+        "dates": "11 – 14 مايو 2026",
+        "dates_en": "11 – 14 May 2026",
+        "date_status": "confirmed",
+        "venue": "شرم الشيخ",
+        "venue_en": "Sharm El-Sheikh",
+        "org": "المنظمة الدولية لهيئات الأوراق المالية (IOSCO) والهيئة العامة للرقابة المالية بمصر",
+        "org_en": "Financial Regulatory Authority of Egypt",
+        "org_url": "https://iosco2026egypt.com/",
+        "source_label": "الموقع الرسمي للاجتماع – IOSCO 2026",
+        "source_label_en": "Official website",
+        "source_url": "https://iosco2026egypt.com/",
+        "last_verified": "2026-12-21",
+        "note": "دورة 2027: لم يتم تحديد الميعاد",
+        "about": "الاجتماع السنوي الحادي والخمسون للمنظمة الدولية لهيئات الأوراق المالية (IOSCO) انعقد في شرم الشيخ من 11 إلى 14 مايو 2026، واستضافته الهيئة العامة للرقابة المالية المصرية، وهو أكبر تجمع لسلطات الرقابة على أسواق المال في العالم.\n\nIOSCO هي المنظمة التي تضم هيئات الرقابة على البورصات والأسواق المالية من أكثر من مئة دولة، وهي التي تصدر المبادئ والمعايير التي تبني عليها الدول تشريعاتها في حماية المستثمر والإفصاح والرقابة على صناديق الاستثمار وشركات السمسرة. اجتماعها السنوي هو المكان الذي تُعتمد فيه هذه المعايير ويُتفق فيه على أولويات العمل للسنة التالية.\n\nبرنامج الاجتماع يتناول موضوعات السوق العالمية الراهنة: تنظيم الأصول الرقمية والعملات المشفرة، والأسواق الآلية والخوارزميات التي تتداول بدل البشر، والإفصاح المرتبط بالاستدامة والمناخ، وحماية المستثمر الأفراد في عالم تتعدد فيه المنصات والتطبيقات، والتعاون بين الهيئات الرقابية عبر الحدود لملاحقة المخالفات.\n\nالحضور من رؤساء هيئات الرقابة ومسؤولي البورصات والخبراء الدوليين. الدورة انتهت، والمواعيد والمكان منشوران على الموقع الرسمي للاجتماع.\n\nاستضافة مصر لهذا الاجتماع تعني أن الهيئة المصرية تجلس داخل جلسات العمل التي تُصاغ فيها التوصيات التي تلتزم بها الأسواق الناشئة بعد ذلك، وهو حضور مختلف عن حضور المستمع.",
+        "about_en": "The 51st annual meeting of the International Organization of Securities Commissions (IOSCO) was held in Sharm El-Sheikh from 11 to 14 May 2026, hosted by Egypt's Financial Regulatory Authority, the largest gathering of securities regulators in the world.\n\nIOSCO is the body that brings together stock exchange and securities regulators from more than a hundred countries and issues the principles and standards on which states build their rules on investor protection, disclosure, supervision of investment funds and brokerage firms. Its annual meeting is where those standards are adopted and where priorities for the coming year are agreed.\n\nThe programme addresses current global market issues: regulating digital assets and cryptocurrencies, automated markets and the algorithms that trade instead of people, sustainability and climate-related disclosure, protecting retail investors in a world of multiplying platforms and apps, and cross-border cooperation between regulators in pursuing violations.\n\nAttendees are heads of regulatory authorities, exchange officials and international experts. The edition has ended, and the dates and venue are published on the official meeting website.",
+        "tags": [
+          "مؤتمر"
+        ],
+        "tags_en": [
+          "Conference"
+        ],
+        "extra_facts": [
+          [
+            "الدورة",
+            "الحادية والخمسون"
+          ],
+          [
+            "المواعيد",
+            "11 – 14 مايو 2026"
+          ],
+          [
+            "المكان",
+            "شرم الشيخ"
+          ],
+          [
+            "المستضيف",
+            "الهيئة العامة للرقابة المالية – مصر"
+          ],
+          [
+            "المنظم",
+            "المنظمة الدولية لهيئات الأوراق المالية"
+          ],
+          [
+            "المدة",
+            "أربعة أيام"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Edition",
+            "51st"
+          ],
+          [
+            "Dates",
+            "11 – 14 May 2026"
+          ],
+          [
+            "Venue",
+            "Sharm El-Sheikh"
+          ],
+          [
+            "Host",
+            "Financial Regulatory Authority of Egypt"
+          ],
+          [
+            "Organiser",
+            "International Organization of Securities Commissions"
+          ],
+          [
+            "Duration",
+            "Four days"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "الموقع الرسمي للاجتماع – IOSCO 2026",
+            "url": "https://iosco2026egypt.com/",
+            "label_en": "Official source"
+          }
+        ]
+      },
+      {
+        "slug": "nrsc-43-2026",
+        "name": "المؤتمر القومي الثالث والأربعون لعلوم الراديو (NRSC 2026)",
+        "name_en": "43rd National Radio Science Conference (NRSC 2026)",
+        "kind": "x",
+        "group": "g-tech",
+        "type": "conf",
+        "dates": "5 – 7 مايو 2026",
+        "dates_en": "5 – 7 May 2026",
+        "date_status": "confirmed",
+        "venue": "جامعة حورس، دمياط الجديدة",
+        "venue_en": "Horus University, New Damietta",
+        "org": "اللجنة القومية لعلوم الراديو بأكاديمية البحث العلمي والتكنولوجيا وجامعة حورس",
+        "org_en": "National Radio Science Committee, Academy of Scientific Research and Technology",
+        "org_url": "https://nrsc2026.horus.edu.eg/conference-information/",
+        "source_label": "الموقع الرسمي للمؤتمر – NRSC 2026",
+        "source_label_en": "Official website",
+        "source_url": "https://nrsc2026.horus.edu.eg/conference-information/",
+        "last_verified": "2026-12-21",
+        "note": "دورة 2027: لم يتم تحديد الميعاد",
+        "about": "المؤتمر القومي لعلوم الراديو في دورته الثالثة والأربعين أُقيم في جامعة حورس بدمياط الجديدة من 5 إلى 7 مايو 2026، بتنظيم من اللجنة القومية لعلوم الراديو بأكاديمية البحث العلمي والتكنولوجيا وبالتعاون مع الجامعة.\n\nعلوم الراديو هي الأساس النظري لكل ما يعمل بالموجات الكهرومغناطيسية: شبكات المحمول والأقمار الصناعية والرادار والاستشعار عن بعد والاتصالات داخل الشرائح الإلكترونية. والمؤتمر هو اللقاء السنوي للباحثين المصريين في هذا الحقل، ويُعقد تحت رعاية علمية دولية من الاتحاد الدولي لعلوم الراديو (URSI) وجمعية مهندسي الكهرباء والإلكترونيات (IEEE).\n\nالبرنامج يقوم على ثلاث صيغ: جلسات بدعوة تتناول موضوعات مختارة يقدمها باحثون متخصصون، ودروس تعليمية موجّهة لطلاب الدراسات العليا والباحثين الجدد، وجلسات لأوراق بحثية محكمة تُقبل بعد مراجعة، وهي التي يقدم فيها الباحثون نتائجهم. الأوراق المقبولة يجب أن تصف عملًا أصليًا داخل نطاق اهتمامات URSI.\n\nالحضور من أعضاء هيئة التدريس والباحثين وطلاب الماجستير والدكتوراه في الهندسة والعلوم. الدورة انتهت، والمواعيد والمكان منشوران على الموقع الرسمي للمؤتمر.\n\nومن التفاصيل التي تهم الباحثين أن المؤتمر يقام في جامعة حديثة نسبيًا، وهو ما يعطي طلابها فرصة تقديم أبحاثهم أمام لجنة علمية دولية بدل انتظار فرصة السفر للخارج.",
+        "about_en": "The National Radio Science Conference held its 43rd edition at Horus University in New Damietta from 5 to 7 May 2026, organised by the National Radio Science Committee of the Academy of Scientific Research and Technology with the university.\n\nRadio science is the theoretical base of everything that works with electromagnetic waves: mobile networks, satellites, radar, remote sensing and communications inside electronic chips. The conference is the annual meeting of Egyptian researchers in the field and is held under international scientific sponsorship from the International Union of Radio Science (URSI) and the Institute of Electrical and Electronics Engineers (IEEE).\n\nThe programme rests on three formats: invited sessions on selected topics given by specialist researchers, tutorials aimed at postgraduate students and newer researchers, and contributed paper sessions accepted after review, where researchers present their results. Accepted papers must describe original work within URSI's scope.\n\nAttendees are faculty members, researchers and master's and doctoral students in engineering and science. The edition has ended, and the dates and venue are published on the official conference website.",
+        "tags": [
+          "مؤتمر"
+        ],
+        "tags_en": [
+          "Conference"
+        ],
+        "extra_facts": [
+          [
+            "الدورة",
+            "الثالثة والأربعون"
+          ],
+          [
+            "المواعيد",
+            "5 – 7 مايو 2026"
+          ],
+          [
+            "المكان",
+            "جامعة حورس، دمياط الجديدة"
+          ],
+          [
+            "المنظم",
+            "اللجنة القومية لعلوم الراديو – أكاديمية البحث العلمي والتكنولوجيا"
+          ],
+          [
+            "الرعاية العلمية",
+            "URSI وIEEE"
+          ],
+          [
+            "الصيغة",
+            "جلسات بدعوة، ودروس تعليمية، وجلسات لأوراق بحثية محكمة"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Edition",
+            "43rd"
+          ],
+          [
+            "Dates",
+            "5 – 7 May 2026"
+          ],
+          [
+            "Venue",
+            "Horus University, New Damietta"
+          ],
+          [
+            "Organiser",
+            "National Radio Science Committee, Academy of Scientific Research and Technology"
+          ],
+          [
+            "Scientific sponsorship",
+            "URSI and IEEE"
+          ],
+          [
+            "Format",
+            "Invited sessions, tutorials and contributed paper sessions"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "الموقع الرسمي للمؤتمر – NRSC 2026",
+            "url": "https://nrsc2026.horus.edu.eg/conference-information/",
+            "label_en": "Official source"
+          }
+        ]
+      },
+      {
+        "slug": "ieee-educon-2026",
+        "name": "المؤتمر العالمي للتعليم الهندسي – IEEE EDUCON 2026",
+        "name_en": "IEEE Global Engineering Education Conference (EDUCON 2026)",
+        "kind": "x",
+        "group": "g-tech",
+        "type": "conf",
+        "dates": "27 – 30 أبريل 2026",
+        "dates_en": "27 – 30 April 2026",
+        "date_status": "confirmed",
+        "venue": "لم يتم تحديد المكان",
+        "venue_en": "لم يتم تحديد المكان",
+        "org": "جمعية التعليم الهندسي الدولية (IEEE Education Society)",
+        "org_en": "IEEE Education Society",
+        "org_url": "https://2026.ieee-educon.org/",
+        "source_label": "الموقع الرسمي للمؤتمر – IEEE EDUCON 2026",
+        "source_label_en": "Official website",
+        "source_url": "https://2026.ieee-educon.org/",
+        "last_verified": "2026-12-21",
+        "note": "دورة 2027: لم يتم تحديد الميعاد",
+        "about": "مؤتمر IEEE EDUCON هو المؤتمر السنوي لجمعية التعليم الهندسي داخل معهد مهندسي الكهرباء والإلكترونيات، وأُقيمت نسخة 2026 في القاهرة من 27 إلى 30 أبريل 2026.\n\nالمؤتمر لا يتناول الهندسة نفسها بل تعليمها: كيف تُدرَّس المساقات، وكيف تُقاس جودة التخرج، وكيف يتعامل الأستاذ مع طالب تغيّرت أدواته كلها. وهو مؤتمر بحثي بالمعنى الكامل، أي أن الأوراق المقدمة فيه تُحكَّم وتُنشر، وغالبية الحضور من أعضاء هيئة التدريس في كليات الهندسة والحاسبات.\n\nالبرنامج يتناول أسئلة عملية: تصميم المقررات بحيث يخرج الطالب بمهارات لا بدرجات، والتقييم القائم على المشروعات بدل الاختبارات، ومختبرات الهندسة عن بعد، واستخدام الذكاء الاصطناعي في التعليم وما يترتب عليه من سؤال حول من أنجز العمل فعلًا، والشراكات مع الصناعة في التدريب، والشمول ووصول الطلاب من خلفيات مختلفة إلى تعليم هندسي جيد.\n\nالحضور من أعضاء هيئة التدريس والباحثين ومسؤولي الجودة في الجامعات. الدورة انتهت، والمواعيد منشورة على الموقع الرسمي، ولم يذكر الموقع فندق الانعقاد.\n\nومن الملاحظ أن المؤتمر يعقد في دولة مختلفة كل عام، وهو ما يجعل حضور نسخته المصرية فرصة لمن يريد الاطلاع على تجارب جامعات أخرى دون سفر.",
+        "about_en": "IEEE EDUCON is the annual conference of the IEEE Education Society, and its 2026 edition was held in Cairo from 27 to 30 April 2026.\n\nThe conference is not about engineering itself but about teaching it: how courses are designed, how graduate quality is measured, and how a professor works with a student whose tools have all changed. It is a research conference in the full sense, meaning submitted papers are peer reviewed and published, and most attendees are faculty from engineering and computing faculties.\n\nThe programme takes up practical questions: designing courses so a student leaves with skills rather than grades, project-based assessment instead of exams, remote engineering laboratories, the use of artificial intelligence in teaching and the question it raises about who actually did the work, partnerships with industry for training, and inclusion so students from different backgrounds reach good engineering education.\n\nAttendees are faculty members, researchers and quality officers from universities. The edition has ended, and the dates are published on the official website, which does not name the conference hotel.",
+        "tags": [
+          "مؤتمر"
+        ],
+        "tags_en": [
+          "Conference"
+        ],
+        "extra_facts": [
+          [
+            "المواعيد",
+            "27 – 30 أبريل 2026"
+          ],
+          [
+            "المدينة",
+            "القاهرة"
+          ],
+          [
+            "المنظم",
+            "جمعية التعليم الهندسي – IEEE"
+          ],
+          [
+            "المدة",
+            "أربعة أيام"
+          ],
+          [
+            "الجمهور",
+            "أعضاء هيئة التدريس والباحثين في تعليم الهندسة"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Dates",
+            "27 – 30 April 2026"
+          ],
+          [
+            "City",
+            "Cairo"
+          ],
+          [
+            "Organiser",
+            "IEEE Education Society"
+          ],
+          [
+            "Duration",
+            "Four days"
+          ],
+          [
+            "Audience",
+            "Faculty and researchers in engineering education"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "الموقع الرسمي للمؤتمر – IEEE EDUCON 2026",
+            "url": "https://2026.ieee-educon.org/",
+            "label_en": "Official source"
+          }
+        ]
+      },
+      {
+        "slug": "eos-2026",
+        "name": "المؤتمر الدولي للجمعية المصرية لطب العيون (EOS 2026)",
+        "name_en": "International Congress of the Egyptian Ophthalmological Society (EOS 2026)",
+        "kind": "x",
+        "group": "g-health",
+        "type": "conf",
+        "dates": "29 أبريل – 1 مايو 2026",
+        "dates_en": "29 April – 1 May 2026",
+        "date_status": "confirmed",
+        "venue": "فندق إنتركونتيننتال سيتي ستارز، القاهرة",
+        "venue_en": "InterContinental Citystars, Cairo",
+        "org": "الجمعية المصرية لطب العيون",
+        "org_en": "Egyptian Ophthalmological Society",
+        "org_url": "https://eos-egypt.org/conference-2026/",
+        "source_label": "الموقع الرسمي للمؤتمر – الجمعية المصرية لطب العيون",
+        "source_label_en": "Official website",
+        "source_url": "https://eos-egypt.org/conference-2026/",
+        "last_verified": "2026-12-21",
+        "note": "دورة 2027: لم يتم تحديد الميعاد",
+        "about": "المؤتمر الدولي للجمعية المصرية لطب العيون أُقيم في فندق إنتركونتيننتال سيتي ستارز بالقاهرة من 29 أبريل إلى 1 مايو 2026، والجمعية من أقدم الجمعيات الطبية المتخصصة في مصر.\n\nالمؤتمر يجمع جراحي وأطباء العيون في مصر مع ضيوف من الخارج، وبرنامجه مبني على الموضوعات التي ما زالت محل خلاف بين المتخصصين: جراحات الشبكية والجسم الزجاجي، وزراعة القرنية، والمياه البيضاء وتقنياتها الجديدة، والمياه الزرقاء وطرق ضبط الضغط، وتصحيح عيوب الإبصار بالليزر، وأمراض عيون الأطفال والحول.\n\nالصيغة التي يتبعها المؤتمر تجمع المحاضرات الرئيسية التي يقدمها متحدثون مدعوون، ثم جلسات نقاش مع خبراء يتعقبون على المحاضرات ويردون على أسئلة الحضور، وهي طريقة تُخرج الموضوع من العرض أحادي الاتجاه إلى حوار. كما يُقام على هامش المؤتمر معرض لشركات الأجهزة والمستلزمات الجراحية والمحاليل.\n\nالحضور من أطباء وجراحي العيون وأطباء التخصصات المساندة وطلاب الدراسات العليا. الدورة انتهت، والمواعيد والمكان منشوران على الموقع الرسمي للجمعية.\n\nوللجمعية دور يتجاوز المؤتمر، فهي الجهة التي تضع برامج التعليم الطبي المستمر لأطباء العيون في مصر، ويُعتمد حضور الجلسات العلمية ضمن ساعات التعليم الطبي المعتمدة.",
+        "about_en": "The international congress of the Egyptian Ophthalmological Society was held at the InterContinental Citystars in Cairo from 29 April to 1 May 2026; the society is among the oldest specialised medical societies in Egypt.\n\nThe congress brings ophthalmologists and eye surgeons in Egypt together with guests from abroad, and its programme is built on subjects still debated among specialists: retinal and vitreous surgery, corneal transplantation, cataract and its newer techniques, glaucoma and pressure control, laser correction of refractive errors, and paediatric eye disease and squint.\n\nThe format combines keynote lectures given by invited speakers with discussion sessions in which experts respond to the lectures and take questions from the audience, a method that turns the subject from one-way presentation into dialogue. An exhibition of surgical equipment, devices and solutions runs alongside.\n\nAttendees are ophthalmologists and eye surgeons, doctors in supporting specialties and postgraduate students. The edition has ended, and the dates and venue are published on the society's official website.",
+        "tags": [
+          "مؤتمر"
+        ],
+        "tags_en": [
+          "Conference"
+        ],
+        "extra_facts": [
+          [
+            "المواعيد",
+            "29 أبريل – 1 مايو 2026"
+          ],
+          [
+            "المكان",
+            "فندق إنتركونتيننتال سيتي ستارز، القاهرة"
+          ],
+          [
+            "المنظم",
+            "الجمعية المصرية لطب العيون"
+          ],
+          [
+            "المدة",
+            "ثلاثة أيام"
+          ],
+          [
+            "الصيغة",
+            "محاضرات رئيسية وجلسات نقاش مع الخبراء"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Dates",
+            "29 April – 1 May 2026"
+          ],
+          [
+            "Venue",
+            "InterContinental Citystars, Cairo"
+          ],
+          [
+            "Organiser",
+            "Egyptian Ophthalmological Society"
+          ],
+          [
+            "Duration",
+            "Three days"
+          ],
+          [
+            "Format",
+            "Keynote plenaries and expert discussion sessions"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "الموقع الرسمي للمؤتمر – الجمعية المصرية لطب العيون",
+            "url": "https://eos-egypt.org/conference-2026/",
+            "label_en": "Official source"
+          }
+        ]
+      },
+      {
+        "slug": "icacu-20-2026",
+        "name": "المؤتمر الدولي العشرون لاتحاد الكيميائيين العرب (ICACU 2026)",
+        "name_en": "20th International Conference of Arab Chemists Union (ICACU 2026)",
+        "kind": "x",
+        "group": "g-health",
+        "type": "conf",
+        "dates": "20 – 22 أبريل 2026",
+        "dates_en": "20 – 22 April 2026",
+        "date_status": "confirmed",
+        "venue": "الجامعة الألمانية بالقاهرة، القاهرة الجديدة",
+        "venue_en": "German University in Cairo, New Cairo",
+        "org": "اتحاد الكيميائيين العرب والجامعة الألمانية بالقاهرة",
+        "org_en": "Arab Chemists Union",
+        "org_url": "https://www.guc.edu.eg/Conference/ICACU/",
+        "source_label": "الموقع الرسمي للمؤتمر – الجامعة الألمانية بالقاهرة",
+        "source_label_en": "Official website",
+        "source_url": "https://www.guc.edu.eg/Conference/ICACU/",
+        "last_verified": "2026-12-21",
+        "note": "دورة 2027: لم يتم تحديد الميعاد",
+        "about": "المؤتمر الدولي العشرون لاتحاد الكيميائيين العرب أُقيم في الجامعة الألمانية بالقاهرة من 20 إلى 22 أبريل 2026، تحت عنوان «الابتكار في الكيمياء وتطبيقات الذكاء الاصطناعي للاستدامة ومستقبل أخضر».\n\nالمؤتمر يجمع كيميائيين من الجامعات والصناعة في العالم العربي في مكان واحد، وهو تجمع يهم قطاعات واسعة: صناعة الأدوية، والأسمدة، والبتروكيماويات، والأغذية، ومواد البناء، ومعالجة المياه. والعنوان هذه السنة يربط بين تخصصين لم يكونا متجاورين قبل سنوات قليلة: الكيمياء والذكاء الاصطناعي.\n\nالبرنامج يتناول كيف يُستخدم التعلم الآلي في التنبؤ بخصائص المركبات قبل تصنيعها، وتقصير زمن اكتشاف الدواء، وتحسين كفاءة التفاعلات وتقليل الطاقة المستهلكة فيها، والكيمياء الخضراء والمذيبات الأقل ضررًا، وإعادة تدوير المخلفات الصناعية، وتحويل النفايات إلى مواد نافعة، وقياس الأثر البيئي للمنتجات على مدى دورة حياتها.\n\nالحضور من أعضاء هيئة التدريس والباحثين وكيميائيي المصانع وطلاب الدراسات العليا. الدورة انتهت، والمواعيد والمكان منشوران على الموقع الرسمي للمؤتمر.\n\nويُعقد المؤتمر في جامعة ألمانية الطراز داخل مصر، وهو ما يعكس اتجاهًا في السنوات الأخيرة إلى استضافة المؤتمرات العلمية العربية في الجامعات الأهلية والدولية بدل الفنادق.",
+        "about_en": "The 20th international conference of the Arab Chemists Union was held at the German University in Cairo from 20 to 22 April 2026 under the theme \"Innovation in chemistry and the merits of artificial intelligence for sustainability and a greener future\".\n\nThe conference brings chemists from universities and industry across the Arab world into one place, a gathering that matters to wide sectors: pharmaceuticals, fertilisers, petrochemicals, food, building materials and water treatment. This year's theme links two fields that sat apart until a few years ago: chemistry and artificial intelligence.\n\nThe programme examines how machine learning is used to predict the properties of compounds before they are made, to shorten drug discovery times, to improve reaction efficiency and cut the energy they consume, along with green chemistry and less harmful solvents, recycling industrial waste, turning waste into useful materials, and measuring a product's environmental impact across its life cycle.\n\nAttendees are faculty members, researchers, industrial chemists and postgraduate students. The edition has ended, and the dates and venue are published on the official conference website.",
+        "tags": [
+          "مؤتمر"
+        ],
+        "tags_en": [
+          "Conference"
+        ],
+        "extra_facts": [
+          [
+            "الدورة",
+            "العشرون"
+          ],
+          [
+            "المواعيد",
+            "20 – 22 أبريل 2026"
+          ],
+          [
+            "المكان",
+            "الجامعة الألمانية بالقاهرة، القاهرة الجديدة"
+          ],
+          [
+            "المنظم",
+            "اتحاد الكيميائيين العرب"
+          ],
+          [
+            "الموضوع",
+            "الابتكار في الكيمياء وتطبيقات الذكاء الاصطناعي للاستدامة ومستقبل أخضر"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Edition",
+            "20th"
+          ],
+          [
+            "Dates",
+            "20 – 22 April 2026"
+          ],
+          [
+            "Venue",
+            "German University in Cairo, New Cairo"
+          ],
+          [
+            "Organiser",
+            "Arab Chemists Union"
+          ],
+          [
+            "Theme",
+            "Innovation in chemistry and AI for sustainability and a greener future"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "الموقع الرسمي للمؤتمر – الجامعة الألمانية بالقاهرة",
+            "url": "https://www.guc.edu.eg/Conference/ICACU/",
+            "label_en": "Official source"
+          }
+        ]
+      },
+      {
+        "slug": "future-of-heritage-3-2026",
+        "name": "المؤتمر الدولي الثالث «مستقبل التراث» – نحو استدامة التراث",
+        "name_en": "3rd International Conference on the Future of Heritage – Towards Heritage Sustainability",
+        "kind": "x",
+        "group": "g-industry",
+        "type": "conf",
+        "dates": "26 أبريل 2026",
+        "dates_en": "26 April 2026",
+        "date_status": "confirmed",
+        "venue": "المركز القومي لبحوث المياه، القناطر الخيرية",
+        "venue_en": "National Water Research Centre, Qanater El-Khairiya",
+        "org": "جامعة بنها بالتعاون مع المركز القومي لبحوث المياه وشركة Arc Space",
+        "org_en": "Benha University with the National Water Research Centre and Arc Space",
+        "org_url": "https://bu.edu.eg/BUNews/29928",
+        "source_label": "خبر رسمي – موقع جامعة بنها",
+        "source_label_en": "Official website",
+        "source_url": "https://bu.edu.eg/BUNews/29928",
+        "last_verified": "2026-12-21",
+        "note": "دورة 2027: لم يتم تحديد الميعاد",
+        "about": "المؤتمر الدولي الثالث «مستقبل التراث» نظمته جامعة بنها بالتعاون مع المركز القومي لبحوث المياه وشركة Arc Space للدراسات الهندسية، وافتُتح في 26 أبريل 2026 بالمركز القومي لبحوث المياه في القناطر الخيرية، تحت عنوان «نحو استدامة التراث».\n\nاستدامة التراث تعني أن يبقى الأثر قائمًا بعد أن يتوقف التمويل والاهتمام الإعلامي: كيف تُرمَّم المباني التاريخية بمواد مناسبة، وكيف تُدار المواقع الأثرية بما يحميها من الزحام والتلوث، وكيف تُحوَّل المواقع إلى مشروع اقتصادي يدرّ دخلًا يصرف على صيانتها بدل أن تعتمد على المنح وحدها.\n\nالمؤتمر أولى اهتمامًا خاصًا لتراث محافظة القليوبية، والقناطر الخيرية على وجه التحديد، وهي منشأة تعود إلى القرن التاسع عشر وتجمع بين الهندسة والعمارة والتاريخ، وتُعد نموذجًا لسؤال المؤتمر: كيف يُصان منشأ هندسي قديم ما زال يعمل ويخدم؟\n\nالحضور من أساتذة الهندسة والعمارة والآثار والباحثين من دول عربية، وممثلي الجهات المعنية بالتراث. الدورة انتهت، والموعد والمكان موثقان في الخبر الرسمي المنشور على موقع الجامعة.\n\nويأتي المؤتمر في دورة ثالثة على التوالي، وهو ما يعني أن الجامعة حوّلته إلى تقليد سنوي وليس حدثًا لمرة واحدة، وأن توصيات الدورات السابقة صارت مادة يُبنى عليها في الدورة التالية.",
+        "about_en": "The third international conference \"The Future of Heritage\" was organised by Benha University with the National Water Research Centre and Arc Space for engineering studies, and opened on 26 April 2026 at the National Water Research Centre in Qanater El-Khairiya under the title \"Towards heritage sustainability\".\n\nHeritage sustainability means a monument still standing after funding and media attention move on: how historic buildings are restored with suitable materials, how archaeological sites are managed to protect them from crowding and pollution, and how a site becomes an economic project generating income for its own upkeep instead of relying on grants alone.\n\nThe conference gave particular attention to the heritage of Qalyubia governorate, and to Qanater El-Khairiya specifically, a nineteenth-century installation combining engineering, architecture and history, and a model for the conference's question: how is an old engineering structure that still operates and serves protected?\n\nAttendees are professors of engineering, architecture and archaeology, researchers from Arab countries and representatives of heritage bodies. The edition has ended, and the date and venue are documented in the official report published on the university website.",
+        "tags": [
+          "مؤتمر"
+        ],
+        "tags_en": [
+          "Conference"
+        ],
+        "extra_facts": [
+          [
+            "الدورة",
+            "الثالثة"
+          ],
+          [
+            "الموعد",
+            "26 أبريل 2026"
+          ],
+          [
+            "المكان",
+            "المركز القومي لبحوث المياه، القناطر الخيرية"
+          ],
+          [
+            "المنظم",
+            "جامعة بنها بالتعاون مع المركز القومي لبحوث المياه وشركة Arc Space"
+          ],
+          [
+            "العنوان",
+            "نحو استدامة التراث"
+          ],
+          [
+            "محور خاص",
+            "تراث محافظة القليوبية"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Edition",
+            "3rd"
+          ],
+          [
+            "Date",
+            "26 April 2026"
+          ],
+          [
+            "Venue",
+            "National Water Research Centre, Qanater El-Khairiya"
+          ],
+          [
+            "Organiser",
+            "Benha University with the National Water Research Centre and Arc Space"
+          ],
+          [
+            "Title",
+            "Towards heritage sustainability"
+          ],
+          [
+            "Special focus",
+            "The heritage of Qalyubia governorate"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "خبر رسمي – موقع جامعة بنها",
+            "url": "https://bu.edu.eg/BUNews/29928",
+            "label_en": "Official source"
+          }
+        ]
       }
     ]
   }
