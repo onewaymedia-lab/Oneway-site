@@ -138,7 +138,7 @@ for (const lang of LANGS) {
 }
 // Arabic is the single source for entry. English only overrides prose; shared data always comes from Arabic,
 // and empty English prose falls back to the Arabic text so no blanks appear.
-const SHARED = [/^hero\.eyebrow$/, /^hero\.image$/, /^about\.image$/, /^works\.\d+\.(videos|type)$/, /^services\.\d+\.icon$/, /^videos\.\d+\.(url|youtube|facebook|drive)$/, /^packages\.\d+\.(price|hot)$/, /^clients$/, /^sections\./, /^socials\.\d+\.url$/, /^settings\.(articlesContactImage|mapCoords|whatsapp|phone|email|map|siteUrl)$/, /^logo\.image$/, /^favicon$/, /^seo\.shareImage$/];
+const SHARED = [/^hero\.eyebrow$/, /^hero\.image$/, /^about\.image$/, /^works\.\d+\.(videos|type)$/, /^services\.\d+\.icon$/, /^videos\.\d+\.(url|youtube|facebook|drive)$/, /^packages\.\d+\.(price|hot)$/, /^clients$/, /^sections\./, /^socials\.\d+\.url$/, /^settings\.(articlesContactImage|mapCoords|whatsapp|phone|email|map|siteUrl)$/, /^logo\.image$/, /^favicon$/];
 const isShared = (p) => SHARED.some((r) => r.test(p));
 const mergeEn = (a, e, p = '') => {
   // album photos: the image list is shared from Arabic, but each photo's alt is prose and comes from English
@@ -342,8 +342,12 @@ function buildLang(lang) {
   const other = s.switchLang;
   const { d, articles, pages, faqs } = DATA[lang];
   // Default hero for pages that have no photo of their own (sections, groups, tag pages, static pages).
-  const DEF_HERO = '<div class="ev-hero ev-hero-def"><img src="/uploads/default-hero.jpg" alt="' + (lang === 'ar' ? 'ون واي ميديا، فريق تصوير وبث مباشر' : 'OneWay Media filming and live streaming team') + '" loading="eager" decoding="async"></div>';
-  const defHero = (img) => (img || !fileOk('/uploads/default-hero.jpg') ? '' : DEF_HERO);
+  // One default cover per language, each with a light-theme version; dark is the default.
+  const DEF_ALT = lang === 'ar' ? 'ون واي ميديا، فريق تصوير وبث مباشر' : 'OneWay Media photography, videography and live streaming team';
+  const DEF_DK = lang === 'ar' ? '/uploads/default-hero.jpg' : '/uploads/default-hero-en.jpg';
+  const DEF_LT = lang === 'ar' ? '/uploads/default-hero-light.jpg' : '/uploads/default-hero-en-light.jpg';
+  const DEF_HERO = !fileOk(DEF_DK) ? '' : '<div class="ev-hero ev-hero-def"><img class="dk" src="' + DEF_DK + '" alt="' + DEF_ALT + '" loading="eager" decoding="async">' + (fileOk(DEF_LT) ? '<img class="lt" src="' + DEF_LT + '" alt="' + DEF_ALT + '" loading="lazy" decoding="async">' : '') + '</div>';
+  const defHero = (img) => (img || !DEF_HERO ? '' : DEF_HERO);
   const outDir = path.join('dist', P);
   const extLinks = (html) => html.replace(/<a\s[^>]*>/gi, (tag) => {
     const m = tag.match(/\shref="(https?:\/\/[^"]*)"/i); if (!m) return tag;

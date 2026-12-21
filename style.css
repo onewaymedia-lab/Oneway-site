@@ -589,6 +589,10 @@ html[data-theme="light"] .ow-contact-img .ow-cl{top:20px;bottom:auto;inset-inlin
 .ev-hero:after { content: ""; position: absolute; inset-inline: 0; bottom: -1px; height: 55%; background: linear-gradient(to bottom, transparent, var(--ow-bg)); }
 .ev-hero-def img { object-position: center 45%; }
 .ev-hero-def:after { height: 45%; background: linear-gradient(to bottom, transparent, rgba(0, 0, 0, .45)); }
+.ev-hero-def img.lt { display: none; }
+html[data-theme="light"] .ev-hero-def img.dk { display: none; }
+html[data-theme="light"] .ev-hero-def img.lt { display: block; }
+html[data-theme="light"] .ev-hero-def:after { height: 45%; background: linear-gradient(to bottom, transparent, #fff); }
 .ev-facts { display: grid; grid-template-columns: 1fr 1fr; border: 1px solid var(--ow-line, #2a2a2a); background: var(--ow-alt); border-radius: 12px; overflow: hidden; margin-top: 20px; }
 html[data-theme="light"] .ev-facts { border-color: #e4e4e7; }
 .ev-f { padding: 12px 18px; border-bottom: 1px solid rgba(128,128,128,.25); }
