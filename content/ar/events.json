@@ -21740,6 +21740,622 @@
         "tags_en": [
           "Conference"
         ]
+      },
+      {
+        "slug": "ic-eisis-2026",
+        "name": "المؤتمر الدولي الأول للابتكار الهندسي والاستدامة والأنظمة الذكية IC-EISIS 2026",
+        "name_en": "IC-EISIS 2026 – First International Conference on Engineering Innovation, Sustainability and Intelligent Systems",
+        "kind": "x",
+        "group": "g-tech",
+        "type": "conf",
+        "dates": "21 – 23 يونيو 2026",
+        "dates_en": "21 – 23 June 2026",
+        "date_status": "confirmed",
+        "venue": "كلية الهندسة، جامعة قناة السويس، الإسماعيلية",
+        "venue_en": "Faculty of Engineering, Suez Canal University, Ismailia",
+        "org": "كلية الهندسة، جامعة قناة السويس",
+        "org_en": "Faculty of Engineering, Suez Canal University",
+        "org_url": "https://ic-eisis.suez.edu.eg/",
+        "source_label": "الموقع الرسمي للمؤتمر",
+        "source_label_en": "Official website",
+        "source_url": "https://ic-eisis.suez.edu.eg/",
+        "last_verified": "2026-12-21",
+        "note": "دورة ٢٠٢٧: لم يتم تحديد الميعاد",
+        "about": "استضافت كلية الهندسة بجامعة قناة السويس في الإسماعيلية الدورة الأولى من المؤتمر الدولي للابتكار الهندسي والاستدامة والأنظمة الذكية IC-EISIS في الفترة من 21 إلى 23 يونيو 2026. المؤتمر من النوع الأكاديمي البحثي، أي أن مدخله ورقة علمية تُقبل أولًا، وليس جناحًا للعرض: البرنامج مبني على تقديم أوراق ومراجعة ومناقشة، والمشاركون باحثون وأكاديميون ومهندسون من جامعات ومراكز بحثية. المواعيد المعلنة على موقع المؤتمر كانت صريحة ومبكرة: آخر موعد لتقديم الملخص أو الورقة الكاملة 2 مايو 2026، وإعلان القبول 9 مايو، والتسجيل المبكر 16 مايو، والتسجيل النهائي وتسليم النسخة النهائية 30 مايو. الجدول ده بيخدم الباحث اللي بيخطط للسفر والنشر في وقت واحد، لأنه بيعرف نتيجة القبول قبل موعد المؤتمر بشهر ونصف تقريبًا. المكان داخل كلية الهندسة نفسها بيدي المؤتمر طابعًا أكاديميًا عمليًا: قاعات قريبة من المعامل، وحضور لطلبة الدراسات العليا والمهندسين في محافظات القناة، وهو ما يسهل على الباحثين المحليين المشاركة دون سفر طويل. ومحاور المؤتمر تقع على خط التقاء الهندسة بالاستدامة والأنظمة الذكية، وهو المجال الذي يتوسع فيه البحث التطبيقي في الجامعات المصرية الآن.",
+        "about_en": "The Faculty of Engineering at Suez Canal University in Ismailia hosted the first edition of the International Conference on Engineering Innovation, Sustainability and Intelligent Systems (IC-EISIS) from 21 to 23 June 2026. This is an academic research conference, meaning the entry point is an accepted paper rather than an exhibition stand: the programme is built on paper presentations, review and discussion, and participants are researchers, academics and engineers from universities and research centres. The published deadlines were clear and early: abstract or full paper submission by 2 May 2026, notification of acceptance on 9 May, early bird registration on 16 May, and final registration with camera-ready submission by 30 May. That schedule serves a researcher planning travel and publication together, because acceptance is known about six weeks before the conference. Being held inside the faculty gives it a practical academic character: rooms close to the laboratories and attendance from postgraduate students and engineers across the Canal governorates, which makes it easier for local researchers to take part without long travel. Its themes sit where engineering meets sustainability and intelligent systems, a field where applied research is expanding quickly in Egyptian universities.",
+        "tags": [
+          "مؤتمر"
+        ],
+        "tags_en": [
+          "Conference"
+        ],
+        "extra_facts": [
+          [
+            "الدورة",
+            "الأولى"
+          ],
+          [
+            "الموعد",
+            "21 – 23 يونيو 2026"
+          ],
+          [
+            "المكان",
+            "كلية الهندسة، جامعة قناة السويس، الإسماعيلية"
+          ],
+          [
+            "آخر موعد لتقديم الأوراق",
+            "2 مايو 2026"
+          ],
+          [
+            "إعلان القبول",
+            "9 مايو 2026"
+          ],
+          [
+            "التسجيل المبكر",
+            "16 مايو 2026"
+          ],
+          [
+            "التسجيل النهائي",
+            "30 مايو 2026"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Edition",
+            "1st"
+          ],
+          [
+            "Dates",
+            "21 – 23 June 2026"
+          ],
+          [
+            "Venue",
+            "Faculty of Engineering, Suez Canal University, Ismailia"
+          ],
+          [
+            "Paper submission deadline",
+            "2 May 2026"
+          ],
+          [
+            "Notification of acceptance",
+            "9 May 2026"
+          ],
+          [
+            "Early bird registration",
+            "16 May 2026"
+          ],
+          [
+            "Final registration",
+            "30 May 2026"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "الموقع الرسمي للمؤتمر",
+            "url": "https://ic-eisis.suez.edu.eg/",
+            "label_en": "Official source"
+          }
+        ]
+      },
+      {
+        "slug": "constratech-2026",
+        "name": "مؤتمر ومعرض كونسترا تك 2026 لتقنيات البناء",
+        "name_en": "ConstraTech 2026",
+        "kind": "x",
+        "group": "g-tech",
+        "type": "conf",
+        "dates": "15 – 17 يونيو 2026",
+        "dates_en": "15 – 17 June 2026",
+        "date_status": "confirmed",
+        "venue": "فندق رويال ماكسيم بالاس كمبينسكي، القاهرة",
+        "venue_en": "Royal Maxim Palace Kempinski, Cairo",
+        "org": "نقابة المهندسين المصرية",
+        "org_en": "Egyptian Engineers Syndicate",
+        "org_url": "https://constratech.org/",
+        "source_label": "الموقع الرسمي للمؤتمر",
+        "source_label_en": "Official website",
+        "source_url": "https://constratech.org/",
+        "last_verified": "2026-12-21",
+        "note": "دورة ٢٠٢٧: لم يتم تحديد الميعاد",
+        "about": "أقيم مؤتمر ومعرض كونسترا تك في دورته الجديدة في فندق رويال ماكسيم بالاس كمبينسكي بالقاهرة من 15 إلى 17 يونيو 2026، بواقع تسع ساعات يوميًا من التاسعة صباحًا حتى التاسعة مساءً، وهو جدول يدل على إن الحدث مش جلسات فقط بل معرض شغال طول اليوم. الشكل ثلاثي: معرض لشركات تقنيات البناء والتشييد، ومؤتمر يعرض أحدث اتجاهات التكنولوجيا في القطاع، وورش عمل يقدمها متخصصون. الأرقام المعلنة على الموقع تعطي صورة الحجم: أكثر من 40 متحدثًا، وأكثر من 3000 حاضر، وأكثر من 50 جهة عارضة، وأكثر من 40 دولة، وست ورش عمل أو أكثر. القطاع اللي بيخدمه الحدث ضخم بحكم حجمه: الموقع بيقدّر سوق البناء في مصر بنحو 570 مليار دولار، وهو الرقم اللي بيشرح ليه شركات التكنولوجيا العالمية بتعتبر القاهرة محطة أساسية. الحضور هنا مهندسون ومقاولون ومطورون عقاريون ومديرو مشروعات، وده اللي يفرق كونسترا تك عن معرض مواد بناء عادي: النقاش بيدور على الأدوات والأنظمة اللي بتدير مشروعًا كاملًا، من التصميم إلى التشغيل، لا على سعر متر خامة.",
+        "about_en": "ConstraTech held its new edition at the Royal Maxim Palace Kempinski in Cairo from 15 to 17 June 2026, running nine hours a day from nine in the morning to nine at night, a schedule that shows the event is not sessions alone but a working exhibition all day. Its format has three parts: an exhibition of construction technology companies, a conference presenting the latest technology trends in the sector, and workshops led by specialists. The figures published on the site give a sense of scale: more than 40 speakers, over 3,000 attendees, more than 50 exhibiting organisations, over 40 countries, and six or more workshops. The sector it serves is enormous by definition: the site puts Egypt's construction market at around 570 billion dollars, which explains why international technology firms treat Cairo as a core stop. The audience is engineers, contractors, developers and project managers, and that is what separates ConstraTech from an ordinary building materials fair: the discussion is about the tools and systems that run a whole project, from design through operation, rather than the price of a square metre of material.",
+        "tags": [
+          "مؤتمر"
+        ],
+        "tags_en": [
+          "Conference"
+        ],
+        "extra_facts": [
+          [
+            "الموعد",
+            "15 – 17 يونيو 2026"
+          ],
+          [
+            "المكان",
+            "فندق رويال ماكسيم بالاس كمبينسكي، القاهرة"
+          ],
+          [
+            "مواعيد العمل",
+            "من 9 صباحًا حتى 9 مساءً"
+          ],
+          [
+            "المتحدثون",
+            "أكثر من 40 متحدثًا"
+          ],
+          [
+            "الحضور",
+            "أكثر من 3000 حاضر"
+          ],
+          [
+            "العارضون",
+            "أكثر من 50 جهة عارضة"
+          ],
+          [
+            "الشكل",
+            "معرض + مؤتمر + ورش عمل"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Dates",
+            "15 – 17 June 2026"
+          ],
+          [
+            "Venue",
+            "Royal Maxim Palace Kempinski, Cairo"
+          ],
+          [
+            "Opening hours",
+            "9 AM to 9 PM"
+          ],
+          [
+            "Speakers",
+            "40+ speakers"
+          ],
+          [
+            "Attendance",
+            "3,000+ attendees"
+          ],
+          [
+            "Exhibitors",
+            "50+ exhibiting organisations"
+          ],
+          [
+            "Format",
+            "Exhibition, conference and workshops"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "الموقع الرسمي للمؤتمر",
+            "url": "https://constratech.org/",
+            "label_en": "Official source"
+          }
+        ]
+      },
+      {
+        "slug": "aio-cairo-2026",
+        "name": "المؤتمر الثاني والخمسون والجمعية العمومية لمنظمة التأمين الأفريقية AIO 2026 – القاهرة",
+        "name_en": "52nd AIO Conference and Annual General Assembly 2026 – Cairo",
+        "kind": "x",
+        "group": "g-food",
+        "type": "conf",
+        "dates": "5 – 9 يونيو 2026",
+        "dates_en": "5 – 9 June 2026",
+        "date_status": "confirmed",
+        "venue": "فندق إنتركونتيننتال سيتي ستارز، القاهرة",
+        "venue_en": "InterContinental City Stars, Cairo",
+        "org": "منظمة التأمين الأفريقية (AIO) والاتحاد المصري للتأمين",
+        "org_en": "Insurers Federation of Egypt",
+        "org_url": "https://cairo2026.aio-events.org/",
+        "source_label": "الموقع الرسمي للمؤتمر",
+        "source_label_en": "Official website",
+        "source_url": "https://cairo2026.aio-events.org/",
+        "last_verified": "2026-12-21",
+        "note": "دورة ٢٠٢٧: لم يتم تحديد الميعاد",
+        "about": "استضافت القاهرة الدورة الثانية والخمسين من مؤتمر منظمة التأمين الأفريقية والجمعية العمومية السنوية في فندق إنتركونتيننتال سيتي ستارز في الفترة من 5 إلى 9 يونيو 2026، والاتحاد المصري للتأمين هو المضيف المحلي. الحدث من نوع مختلف عن المؤتمرات القطاعية المحلية: هو تجمع سنوي لسوق التأمين في القارة كلها، أي شركات تأمين وإعادة تأمين وهيئات رقابة وصناديق تقاعد ومستثمرين، وله جدول أعمال مؤسسي يشمل الجمعية العمومية إلى جانب الجلسات الفنية. رئاسة اللجنة المنظمة المحلية كانت لعلاء الزهيري، رئيس الاتحاد المصري للتأمين والرئيس التنفيذي لمجموعة GIG، وهو ما يعكس ثقل الاستضافة المصرية. الرعاة المعلنون على الموقع يوضحون طبيعة الحضور: شركات إعادة تأمين إقليمية ودولية وبنوك تنمية وشركات تأمين وطنية، إلى جانب شركة طيران وطنية كشريك سفر. القيمة العملية للمشارك من السوق المصري إنه بيقابل في خمسة أيام نظراءه في أسواق أفريقية يعمل معها في إعادة التأمين، ويناقش معهم الشروط والقدرات الاستيعابية والمخاطر الكبيرة، وهي أمور تُحسم في لقاء مباشر لا في مراسلات.",
+        "about_en": "Cairo hosted the 52nd AIO Conference and Annual General Assembly at the InterContinental City Stars from 5 to 9 June 2026, with the Insurers Federation of Egypt as local host. The event differs from a domestic sector conference: it is the annual gathering of the continent's insurance market, bringing together insurers, reinsurers, regulators, pension funds and investors, and its agenda includes the general assembly alongside technical sessions. The local organising committee was chaired by Alaa El-Zoheiry, chairman of the Insurers Federation of Egypt and CEO of GIG, which reflects the weight of the Egyptian hosting. The sponsors listed on the site show the make-up of the attendance: regional and international reinsurers, development banks and national insurers, alongside a national airline as travel partner. For a participant from the Egyptian market, the practical value is meeting counterparts from African markets they work with in reinsurance over five days, and discussing terms, capacities and large risks, matters settled in a direct meeting rather than in correspondence.",
+        "tags": [
+          "مؤتمر"
+        ],
+        "tags_en": [
+          "Conference"
+        ],
+        "extra_facts": [
+          [
+            "الدورة",
+            "الثانية والخمسون"
+          ],
+          [
+            "الموعد",
+            "5 – 9 يونيو 2026"
+          ],
+          [
+            "المكان",
+            "فندق إنتركونتيننتال سيتي ستارز، القاهرة"
+          ],
+          [
+            "المضيف",
+            "الاتحاد المصري للتأمين"
+          ],
+          [
+            "رئيس اللجنة المنظمة",
+            "علاء الزهيري، رئيس الاتحاد المصري للتأمين والرئيس التنفيذي لمجموعة GIG"
+          ],
+          [
+            "النطاق",
+            "سوق التأمين الأفريقي – شركات تأمين وإعادة تأمين وجهات رقابة ومستثمرون"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Edition",
+            "52nd"
+          ],
+          [
+            "Dates",
+            "5 – 9 June 2026"
+          ],
+          [
+            "Venue",
+            "InterContinental City Stars, Cairo"
+          ],
+          [
+            "Host",
+            "Insurers Federation of Egypt"
+          ],
+          [
+            "LOC chairman",
+            "Alaa El-Zoheiry, Chairman of the Insurers Federation of Egypt and CEO of GIG"
+          ],
+          [
+            "Scope",
+            "The African insurance market: insurers, reinsurers, regulators and investors"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "الموقع الرسمي للمؤتمر",
+            "url": "https://cairo2026.aio-events.org/",
+            "label_en": "Official source"
+          }
+        ]
+      },
+      {
+        "slug": "zayed-derma-2026",
+        "name": "مؤتمر زايد ديرما 2026 للأمراض الجلدية والتجميل",
+        "name_en": "Zayed Derma 2026",
+        "kind": "x",
+        "group": "g-health",
+        "type": "conf",
+        "dates": "11 – 12 يونيو 2026",
+        "dates_en": "11 – 12 June 2026",
+        "date_status": "confirmed",
+        "venue": "فندق سميراميس إنتركونتيننتال، القاهرة",
+        "venue_en": "Semiramis InterContinental Hotel, Cairo",
+        "org": "مصر 2000 للمؤتمرات الطبية",
+        "org_en": "Misr 2000 for Medical Conferences",
+        "org_url": "https://misr2000.com/",
+        "source_label": "صفحة المؤتمر على موقع المنظم",
+        "source_label_en": "Official website",
+        "source_url": "https://misr2000.com/event/zayed-derma/",
+        "last_verified": "2026-12-21",
+        "note": "دورة ٢٠٢٧: لم يتم تحديد الميعاد",
+        "about": "أقيم مؤتمر زايد ديرما في نسخته لعام 2026 بفندق سميراميس إنتركونتيننتال بالقاهرة يومي 11 و12 يونيو، بتنظيم شركة مصر 2000 للمؤتمرات الطبية، وبرئاسة الدكتورة هبة السيد. المؤتمر متخصص في الأمراض الجلدية والتجميل، وهو من التخصصات اللي بتتغير بسرعة كبيرة: كل شهور بتظهر تقنية جديدة أو بروتوكول علاجي مختلف، والفرق بين مؤتمر وآخر بيظهر في سرعة تحديث المحتوى. البرنامج العلمي المعلن بيغطي المجالات الإكلينيكية في التخصص، وبيتضمن كذلك محاور عن تفاعل المريض والمجتمع، وفهم العلوم الأساسية والترجمة التطبيقية والتنفيذ العملي، وهي محاور عادة ما تكون غائبة عن المؤتمرات اللي بتتوقف عند عرض الحالات. الحضور أطباء جلدية وتجميل ومقيمون، إضافة إلى شركات مستحضرات العناية والأجهزة اللي بتعرض منتجاتها على هامش الجلسات. والمكان في وسط القاهرة على النيل يسهل الوصول لأطباء من محافظات مختلفة، وده بيدعم حضورًا أوسع من نطاق العاصمة. ويستفيد الطبيب الشاب من إن المؤتمر في يومين فقط، فبيحضره من غير ما يوقف العيادة أسبوعًا، وده الفرق العملي بين مؤتمر متخصص قصير ومؤتمر عام طويل.",
+        "about_en": "Zayed Derma held its 2026 edition at the Semiramis InterContinental Hotel in Cairo on 11 and 12 June, organised by Misr 2000 for Medical Conferences and presided over by Dr Heba ElSayed. The meeting specialises in dermatology and cosmetology, a field that changes quickly, with a new technique or treatment protocol appearing every few months, and the difference between one congress and another shows in how fast the content is refreshed. The published scientific programme covers the clinical areas of the specialty and also includes themes on patient and community engagement and on understanding basic, translational and implementation science, themes usually absent from meetings that stop at case presentations. Attendees are dermatologists, aesthetic practitioners and residents, alongside skincare and device companies presenting their products on the sidelines of the sessions. The venue in central Cairo on the Nile makes it easy to reach for doctors from different governorates, which supports attendance wider than the capital alone.",
+        "tags": [
+          "مؤتمر"
+        ],
+        "tags_en": [
+          "Conference"
+        ],
+        "extra_facts": [
+          [
+            "الموعد",
+            "11 – 12 يونيو 2026"
+          ],
+          [
+            "المكان",
+            "فندق سميراميس إنتركونتيننتال، القاهرة"
+          ],
+          [
+            "الجهة المنظمة",
+            "مصر 2000 للمؤتمرات الطبية"
+          ],
+          [
+            "رئيس المؤتمر",
+            "الدكتورة هبة السيد"
+          ],
+          [
+            "التخصص",
+            "الأمراض الجلدية والتجميل"
+          ],
+          [
+            "محاور البرنامج",
+            "المجالات الإكلينيكية، تفاعل المريض والمجتمع، العلوم الأساسية والترجمة التطبيقية"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Dates",
+            "11 – 12 June 2026"
+          ],
+          [
+            "Venue",
+            "Semiramis InterContinental Hotel, Cairo"
+          ],
+          [
+            "Organizer",
+            "Misr 2000 for Medical Conferences"
+          ],
+          [
+            "Conference president",
+            "Dr Heba ElSayed"
+          ],
+          [
+            "Specialty",
+            "Dermatology and cosmetology"
+          ],
+          [
+            "Programme themes",
+            "Clinical areas, patient and community engagement, basic and translational science"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "صفحة المؤتمر على موقع المنظم",
+            "url": "https://misr2000.com/event/zayed-derma/",
+            "label_en": "Official source"
+          }
+        ]
+      },
+      {
+        "slug": "kasralainy-emergency-disaster-medicine-2026",
+        "name": "المؤتمر السنوي لكلية طب قصر العيني – «طب الطوارئ والكوارث في عالم متغير»",
+        "name_en": "Kasr Al-Ainy Annual Conference – Emergency and Disaster Medicine in a Changing World",
+        "kind": "x",
+        "group": "g-health",
+        "type": "conf",
+        "dates": "30 سبتمبر – 1 أكتوبر 2026",
+        "dates_en": "30 September – 1 October 2026",
+        "date_status": "confirmed",
+        "venue": "كلية طب قصر العيني، جامعة القاهرة، القاهرة",
+        "venue_en": "Kasr Al-Ainy Faculty of Medicine, Cairo University",
+        "org": "كلية طب قصر العيني – جامعة القاهرة",
+        "org_en": "Kasr Al-Ainy Faculty of Medicine",
+        "org_url": "https://medicine.cu.edu.eg/",
+        "source_label": "الموقع الرسمي لكلية طب قصر العيني",
+        "source_label_en": "Official website",
+        "source_url": "https://medicine.cu.edu.eg/%d8%ae%d9%84%d8%a7%d9%84-%d8%a7%d9%84%d8%ad%d9%81%d9%84-%d8%a7%d9%84%d8%ae%d8%aa%d8%a7%d9%85%d9%8a-%d9%84%d9%85%d8%a4%d8%aa%d9%85%d8%b1-%d9%82%d8%b5%d8%b1-%d8%a7%d9%84%d8%b9%d9%8a%d9%86%d9%8a/",
+        "last_verified": "2026-12-21",
+        "note": "دورة 2027: لم يتم تحديد الميعاد",
+        "about": "المؤتمر السنوي لكلية طب قصر العيني أُقيم هذا العام تحت عنوان «طب الطوارئ والكوارث في عالم متغير»، واختُتم في 1 أكتوبر 2026 بإعلان توصياته في حفل ختامي برئاسة عميد الكلية ورئيس مجلس إدارة المستشفيات الأستاذ الدكتور حسام صلاح.\n\nالموضوع اختير بعناية: العالم الذي تدرّب فيه أطباء الطوارئ قبل عشر سنوات ليس العالم الذي يعملون فيه اليوم، بينما تتكرر الأزمات الصحية الكبرى والأوبئة والكوارث الطبيعية والنزوح، ويصبح السؤال كيف يستعد المستشفى قبل الأزمة وكيف يستجيب في اللحظة الأولى وكيف يتعافى بعدها. جلسات المؤتمر تناولت هذه المراحل الثلاث، وخلصت إلى توصيات تهدف إلى رفع جاهزية المنشآت الصحية وربطها بجهات الاستجابة الأخرى.\n\nالمؤتمر يجمع أطباء الطوارئ والرعاية الحرجة والجراحة العامة والتخدير وإدارة المستشفيات، مع ممثلين عن جهات الإسعاف والدفاع المدني والجهات الصحية، وهو ما يعطيه طابعًا عمليًا أكثر من كونه مؤتمرًا أكاديميًا.\n\nالحضور من هيئات التدريس والأطباء المقيمين وطلاب الدراسات العليا ومسؤولي الجودة والسلامة في المستشفيات. تفاصيل المؤتمر والتوصيات منشورة على الموقع الرسمي للكلية.",
+        "about_en": "This year's annual conference of the Kasr Al-Ainy Faculty of Medicine was held under the title \"Emergency and Disaster Medicine in a Changing World\" and closed on 1 October 2026 with its recommendations announced at a closing ceremony chaired by the dean and hospitals board chair, Prof. Hossam Salah.\n\nThe topic was chosen carefully: the world in which emergency physicians trained ten years ago is not the one they work in today, with major health crises, epidemics, natural disasters and displacement recurring, and the question becoming how a hospital prepares before a crisis, how it responds in the first hours, and how it recovers afterwards. The conference sessions addressed those three phases and produced recommendations aimed at raising the readiness of health facilities and linking them with other response bodies.\n\nThe conference brings together emergency medicine, critical care, general surgery, anaesthesia and hospital management physicians with representatives of ambulance services, civil defence and health authorities, which gives it a more practical character than an academic meeting.\n\nAttendees include faculty members, residents, postgraduate students and hospital quality and safety officers. Conference details and the recommendations are published on the faculty's official website.",
+        "tags": [
+          "مؤتمر"
+        ],
+        "tags_en": [
+          "Conference"
+        ],
+        "extra_facts": [
+          [
+            "الموعد",
+            "30 سبتمبر – 1 أكتوبر 2026 (الختام 1 أكتوبر)"
+          ],
+          [
+            "المكان",
+            "كلية طب قصر العيني، جامعة القاهرة"
+          ],
+          [
+            "المنظم",
+            "كلية طب قصر العيني"
+          ],
+          [
+            "رئيس المؤتمر",
+            "أ.د. حسام صلاح، عميد الكلية ورئيس مجلس إدارة المستشفيات"
+          ],
+          [
+            "المخرج",
+            "توصيات لتعزيز الاستعداد والاستجابة والتعافي من الكوارث الصحية"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Dates",
+            "30 September – 1 October 2026 (closing on 1 October)"
+          ],
+          [
+            "Venue",
+            "Kasr Al-Ainy Faculty of Medicine, Cairo University"
+          ],
+          [
+            "Organiser",
+            "Kasr Al-Ainy Faculty of Medicine"
+          ],
+          [
+            "Conference president",
+            "Prof. Hossam Salah, dean of the faculty and hospitals board chair"
+          ],
+          [
+            "Outcome",
+            "Recommendations to strengthen preparedness, response and recovery from health disasters"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "الموقع الرسمي لكلية طب قصر العيني",
+            "url": "https://medicine.cu.edu.eg/%d8%ae%d9%84%d8%a7%d9%84-%d8%a7%d9%84%d8%ad%d9%81%d9%84-%d8%a7%d9%84%d8%ae%d8%aa%d8%a7%d9%85%d9%8a-%d9%84%d9%85%d8%a4%d8%aa%d9%85%d8%b1-%d9%82%d8%b5%d8%b1-%d8%a7%d9%84%d8%b9%d9%8a%d9%86%d9%8a/",
+            "label_en": "Official source"
+          }
+        ]
+      },
+      {
+        "slug": "icovri-10-2026",
+        "name": "المؤتمر الدولي العاشر لمعهد البحوث البيطرية (ICOVRI 10)",
+        "name_en": "ICOVRI 10 – Tenth International Conference of the Veterinary Research Institute",
+        "kind": "x",
+        "group": "g-health",
+        "type": "conf",
+        "dates": "27 – 30 سبتمبر 2026",
+        "dates_en": "27 – 30 September 2026",
+        "date_status": "confirmed",
+        "venue": "فندق هيلتون هيليوبوليس، القاهرة – ثم فندق تيوليب سيدي جابر، الإسكندرية",
+        "venue_en": "Hilton Heliopolis in Cairo and Tulip Sidi Gaber in Alexandria",
+        "org": "معهد البحوث البيطرية – مركز البحوث الزراعية",
+        "org_en": "Veterinary Research Institute, Agricultural Research Center",
+        "org_url": "https://icovri10.org/",
+        "source_label": "الموقع الرسمي للمؤتمر – ICOVRI 10",
+        "source_label_en": "Official website",
+        "source_url": "https://icovri10.org/",
+        "last_verified": "2026-12-21",
+        "note": "دورة 2027: لم يتم تحديد الميعاد",
+        "about": "المؤتمر الدولي العاشر لمعهد البحوث البيطرية أُقيم على أربعة أيام بين مدينتين: افتتح في 27 سبتمبر 2026 بفندق هيلتون هيليوبوليس بالقاهرة، ثم استكمل جلساته من 28 إلى 30 سبتمبر في فندق تيوليب سيدي جابر بالإسكندرية، تحت شعار «النور الذي يهدي العلم ليقود».\n\nمعهد البحوث البيطرية بمركز البحوث الزراعية هو الجهة البحثية الحكومية المسؤولة عن صحة الحيوان في مصر، ومؤتمره الدولي هو اللقاء الذي يعرض فيه باحثوه، ومعهم علماء من الخارج، نتائج الأبحاث في الأمراض الحيوانية والوبائية وسلامة الغذاء.\n\nالبرنامج يتناول الأمراض المشتركة بين الإنسان والحيوان، والتشخيص المعملي، واللقاحات والأمصال، وصحة الدواجن والثروة الحيوانية، وتأثير التغير المناخي على انتشار الأمراض، وتطوير الإنتاج الحيواني، وهي موضوعات تمس الاقتصاد الزراعي مباشرة.\n\nالحدث يهم الباحثين البيطريين وأعضاء هيئات التدريس والطلاب والأطباء البيطريين في الحقل، إلى جانب شركات الأدوية واللقاحات والأعلاف. الدورة انتهت، ووقائعها وجدولها منشوران على الموقع الرسمي، وهو مصدرنا في المواعيد والمكان. ويُعد المعرض المصاحب والجلسات المعملية جزءًا من البرنامج، حيث تعرض الشركات والمراكز البحثية منتجاتها وأدوات التشخيص الحديثة أمام الباحثين.",
+        "about_en": "The 10th International Conference of the Veterinary Research Institute ran over four days across two cities: it opened on 27 September 2026 at the Hilton Heliopolis in Cairo, then continued its sessions from 28 to 30 September at the Tulip Sidi Gaber hotel in Alexandria, under the theme \"The Light that Guides Science to Lead\".\n\nThe Veterinary Research Institute at the Agricultural Research Center is the government research body responsible for animal health in Egypt, and its international conference is where its researchers, together with scientists from abroad, present results in animal disease, epidemiology and food safety.\n\nThe programme covers zoonotic diseases shared between humans and animals, laboratory diagnosis, vaccines and sera, poultry and livestock health, the effect of climate change on disease spread, and the development of animal production, subjects that bear directly on the agricultural economy.\n\nThe event serves veterinary researchers, faculty members, students and field veterinarians, as well as pharmaceutical, vaccine and feed companies. The edition has ended, and its proceedings and schedule are published on the official website, the source for the dates and venues here.",
+        "tags": [
+          "مؤتمر"
+        ],
+        "tags_en": [
+          "Conference"
+        ],
+        "extra_facts": [
+          [
+            "الدورة",
+            "العاشرة"
+          ],
+          [
+            "المواعيد",
+            "27 سبتمبر بالقاهرة – 28 إلى 30 سبتمبر بالإسكندرية"
+          ],
+          [
+            "المكان",
+            "هيلتون هيليوبوليس بالقاهرة، وتيوليب سيدي جابر بالإسكندرية"
+          ],
+          [
+            "الشعار",
+            "النور الذي يهدي العلم ليقود"
+          ],
+          [
+            "المصاحب",
+            "وقائع المؤتمر وجدول الجلسات متاحان للتحميل"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Edition",
+            "10th"
+          ],
+          [
+            "Dates",
+            "27 September in Cairo – 28 to 30 September in Alexandria"
+          ],
+          [
+            "Venue",
+            "Hilton Heliopolis in Cairo and Tulip Sidi Gaber in Alexandria"
+          ],
+          [
+            "Theme",
+            "The light that guides science to lead"
+          ],
+          [
+            "Materials",
+            "Conference proceedings and schedule available for download"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "الموقع الرسمي للمؤتمر – ICOVRI 10",
+            "url": "https://icovri10.org/",
+            "label_en": "Official source"
+          }
+        ]
+      },
+      {
+        "slug": "scu-graduate-studies-conference-2026",
+        "name": "المؤتمر السنوي للدراسات العليا والبحوث التطبيقية – جامعة قناة السويس",
+        "name_en": "Suez Canal University Annual Conference on Graduate Studies and Applied Research",
+        "kind": "x",
+        "group": "g-health",
+        "type": "conf",
+        "dates": "8 سبتمبر 2026",
+        "dates_en": "8 September 2026",
+        "date_status": "confirmed",
+        "venue": "قاعة المؤتمرات الكبرى، جامعة قناة السويس، الإسماعيلية",
+        "venue_en": "Grand Conference Hall, Suez Canal University",
+        "org": "جامعة قناة السويس",
+        "org_en": "Suez Canal University",
+        "org_url": "https://conf-pgs.suez.edu.eg/",
+        "source_label": "الموقع الرسمي للمؤتمر – جامعة قناة السويس",
+        "source_label_en": "Official website",
+        "source_url": "https://conf-pgs.suez.edu.eg/",
+        "last_verified": "2026-12-21",
+        "note": "دورة 2027: لم يتم تحديد الميعاد",
+        "about": "المؤتمر السنوي للدراسات العليا والبحوث التطبيقية بجامعة قناة السويس عُقد في نسخته السابعة يوم 8 سبتمبر 2026 في قاعة المؤتمرات الكبرى بالجامعة بالإسماعيلية، وتزامن مع مرور خمسين عامًا على تأسيس الجامعة، تحت شعار «50 عامًا من الريادة وصناعة المعرفة».\n\nالمؤتمر هو المناسبة السنوية التي تعرض فيها الجامعة حصاد أبحاث طلاب الدراسات العليا وأعضاء هيئة التدريس في التخصصات كافة، ويناقش كيف تتحول هذه الأبحاث إلى تطبيقات تخدم التنمية المستدامة، وكيف تدخل تقنيات التحول الرقمي في العمل البحثي والتعليمي.\n\nمن أبرز فعاليات اليوم معرض الابتكارات الذي افتتحه رئيس هيئة قناة السويس ورئيس الجامعة، وهو الجزء الذي يعرض فيه الطلاب نماذج عملية ومشروعات تطبيقية إلى جانب الأبحاث المكتوبة.\n\nالمؤتمر يهم طلاب الدراسات العليا والباحثين وأعضاء هيئات التدريس في كليات الجامعة، والجهات الصناعية والخدمية التي تتعاون مع الجامعة في مشروعات بحثية. الدورة انتهت، وموعدها ومكانها منشوران على الموقع الرسمي للمؤتمر. ويُعقد المؤتمر في قاعة المؤتمرات الكبرى بالجامعة، وهي القاعة التي تستضيف المناسبات الكبرى في الجامعة وتتسع لحضور طلابي وأكاديمي كبير.",
+        "about_en": "Suez Canal University held the seventh edition of its annual conference on graduate studies and applied research on 8 September 2026 in the Grand Conference Hall on its Ismailia campus, coinciding with fifty years since the university was founded, under the theme \"50 Years of Leadership and Knowledge Creation\".\n\nThe conference is the annual occasion where the university presents the output of research by postgraduate students and faculty members across disciplines, and discusses how that research turns into applications serving sustainable development and how digital transformation technologies enter research and teaching.\n\nOne highlight of the day was the innovation exhibition opened by the chairman of the Suez Canal Authority and the university president, the part where students show practical models and applied projects alongside written research.\n\nThe conference serves postgraduate students, researchers and faculty members across the university's faculties, and the industrial and service bodies that cooperate with the university on research projects. The edition has ended, and its date and venue are published on the official conference website.",
+        "tags": [
+          "مؤتمر"
+        ],
+        "tags_en": [
+          "Conference"
+        ],
+        "extra_facts": [
+          [
+            "الدورة",
+            "السابعة في 2026"
+          ],
+          [
+            "الموعد",
+            "8 سبتمبر 2026"
+          ],
+          [
+            "المكان",
+            "قاعة المؤتمرات الكبرى، جامعة قناة السويس"
+          ],
+          [
+            "المناسبة",
+            "50 عامًا على تأسيس الجامعة"
+          ],
+          [
+            "الشعار",
+            "50 عامًا من الريادة وصناعة المعرفة"
+          ],
+          [
+            "المصاحب",
+            "معرض للابتكارات"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Edition",
+            "7th in 2026"
+          ],
+          [
+            "Date",
+            "8 September 2026"
+          ],
+          [
+            "Venue",
+            "Grand Conference Hall, Suez Canal University"
+          ],
+          [
+            "Occasion",
+            "50 years since the university was founded"
+          ],
+          [
+            "Theme",
+            "50 years of leadership and knowledge creation"
+          ],
+          [
+            "Accompanying event",
+            "Innovation exhibition"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "الموقع الرسمي للمؤتمر – جامعة قناة السويس",
+            "url": "https://conf-pgs.suez.edu.eg/",
+            "label_en": "Official source"
+          }
+        ]
       }
     ]
   }
