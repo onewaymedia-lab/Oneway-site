@@ -23364,6 +23364,254 @@
             "label_en": "Official source"
           }
         ]
+      },
+      {
+        "slug": "pedia-egypt-2026",
+        "name": "مؤتمر بيديا مصر 2026",
+        "name_en": "PEDIA EGYPT Conference 2026",
+        "kind": "x",
+        "group": "g-health",
+        "type": "conf",
+        "dates": "8 – 10 أبريل 2026",
+        "dates_en": "8 – 10 April 2026",
+        "date_status": "confirmed",
+        "venue": "فندق إنتركونتيننتال سيتي ستارز، القاهرة",
+        "venue_en": "InterContinental Citystars Hotel, Cairo",
+        "org": "مؤتمر بيديا مصر – بتنظيم مكتب Quartz",
+        "org_en": "مؤتمر بيديا مصر – بتنظيم مكتب Quartz",
+        "org_url": "https://pediaegyptconference.com/",
+        "source_label": "الموقع الرسمي للمؤتمر – PEDIA EGYPT",
+        "source_label_en": "Official website",
+        "source_url": "https://pediaegyptconference.com/",
+        "last_verified": "2026-12-21",
+        "note": "دورة 2027: لم يتم تحديد الميعاد",
+        "about": "مؤتمر بيديا مصر أُقيم في فندق إنتركونتيننتال سيتي ستارز بالقاهرة من 8 إلى 10 أبريل 2026، وهو مؤتمر متخصص في طب الأطفال يتبع صيغة تجمع المحاضرات إلى ورش العمل التطبيقية.\n\nالمؤتمر يبني برنامجه على ما يواجهه طبيب الأطفال في العيادة والمستشفى: الحالات التنفسية المتكررة والربو عند الأطفال، والنزلات المعوية والجفاف، والتغذية في السنة الأولى والنمو، والتطعيمات والجدول الزمني لها، والحمى وتشخيص أسبابها، والطفح الجلدي والأمراض المعدية التي تنتشر في الحضانات والمدارس.\n\nورش العمل هي الجزء الذي يميز المؤتمر عن غيره، إذ يتدرب فيها الأطباء على مهارات عملية مثل قراءة أشعة الصدر عند الأطفال، واستخدام أجهزة التنفس، والتعامل مع الحالات الحرجة قبل تحويلها، وهي مهارات لا تُغطى في المحاضرات. ويحرص المنظمون على اختيار هيئة محاضرين من الخبراء في التخصص من جامعات ومستشفيات مختلفة.\n\nالحضور من أطباء الأطفال وطلاب الدراسات العليا والأطباء المقيمين. الدورة انتهت، والمواعيد والمكان منشوران على الموقع الرسمي للمؤتمر.\n\nوالمؤتمر يُعقد في القاهرة كل عام بنفس الصيغة تقريبًا، وهو ما يجعله موعدًا يعرفه أطباء الأطفال في المحافظات ويخططون لحضوره، خاصة من يعملون في عيادات خاصة بعيدًا عن المستشفيات الجامعية.",
+        "about_en": "PEDIA EGYPT was held at the InterContinental Citystars Hotel in Cairo from 8 to 10 April 2026, a conference specialised in paediatrics that combines lectures with hands-on workshops.\n\nThe programme is built around what a paediatrician meets in clinic and hospital: recurrent respiratory illness and asthma in children, gastroenteritis and dehydration, feeding in the first year and growth, vaccination and its schedule, fever and diagnosing its causes, and the rashes and infectious diseases that spread in nurseries and schools.\n\nThe workshops are what set the conference apart, training doctors in practical skills such as reading paediatric chest imaging, using ventilators, and handling critical cases before referral, skills that lectures do not cover. The organisers select a faculty of experts in the specialty from different universities and hospitals.\n\nAttendees are paediatricians, postgraduate students and residents. The edition has ended, and the dates and venue are published on the official conference website.",
+        "tags": [
+          "مؤتمر"
+        ],
+        "tags_en": [
+          "Conference"
+        ],
+        "extra_facts": [
+          [
+            "المواعيد",
+            "8 – 10 أبريل 2026"
+          ],
+          [
+            "المكان",
+            "فندق إنتركونتيننتال سيتي ستارز، القاهرة"
+          ],
+          [
+            "المدة",
+            "ثلاثة أيام"
+          ],
+          [
+            "الصيغة",
+            "محاضرات وورش عمل"
+          ],
+          [
+            "الجمهور",
+            "أطباء الأطفال وطلاب الدراسات العليا"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Dates",
+            "8 – 10 April 2026"
+          ],
+          [
+            "Venue",
+            "InterContinental Citystars Hotel, Cairo"
+          ],
+          [
+            "Duration",
+            "Three days"
+          ],
+          [
+            "Format",
+            "Lectures and workshops"
+          ],
+          [
+            "Audience",
+            "Paediatricians and postgraduate students"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "الموقع الرسمي للمؤتمر – PEDIA EGYPT",
+            "url": "https://pediaegyptconference.com/",
+            "label_en": "Official source"
+          }
+        ]
+      },
+      {
+        "slug": "cairo-colorectal-2026",
+        "name": "المؤتمر السنوي العشرون لأمراض القولون والمستقيم وقاع الحوض",
+        "name_en": "20th Annual Meeting of the Mediterranean Society of Pelvic Floor Disorders and the Egyptian Society of the Colon and Rectum",
+        "kind": "x",
+        "group": "g-health",
+        "type": "conf",
+        "dates": "16 – 18 أبريل 2026",
+        "dates_en": "16 – 18 April 2026",
+        "date_status": "confirmed",
+        "venue": "فندق هيلتون القاهرة جراند نايل، القاهرة",
+        "venue_en": "Hilton Cairo Grand Nile",
+        "org": "الجمعية المتوسطية لأمراض قاع الحوض والجمعية المصرية للقولون والمستقيم",
+        "org_en": "Mediterranean Society of Pelvic Floor Disorders and the Egyptian Society of the Colon and Rectum",
+        "org_url": "https://cairocolorectal.com/",
+        "source_label": "الموقع الرسمي للمؤتمر – Cairo Colorectal",
+        "source_label_en": "Official website",
+        "source_url": "https://cairocolorectal.com/important-dates",
+        "last_verified": "2026-12-21",
+        "note": "دورة 2027: لم يتم تحديد الميعاد",
+        "about": "المؤتمر السنوي العشرون لأمراض القولون والمستقيم وقاع الحوض أُقيم بفندق هيلتون القاهرة جراند نايل من 16 إلى 18 أبريل 2026، وينظمه بالاشتراك الجمعية المتوسطية لأمراض قاع الحوض والجمعية المصرية للقولون والمستقيم، بمشاركة وحدة القولون والمستقيم بكلية طب قصر العيني.\n\nهذا التخصص يقع في منطقة يتجنب المرضى الحديث عنها: مشكلات القولون العصبي، والبواسير والشقوق الشرجية، والناسور، وسلس الأمعاء، وهبوط أعضاء الحوض عند النساء، وهي حالات شائعة جدًا لكن كثيرًا ما يُؤجَّل طلب العلاج فيها لحرج الحديث عنها، وهو ما يجعل المؤتمر يخصص جزءًا للتوعية والتشخيص المبكر.\n\nالبرنامج يتناول جراحات المناظير والجراحة بالفتحة الواحدة، وإصلاح هبوط قاع الحوض، وعلاج العجز الجنسي المرتبط بالجراحات، وتأهيل قاع الحوض دون جراحة، والأمراض الالتهابية المزمنة في الأمعاء، وسرطان القولون والمستقيم وفحصه المبكر، والتحضير الجراحي والمضاعفات وطرق تجنبها.\n\nالحضور من جراحي القولون والمستقيم وأطباء النساء والتوليد والجهاز الهضمي والتمريض المتخصص. الدورة انتهت، والمواعيد والمكان منشوران على الموقع الرسمي للمؤتمر.\n\nومن اللافت أن المؤتمر يجمع جمعيتين من ضفتي المتوسط، وهو ما يتيح مقارنة الطرق الجراحية بين مدرستين مختلفتين في التعامل مع الحالات نفسها، وهي مقارنة لا تتاح عادة في مؤتمر محلي.",
+        "about_en": "The 20th annual meeting on diseases of the colon, rectum and pelvic floor was held at the Hilton Cairo Grand Nile from 16 to 18 April 2026, organised jointly by the Mediterranean Society of Pelvic Floor Disorders and the Egyptian Society of the Colon and Rectum, with the participation of the colorectal unit at Kasr Al-Ainy medical school.\n\nThe specialty sits in an area patients avoid discussing: irritable bowel problems, haemorrhoids and anal fissures, fistulas, faecal incontinence, and pelvic organ prolapse in women, conditions that are very common yet often left untreated out of embarrassment, which is why the conference devotes part of its programme to awareness and early diagnosis.\n\nThe programme covers laparoscopic and single-incision surgery, repair of pelvic floor prolapse, treatment of sexual dysfunction linked to surgery, non-surgical pelvic floor rehabilitation, chronic inflammatory bowel disease, colorectal cancer and its early screening, and surgical preparation, complications and how to avoid them.\n\nAttendees are colorectal surgeons, obstetricians and gynaecologists, gastroenterologists and specialist nurses. The edition has ended, and the dates and venue are published on the official conference website.",
+        "tags": [
+          "مؤتمر"
+        ],
+        "tags_en": [
+          "Conference"
+        ],
+        "extra_facts": [
+          [
+            "الدورة",
+            "العشرون"
+          ],
+          [
+            "المواعيد",
+            "16 – 18 أبريل 2026"
+          ],
+          [
+            "المكان",
+            "فندق هيلتون القاهرة جراند نايل"
+          ],
+          [
+            "المنظم",
+            "الجمعية المتوسطية لأمراض قاع الحوض والجمعية المصرية للقولون والمستقيم"
+          ],
+          [
+            "المشاركة",
+            "جمعية الشفيع ووحدة القولون والمستقيم بطب قصر العيني"
+          ],
+          [
+            "التسجيل المبكر",
+            "أُغلق في 20 يناير 2026"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Edition",
+            "20th"
+          ],
+          [
+            "Dates",
+            "16 – 18 April 2026"
+          ],
+          [
+            "Venue",
+            "Hilton Cairo Grand Nile"
+          ],
+          [
+            "Organiser",
+            "Mediterranean Society of Pelvic Floor Disorders and the Egyptian Society of the Colon and Rectum"
+          ],
+          [
+            "Participation",
+            "Shafik Foundation and the Colorectal Unit at Kasr Al-Ainy"
+          ],
+          [
+            "Early bird",
+            "Closed on 20 January 2026"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "الموقع الرسمي للمؤتمر – Cairo Colorectal",
+            "url": "https://cairocolorectal.com/important-dates",
+            "label_en": "Official source"
+          }
+        ]
+      },
+      {
+        "slug": "esma-2026",
+        "name": "المؤتمر الدولي للجمعية المصرية لمتلازمة الأيض (ESMA 2026)",
+        "name_en": "ESMA 2026 – Egyptian Society of Metabolic Syndrome International Conference",
+        "kind": "x",
+        "group": "g-health",
+        "type": "conf",
+        "dates": "24 أبريل 2026",
+        "dates_en": "24 April 2026",
+        "date_status": "confirmed",
+        "venue": "لم يتم تحديد المكان",
+        "venue_en": "لم يتم تحديد المكان",
+        "org": "الجمعية المصرية لمتلازمة الأيض (ESMA)",
+        "org_en": "Egyptian Society of Metabolic Syndrome (ESMA)",
+        "org_url": "https://esma-crm.com/",
+        "source_label": "الموقع الرسمي للجمعية – ESMA",
+        "source_label_en": "Official website",
+        "source_url": "https://esma-crm.com/",
+        "last_verified": "2026-12-21",
+        "note": "دورة 2027: لم يتم تحديد الميعاد",
+        "about": "الجمعية المصرية لمتلازمة الأيض عقدت مؤتمرها الدولي لعام 2026 في 24 أبريل، ومقر عملها في الإسماعيلية، وتخصصها هو ما صار يُعرف طبيًا بالمتلازمة الأيضية أو القلبية الكلوية الأيضية.\n\nالمتلازمة الأيضية ليست مرضًا واحدًا بل مجموعة تظهر معًا: زيادة الوزن حول البطن، وارتفاع سكر الدم، وارتفاع ضغط الدم، واضطراب دهون الدم. ووجود ثلاثة منها في شخص واحد يرفع خطر الإصابة بالسكري من النوع الثاني وأمراض القلب والكلى بشكل كبير، ولهذا فإن التعامل معها يتطلب نظرًا متكاملًا لا يعالجه تخصص واحد.\n\nالمؤتمر يجمع أطباء الغدد الصماء والسكري وأمراض القلب والكلى والباطنة وأطباء الأسرة، ويناقش ضبط السكر بأدوية حديثة تحمي القلب والكلى في الوقت نفسه، وعلاج السمنة كمرض مزمن، وبروتوكولات المتابعة في العيادات، والتوعية الغذائية التي تصلح للمريض المصري وعاداته، وكيف تُطبَّق التوصيات الدولية على موارد متاحة محليًا.\n\nالحضور من الأطباء والصيادلة الإكلينيكيين وأخصائيي التغذية. الدورة انتهت، والموعد منشور على الموقع الرسمي للجمعية، ولم يذكر الموقع قاعة الانعقاد.\n\nويُعقد المؤتمر في دورة واحدة يوم واحد، وهو اختيار مقصود يجعل البرنامج مركّزًا على المستجدات بدل المراجعات، ويعتمد على نشاط الجمعية على مدار العام في الندوات والورش لتغطية الأساسيات.",
+        "about_en": "The Egyptian Society of Metabolic Syndrome held its 2026 international conference on 24 April; the society is based in Ismailia, and its specialty is what medicine now calls cardio-renal-metabolic syndrome.\n\nMetabolic syndrome is not one disease but a cluster appearing together: excess weight around the abdomen, raised blood sugar, high blood pressure and disordered blood lipids. Three of these in one person sharply raise the risk of type 2 diabetes, heart disease and kidney disease, so dealing with it needs an integrated view that no single specialty provides.\n\nThe conference brings together endocrinologists, diabetes specialists, cardiologists, nephrologists, internists and family physicians, and discusses controlling blood sugar with modern drugs that protect the heart and kidneys at the same time, treating obesity as a chronic disease, follow-up protocols in clinics, nutritional education that suits Egyptian patients and their habits, and how international recommendations are applied with locally available resources.\n\nAttendees are physicians, clinical pharmacists and nutritionists. The edition has ended; the date is published on the society's official website, which does not name the hall.",
+        "tags": [
+          "مؤتمر"
+        ],
+        "tags_en": [
+          "Conference"
+        ],
+        "extra_facts": [
+          [
+            "الموعد",
+            "24 أبريل 2026"
+          ],
+          [
+            "المدينة",
+            "الإسماعيلية"
+          ],
+          [
+            "المنظم",
+            "الجمعية المصرية لمتلازمة الأيض"
+          ],
+          [
+            "المحاور",
+            "متلازمة الأيض، والسكري، وأمراض القلب والكلى"
+          ],
+          [
+            "الصيغة",
+            "محاضرات وورش عمل على مدار العام"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Date",
+            "24 April 2026"
+          ],
+          [
+            "City",
+            "Ismailia"
+          ],
+          [
+            "Organiser",
+            "Egyptian Society of Metabolic Syndrome (ESMA)"
+          ],
+          [
+            "Themes",
+            "Metabolic syndrome, diabetes, cardiac and renal disease"
+          ],
+          [
+            "Format",
+            "Lectures and workshops through the year"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "الموقع الرسمي للجمعية – ESMA",
+            "url": "https://esma-crm.com/",
+            "label_en": "Official source"
+          }
+        ]
       }
     ]
   }
