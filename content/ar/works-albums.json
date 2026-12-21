@@ -1,6 +1,414 @@
 {
   "sections": [
     {
+      "name": "Elaraby",
+      "photos": [
+        {
+          "image": "/uploads/elaraby-01.jpg",
+          "alt": "أب مع طفليه على منصة التصوير 360° في فعالية العربي"
+        },
+        {
+          "image": "/uploads/elaraby-02.jpg",
+          "alt": "أب مع بنته الصغيرة وبالونة من العربي"
+        },
+        {
+          "image": "/uploads/elaraby-03.jpg",
+          "alt": "أب مع بنتين على منصة التصوير في فعالية العربي"
+        },
+        {
+          "image": "/uploads/elaraby-04.jpg",
+          "alt": "أب مع ثلاثة أولاد وبالونات العربي"
+        },
+        {
+          "image": "/uploads/elaraby-05.jpg",
+          "alt": "أم مع أربع أطفال على منصة التصوير في فعالية العربي"
+        },
+        {
+          "image": "/uploads/elaraby-06.jpg",
+          "alt": "زائرة عند استاند العربي في المول"
+        },
+        {
+          "image": "/uploads/elaraby-07.jpg",
+          "alt": "زائرة واقفة جانب استاند العربي"
+        },
+        {
+          "image": "/uploads/elaraby-08.jpg",
+          "alt": "أم مع بنتيها بيعملوا شكل قلب بإيديهم عند استاند العربي"
+        },
+        {
+          "image": "/uploads/elaraby-09.jpg",
+          "alt": "لقطة من أعلى لاستاند العربي وسط المول والزوار حواليه"
+        },
+        {
+          "image": "/uploads/elaraby-10.jpg",
+          "alt": "لقطة من أعلى للاستاند والزوار بيتفرجوا على منصة التصوير"
+        },
+        {
+          "image": "/uploads/elaraby-11.jpg",
+          "alt": "ممثل الاستاند بيعرض صور على الموبايل لزوار عند استاند العربي"
+        },
+        {
+          "image": "/uploads/elaraby-12.jpg",
+          "alt": "فريق العربي بيوزّع بالونات على العائلات في المول"
+        },
+        {
+          "image": "/uploads/elaraby-13.jpg",
+          "alt": "بنتين بيرحّبوا على منصة التصوير 360° في فعالية العربي"
+        },
+        {
+          "image": "/uploads/elaraby-14.jpg",
+          "alt": "أسرة مكوّنة من أربعة أفراد وبالونات العربي على منصة التصوير"
+        },
+        {
+          "image": "/uploads/elaraby-15.jpg",
+          "alt": "زائرة بتلعب لعبة على شاشة تفاعلية وممثل الاستاند جانبها"
+        },
+        {
+          "image": "/uploads/elaraby-16.jpg",
+          "alt": "بنتين بيجاوبوا على أسئلة اللعبة على الشاشة التفاعلية"
+        },
+        {
+          "image": "/uploads/elaraby-17.jpg",
+          "alt": "أسرة من ثلاثة على منصة التصوير في فعالية العربي"
+        },
+        {
+          "image": "/uploads/elaraby-18.jpg",
+          "alt": "أم مع طفلها بيرسموا على الشاشة التفاعلية في فعالية العربي"
+        },
+        {
+          "image": "/uploads/elaraby-19.jpg",
+          "alt": "زوار بيتابعوا اللعبة على الشاشة التفاعلية عند استاند العربي"
+        },
+        {
+          "image": "/uploads/elaraby-20.jpg",
+          "alt": "زائرتين واقفين جانب منصة التصوير في فعالية العربي"
+        },
+        {
+          "image": "/uploads/elaraby-21.jpg",
+          "alt": "ممثل الاستاند بيعرض صور على تابلت لمجموعة زوار"
+        },
+        {
+          "image": "/uploads/elaraby-22.jpg",
+          "alt": "أب وأم وطفلة رضيعة على منصة التصوير في فعالية العربي"
+        },
+        {
+          "image": "/uploads/elaraby-23.jpg",
+          "alt": "زائرتين جانب منصة التصوير عند استاند العربي"
+        },
+        {
+          "image": "/uploads/elaraby-24.jpg",
+          "alt": "أب وأم وطفلهم على منصة التصوير 360° في فعالية العربي"
+        },
+        {
+          "image": "/uploads/elaraby-25.jpg",
+          "alt": "ثلاثة أطفال واقفين جانب منصة التصوير في فعالية العربي"
+        }
+      ],
+      "photos_bulk": []
+    },
+    {
+      "name": "HP",
+      "photos": [
+        {
+          "image": "/uploads/hp-01.jpg",
+          "alt": "صورة من فعالية HP HPI Roadshow Q1Y18"
+        },
+        {
+          "image": "/uploads/hp-02.jpg",
+          "alt": "صورة من فعالية HP HPI Roadshow Q1Y18"
+        },
+        {
+          "image": "/uploads/hp-03.jpg",
+          "alt": "صورة من فعالية HP HPI Roadshow Q1Y18"
+        },
+        {
+          "image": "/uploads/hp-04.jpg",
+          "alt": "صورة من فعالية HP HPI Roadshow Q1Y18"
+        },
+        {
+          "image": "/uploads/hp-05.jpg",
+          "alt": "صورة من فعالية HP HPI Roadshow Q1Y18"
+        },
+        {
+          "image": "/uploads/hp-06.jpg",
+          "alt": "صورة من فعالية HP HPI Roadshow Q1Y18"
+        },
+        {
+          "image": "/uploads/hp-07.jpg",
+          "alt": "صورة من فعالية HP HPI Roadshow Q1Y18"
+        },
+        {
+          "image": "/uploads/hp-08.jpg",
+          "alt": "صورة من فعالية HP HPI Roadshow Q1Y18"
+        },
+        {
+          "image": "/uploads/hp-09.jpg",
+          "alt": "صورة من فعالية HP HPI Roadshow Q1Y18"
+        },
+        {
+          "image": "/uploads/hp-10.jpg",
+          "alt": "صورة من فعالية HP HPI Roadshow Q1Y18"
+        },
+        {
+          "image": "/uploads/hp-11.jpg",
+          "alt": "صورة من فعالية HP HPI Roadshow Q1Y18"
+        },
+        {
+          "image": "/uploads/hp-12.jpg",
+          "alt": "صورة من فعالية HP HPI Roadshow Q1Y18"
+        },
+        {
+          "image": "/uploads/hp-13.jpg",
+          "alt": "صورة من فعالية HP HPI Roadshow Q1Y18"
+        },
+        {
+          "image": "/uploads/hp-14.jpg",
+          "alt": "صورة من فعالية HP HPI Roadshow Q1Y18"
+        },
+        {
+          "image": "/uploads/hp-15.jpg",
+          "alt": "صورة من فعالية HP HPI Roadshow Q1Y18"
+        },
+        {
+          "image": "/uploads/hp-16.jpg",
+          "alt": "صورة من فعالية HP HPI Roadshow Q1Y18"
+        },
+        {
+          "image": "/uploads/hp-17.jpg",
+          "alt": "صورة من فعالية HP HPI Roadshow Q1Y18"
+        },
+        {
+          "image": "/uploads/hp-18.jpg",
+          "alt": "صورة من فعالية HP HPI Roadshow Q1Y18"
+        },
+        {
+          "image": "/uploads/hp-19.jpg",
+          "alt": "صورة من فعالية HP HPI Roadshow Q1Y18"
+        },
+        {
+          "image": "/uploads/hp-20.jpg",
+          "alt": "صورة من فعالية HP HPI Roadshow Q1Y18"
+        },
+        {
+          "image": "/uploads/hp-21.jpg",
+          "alt": "صورة من فعالية HP HPI Roadshow Q1Y18"
+        },
+        {
+          "image": "/uploads/hp-22.jpg",
+          "alt": "صورة من فعالية HP HPI Roadshow Q1Y18"
+        },
+        {
+          "image": "/uploads/hp-23.jpg",
+          "alt": "صورة من فعالية HP HPI Roadshow Q1Y18"
+        },
+        {
+          "image": "/uploads/hp-24.jpg",
+          "alt": "صورة من فعالية HP HPI Roadshow Q1Y18"
+        },
+        {
+          "image": "/uploads/hp-25.jpg",
+          "alt": "صورة من فعالية HP HPI Roadshow Q1Y18"
+        }
+      ],
+      "photos_bulk": []
+    },
+    {
+      "name": "SISCO",
+      "photos": [
+        {
+          "image": "/uploads/sisco-01.jpg",
+          "alt": "صورة من فعالية SISCO"
+        },
+        {
+          "image": "/uploads/sisco-02.jpg",
+          "alt": "صورة من فعالية SISCO"
+        },
+        {
+          "image": "/uploads/sisco-03.jpg",
+          "alt": "صورة من فعالية SISCO"
+        },
+        {
+          "image": "/uploads/sisco-04.jpg",
+          "alt": "صورة من فعالية SISCO"
+        },
+        {
+          "image": "/uploads/sisco-05.jpg",
+          "alt": "صورة من فعالية SISCO"
+        },
+        {
+          "image": "/uploads/sisco-06.jpg",
+          "alt": "صورة من فعالية SISCO"
+        },
+        {
+          "image": "/uploads/sisco-07.jpg",
+          "alt": "صورة من فعالية SISCO"
+        },
+        {
+          "image": "/uploads/sisco-08.jpg",
+          "alt": "صورة من فعالية SISCO"
+        },
+        {
+          "image": "/uploads/sisco-09.jpg",
+          "alt": "صورة من فعالية SISCO"
+        },
+        {
+          "image": "/uploads/sisco-10.jpg",
+          "alt": "صورة من فعالية SISCO"
+        },
+        {
+          "image": "/uploads/sisco-11.jpg",
+          "alt": "صورة من فعالية SISCO"
+        },
+        {
+          "image": "/uploads/sisco-12.jpg",
+          "alt": "صورة من فعالية SISCO"
+        },
+        {
+          "image": "/uploads/sisco-13.jpg",
+          "alt": "صورة من فعالية SISCO"
+        },
+        {
+          "image": "/uploads/sisco-14.jpg",
+          "alt": "فرقة غنائية على المسرح أمام شاشة عليها رقم ٥ وشعارات Cisco وe-finance"
+        },
+        {
+          "image": "/uploads/sisco-15.jpg",
+          "alt": "متحدث بالميكروفون أمام شاشة عليها شعار Cisco"
+        },
+        {
+          "image": "/uploads/sisco-16.jpg",
+          "alt": "القاعة قبل بداية الفعالية وشاشة Cisco الرئيسية"
+        },
+        {
+          "image": "/uploads/sisco-17.jpg",
+          "alt": "خلفية Stronger Together Egypt وأربع كراسي على السجادة الحمراء"
+        },
+        {
+          "image": "/uploads/sisco-18.jpg",
+          "alt": "طربيزة عليها رقم ٤ وعلم Cisco"
+        },
+        {
+          "image": "/uploads/sisco-19.jpg",
+          "alt": "صف من الحضور في الصفوف الأمامية"
+        },
+        {
+          "image": "/uploads/sisco-20.jpg",
+          "alt": "حضور مبتسمين بيتابعوا الفعالية"
+        },
+        {
+          "image": "/uploads/sisco-21.jpg",
+          "alt": "حضور من الحاضرين في قاعة الفعالية"
+        },
+        {
+          "image": "/uploads/sisco-22.jpg",
+          "alt": "لقطة قريبة لعدد من الحضور في القاعة"
+        },
+        {
+          "image": "/uploads/sisco-23.jpg",
+          "alt": "حضور بيصوّروا الفعالية بالموبايل"
+        },
+        {
+          "image": "/uploads/sisco-24.jpg",
+          "alt": "لقطة واسعة للقاعة والمنصة أثناء الجلسة"
+        },
+        {
+          "image": "/uploads/sisco-25.jpg",
+          "alt": "جلسة حوارية بأربعة متحدثين على المنصة"
+        },
+        {
+          "image": "/uploads/sisco-26.jpg",
+          "alt": "صورة جماعية كبيرة على المنصة"
+        },
+        {
+          "image": "/uploads/sisco-27.jpg",
+          "alt": "متحدث على المنصة أمام شاشة كبيرة"
+        },
+        {
+          "image": "/uploads/sisco-28.jpg",
+          "alt": "أحد الحضور على طربيزة رقم ٢"
+        },
+        {
+          "image": "/uploads/sisco-29.jpg",
+          "alt": "متحدث على منصة الخطابة أمام شاشة Cisco"
+        },
+        {
+          "image": "/uploads/sisco-30.jpg",
+          "alt": "لقطة واسعة للقاعة وشاشة Working Towards Egypt’s Vision 2030"
+        },
+        {
+          "image": "/uploads/sisco-31.jpg",
+          "alt": "متحدث على المنصة أمام خلفية Egypt’s Vision 2030"
+        },
+        {
+          "image": "/uploads/sisco-32.jpg",
+          "alt": "ثلاثة من الحضور بيتكلموا في القاعة"
+        }
+      ],
+      "photos_bulk": []
+    },
+    {
+      "name": "Pedia Egypt",
+      "photos": [
+        {
+          "image": "/uploads/pedia-egypt-01.jpg",
+          "alt": "صورة من مؤتمر Pedia Egypt"
+        },
+        {
+          "image": "/uploads/pedia-egypt-02.jpg",
+          "alt": "صورة من مؤتمر Pedia Egypt"
+        },
+        {
+          "image": "/uploads/pedia-egypt-03.jpg",
+          "alt": "صورة من مؤتمر Pedia Egypt"
+        },
+        {
+          "image": "/uploads/pedia-egypt-04.jpg",
+          "alt": "صورة من مؤتمر Pedia Egypt"
+        },
+        {
+          "image": "/uploads/pedia-egypt-05.jpg",
+          "alt": "صورة من مؤتمر Pedia Egypt"
+        },
+        {
+          "image": "/uploads/pedia-egypt-06.jpg",
+          "alt": "صورة من مؤتمر Pedia Egypt"
+        },
+        {
+          "image": "/uploads/pedia-egypt-07.jpg",
+          "alt": "صورة من مؤتمر Pedia Egypt"
+        },
+        {
+          "image": "/uploads/pedia-egypt-08.jpg",
+          "alt": "صورة من مؤتمر Pedia Egypt"
+        },
+        {
+          "image": "/uploads/pedia-egypt-09.jpg",
+          "alt": "صورة من مؤتمر Pedia Egypt"
+        },
+        {
+          "image": "/uploads/pedia-egypt-10.jpg",
+          "alt": "صورة من مؤتمر Pedia Egypt"
+        },
+        {
+          "image": "/uploads/pedia-egypt-11.jpg",
+          "alt": "صورة من مؤتمر Pedia Egypt"
+        },
+        {
+          "image": "/uploads/pedia-egypt-12.jpg",
+          "alt": "صورة من مؤتمر Pedia Egypt"
+        },
+        {
+          "image": "/uploads/pedia-egypt-13.jpg",
+          "alt": "صورة من مؤتمر Pedia Egypt"
+        },
+        {
+          "image": "/uploads/pedia-egypt-14.jpg",
+          "alt": "صورة من مؤتمر Pedia Egypt"
+        }
+      ],
+      "photos_bulk": []
+    },
+    {
       "name": "شركة DMG",
       "photos": [
         {

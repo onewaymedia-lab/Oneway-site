@@ -1,6 +1,414 @@
 {
   "sections": [
     {
+      "name": "Elaraby",
+      "photos": [
+        {
+          "image": "/uploads/elaraby-01.jpg",
+          "alt": "A father with his two children on the 360° platform at the Elaraby activation"
+        },
+        {
+          "image": "/uploads/elaraby-02.jpg",
+          "alt": "A father with his little girl and an Elaraby balloon"
+        },
+        {
+          "image": "/uploads/elaraby-03.jpg",
+          "alt": "A father with two girls on the photo platform at the Elaraby activation"
+        },
+        {
+          "image": "/uploads/elaraby-04.jpg",
+          "alt": "A father with three boys and Elaraby balloons"
+        },
+        {
+          "image": "/uploads/elaraby-05.jpg",
+          "alt": "A mother with four children on the photo platform at the Elaraby activation"
+        },
+        {
+          "image": "/uploads/elaraby-06.jpg",
+          "alt": "A visitor at the Elaraby stand in the mall"
+        },
+        {
+          "image": "/uploads/elaraby-07.jpg",
+          "alt": "A visitor standing beside the Elaraby stand"
+        },
+        {
+          "image": "/uploads/elaraby-08.jpg",
+          "alt": "A mother and her two daughters making a heart shape with their hands at the Elaraby stand"
+        },
+        {
+          "image": "/uploads/elaraby-09.jpg",
+          "alt": "An overhead frame of the Elaraby stand in the mall with visitors around it"
+        },
+        {
+          "image": "/uploads/elaraby-10.jpg",
+          "alt": "An overhead frame of the stand with visitors watching the photo platform"
+        },
+        {
+          "image": "/uploads/elaraby-11.jpg",
+          "alt": "A stand representative showing photos on a phone to visitors at the Elaraby stand"
+        },
+        {
+          "image": "/uploads/elaraby-12.jpg",
+          "alt": "The Elaraby team handing balloons to families in the mall"
+        },
+        {
+          "image": "/uploads/elaraby-13.jpg",
+          "alt": "Two girls waving on the 360° platform at the Elaraby activation"
+        },
+        {
+          "image": "/uploads/elaraby-14.jpg",
+          "alt": "A family of four with Elaraby balloons on the photo platform"
+        },
+        {
+          "image": "/uploads/elaraby-15.jpg",
+          "alt": "A visitor playing a game on an interactive screen with a stand representative beside her"
+        },
+        {
+          "image": "/uploads/elaraby-16.jpg",
+          "alt": "Two girls answering the quiz on the interactive screen"
+        },
+        {
+          "image": "/uploads/elaraby-17.jpg",
+          "alt": "A family of three on the photo platform at the Elaraby activation"
+        },
+        {
+          "image": "/uploads/elaraby-18.jpg",
+          "alt": "A mother and her child drawing on the interactive screen at the Elaraby activation"
+        },
+        {
+          "image": "/uploads/elaraby-19.jpg",
+          "alt": "Visitors following the game on the interactive screen at the Elaraby stand"
+        },
+        {
+          "image": "/uploads/elaraby-20.jpg",
+          "alt": "Two visitors posing beside the photo platform at the Elaraby activation"
+        },
+        {
+          "image": "/uploads/elaraby-21.jpg",
+          "alt": "A stand representative showing photos on a tablet to a group of visitors"
+        },
+        {
+          "image": "/uploads/elaraby-22.jpg",
+          "alt": "A father, mother and baby girl on the photo platform at the Elaraby activation"
+        },
+        {
+          "image": "/uploads/elaraby-23.jpg",
+          "alt": "Two visitors beside the photo platform at the Elaraby stand"
+        },
+        {
+          "image": "/uploads/elaraby-24.jpg",
+          "alt": "A father, mother and their son on the 360° platform at the Elaraby activation"
+        },
+        {
+          "image": "/uploads/elaraby-25.jpg",
+          "alt": "Three children posing beside the photo platform at the Elaraby activation"
+        }
+      ],
+      "photos_bulk": []
+    },
+    {
+      "name": "HP",
+      "photos": [
+        {
+          "image": "/uploads/hp-01.jpg",
+          "alt": "Photo from the HP HPI Roadshow Q1Y18 event"
+        },
+        {
+          "image": "/uploads/hp-02.jpg",
+          "alt": "Photo from the HP HPI Roadshow Q1Y18 event"
+        },
+        {
+          "image": "/uploads/hp-03.jpg",
+          "alt": "Photo from the HP HPI Roadshow Q1Y18 event"
+        },
+        {
+          "image": "/uploads/hp-04.jpg",
+          "alt": "Photo from the HP HPI Roadshow Q1Y18 event"
+        },
+        {
+          "image": "/uploads/hp-05.jpg",
+          "alt": "Photo from the HP HPI Roadshow Q1Y18 event"
+        },
+        {
+          "image": "/uploads/hp-06.jpg",
+          "alt": "Photo from the HP HPI Roadshow Q1Y18 event"
+        },
+        {
+          "image": "/uploads/hp-07.jpg",
+          "alt": "Photo from the HP HPI Roadshow Q1Y18 event"
+        },
+        {
+          "image": "/uploads/hp-08.jpg",
+          "alt": "Photo from the HP HPI Roadshow Q1Y18 event"
+        },
+        {
+          "image": "/uploads/hp-09.jpg",
+          "alt": "Photo from the HP HPI Roadshow Q1Y18 event"
+        },
+        {
+          "image": "/uploads/hp-10.jpg",
+          "alt": "Photo from the HP HPI Roadshow Q1Y18 event"
+        },
+        {
+          "image": "/uploads/hp-11.jpg",
+          "alt": "Photo from the HP HPI Roadshow Q1Y18 event"
+        },
+        {
+          "image": "/uploads/hp-12.jpg",
+          "alt": "Photo from the HP HPI Roadshow Q1Y18 event"
+        },
+        {
+          "image": "/uploads/hp-13.jpg",
+          "alt": "Photo from the HP HPI Roadshow Q1Y18 event"
+        },
+        {
+          "image": "/uploads/hp-14.jpg",
+          "alt": "Photo from the HP HPI Roadshow Q1Y18 event"
+        },
+        {
+          "image": "/uploads/hp-15.jpg",
+          "alt": "Photo from the HP HPI Roadshow Q1Y18 event"
+        },
+        {
+          "image": "/uploads/hp-16.jpg",
+          "alt": "Photo from the HP HPI Roadshow Q1Y18 event"
+        },
+        {
+          "image": "/uploads/hp-17.jpg",
+          "alt": "Photo from the HP HPI Roadshow Q1Y18 event"
+        },
+        {
+          "image": "/uploads/hp-18.jpg",
+          "alt": "Photo from the HP HPI Roadshow Q1Y18 event"
+        },
+        {
+          "image": "/uploads/hp-19.jpg",
+          "alt": "Photo from the HP HPI Roadshow Q1Y18 event"
+        },
+        {
+          "image": "/uploads/hp-20.jpg",
+          "alt": "Photo from the HP HPI Roadshow Q1Y18 event"
+        },
+        {
+          "image": "/uploads/hp-21.jpg",
+          "alt": "Photo from the HP HPI Roadshow Q1Y18 event"
+        },
+        {
+          "image": "/uploads/hp-22.jpg",
+          "alt": "Photo from the HP HPI Roadshow Q1Y18 event"
+        },
+        {
+          "image": "/uploads/hp-23.jpg",
+          "alt": "Photo from the HP HPI Roadshow Q1Y18 event"
+        },
+        {
+          "image": "/uploads/hp-24.jpg",
+          "alt": "Photo from the HP HPI Roadshow Q1Y18 event"
+        },
+        {
+          "image": "/uploads/hp-25.jpg",
+          "alt": "Photo from the HP HPI Roadshow Q1Y18 event"
+        }
+      ],
+      "photos_bulk": []
+    },
+    {
+      "name": "SISCO",
+      "photos": [
+        {
+          "image": "/uploads/sisco-01.jpg",
+          "alt": "Photo from the SISCO event"
+        },
+        {
+          "image": "/uploads/sisco-02.jpg",
+          "alt": "Photo from the SISCO event"
+        },
+        {
+          "image": "/uploads/sisco-03.jpg",
+          "alt": "Photo from the SISCO event"
+        },
+        {
+          "image": "/uploads/sisco-04.jpg",
+          "alt": "Photo from the SISCO event"
+        },
+        {
+          "image": "/uploads/sisco-05.jpg",
+          "alt": "Photo from the SISCO event"
+        },
+        {
+          "image": "/uploads/sisco-06.jpg",
+          "alt": "Photo from the SISCO event"
+        },
+        {
+          "image": "/uploads/sisco-07.jpg",
+          "alt": "Photo from the SISCO event"
+        },
+        {
+          "image": "/uploads/sisco-08.jpg",
+          "alt": "Photo from the SISCO event"
+        },
+        {
+          "image": "/uploads/sisco-09.jpg",
+          "alt": "Photo from the SISCO event"
+        },
+        {
+          "image": "/uploads/sisco-10.jpg",
+          "alt": "Photo from the SISCO event"
+        },
+        {
+          "image": "/uploads/sisco-11.jpg",
+          "alt": "Photo from the SISCO event"
+        },
+        {
+          "image": "/uploads/sisco-12.jpg",
+          "alt": "Photo from the SISCO event"
+        },
+        {
+          "image": "/uploads/sisco-13.jpg",
+          "alt": "Photo from the SISCO event"
+        },
+        {
+          "image": "/uploads/sisco-14.jpg",
+          "alt": "A band performing on stage in front of a giant 5 screen with the Cisco and e-finance logos"
+        },
+        {
+          "image": "/uploads/sisco-15.jpg",
+          "alt": "A speaker with a microphone in front of a Cisco logo screen"
+        },
+        {
+          "image": "/uploads/sisco-16.jpg",
+          "alt": "The hall before the event starts with the main Cisco screen"
+        },
+        {
+          "image": "/uploads/sisco-17.jpg",
+          "alt": "The Stronger Together Egypt backdrop with four chairs on the red carpet"
+        },
+        {
+          "image": "/uploads/sisco-18.jpg",
+          "alt": "A table with number 4 and a Cisco flag"
+        },
+        {
+          "image": "/uploads/sisco-19.jpg",
+          "alt": "A row of attendees in the front seats"
+        },
+        {
+          "image": "/uploads/sisco-20.jpg",
+          "alt": "Smiling attendees following the event"
+        },
+        {
+          "image": "/uploads/sisco-21.jpg",
+          "alt": "Attendees in the event hall"
+        },
+        {
+          "image": "/uploads/sisco-22.jpg",
+          "alt": "A close frame of several attendees in the hall"
+        },
+        {
+          "image": "/uploads/sisco-23.jpg",
+          "alt": "Attendees photographing the event with their phones"
+        },
+        {
+          "image": "/uploads/sisco-24.jpg",
+          "alt": "A wide frame of the hall and stage during the session"
+        },
+        {
+          "image": "/uploads/sisco-25.jpg",
+          "alt": "A panel discussion with four speakers on stage"
+        },
+        {
+          "image": "/uploads/sisco-26.jpg",
+          "alt": "A large group photo on stage"
+        },
+        {
+          "image": "/uploads/sisco-27.jpg",
+          "alt": "A speaker on stage in front of a large screen"
+        },
+        {
+          "image": "/uploads/sisco-28.jpg",
+          "alt": "An attendee at table number 2"
+        },
+        {
+          "image": "/uploads/sisco-29.jpg",
+          "alt": "A speaker at the podium in front of the Cisco screen"
+        },
+        {
+          "image": "/uploads/sisco-30.jpg",
+          "alt": "A wide frame of the hall and the Working Towards Egypt’s Vision 2030 screen"
+        },
+        {
+          "image": "/uploads/sisco-31.jpg",
+          "alt": "A speaker on stage in front of the Egypt’s Vision 2030 backdrop"
+        },
+        {
+          "image": "/uploads/sisco-32.jpg",
+          "alt": "Three attendees talking in the hall"
+        }
+      ],
+      "photos_bulk": []
+    },
+    {
+      "name": "Pedia Egypt",
+      "photos": [
+        {
+          "image": "/uploads/pedia-egypt-01.jpg",
+          "alt": "Photo from the Pedia Egypt conference"
+        },
+        {
+          "image": "/uploads/pedia-egypt-02.jpg",
+          "alt": "Photo from the Pedia Egypt conference"
+        },
+        {
+          "image": "/uploads/pedia-egypt-03.jpg",
+          "alt": "Photo from the Pedia Egypt conference"
+        },
+        {
+          "image": "/uploads/pedia-egypt-04.jpg",
+          "alt": "Photo from the Pedia Egypt conference"
+        },
+        {
+          "image": "/uploads/pedia-egypt-05.jpg",
+          "alt": "Photo from the Pedia Egypt conference"
+        },
+        {
+          "image": "/uploads/pedia-egypt-06.jpg",
+          "alt": "Photo from the Pedia Egypt conference"
+        },
+        {
+          "image": "/uploads/pedia-egypt-07.jpg",
+          "alt": "Photo from the Pedia Egypt conference"
+        },
+        {
+          "image": "/uploads/pedia-egypt-08.jpg",
+          "alt": "Photo from the Pedia Egypt conference"
+        },
+        {
+          "image": "/uploads/pedia-egypt-09.jpg",
+          "alt": "Photo from the Pedia Egypt conference"
+        },
+        {
+          "image": "/uploads/pedia-egypt-10.jpg",
+          "alt": "Photo from the Pedia Egypt conference"
+        },
+        {
+          "image": "/uploads/pedia-egypt-11.jpg",
+          "alt": "Photo from the Pedia Egypt conference"
+        },
+        {
+          "image": "/uploads/pedia-egypt-12.jpg",
+          "alt": "Photo from the Pedia Egypt conference"
+        },
+        {
+          "image": "/uploads/pedia-egypt-13.jpg",
+          "alt": "Photo from the Pedia Egypt conference"
+        },
+        {
+          "image": "/uploads/pedia-egypt-14.jpg",
+          "alt": "Photo from the Pedia Egypt conference"
+        }
+      ],
+      "photos_bulk": []
+    },
+    {
       "name": "DMG Company",
       "photos": [
         {
