@@ -933,14 +933,13 @@ html[data-theme="light"] .ow-ds-panel { background: #fff; border-color: #e2e2e8;
 /* event page: share icons sit inside the hero on desktop only; tablet and phone keep the row under the summary */
 .ow-share-hero { display: none; }
 @media (min-width: 1000px) {
-  .ev-hero .ow-share.ow-share-hero { display: flex; position: absolute; left: 16px; bottom: 14px; z-index: 3; margin: 0; padding: 7px 9px; gap: 0; border-radius: 999px; background: rgba(8, 8, 10, .55); border-color: rgba(255, 255, 255, .18); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); }
+  .ev-hero .ow-share.ow-share-hero { display: flex; position: absolute; left: 18px; bottom: 14px; z-index: 3; margin: 0; padding: 0; gap: 0; border: 0; border-radius: 0; background: none; -webkit-backdrop-filter: none; backdrop-filter: none; }
   .ev-hero .ow-share.ow-share-hero .ow-share-t { display: none; }
   .ev-hero .ow-share.ow-share-hero .ow-share-row { gap: 7px; }
-  .ev-hero .ow-share.ow-share-hero .ow-share-b { width: 34px; height: 34px; }
-  .ev-hero .ow-share.ow-share-hero .ow-share-b svg { width: 17px; height: 17px; }
+  .ev-hero .ow-share.ow-share-hero .ow-share-b { width: 26px; height: 26px; box-shadow: 0 1px 4px rgba(0, 0, 0, .55); }
+  .ev-hero .ow-share.ow-share-hero .ow-share-b svg { width: 13px; height: 13px; }
   .ev-main > .ow-share.ow-share-ev { display: none; }
 }
-
 /* hover rule, site-wide: red links turn white, white links turn red.
    These keep their own red hover instead of the blanket white one above. */
 .ev .ev-sb .ev-sb-list a:hover, .ev .ev-sb .ev-sb-list a:focus-visible,
