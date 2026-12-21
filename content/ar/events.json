@@ -21678,6 +21678,68 @@
             "label_en": "Official source"
           }
         ]
+      },
+      {
+        "slug": "fig-artistic-world-cup-cairo-2027",
+        "name": "كأس العالم للجمباز الفني بالقاهرة 2027 (FIG Artistic Apparatus World Cup)",
+        "name_en": "FIG Artistic Apparatus World Cup Cairo 2027",
+        "kind": "s",
+        "group": "s-power",
+        "type": "champ",
+        "dates": "2 – 5 أبريل 2027",
+        "dates_en": "2 – 5 April 2027",
+        "date_status": "confirmed",
+        "venue": "استاد القاهرة الدولي، مدينة نصر، القاهرة",
+        "venue_en": "Cairo International Stadium, Nasr City, Cairo",
+        "org": "الاتحاد الدولي للجمباز (FIG) والاتحاد المصري للجمباز",
+        "org_en": "International Gymnastics Federation (FIG) and the Egyptian Gymnastics Federation",
+        "org_url": "https://www.worldgymnastics.sport/",
+        "source_label": "توجيهات البطولة على موقع الاتحاد الدولي للجمباز",
+        "source_label_en": "Event directives on the International Gymnastics Federation website",
+        "source_url": "https://www.worldgymnastics.sport/site/events/detail.php?id=17943",
+        "last_verified": "2026-12-21",
+        "note": "محطة كأس عالم (World Cup Group 2) للكبار، غير بطولة العالم للناشئين اللي بتقام في القاهرة في أكتوبر 2027",
+        "about": "كأس العالم لأجهزة الجمباز الفني في القاهرة، محطة من سلسلة كأس العالم للاتحاد الدولي للجمباز (FIG) بمستوى World Cup Group 2، للرجال والسيدات، من 2 لـ5 أبريل 2027 على استاد القاهرة الدولي بمدينة نصر. الاتحاد الدولي نشر توجيهات البطولة وفيها المواعيد والمكان ومواعيد التسجيل والانتقالات والإقامة للاتحادات الوطنية، وده الفرق بينها وبين بطولة العالم للناشئين اللي مصر بتستضيفها في أكتوبر 2027: دي محطة كأس عالم للكبار على أجهزة محددة، مش بطولة عالم. البطولة بتنظمها FIG مع الاتحاد المصري للجمباز، وبتجمع لاعيبة من الاتحادات الوطنية المشاركة في منافسات الرجال والسيدات على أجهزة الجمباز الفني.",
+        "about_en": "The Cairo leg of the artistic gymnastics World Cup series, a FIG World Cup Group 2 event for men and women, held from 2 to 5 April 2027 at Cairo International Stadium in Nasr City. The International Gymnastics Federation has published the event directives with the dates, the venue, entry deadlines, transport and accommodation details for national federations. It is a senior apparatus World Cup rather than a world championships, and it is a separate event from the junior world championships Egypt hosts in Cairo in October 2027. The competition is organised by FIG with the Egyptian Gymnastics Federation and brings together gymnasts entered by national federations in the men's and women's artistic apparatus events.",
+        "image": "",
+        "video": "",
+        "tags": [
+          "بطولة"
+        ],
+        "tags_en": [
+          "Championship"
+        ]
+      },
+      {
+        "slug": "eos-39th-congress-2027",
+        "name": "المؤتمر السنوي الـ39 للجمعية المصرية لتقويم الأسنان 2027 (EOS)",
+        "name_en": "39th Annual Congress of the Egyptian Orthodontic Society 2027 (EOS)",
+        "kind": "x",
+        "group": "g-health",
+        "type": "conf",
+        "dates": "21 – 24 يناير 2027",
+        "dates_en": "21 – 24 January 2027",
+        "date_status": "confirmed",
+        "venue": "فندق هيلتون بيراميدز جولف، الجيزة",
+        "venue_en": "Hilton Pyramids Golf Hotel, Giza",
+        "org": "الجمعية المصرية لتقويم الأسنان (EOS)",
+        "org_en": "Egyptian Orthodontic Society (EOS)",
+        "org_url": "https://egyptortho.org/",
+        "source_label": "الموقع الرسمي للجمعية",
+        "source_label_en": "Official society website",
+        "source_url": "https://egyptortho.org/",
+        "last_verified": "2026-12-21",
+        "note": "الموقع الرسمي بيذكر الإقامة في فندق هيلتون بيراميدز جولف ضمن باقة الحجز",
+        "about": "المؤتمر السنوي الـ39 للجمعية المصرية لتقويم الأسنان (EOS) بيتقام من 21 لـ24 يناير 2027، والصفحة الرسمية للجمعية منشورة عليها المواعيد وقائمة المتحدثين الدوليين، والحجز الرسمي بيشمل الإقامة في فندق هيلتون بيراميدز جولف بالقاهرة. المؤتمر بيجمع أطباء تقويم الأسنان من مصر وخارجها مع شركات الأجهزة والبرمجيات، والبرنامج بيغطي التقويم الرقمي والسريري والأبحاث الحديثة، وده اللي بيخليه محطة سنوية ثابتة لتخصص تقويم الأسنان في مصر.",
+        "about_en": "The 39th Annual Congress of the Egyptian Orthodontic Society (EOS) takes place from 21 to 24 January 2027. The society's official page carries the dates and the list of international speakers, and the official booking package includes accommodation at the Hilton Pyramids Golf Hotel in Cairo. The congress brings together orthodontists from Egypt and abroad with equipment and software companies, and the programme covers digital and clinical orthodontics and recent research, which makes it a regular annual meeting point for the orthodontic specialty in Egypt.",
+        "image": "",
+        "video": "",
+        "tags": [
+          "مؤتمر"
+        ],
+        "tags_en": [
+          "Conference"
+        ]
       }
     ]
   }
