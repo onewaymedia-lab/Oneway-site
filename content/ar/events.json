@@ -24012,6 +24012,598 @@
             "label_en": "Official source"
           }
         ]
+      },
+      {
+        "slug": "cu-masscomm-31-2026",
+        "name": "المؤتمر العلمي الدولي الحادي والثلاثون لكلية الإعلام – جامعة القاهرة",
+        "name_en": "31st International Scientific Conference of the Faculty of Mass Communication, Cairo University",
+        "kind": "x",
+        "group": "g-tech",
+        "type": "conf",
+        "dates": "27 – 28 يوليو 2026",
+        "dates_en": "27 – 28 July 2026",
+        "date_status": "confirmed",
+        "venue": "لم يتم تحديد المكان",
+        "venue_en": "لم يتم تحديد المكان",
+        "org": "كلية الإعلام – جامعة القاهرة",
+        "org_en": "Faculty of Mass Communication, Cairo University",
+        "org_url": "https://www.masscomm.cu.edu.eg/NoteDetails.aspx?newsId=2062",
+        "source_label": "الموقع الرسمي لكلية الإعلام – جامعة القاهرة",
+        "source_label_en": "Official website",
+        "source_url": "https://www.masscomm.cu.edu.eg/NoteDetails.aspx?newsId=2062",
+        "last_verified": "2026-12-21",
+        "note": "دورة 2027: لم يتم تحديد الميعاد",
+        "about": "المؤتمر العلمي الدولي الحادي والثلاثون لكلية الإعلام بجامعة القاهرة انعقد يومي 27 و28 يوليو 2026، ودار حول سؤال واحد كبير: ماذا يحدث للإعلام حين يصبح إنتاج المعرفة نفسه رقميًا؟\n\nالمحاور التي تناولها المؤتمر تقع كلها على حدود هذا السؤال. الذكاء الاصطناعي ودخوله غرف الأخبار وتحويله من محرر مساعد إلى منتج للمحتوى. حوكمة المنصات الرقمية: من يضع القواعد لمن يملك الجمهور. اقتصاد الانتباه، أي أن ما تبيعه المؤسسة الإعلامية لم يبقَ الخبر بل وقت القارئ. التشريعات الرقمية التي تحاول اللحاق بهذه التحولات. ومواجهة التزييف الإعلامي والمحتوى المصنوع، وهي القضية التي صارت تمس مصداقية المؤسسات قبل الأفراد.\n\nالمؤتمر جمع أكاديميين من كليات الإعلام وخبراء يعملون داخل المؤسسات الصحفية والإعلامية، وهي الجلسة التي يتقابل فيها الطرفان عادةً: من يدرّس المهنة ومن يمارسها. وخرج بتوصيات عملية موجهة لتطوير منظومة الإعلام في ضوء هذه التحولات.\n\nالحضور من الباحثين والصحفيين وطلاب الدراسات العليا. الدورة انتهت، والمواعيد موثقة في إعلان كلية الإعلام على موقعها الرسمي، وهو لا يذكر قاعة الانعقاد.",
+        "about_en": "The 31st international scientific conference of Cairo University's Faculty of Mass Communication was held on 27 and 28 July 2026 and revolved around one large question: what happens to media when the production of knowledge itself becomes digital?\n\nThe themes all sit on the edge of that question. Artificial intelligence entering newsrooms and moving from assistant editor to producer of content. Governance of digital platforms: who sets the rules for whoever owns the audience. The attention economy, meaning that what a media organisation sells is no longer the story but the reader's time. Digital legislation trying to catch up with these shifts. And confronting disinformation and manufactured content, an issue that now touches the credibility of institutions before individuals.\n\nThe conference brought together academics from media faculties and experts working inside press and media organisations, the session where the two sides usually meet: those who teach the profession and those who practise it. It closed with practical recommendations for developing media work in light of these changes.\n\nAttendees are researchers, journalists and postgraduate students. The edition has ended; the dates are documented in the faculty's official announcement, which does not name the hall.",
+        "tags": [
+          "مؤتمر"
+        ],
+        "tags_en": [
+          "Conference"
+        ],
+        "extra_facts": [
+          [
+            "الدورة",
+            "الحادية والثلاثون"
+          ],
+          [
+            "المواعيد",
+            "27 – 28 يوليو 2026"
+          ],
+          [
+            "المنظم",
+            "كلية الإعلام – جامعة القاهرة"
+          ],
+          [
+            "الموضوع",
+            "اقتصاد المعرفة الرقمي ومستقبل الإعلام"
+          ],
+          [
+            "المحاور",
+            "الذكاء الاصطناعي، حوكمة المنصات، اقتصاد الانتباه، التشريعات الرقمية، التزييف الإعلامي"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Edition",
+            "31st"
+          ],
+          [
+            "Dates",
+            "27 – 28 July 2026"
+          ],
+          [
+            "Organiser",
+            "Faculty of Mass Communication, Cairo University"
+          ],
+          [
+            "Subject",
+            "The digital knowledge economy and the future of media"
+          ],
+          [
+            "Themes",
+            "Artificial intelligence, platform governance, the attention economy, digital legislation, disinformation"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "الموقع الرسمي لكلية الإعلام – جامعة القاهرة",
+            "url": "https://www.masscomm.cu.edu.eg/NoteDetails.aspx?newsId=2062",
+            "label_en": "Official source"
+          }
+        ]
+      },
+      {
+        "slug": "mu-participatory-ai-education-2026",
+        "name": "المؤتمر العلمي الدولي التشاركي – جامعة المنصورة الأهلية",
+        "name_en": "International Participatory Scientific Conference – Al-Mansoura National University",
+        "kind": "x",
+        "group": "g-tech",
+        "type": "conf",
+        "dates": "12 – 13 أغسطس 2026",
+        "dates_en": "12 – 13 August 2026",
+        "date_status": "confirmed",
+        "venue": "مقر جامعة المنصورة الأهلية، المنصورة الجديدة",
+        "venue_en": "Al-Mansoura National University campus",
+        "org": "جامعة المنصورة الأهلية بالتعاون مع الجمعية المصرية للتنمية التكنولوجية",
+        "org_en": "Al-Mansoura National University with the Egyptian Association for Technological Development",
+        "org_url": "https://www.dostor.org/5659968",
+        "source_label": "تقرير صحفي – جريدة الدستور",
+        "source_label_en": "Official website",
+        "source_url": "https://www.dostor.org/5659968",
+        "last_verified": "2026-12-21",
+        "note": "دورة 2027: لم يتم تحديد الميعاد",
+        "about": "المؤتمر العلمي الدولي التشاركي نظمته جامعة المنصورة الأهلية بالتعاون مع الجمعية المصرية للتنمية التكنولوجية، وانعقد يومي 12 و13 أغسطس 2026 بمقر الجامعة، تحت عنوان «نحو سياسات واستراتيجيات مبتكرة لتطوير التعليم والتدريب القائم على الذكاء الاصطناعي».\n\nكلمة «تشاركي» في اسم المؤتمر ليست زخرفة، فهي تصف طريقة عمله: الجامعة لم تنظمه وحدها بل شاركتها جمعية متخصصة في التنمية التكنولوجية، والجلسات تجمع الأكاديميين مع من يعملون في التدريب المهني وتطوير المناهج، أي أن المنتج النهائي ليس بحثًا أكاديميًا بل سياسات قابلة للتطبيق.\n\nالموضوع الذي دارت حوله الجلسات هو كيف يدخل الذكاء الاصطناعي إلى التعليم دون أن يتحول إلى أداة للغش أو إلى رفاهية لا تصل إلا للمدارس القادرة: تقييم الطلاب حين يكون المحتوى قابلًا للتوليد الآلي، وتدريب المعلمين على استخدامه، وبناء مناهج تعليمية ومهنية تخرج طالبًا يعرف كيف يستخدم هذه الأدوات في عمله. وتناول المؤتمر كذلك التدريب المهني، وهو القطاع الذي يتأثر أولًا بتغير المهارات المطلوبة في سوق العمل.\n\nالحضور من أعضاء هيئة التدريس والباحثين والمدربين. الدورة انتهت، والمواعيد والمكان موثقان في التقرير الصحفي المنشور.",
+        "about_en": "The international participatory scientific conference was organised by Al-Mansoura National University with the Egyptian Association for Technological Development and held on 12 and 13 August 2026 at the university campus under the title \"Towards innovative policies and strategies for developing AI-based education and training\".\n\nThe word participatory in the conference name is not decoration; it describes how it works. The university did not run it alone but with an association specialising in technological development, and the sessions bring academics together with people working in vocational training and curriculum development, so the end product is not academic research but applicable policy.\n\nThe subject of the sessions was how artificial intelligence enters education without becoming either a tool for cheating or a luxury only well-resourced schools can afford: assessing students when content can be machine-generated, training teachers to use these tools, and building academic and vocational curricula that produce a graduate who knows how to use them at work. The conference also addressed vocational training, the sector first affected when the skills the labour market wants change.\n\nAttendees are faculty members, researchers and trainers. The edition has ended, and the dates and venue are documented in the published press report.",
+        "tags": [
+          "مؤتمر"
+        ],
+        "tags_en": [
+          "Conference"
+        ],
+        "extra_facts": [
+          [
+            "المواعيد",
+            "12 – 13 أغسطس 2026"
+          ],
+          [
+            "المكان",
+            "مقر جامعة المنصورة الأهلية"
+          ],
+          [
+            "المنظم",
+            "جامعة المنصورة الأهلية والجمعية المصرية للتنمية التكنولوجية"
+          ],
+          [
+            "العنوان",
+            "نحو سياسات واستراتيجيات مبتكرة لتطوير التعليم والتدريب القائم على الذكاء الاصطناعي"
+          ],
+          [
+            "المدة",
+            "يومان"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Dates",
+            "12 – 13 August 2026"
+          ],
+          [
+            "Venue",
+            "Al-Mansoura National University campus"
+          ],
+          [
+            "Organiser",
+            "Al-Mansoura National University with the Egyptian Association for Technological Development"
+          ],
+          [
+            "Title",
+            "Towards innovative policies and strategies for developing AI-based education and training"
+          ],
+          [
+            "Duration",
+            "Two days"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "تقرير صحفي – جريدة الدستور",
+            "url": "https://www.dostor.org/5659968",
+            "label_en": "Official source"
+          }
+        ]
+      },
+      {
+        "slug": "iata-ighc-2026",
+        "name": "مؤتمر إياتا الثامن والثلاثون لخدمات المناولة الأرضية (IGHC 2026)",
+        "name_en": "38th IATA Ground Handling Conference (IGHC 2026)",
+        "kind": "x",
+        "group": "g-tech",
+        "type": "conf",
+        "dates": "19 – 21 مايو 2026",
+        "dates_en": "19 – 21 May 2026",
+        "date_status": "confirmed",
+        "venue": "فندق إنتركونتيننتال سيتي ستارز، القاهرة",
+        "venue_en": "InterContinental Citystars Cairo",
+        "org": "الاتحاد الدولي للنقل الجوي (IATA) – باستضافة مصر للطيران",
+        "org_en": "International Air Transport Association (IATA)",
+        "org_url": "https://www.iata.org/contentassets/5a8f50d4731d4d0fbcdf847ca5598c8e/ighc-2026-program.pdf",
+        "source_label": "البرنامج الرسمي للمؤتمر – الاتحاد الدولي للنقل الجوي (IATA)",
+        "source_label_en": "Official website",
+        "source_url": "https://www.iata.org/contentassets/5a8f50d4731d4d0fbcdf847ca5598c8e/ighc-2026-program.pdf",
+        "last_verified": "2026-12-21",
+        "note": "دورة 2027: لم يتم تحديد الميعاد",
+        "about": "مؤتمر إياتا لخدمات المناولة الأرضية في دورته الثامنة والثلاثين أُقيم في القاهرة من 19 إلى 21 مايو 2026، باستضافة شركة مصر للطيران، وتحت عنوان «تكييف العمليات الأرضية في عصر الذكاء الاصطناعي».\n\nالمناولة الأرضية هي كل ما يحدث للطائرة بين هبوطها وإقلاعها التالي: تفريغ الحقائب وتحميلها، والتزود بالوقود، وتقديم الطعام، وتنظيف المقصورة، وخدمة الركاب على الأرض، وتوجيه الطائرة في الممرات. وهي مرحلة يقرر فيها الوقت والسلامة معًا، وأي خطأ فيها يتحول إلى تأخير في الجدول أو حادث.\n\nالمؤتمر تناول كيف يغيّر الذكاء الاصطناعي والأتمتة هذه العمليات: توقع أعطال المعدات قبل حدوثها، وتوزيع فرق العمل على الرحلات حسب الحمل المتوقع، ومراقبة سلامة الإجراءات بالكاميرات والبيانات، مع الحفاظ على خبرة العاملين كجزء من المعادلة لا كبديل عنها. وناقش الحضور كذلك تحديات التشغيل في بيئات عالية المخاطر واضطراب إمدادات الوقود وتأثيرها على العمليات الأرضية.\n\nالحضور من شركات الطيران وشركات المناولة الأرضية والمطارات ومصنعي المعدات. الدورة انتهت، والمواعيد ومكان الانعقاد موثقان في البرنامج الرسمي المنشور على موقع إياتا.",
+        "about_en": "IATA's Ground Handling Conference held its 38th edition in Cairo from 19 to 21 May 2026, hosted by EGYPTAIR under the theme \"Adapting Ground Operations in an Era of AI\".\n\nGround handling is everything that happens to an aircraft between landing and its next departure: unloading and loading bags, refuelling, catering, cleaning the cabin, serving passengers on the ground and marshalling the aircraft on the apron. It is a stage where time and safety decide together, and any error there becomes a schedule delay or an accident.\n\nThe conference examined how artificial intelligence and automation change these operations: predicting equipment failures before they happen, distributing work teams across flights according to expected load, and monitoring procedural safety through cameras and data, while keeping staff expertise as part of the equation rather than a replacement for it. Attendees also discussed operating in high-risk environments and fuel supply disruption and its effect on ground operations.\n\nParticipants come from airlines, ground handling companies, airports and equipment manufacturers. The edition has ended, and the dates and venue are documented in the official programme published by IATA.",
+        "tags": [
+          "مؤتمر"
+        ],
+        "tags_en": [
+          "Conference"
+        ],
+        "extra_facts": [
+          [
+            "الدورة",
+            "الثامنة والثلاثون"
+          ],
+          [
+            "المواعيد",
+            "19 – 21 مايو 2026"
+          ],
+          [
+            "المكان",
+            "فندق إنتركونتيننتال سيتي ستارز، القاهرة"
+          ],
+          [
+            "المنظم",
+            "الاتحاد الدولي للنقل الجوي (IATA)"
+          ],
+          [
+            "المستضيف",
+            "مصر للطيران"
+          ],
+          [
+            "الموضوع",
+            "تكييف العمليات الأرضية في عصر الذكاء الاصطناعي"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Edition",
+            "38th"
+          ],
+          [
+            "Dates",
+            "19 – 21 May 2026"
+          ],
+          [
+            "Venue",
+            "InterContinental Citystars Cairo"
+          ],
+          [
+            "Organiser",
+            "International Air Transport Association (IATA)"
+          ],
+          [
+            "Host",
+            "EGYPTAIR"
+          ],
+          [
+            "Theme",
+            "Adapting ground operations in an era of AI"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "البرنامج الرسمي للمؤتمر – الاتحاد الدولي للنقل الجوي (IATA)",
+            "url": "https://www.iata.org/contentassets/5a8f50d4731d4d0fbcdf847ca5598c8e/ighc-2026-program.pdf",
+            "label_en": "Official source"
+          }
+        ]
+      },
+      {
+        "slug": "iamot-2026",
+        "name": "المؤتمر السنوي الخامس والثلاثون للجمعية الدولية لإدارة التكنولوجيا (IAMOT 2026)",
+        "name_en": "35th Annual Conference of the International Association for Management of Technology (IAMOT 2026)",
+        "kind": "x",
+        "group": "g-tech",
+        "type": "conf",
+        "dates": "18 – 23 أبريل 2026",
+        "dates_en": "18 – 23 April 2026",
+        "date_status": "confirmed",
+        "venue": "جامعة النيل، الشيخ زايد، الجيزة",
+        "venue_en": "Nile University campus, Sheikh Zayed, Giza",
+        "org": "الجمعية الدولية لإدارة التكنولوجيا (IAMOT) وجامعة النيل",
+        "org_en": "IAMOT and Nile University",
+        "org_url": "https://iamot2026.nu.edu.eg/",
+        "source_label": "إعلان رسمي – جامعة بريتوريا (شريك المؤتمر)",
+        "source_label_en": "Official website",
+        "source_url": "https://www.up.ac.za/graduate-school-of-technology-management/news/call-papers-and-participation-35th-annual-conference-of-international-association-management",
+        "last_verified": "2026-12-21",
+        "note": "دورة 2027: لم يتم تحديد الميعاد",
+        "about": "المؤتمر السنوي الخامس والثلاثون للجمعية الدولية لإدارة التكنولوجيا أُقيم في جامعة النيل بالشيخ زايد من 18 إلى 23 أبريل 2026، تحت رعاية وزارة التعليم العالي والبحث العلمي، وموضوعه تقاطع التقنية والإنسان.\n\nإدارة التكنولوجيا تخصص يقع بين الهندسة والإدارة: كيف تنتقل فكرة من معمل بحثي إلى منتج في السوق، وكيف تُقيَّم تقنية جديدة قبل الاستثمار فيها، وكيف تُبنى شركة تخرج من جامعة، وكيف تُدار الابتكارات داخل مؤسسة كبيرة ببيروقراطيتها. والمؤتمر هو اللقاء السنوي للباحثين في هذا الحقل على مستوى العالم.\n\nالبرنامج يتضمن جلسات بحثية محكمة، وندوة خاصة لطلاب الدكتوراه يقدمون فيها أعمالهم ويناقشها أساتذة من جامعات أخرى، وهي ميزة يحرص عليها المؤتمر منذ سنوات. والموضوعات تشمل نقل التكنولوجيا من الجامعات إلى الصناعة، وريادة الأعمال التكنولوجية، وسلاسل الإمداد، والتحول الرقمي في المؤسسات، وأخلاقيات استخدام الأدوات الذكية في القرار.\n\nالحضور من الباحثين وأعضاء هيئة التدريس ومديري الابتكار في الشركات وطلاب الدكتوراه. الدورة انتهت، والمواعيد منشورة في الإعلان الرسمي للمؤتمر، ومكان الانعقاد هو مقر جامعة النيل.\n\nويُعد المؤتمر من الفعاليات التي تُنشر أبحاثها في مجلد محكّم بعد انتهاء الجلسات، ولهذا يحرص الباحثون الشباب على المشاركة فيه قبل التخرج.",
+        "about_en": "The 35th annual conference of the International Association for Management of Technology was held at Nile University in Sheikh Zayed from 18 to 23 April 2026 under the auspices of the Ministry of Higher Education and Scientific Research, with the theme of the intersection of technology and humanity.\n\nManagement of technology sits between engineering and management: how an idea moves from a research lab to a product in the market, how a new technology is assessed before investment, how a company is built out of a university, and how innovation is managed inside a large organisation with its bureaucracy. The conference is the yearly meeting of researchers in this field worldwide.\n\nThe programme includes peer-reviewed research sessions and a dedicated doctoral colloquium where PhD students present their work for discussion by professors from other universities, a feature the conference has kept for years. Topics include technology transfer from universities to industry, technology entrepreneurship, supply chains, digital transformation in organisations, and the ethics of using intelligent tools in decisions.\n\nAttendees are researchers, faculty members, corporate innovation managers and doctoral students. The edition has ended, and the dates are published in the official call for papers, and the venue is the Nile University campus.",
+        "tags": [
+          "مؤتمر"
+        ],
+        "tags_en": [
+          "Conference"
+        ],
+        "extra_facts": [
+          [
+            "الدورة",
+            "الخامسة والثلاثون"
+          ],
+          [
+            "المواعيد",
+            "18 – 23 أبريل 2026"
+          ],
+          [
+            "المكان",
+            "جامعة النيل، الشيخ زايد، الجيزة"
+          ],
+          [
+            "المنظم",
+            "الجمعية الدولية لإدارة التكنولوجيا وجامعة النيل"
+          ],
+          [
+            "الرعاية",
+            "تحت رعاية وزارة التعليم العالي والبحث العلمي"
+          ],
+          [
+            "الموضوع",
+            "التقنية والإنسان"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Edition",
+            "35th"
+          ],
+          [
+            "Dates",
+            "18 – 23 April 2026"
+          ],
+          [
+            "Venue",
+            "Nile University campus, Sheikh Zayed, Giza"
+          ],
+          [
+            "Organiser",
+            "IAMOT and Nile University"
+          ],
+          [
+            "Patronage",
+            "Under the auspices of the Ministry of Higher Education and Scientific Research"
+          ],
+          [
+            "Theme",
+            "The intersection of technology and humanity"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "إعلان رسمي – جامعة بريتوريا (شريك المؤتمر)",
+            "url": "https://www.up.ac.za/graduate-school-of-technology-management/news/call-papers-and-participation-35th-annual-conference-of-international-association-management",
+            "label_en": "Official source"
+          }
+        ]
+      },
+      {
+        "slug": "cairo-international-film-festival-2026",
+        "name": "مهرجان القاهرة السينمائي الدولي – الدورة السابعة والأربعون",
+        "name_en": "Cairo International Film Festival – 47th Edition",
+        "kind": "x",
+        "group": "g-health",
+        "type": "festival",
+        "dates": "11 – 20 نوفمبر 2026",
+        "dates_en": "11 – 20 November 2026",
+        "date_status": "confirmed",
+        "venue": "لم يتم تحديد المكان",
+        "venue_en": "لم يتم تحديد المكان",
+        "org": "مهرجان القاهرة السينمائي الدولي – وزارة الثقافة",
+        "org_en": "Ministry of Culture – festival management",
+        "org_url": "https://ciff.org.eg/ar/",
+        "source_label": "الموقع الرسمي للمهرجان – Cairo International Film Festival",
+        "source_label_en": "Official website",
+        "source_url": "https://ciff.org.eg/ar/media/news/ciff-announces-the-opening-of-submissions-for-its-47th-edition",
+        "last_verified": "2026-12-21",
+        "note": "",
+        "about": "مهرجان القاهرة السينمائي الدولي أقام دورته السابعة والأربعين في الفترة من 11 إلى 20 نوفمبر 2026، وهو أقدم مهرجان سينمائي دولي في المنطقة العربية وأحد المهرجانات المعتمدة على أجندة الاتحاد الدولي للمنتجين (FIAPF).\n\nالمهرجان يُعرف بمسابقته الرسمية التي تتنافس فيها أفلام من قارات مختلفة، إلى جانب أقسام موازية تعرض أفلامًا خارج المنافسة: سينما العرب، وعروض لأفلام مستقلة، وقسم للأفلام القصيرة والوثائقية، وبرامج مخصصة لسينما بلد أو منطقة معينة في كل دورة. ويصاحب ذلك ندوات مع صناع الأفلام بعد العروض، وهي الجزء الذي يقصده الجمهور المتخصص.\n\nوللمهرجان دور في الصناعة لا يقل عن دوره في العرض: سوق القاهرة لسينما الجنوب، الذي يلتقي فيه منتجون وموزعون ويبحثون عن تمويل ومشاريع جديدة، وورش تدريب للسينمائيين الشباب، وجوائز مالية تساعد أفلامًا عربية على إكمال إنتاجها أو توزيعها.\n\nالحضور من صناع الأفلام والنقاد والجمهور والوفود الأجنبية. الدورة انتهت، والمواعيد منشورة على الموقع الرسمي للمهرجان، الذي لم يذكر قاعة الافتتاح.\n\nومن الملاحظ أن المهرجان في دوراته الأخيرة وسّع الأقسام التي تعرض أفلامًا من آسيا وأمريكا اللاتينية، وهو اتجاه يرى فيه المنظمون ردًا على فكرة أن المهرجان مخصص للسينما الغربية فقط، ويجعل برنامجه أقرب إلى خريطة سينما العالم منها إلى استعراض دور العرض الكبرى.",
+        "about_en": "The Cairo International Film Festival held its 47th edition from 11 to 20 November 2026; it is the oldest international film festival in the Arab region and one accredited on the FIAPF calendar.\n\nThe festival is known for its official competition, where films from different continents compete, alongside parallel sections showing films out of competition: Arab cinema, screenings of independent films, a section for short and documentary work, and programmes devoted each year to the cinema of a particular country or region. Talks with filmmakers follow the screenings, the part specialist audiences come for.\n\nIts role in the industry is no smaller than its role in exhibition: the Cairo Industry Days market, where producers and distributors meet and look for finance and new projects, training workshops for young filmmakers, and cash awards that help Arab films finish production or reach distribution.\n\nAttendees are filmmakers, critics, audiences and foreign delegations. The edition has ended, and the dates are published on the festival's official website, which does not name the opening venue.",
+        "tags": [
+          "معرض تجاري"
+        ],
+        "tags_en": [
+          "Trade Exhibition"
+        ],
+        "extra_facts": [
+          [
+            "الدورة",
+            "السابعة والأربعون"
+          ],
+          [
+            "المواعيد",
+            "11 – 20 نوفمبر 2026"
+          ],
+          [
+            "المدينة",
+            "القاهرة"
+          ],
+          [
+            "المدة",
+            "عشرة أيام"
+          ],
+          [
+            "الجهة المنظمة",
+            "وزارة الثقافة – إدارة المهرجان"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Edition",
+            "47th"
+          ],
+          [
+            "Dates",
+            "11 – 20 November 2026"
+          ],
+          [
+            "City",
+            "Cairo"
+          ],
+          [
+            "Duration",
+            "Ten days"
+          ],
+          [
+            "Organiser",
+            "Ministry of Culture – festival management"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "الموقع الرسمي للمهرجان – Cairo International Film Festival",
+            "url": "https://ciff.org.eg/ar/media/news/ciff-announces-the-opening-of-submissions-for-its-47th-edition",
+            "label_en": "Official source"
+          }
+        ]
+      },
+      {
+        "slug": "egyptian-stroke-conference-2026",
+        "name": "المؤتمر المصري الدولي التاسع للسكتة الدماغية",
+        "name_en": "9th International Egyptian Stroke Conference",
+        "kind": "x",
+        "group": "g-health",
+        "type": "conf",
+        "dates": "7 – 10 أبريل 2026",
+        "dates_en": "7 – 10 April 2026",
+        "date_status": "confirmed",
+        "venue": "فندق تريومف، القاهرة الجديدة",
+        "venue_en": "Triumph Hotel, New Cairo",
+        "org": "شعبة السكتة الدماغية – الجمعية المصرية للأمراض العصبية والنفسية وجراحة الأعصاب",
+        "org_en": "Stroke Chapter, Egyptian Society of Neurology, Psychiatry and Neurosurgery",
+        "org_url": "https://www.world-stroke.org/what-we-do/uniting-the-stroke-community/regional-engagement/upcoming-events/joint-9th-international-egyptian-stroke-1st-egyptian-national-stroke-network-conference",
+        "source_label": "الموقع الرسمي للمنظمة العالمية للسكتة الدماغية (WSO)",
+        "source_label_en": "Official website",
+        "source_url": "https://www.world-stroke.org/what-we-do/uniting-the-stroke-community/regional-engagement/upcoming-events/joint-9th-international-egyptian-stroke-1st-egyptian-national-stroke-network-conference",
+        "last_verified": "2026-12-21",
+        "note": "دورة 2027: لم يتم تحديد الميعاد",
+        "about": "المؤتمر المصري الدولي التاسع للسكتة الدماغية أُقيم في فندق تريومف بالقاهرة الجديدة من 7 إلى 10 أبريل 2026، بتنظيم من شعبة السكتة الدماغية بالجمعية المصرية للأمراض العصبية والنفسية وجراحة الأعصاب، وبرئاسة الأستاذ الدكتور محمد نجم.\n\nالسكتة الدماغية من الحالات التي يُقاس فيها النجاح بالدقائق: كل دقيقة تأخير في الوصول إلى المستشفى تعني خسارة جزء من خلايا المخ لا يعود. ولهذا فإن جزءًا كبيرًا من عمل المؤتمر لا يتعلق بالعلاج وحده بل بزمن الاستجابة: كيف يتعرف الشخص على الأعراض ويطلب المساعدة سريعًا، وكيف تُنظَّم وحدات السكتة في المستشفيات لتستقبل الحالة وتُصوَّر وتُعطى العلاج المذيب للجلطة في الوقت المناسب.\n\nالبرنامج يتناول الحالات التي تحتاج تدخلًا قسطريًا لاستخراج الجلطة، والوقاية الثانوية بعد السكتة الأولى والأدوية المميعة، وضبط الضغط والسكري والكوليسترول كعوامل خطر، والسكتة عند صغار السن، وإعادة التأهيل بعد الحادث.\n\nالحضور من أطباء المخ والأعصاب والأشعة التداخلية والرعاية المركزة والتمريض المتخصص. الدورة انتهت، والمواعيد والمكان منشوران في صفحة المنظمة العالمية للسكتة الدماغية.\n\nومن الموضوعات التي تُطرح كل عام في هذا المؤتمر الفارق بين ما توصي به الأدلة العالمية وما هو متاح فعليًا في المستشفيات المصرية، وهو فارق يناقشه الأطباء بصراحة لأنه يحدد ما يمكن تنفيذه صباح اليوم التالي.",
+        "about_en": "The 9th International Egyptian Stroke Conference was held at the Triumph Hotel in New Cairo from 7 to 10 April 2026, organised by the Stroke Chapter of the Egyptian Society of Neurology, Psychiatry and Neurosurgery under the presidency of Prof. Mohamed Negm.\n\nStroke is a condition where success is measured in minutes: every minute of delay in reaching hospital means losing part of the brain that does not come back. Much of the conference's work therefore concerns response time as much as treatment: how a person recognises the symptoms and calls for help quickly, and how stroke units in hospitals are organised to receive the case, image it and give clot-dissolving treatment in time.\n\nThe programme covers cases needing endovascular thrombectomy to remove the clot, secondary prevention after a first stroke and blood-thinning medication, controlling blood pressure, diabetes and cholesterol as risk factors, stroke in the young, and rehabilitation after the event.\n\nAttendees are neurologists, interventional radiologists, intensive care doctors and specialist nurses. The edition has ended, and the dates and venue are published on the World Stroke Organization's listing.",
+        "tags": [
+          "مؤتمر"
+        ],
+        "tags_en": [
+          "Conference"
+        ],
+        "extra_facts": [
+          [
+            "الدورة",
+            "التاسعة"
+          ],
+          [
+            "المواعيد",
+            "7 – 10 أبريل 2026"
+          ],
+          [
+            "المكان",
+            "فندق تريومف، القاهرة الجديدة"
+          ],
+          [
+            "المنظم",
+            "شعبة السكتة الدماغية بالجمعية المصرية للأمراض العصبية والنفسية وجراحة الأعصاب"
+          ],
+          [
+            "رئيس المؤتمر",
+            "أ.د. محمد نجم"
+          ],
+          [
+            "المحاور",
+            "علاج السكتة والتوعية بها والبحث العلمي فيها"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Edition",
+            "9th"
+          ],
+          [
+            "Dates",
+            "7 – 10 April 2026"
+          ],
+          [
+            "Venue",
+            "Triumph Hotel, New Cairo"
+          ],
+          [
+            "Organiser",
+            "Stroke Chapter, Egyptian Society of Neurology, Psychiatry and Neurosurgery"
+          ],
+          [
+            "Conference president",
+            "Prof. Mohamed Negm"
+          ],
+          [
+            "Themes",
+            "Stroke treatment, awareness and research"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "الموقع الرسمي للمنظمة العالمية للسكتة الدماغية (WSO)",
+            "url": "https://www.world-stroke.org/what-we-do/uniting-the-stroke-community/regional-engagement/upcoming-events/joint-9th-international-egyptian-stroke-1st-egyptian-national-stroke-network-conference",
+            "label_en": "Official source"
+          }
+        ]
+      },
+      {
+        "slug": "isma-wa-takallam-forum-2026",
+        "name": "منتدى «اسمع وتكلم» الخامس – مرصد الأزهر لمكافحة التطرف",
+        "name_en": "5th \"Listen and Speak\" Forum – Al-Azhar Observatory for Combating Extremism",
+        "kind": "x",
+        "group": "g-food",
+        "type": "conf",
+        "dates": "17 نوفمبر 2026",
+        "dates_en": "17 November 2026",
+        "date_status": "confirmed",
+        "venue": "مركز الأزهر للمؤتمرات، مدينة نصر، القاهرة",
+        "venue_en": "Al-Azhar Conference Centre, Nasr City",
+        "org": "مرصد الأزهر لمكافحة التطرف – الأزهر الشريف",
+        "org_en": "Al-Azhar Observatory for Combating Extremism",
+        "org_url": "https://www.azhar.edu.eg/",
+        "source_label": "خبر رسمي – جامعة بني سويف",
+        "source_label_en": "Official website",
+        "source_url": "https://www.bsu.edu.eg/NewsDetails_New.aspx?NID=168178&cat_id=1&lang=en",
+        "last_verified": "2026-12-21",
+        "note": "دورة 2027: لم يتم تحديد الميعاد",
+        "about": "منتدى «اسمع وتكلم» هو الحدث السنوي الذي ينظمه مرصد الأزهر لمكافحة التطرف، وأُقيمت نسخته الخامسة في 17 نوفمبر 2026 بمركز الأزهر للمؤتمرات في مدينة نصر، تحت شعار «قيمنا قوتنا».\n\nالمنتدى موجّه أساسًا للشباب، وهدفه المعلن تحصين وعيهم ضد الأفكار المتطرفة وتعزيز قيم الحوار، وهو يعمل بطريقة مختلفة عن المحاضرات التقليدية: جلسات حوار مفتوح بين الشباب وعلماء ومتخصصين في مواجهة التطرف، إلى جانب مشاركة جامعات بوفود طلابية، منها جامعة بني سويف التي أرسلت وفدًا برئاسة القائم بأعمال رئيس الجامعة.\n\nالبرنامج يتناول آليات استقطاب الشباب عبر الإنترنت، وكيفية قراءة المحتوى المتطرف والرد عليه، ودور الأسرة والجامعة في الوقاية، وأهمية الحوار بدلًا من الإقصاء، وهي موضوعات تتصل مباشرة بما يواجهه الطلاب على منصات التواصل.\n\nالحضور من طلاب الجامعات وأعضاء هيئات التدريس والعاملين في مجال التوعية الدينية والمجتمعية. الدورة انتهت، والموعد والمكان موثقان في الخبر الرسمي المنشور على موقع جامعة بني سويف.\n\nاختيار مركز الأزهر للمؤتمرات مكانًا للانعقاد ليس تفصيلًا لوجستيًا، فهو يجعل المنتدى في قلب المؤسسة التي يصدر عنها الخطاب الذي يناقشه الشباب في جلساته.",
+        "about_en": "The \"Listen and Speak\" forum is the annual event organised by the Al-Azhar Observatory for Combating Extremism. Its fifth edition was held on 17 November 2026 at the Al-Azhar Conference Centre in Nasr City under the theme \"Our Values Are Our Strength\".\n\nThe forum is aimed primarily at young people, with the stated goal of immunising their awareness against extremist ideas and strengthening the values of dialogue. It works differently from traditional lectures: open dialogue sessions between young people and scholars and specialists in countering extremism, alongside university delegations, including Beni Suef University, which sent a delegation led by its acting president.\n\nThe programme addresses how young people are recruited online, how to read extremist content and respond to it, the role of family and university in prevention, and the importance of dialogue over exclusion, subjects that connect directly to what students meet on social platforms.\n\nAttendees include university students, faculty members and those working in religious and community awareness. The edition has ended, and the date and venue are documented in the official report published on Beni Suef University's website.",
+        "tags": [
+          "مؤتمر"
+        ],
+        "tags_en": [
+          "Conference"
+        ],
+        "extra_facts": [
+          [
+            "الدورة",
+            "الخامسة"
+          ],
+          [
+            "الموعد",
+            "17 نوفمبر 2026"
+          ],
+          [
+            "المكان",
+            "مركز الأزهر للمؤتمرات، مدينة نصر"
+          ],
+          [
+            "المنظم",
+            "مرصد الأزهر لمكافحة التطرف"
+          ],
+          [
+            "الشعار",
+            "قيمنا قوتنا"
+          ],
+          [
+            "المشاركة",
+            "وفود جامعية بينها جامعة بني سويف"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Edition",
+            "5th"
+          ],
+          [
+            "Date",
+            "17 November 2026"
+          ],
+          [
+            "Venue",
+            "Al-Azhar Conference Centre, Nasr City"
+          ],
+          [
+            "Organiser",
+            "Al-Azhar Observatory for Combating Extremism"
+          ],
+          [
+            "Theme",
+            "Our values are our strength"
+          ],
+          [
+            "Participation",
+            "University delegations including Beni Suef University"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "خبر رسمي – جامعة بني سويف",
+            "url": "https://www.bsu.edu.eg/NewsDetails_New.aspx?NID=168178&cat_id=1&lang=en",
+            "label_en": "Official source"
+          }
+        ]
       }
     ]
   }
