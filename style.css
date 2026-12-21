@@ -587,6 +587,8 @@ html[data-theme="light"] .ow-contact-img .ow-cl{top:20px;bottom:auto;inset-inlin
 .ev-hero { position: relative; height: 240px; overflow: hidden; border-radius: 14px; margin-bottom: 0; background: #1a0a0d; }
 .ev-hero img { width: 100%; height: 100%; object-fit: cover; display: block; }
 .ev-hero:after { content: ""; position: absolute; inset-inline: 0; bottom: -1px; height: 55%; background: linear-gradient(to bottom, transparent, var(--ow-bg)); }
+.ev-hero-def img { object-position: center 45%; }
+.ev-hero-def:after { height: 45%; background: linear-gradient(to bottom, transparent, rgba(0, 0, 0, .45)); }
 .ev-facts { display: grid; grid-template-columns: 1fr 1fr; border: 1px solid var(--ow-line, #2a2a2a); background: var(--ow-alt); border-radius: 12px; overflow: hidden; margin-top: 20px; }
 html[data-theme="light"] .ev-facts { border-color: #e4e4e7; }
 .ev-f { padding: 12px 18px; border-bottom: 1px solid rgba(128,128,128,.25); }
@@ -927,3 +929,22 @@ html[data-theme="light"] .ow-ds-panel { background: #fff; border-color: #e2e2e8;
 .ev a:not(.ev-card):not(.ow-btn):not(.ow-share-b):hover, .ev a:not(.ev-card):not(.ow-btn):not(.ow-share-b):focus-visible,
 .ow-article a:not(.ow-share-b):hover, .ow-article a:not(.ow-share-b):focus-visible { color: var(--ow-ink); }
 .ow-article .ow-crumb a:hover, .ow-article .ow-crumb a:focus-visible { color: var(--ow-mute); }
+
+/* event page: share icons sit inside the hero on desktop only; tablet and phone keep the row under the summary */
+.ow-share-hero { display: none; }
+@media (min-width: 1000px) {
+  .ev-hero .ow-share.ow-share-hero { display: flex; position: absolute; left: 16px; bottom: 14px; z-index: 3; margin: 0; padding: 7px 9px; gap: 0; border-radius: 999px; background: rgba(8, 8, 10, .55); border-color: rgba(255, 255, 255, .18); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); }
+  .ev-hero .ow-share.ow-share-hero .ow-share-t { display: none; }
+  .ev-hero .ow-share.ow-share-hero .ow-share-row { gap: 7px; }
+  .ev-hero .ow-share.ow-share-hero .ow-share-b { width: 34px; height: 34px; }
+  .ev-hero .ow-share.ow-share-hero .ow-share-b svg { width: 17px; height: 17px; }
+  .ev-main > .ow-share.ow-share-ev { display: none; }
+}
+
+/* hover rule, site-wide: red links turn white, white links turn red.
+   These keep their own red hover instead of the blanket white one above. */
+.ev .ev-sb .ev-sb-list a:hover, .ev .ev-sb .ev-sb-list a:focus-visible,
+.sb-grid .ev-sb-list a:hover, .sb-grid .ev-sb-list a:focus-visible,
+.ev-sb-static .ev-sb-list a:hover, .ev-sb-static .ev-sb-list a:focus-visible { color: var(--ow-red, #e11d2e) !important; }
+a.ow-tag:hover, a.ow-tag:focus-visible { background: #000; color: var(--ow-red, #e11d2e) !important; border-color: var(--ow-red, #e11d2e); }
+.ow-anav:hover .ow-anav-t b, .ow-anav:focus-visible .ow-anav-t b { color: var(--ow-red, #e11d2e); }
