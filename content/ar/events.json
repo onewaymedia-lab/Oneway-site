@@ -22356,6 +22356,510 @@
             "label_en": "Official source"
           }
         ]
+      },
+      {
+        "slug": "afsmac-2026",
+        "name": "المؤتمر الثاني لجمعية التسويق الاجتماعي الأفريقية (AfSMAC 2026)",
+        "name_en": "AfSMAC 2026 – African Social Marketing Association Conference",
+        "kind": "x",
+        "group": "g-health",
+        "type": "conf",
+        "dates": "10 – 12 نوفمبر 2026",
+        "dates_en": "10 – 12 November 2026",
+        "date_status": "confirmed",
+        "venue": "كلية إنجي ساويرس لإدارة الأعمال، الجامعة الأمريكية بالقاهرة، القاهرة الجديدة",
+        "venue_en": "Onsi Sawiris School of Business, The American University in Cairo, New Cairo",
+        "org": "جمعية التسويق الاجتماعي الأفريقية (AfSMA)",
+        "org_en": "African Social Marketing Association",
+        "org_url": "https://wsmconference.com/cairo-2026",
+        "source_label": "الموقع الرسمي للمؤتمر – World Social Marketing",
+        "source_label_en": "Official website",
+        "source_url": "https://wsmconference.com/cairo-2026",
+        "last_verified": "2026-12-21",
+        "note": "دورة 2027: لم يتم تحديد الميعاد",
+        "about": "مؤتمر جمعية التسويق الاجتماعي الأفريقية في دورته الثانية أُقيم في القاهرة من 10 إلى 12 نوفمبر 2026، وهو اللقاء الإقليمي المتخصص في التسويق الاجتماعي، أي استخدام أدوات التسويق لتغيير السلوك في قضايا الصحة والتعليم والبيئة والمجتمع.\n\nالمؤتمر يجمع الباحثين والممارسين في هذا الحقل من أفريقيا وخارجها، إلى جانب العاملين في المنظمات الدولية والحكومية والجمعيات الأهلية التي تدير حملات توعية وتغيير سلوك. والبرنامج يتناول تصميم الحملات وتقييم أثرها، والاستفادة من البيانات في قياس التغيير السلوكي، ودور وسائل التواصل الاجتماعي في التوعية، وكيف تُبنى رسائل تصل إلى المجتمعات المحلية بلغاتها وثقافاتها.\n\nمن التفاصيل العملية أن المنظمين خفّضوا رسوم التسجيل بشكل ملحوظ قبل انعقاد المؤتمر، بهدف تقليل الحواجز المالية أمام المشاركين وتوسيع قاعدة الحضور من دول القارة.\n\nالمؤتمر يهم الباحثين والممارسين في التسويق الاجتماعي والصحة العامة والاتصال، والعاملين في المنظمات غير الحكومية والجهات المانحة. الدورة انتهت، والمواعيد منشورة على الموقع الرسمي، أما قاعة الانعقاد فلم تُذكر فيه.\n\nأهمية هذا النوع من المؤتمرات أنه يجمع من يصمم الحملة بمن يقيس أثرها بمن يمولها في قاعة واحدة، وهو ما يقلّ حدوثه في العمل اليومي حيث يعمل كل طرف في مساره.",
+        "about_en": "The African Social Marketing Association conference held its second edition in Cairo from 10 to 12 November 2026. It is the regional meeting specialised in social marketing, meaning the use of marketing tools to change behaviour on health, education, environmental and social issues.\n\nThe conference brings researchers and practitioners in the field from Africa and beyond together with staff of international organisations, government bodies and NGOs running awareness and behaviour change campaigns. The programme covers designing campaigns and evaluating their impact, using data to measure behavioural change, the role of social media in awareness work, and how to build messages that reach local communities in their own languages and cultures.\n\nOn the practical side, the organisers significantly reduced registration fees ahead of the conference to lower financial barriers for participants and widen attendance from across the continent.\n\nThe conference serves researchers and practitioners in social marketing, public health and communications, and those working in NGOs and donor bodies. The edition has ended; the dates are published on the official website, which does not name the venue.",
+        "tags": [
+          "مؤتمر"
+        ],
+        "tags_en": [
+          "Conference"
+        ],
+        "extra_facts": [
+          [
+            "المواعيد",
+            "10 – 12 نوفمبر 2026"
+          ],
+          [
+            "المدينة",
+            "القاهرة"
+          ],
+          [
+            "المنظم",
+            "جمعية التسويق الاجتماعي الأفريقية"
+          ],
+          [
+            "المدة",
+            "ثلاثة أيام"
+          ],
+          [
+            "الرسوم",
+            "خُفّضت رسوم التسجيل بشكل ملحوظ لتوسيع المشاركة"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Dates",
+            "10 – 12 November 2026"
+          ],
+          [
+            "City",
+            "Cairo"
+          ],
+          [
+            "Organiser",
+            "African Social Marketing Association"
+          ],
+          [
+            "Duration",
+            "Three days"
+          ],
+          [
+            "Fees",
+            "Registration rates significantly reduced to widen participation"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "الموقع الرسمي للمؤتمر – World Social Marketing",
+            "url": "https://wsmconference.com/cairo-2026",
+            "label_en": "Official source"
+          }
+        ]
+      },
+      {
+        "slug": "isma-wa-takallam-forum-2026",
+        "name": "منتدى «اسمع وتكلم» الخامس – مرصد الأزهر لمكافحة التطرف",
+        "name_en": "5th \"Listen and Speak\" Forum – Al-Azhar Observatory for Combating Extremism",
+        "kind": "x",
+        "group": "g-food",
+        "type": "conf",
+        "dates": "16 نوفمبر 2026",
+        "dates_en": "16 November 2026",
+        "date_status": "confirmed",
+        "venue": "مركز الأزهر للمؤتمرات، مدينة نصر، القاهرة",
+        "venue_en": "Al-Azhar Conference Centre, Nasr City",
+        "org": "مرصد الأزهر لمكافحة التطرف – الأزهر الشريف",
+        "org_en": "Al-Azhar Observatory for Combating Extremism",
+        "org_url": "https://www.azhar.edu.eg/",
+        "source_label": "خبر رسمي – جامعة بني سويف",
+        "source_label_en": "Official website",
+        "source_url": "https://www.bsu.edu.eg/NewsDetails_New.aspx?NID=168178&cat_id=1&lang=en",
+        "last_verified": "2026-12-21",
+        "note": "دورة 2027: لم يتم تحديد الميعاد",
+        "about": "منتدى «اسمع وتكلم» هو الحدث السنوي الذي ينظمه مرصد الأزهر لمكافحة التطرف، وأُقيمت نسخته الخامسة في 16 نوفمبر 2026 بمركز الأزهر للمؤتمرات في مدينة نصر، تحت شعار «قيمنا قوتنا».\n\nالمنتدى موجّه أساسًا للشباب، وهدفه المعلن تحصين وعيهم ضد الأفكار المتطرفة وتعزيز قيم الحوار، وهو يعمل بطريقة مختلفة عن المحاضرات التقليدية: جلسات حوار مفتوح بين الشباب وعلماء ومتخصصين في مواجهة التطرف، إلى جانب مشاركة جامعات بوفود طلابية، منها جامعة بني سويف التي أرسلت وفدًا برئاسة القائم بأعمال رئيس الجامعة.\n\nالبرنامج يتناول آليات استقطاب الشباب عبر الإنترنت، وكيفية قراءة المحتوى المتطرف والرد عليه، ودور الأسرة والجامعة في الوقاية، وأهمية الحوار بدلًا من الإقصاء، وهي موضوعات تتصل مباشرة بما يواجهه الطلاب على منصات التواصل.\n\nالحضور من طلاب الجامعات وأعضاء هيئات التدريس والعاملين في مجال التوعية الدينية والمجتمعية. الدورة انتهت، والموعد والمكان موثقان في الخبر الرسمي المنشور على موقع جامعة بني سويف.\n\nاختيار مركز الأزهر للمؤتمرات مكانًا للانعقاد ليس تفصيلًا لوجستيًا، فهو يجعل المنتدى في قلب المؤسسة التي يصدر عنها الخطاب الذي يناقشه الشباب في جلساته.",
+        "about_en": "The \"Listen and Speak\" forum is the annual event organised by the Al-Azhar Observatory for Combating Extremism. Its fifth edition was held on 16 November 2026 at the Al-Azhar Conference Centre in Nasr City under the theme \"Our Values Are Our Strength\".\n\nThe forum is aimed primarily at young people, with the stated goal of immunising their awareness against extremist ideas and strengthening the values of dialogue. It works differently from traditional lectures: open dialogue sessions between young people and scholars and specialists in countering extremism, alongside university delegations, including Beni Suef University, which sent a delegation led by its acting president.\n\nThe programme addresses how young people are recruited online, how to read extremist content and respond to it, the role of family and university in prevention, and the importance of dialogue over exclusion, subjects that connect directly to what students meet on social platforms.\n\nAttendees include university students, faculty members and those working in religious and community awareness. The edition has ended, and the date and venue are documented in the official report published on Beni Suef University's website.",
+        "tags": [
+          "مؤتمر"
+        ],
+        "tags_en": [
+          "Conference"
+        ],
+        "extra_facts": [
+          [
+            "الدورة",
+            "الخامسة"
+          ],
+          [
+            "الموعد",
+            "16 نوفمبر 2026"
+          ],
+          [
+            "المكان",
+            "مركز الأزهر للمؤتمرات، مدينة نصر"
+          ],
+          [
+            "المنظم",
+            "مرصد الأزهر لمكافحة التطرف"
+          ],
+          [
+            "الشعار",
+            "قيمنا قوتنا"
+          ],
+          [
+            "المشاركة",
+            "وفود جامعية بينها جامعة بني سويف"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Edition",
+            "5th"
+          ],
+          [
+            "Date",
+            "16 November 2026"
+          ],
+          [
+            "Venue",
+            "Al-Azhar Conference Centre, Nasr City"
+          ],
+          [
+            "Organiser",
+            "Al-Azhar Observatory for Combating Extremism"
+          ],
+          [
+            "Theme",
+            "Our values are our strength"
+          ],
+          [
+            "Participation",
+            "University delegations including Beni Suef University"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "خبر رسمي – جامعة بني سويف",
+            "url": "https://www.bsu.edu.eg/NewsDetails_New.aspx?NID=168178&cat_id=1&lang=en",
+            "label_en": "Official source"
+          }
+        ]
+      },
+      {
+        "slug": "endocrine-bay-2026",
+        "name": "مؤتمر إندوكراين باي الخامس للغدد الصماء والسكري",
+        "name_en": "5th Endocrine Bay Conference",
+        "kind": "x",
+        "group": "g-health",
+        "type": "conf",
+        "dates": "17 – 18 سبتمبر 2026",
+        "dates_en": "17 – 18 September 2026",
+        "date_status": "confirmed",
+        "venue": "مركز المؤتمرات، كلية الطب، جامعة الإسكندرية، الإسكندرية",
+        "venue_en": "Convention Centre, Faculty of Medicine, Alexandria University",
+        "org": "وحدة الغدد الصماء – كلية الطب، جامعة الإسكندرية",
+        "org_en": "Endocrinology Unit, Faculty of Medicine, Alexandria University",
+        "org_url": "https://endocrine-bay.org/",
+        "source_label": "الموقع الرسمي للمؤتمر – Endocrine Bay",
+        "source_label_en": "Official website",
+        "source_url": "https://endocrine-bay.org/",
+        "last_verified": "2026-12-21",
+        "note": "دورة 2027: لم يتم تحديد الميعاد",
+        "about": "مؤتمر إندوكراين باي في دورته الخامسة أُقيم يومي 17 و18 سبتمبر 2026 في مركز المؤتمرات بكلية الطب بجامعة الإسكندرية، بتنظيم من وحدة الغدد الصماء بالكلية، وبرئاسة الأستاذة الدكتورة إيمان عزام، رئيسة جمعية الإسكندرية للغدد الصماء والسكري.\n\nالمؤتمر متخصص في ثلاثة مجالات متقاربة: الغدد الصماء، والسكري، واضطرابات الدهون في الدم، وهي أمراض تتقاطع بشكل كبير، فالسكري وأمراض الغدة الدرقية وارتفاع الكوليسترول تظهر معًا في المريض نفسه وتحتاج تعاملًا متكاملًا. ولهذا يجمع المؤتمر أطباء الغدد الصماء والباطنة وأطباء الأسرة والصيادلة الإكلينيكية وأخصائيي التغذية.\n\nالبرنامج يتناول الأدوية الحديثة للسكري وطرق اختيارها للمريض المناسب، وإدارة السكري في رمضان والحمل، ومضاعفات السكري على الكلى والأعصاب، واضطرابات الغدة الدرقية، وهشاشة العظام، والسمنة كمرض وليس عرضًا.\n\nالمؤتمر يُعقد سنويًا في الإسكندرية ويستقطب حضورًا من جامعات الدلتا. الدورة انتهت، والمواعيد والمكان منشوران على الموقع الرسمي للمؤتمر، وهو مصدرنا.\n\nومن الموضوعات التي تهم الحضور أيضًا الجانب العملي في متابعة المريض: متى يُحوَّل من طبيب الأسرة إلى أخصائي الغدد، وكيف تُقرأ نتائج التحاليل في سياق الأعراض، وكيف تُضبط الجرعات مع الأدوية الأخرى التي يتناولها المريض.",
+        "about_en": "The fifth Endocrine Bay conference was held on 17 and 18 September 2026 at the Convention Centre of the Faculty of Medicine at Alexandria University, organised by the faculty's Endocrinology Unit and chaired by Prof. Eman Azzam, president of the Alexandria Association of Endocrinologists and Diabetologists.\n\nThe conference specialises in three closely related fields: endocrinology, diabetes and lipid disorders. These conditions intersect heavily, since diabetes, thyroid disease and high cholesterol appear together in the same patient and need integrated management. The conference therefore brings together endocrinologists, internists, family physicians, clinical pharmacists and nutritionists.\n\nThe programme covers modern diabetes drugs and how to choose them for the right patient, managing diabetes during Ramadan and pregnancy, diabetes complications affecting the kidneys and nerves, thyroid disorders, osteoporosis, and obesity as a disease rather than a symptom.\n\nThe conference is held annually in Alexandria and draws attendance from Delta universities. The edition has ended, and the dates and venue are published on the official conference website, the source used here.",
+        "tags": [
+          "مؤتمر"
+        ],
+        "tags_en": [
+          "Conference"
+        ],
+        "extra_facts": [
+          [
+            "الدورة",
+            "الخامسة"
+          ],
+          [
+            "المواعيد",
+            "17 – 18 سبتمبر 2026"
+          ],
+          [
+            "المكان",
+            "مركز المؤتمرات بكلية الطب، جامعة الإسكندرية"
+          ],
+          [
+            "المنظم",
+            "وحدة الغدد الصماء – كلية الطب، جامعة الإسكندرية"
+          ],
+          [
+            "رئيس المؤتمر",
+            "أ.د. إيمان عزام، رئيسة جمعية الإسكندرية للغدد الصماء والسكري"
+          ],
+          [
+            "المحاور",
+            "الغدد الصماء والسكري واضطرابات الدهون"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Edition",
+            "5th"
+          ],
+          [
+            "Dates",
+            "17 – 18 September 2026"
+          ],
+          [
+            "Venue",
+            "Convention Centre, Faculty of Medicine, Alexandria University"
+          ],
+          [
+            "Organiser",
+            "Endocrinology Unit, Faculty of Medicine, Alexandria University"
+          ],
+          [
+            "Conference president",
+            "Prof. Eman Azzam, president of the Alexandria Association of Endocrinologists and Diabetologists"
+          ],
+          [
+            "Topics",
+            "Endocrinology, diabetology and lipidology"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "الموقع الرسمي للمؤتمر – Endocrine Bay",
+            "url": "https://endocrine-bay.org/",
+            "label_en": "Official source"
+          }
+        ]
+      },
+      {
+        "slug": "intangible-cultural-heritage-conference-2026",
+        "name": "مؤتمر «التراث الثقافي غير المادي إلى الأمام.. الفرص والتحديات»",
+        "name_en": "Intangible Cultural Heritage Forward: Opportunities and Challenges Conference",
+        "kind": "x",
+        "group": "g-health",
+        "type": "conf",
+        "dates": "15 أكتوبر 2026",
+        "dates_en": "15 October 2026",
+        "date_status": "confirmed",
+        "venue": "المجلس الأعلى للثقافة، القاهرة",
+        "venue_en": "Supreme Council of Culture, Cairo",
+        "org": "المجلس الأعلى للثقافة",
+        "org_en": "Supreme Council of Culture",
+        "org_url": "https://www.thaqafa.gov.eg/",
+        "source_label": "تقرير صحفي – بوابة الأهرام",
+        "source_label_en": "Official website",
+        "source_url": "https://gate.ahram.org.eg/News/5965931.aspx",
+        "last_verified": "2026-12-21",
+        "note": "دورة 2027: لم يتم تحديد الميعاد",
+        "about": "مؤتمر «التراث الثقافي غير المادي إلى الأمام.. الفرص والتحديات» نظمه المجلس الأعلى للثقافة، وأُقيمت فعالياته الختامية في 15 أكتوبر 2026 بمقر المجلس بالقاهرة.\n\nالتراث غير المادي هو ما لا يُلمس: الحرف التقليدية، والموسيقى والأغاني الشعبية، والحكايات، والرقصات، والعادات والاحتفالات، والممارسات المرتبطة بالزراعة والطب الشعبي. وهو تراث يتعرض للاندثار بسرعة أكبر من التراث المادي، لأن حامله بشر، وإذا توقف عن ممارسته لا يبقى منه أثر.\n\nالمؤتمر تناول الفرص والتحديات في صونه: كيف يُوثَّق ويُسجَّل قبل أن يضيع، وكيف تُدعم الحرفيون والحاملون للتراث ماديًا ومعنويًا، وكيف يُدرج في المناهج والسياحة الثقافية دون تحويله إلى عرض تجاري فارغ، وما الذي يعنيه الصون في ظل التحول الرقمي. وأشار المنظمون إلى أن المؤتمر يمثل خطوة أولى نحو ترسيخ مؤتمر وطني دائم لصون التراث غير المادي.\n\nالحضور من الباحثين في التراث والأنثروبولوجيا والفنون، وممثلي الجهات الثقافية والحرفيين. الدورة انتهت، والموعد والمكان موثقان في التغطية الصحفية.\n\nوتكمن صعوبة هذا الملف في أن التوثيق وحده لا يكفي: قد تُسجَّل الحرفة في كتب وصور ثم تنقرض لأن أحدًا لم يعد يعملها، وهو ما فرض على المشاركين مناقشة سبل الصون الحقيقية وليس التسجيل فقط.",
+        "about_en": "The conference \"Intangible Cultural Heritage Forward: Opportunities and Challenges\" was organised by the Supreme Council of Culture and held its closing sessions on 15 October 2026 at its premises in Cairo.\n\nIntangible heritage is what cannot be touched: traditional crafts, folk music and song, stories, dances, customs and celebrations, and practices tied to farming and folk medicine. It faces extinction faster than physical heritage because its bearer is a person, and when they stop practising it nothing remains.\n\nThe conference addressed the opportunities and challenges of safeguarding it: how to document and record it before it is lost, how to support craftspeople and heritage bearers financially and morally, how to bring it into curricula and cultural tourism without turning it into empty commercial display, and what safeguarding means under digital transformation. The organisers noted that the conference represents a first step towards establishing a standing national conference on safeguarding intangible heritage.\n\nAttendees include researchers in heritage, anthropology and the arts, representatives of cultural bodies and craftspeople. The edition has ended, and the dates and venue are documented in press coverage.",
+        "tags": [
+          "مؤتمر"
+        ],
+        "tags_en": [
+          "Conference"
+        ],
+        "extra_facts": [
+          [
+            "الموعد",
+            "15 أكتوبر 2026 (يوم الختام)"
+          ],
+          [
+            "المكان",
+            "المجلس الأعلى للثقافة، القاهرة"
+          ],
+          [
+            "المنظم",
+            "المجلس الأعلى للثقافة"
+          ],
+          [
+            "الموضوع",
+            "صون التراث الثقافي غير المادي"
+          ],
+          [
+            "المخرج",
+            "خطوة أولى نحو مؤتمر وطني دائم لصون التراث غير المادي"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Date",
+            "15 October 2026 (closing day)"
+          ],
+          [
+            "Venue",
+            "Supreme Council of Culture, Cairo"
+          ],
+          [
+            "Organiser",
+            "Supreme Council of Culture"
+          ],
+          [
+            "Subject",
+            "Safeguarding intangible cultural heritage"
+          ],
+          [
+            "Outcome",
+            "A first step towards a standing national conference on safeguarding intangible heritage"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "تقرير صحفي – بوابة الأهرام",
+            "url": "https://gate.ahram.org.eg/News/5965931.aspx",
+            "label_en": "Official source"
+          }
+        ]
+      },
+      {
+        "slug": "mpc10-minia-pediatric-2026",
+        "name": "المؤتمر العاشر لطب الأطفال – المنيا (MPC 2026)",
+        "name_en": "10th Minia Pediatric Congress (MPC 2026)",
+        "kind": "x",
+        "group": "g-health",
+        "type": "conf",
+        "dates": "15 – 18 يوليو 2026",
+        "dates_en": "15 – 18 July 2026",
+        "date_status": "confirmed",
+        "venue": "الغردقة",
+        "venue_en": "Hurghada",
+        "org": "مكتب تنظيم المؤتمرات الطبية CCG بالتعاون مع أطباء الأطفال بجامعة المنيا",
+        "org_en": "مكتب تنظيم المؤتمرات الطبية CCG بالتعاون مع أطباء الأطفال بجامعة المنيا",
+        "org_url": "https://ccg-eg.org/events/mpc10/",
+        "source_label": "الصفحة الرسمية للمؤتمر – CCG",
+        "source_label_en": "Official website",
+        "source_url": "https://ccg-eg.org/events/mpc10/",
+        "last_verified": "2026-12-21",
+        "note": "دورة 2027: لم يتم تحديد الميعاد",
+        "about": "المؤتمر العاشر لطب الأطفال بالمنيا انعقد في الغردقة خلال الفترة من 15 إلى 18 يوليو 2026، وهو اللقاء السنوي الذي يجمع أطباء الأطفال في صعيد مصر والدلتا في مكان واحد لمدة أربعة أيام.\n\nطب الأطفال من التخصصات التي تتشعب بسرعة، والمؤتمر يعكس ذلك في برنامجه: حديثي الولادة ورعايتهم في الأيام الأولى، وأمراض الجهاز التنفسي المتكررة عند الأطفال، والتغذية والنمو، والتطعيمات وجدولها، والحالات الطارئة التي تصل إلى قسم الأطفال ليلًا، وأمراض الغدد والمناعة عند الأطفال.\n\nولأن المؤتمر يمتد أربعة أيام، فالبرنامج يتضمن جلسات علمية إلى جانب ورش عمل تطبيقية، وهي المساحة التي يتدرب فيها الأطباء الأصغر على مهارات لا تُتاح في المحاضرات، مثل قراءة الأشعة وإدارة الحالات الحرجة. الحضور من أطباء الأطفال في المستشفيات الجامعية والعامة والخاصة، وطلاب الدراسات العليا.\n\nالغردقة اختيرت مكانًا للانعقاد في هذا التوقيت من العام، وهو تقليد متبع في مؤتمرات القطاع الطبي المصرية. الدورة انتهت، والمواعيد والمكان منشوران على صفحة المؤتمر الرسمية.\n\nومن الفوائد الجانبية لمؤتمر يمتد أربعة أيام في مدينة ساحلية أن الأطباء يتعرفون على زملائهم من محافظات أخرى، وهي شبكة يُستشار فيها الطبيب في حالة صعبة بعد انتهاء المؤتمر.",
+        "about_en": "The 10th Minia Pediatric Congress was held in Hurghada from 15 to 18 July 2026, the annual meeting that brings paediatricians from Upper Egypt and the Delta together in one place for four days.\n\nPaediatrics is a specialty that branches quickly, and the programme reflects that: the newborn and care in the first days, recurrent respiratory illness in children, nutrition and growth, vaccination and its schedule, the emergency cases that reach the paediatric ward at night, and endocrine and immune conditions in children.\n\nBecause the congress runs four days, the programme includes scientific sessions alongside hands-on workshops, the space where younger doctors practise skills that lectures cannot give them, such as reading imaging and managing critical cases. Attendees are paediatricians from university, public and private hospitals, and postgraduate students.\n\nHurghada was chosen as the venue at this time of year, a pattern common among Egyptian medical conferences. The edition has ended, and the dates and venue are published on the official conference page.",
+        "tags": [
+          "مؤتمر"
+        ],
+        "tags_en": [
+          "Conference"
+        ],
+        "extra_facts": [
+          [
+            "الدورة",
+            "العاشرة"
+          ],
+          [
+            "المواعيد",
+            "15 – 18 يوليو 2026"
+          ],
+          [
+            "المكان",
+            "الغردقة"
+          ],
+          [
+            "المدة",
+            "أربعة أيام"
+          ],
+          [
+            "البرنامج العلمي",
+            "جلسات علمية وورش، البرنامج التفصيلي يُعلن على صفحة المؤتمر"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Edition",
+            "10th"
+          ],
+          [
+            "Dates",
+            "15 – 18 July 2026"
+          ],
+          [
+            "Venue",
+            "Hurghada"
+          ],
+          [
+            "Duration",
+            "Four days"
+          ],
+          [
+            "Programme",
+            "Scientific sessions and workshops; the detailed programme is published on the conference page"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "الصفحة الرسمية للمؤتمر – CCG",
+            "url": "https://ccg-eg.org/events/mpc10/",
+            "label_en": "Official source"
+          }
+        ]
+      },
+      {
+        "slug": "imrce-6-2026",
+        "name": "المؤتمر والمعرض الدولي السادس للصيانة والاعتمادية وإدارة الأصول (IMRCE 6)",
+        "name_en": "IMRCE 6 – International Maintenance, Reliability and Physical Asset Management Conference and Exhibition",
+        "kind": "x",
+        "group": "g-food",
+        "type": "conf",
+        "dates": "17 – 19 أغسطس 2026",
+        "dates_en": "17 – 19 August 2026",
+        "date_status": "confirmed",
+        "venue": "فندق تريومف لاكشري، القاهرة الجديدة",
+        "venue_en": "Triumph Luxury Hotel, New Cairo",
+        "org": "RES Global",
+        "org_en": "RES Global",
+        "org_url": "https://imrce-egypt.com/",
+        "source_label": "الموقع الرسمي للمؤتمر – IMRCE",
+        "source_label_en": "Official website",
+        "source_url": "https://imrce-egypt.com/",
+        "last_verified": "2026-12-21",
+        "note": "دورة 2027: لم يتم تحديد الميعاد",
+        "about": "IMRCE 6 هو المؤتمر والمعرض الدولي السادس للصيانة والاعتمادية وإدارة الأصول الصناعية، وأُقيم في الفترة من 17 إلى 19 أغسطس 2026 بفندق تريومف لاكشري في القاهرة الجديدة، بتنظيم من شركة RES Global.\n\nالاعتمادية كلمة تبدو نظرية لكنها في المصنع مسألة أرقام مباشرة: كم ساعة تعمل الآلة قبل أن تتوقف، وكم يستغرق إصلاحها، وما تكلفة التوقف في كل ساعة. المؤتمر مخصص للمهندسين الذين يديرون هذه المعادلة يوميًا في المصانع ومحطات الطاقة ومصافي البترول ومحطات المياه.\n\nالبرنامج يتناول استراتيجيات الصيانة الوقائية والتنبؤية، أي إصلاح العطل قبل حدوثه بالاعتماد على قراءات الاهتزاز والحرارة وتحليل الزيوت، وإدارة الأصول على مدى عمر المعدة، وحساب المخاطر والتكلفة، والانتقال من الصيانة التي ترد على الأعطال إلى الصيانة المخططة. كما يشمل المعرض شركات تقدم حلول الصيانة وأجهزة المراقبة.\n\nالحضور من مديري الصيانة والمهندسين والفنيين في القطاع الصناعي. الدورة انتهت، والمواعيد والمكان منشوران على الموقع الرسمي.\n\nوالحضور في هذا النوع من المؤتمرات غالبًا فرق كاملة من المصنع نفسه: مدير الصيانة ومهندس التشغيل ومهندس الأصول، لأن القرار الذي يخرجون به لا ينفذه طرف واحد.",
+        "about_en": "IMRCE 6 is the sixth international maintenance, reliability and physical asset management conference and exhibition, held from 17 to 19 August 2026 at the Triumph Luxury Hotel in New Cairo and organised by RES Global.\n\nReliability sounds theoretical, but in a plant it is a matter of direct numbers: how many hours a machine runs before it stops, how long the repair takes, and what downtime costs per hour. The conference is aimed at the engineers who manage that equation daily in factories, power stations, refineries and water plants.\n\nThe programme covers preventive and predictive maintenance strategies, meaning repairing a fault before it happens using vibration and temperature readings and oil analysis, asset management across the life of equipment, risk and cost calculation, and moving from maintenance that reacts to failures to planned maintenance. The exhibition brings companies offering maintenance solutions and monitoring equipment.\n\nAttendees are maintenance managers, engineers and technicians from industry. The edition has ended, and the dates and venue are published on the official website.",
+        "tags": [
+          "مؤتمر"
+        ],
+        "tags_en": [
+          "Conference"
+        ],
+        "extra_facts": [
+          [
+            "الدورة",
+            "السادسة"
+          ],
+          [
+            "المواعيد",
+            "17 – 19 أغسطس 2026"
+          ],
+          [
+            "المكان",
+            "فندق تريومف لاكشري، القاهرة الجديدة"
+          ],
+          [
+            "المنظم",
+            "RES Global"
+          ],
+          [
+            "المتحدثون",
+            "أكثر من 35 متحدثًا دوليًا"
+          ],
+          [
+            "الجمهور المستهدف",
+            "مهندسو الصيانة والاعتمادية وإدارة الأصول في المصانع"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Edition",
+            "6th"
+          ],
+          [
+            "Dates",
+            "17 – 19 August 2026"
+          ],
+          [
+            "Venue",
+            "Triumph Luxury Hotel, New Cairo"
+          ],
+          [
+            "Organiser",
+            "RES Global"
+          ],
+          [
+            "Speakers",
+            "More than 35 international speakers"
+          ],
+          [
+            "Audience",
+            "Maintenance, reliability and asset management engineers in plants"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "الموقع الرسمي للمؤتمر – IMRCE",
+            "url": "https://imrce-egypt.com/",
+            "label_en": "Official source"
+          }
+        ]
       }
     ]
   }
