@@ -23612,6 +23612,494 @@
             "label_en": "Official source"
           }
         ]
+      },
+      {
+        "slug": "arab-water-conference-7-2026",
+        "name": "المؤتمر العربي السابع للمياه",
+        "name_en": "7th Arab Water Conference",
+        "kind": "x",
+        "group": "g-health",
+        "type": "conf",
+        "dates": "26 – 27 أكتوبر 2026",
+        "dates_en": "26 – 27 October 2026",
+        "date_status": "confirmed",
+        "venue": "لم يتم تحديد المكان",
+        "venue_en": "لم يتم تحديد المكان",
+        "org": "المجلس العربي للمياه – بالتوازي مع أسبوع القاهرة التاسع للمياه",
+        "org_en": "المجلس العربي للمياه – بالتوازي مع أسبوع القاهرة التاسع للمياه",
+        "org_url": "https://www.cairowaterweek.eg/awc-2026-ar/",
+        "source_label": "الموقع الرسمي – أسبوع القاهرة للمياه",
+        "source_label_en": "Official website",
+        "source_url": "https://www.cairowaterweek.eg/awc-2026-ar/",
+        "last_verified": "2026-12-21",
+        "note": "دورة 2027: لم يتم تحديد الميعاد",
+        "about": "المؤتمر العربي السابع للمياه عُقد في القاهرة يومي 26 و27 أكتوبر 2026، بالتوازي مع أسبوع القاهرة التاسع للمياه، تحت عنوان «المياه في المنطقة العربية: شراكات من أجل السلام والتنمية المستدامة».\n\nالعنوان يشير إلى قلب المشكلة: المنطقة العربية أفقر مناطق العالم في المياه العذبة، وحصة الفرد فيها تتقلص مع النمو السكاني، وأكثر من نصف الموارد المائية العابرة للحدود تأتي من خارج حدود الدول العربية. ومعنى ذلك أن أي حل تقني وحده لا يكفي، لأن الماء في كثير من الحالات يمر بحدود دول لا تتفق سياسيًا.\n\nالبرنامج يتناول إدارة الطلب وتقليل الفاقد في شبكات التوزيع، وتحلية مياه البحر وطاقتها وتكلفتها، وإعادة استخدام مياه الصرف المعالجة في الزراعة، وترشيد الاستهلاك في القطاع الزراعي الذي يستهلك الحصة الكبرى، والتعاون الإقليمي في الأحواض المشتركة، والتمويل والاستثمار في البنية التحتية للمياه.\n\nالحضور من وزراء المياه والمسؤولين الحكوميين والباحثين والمنظمات الدولية والقطاع الخاص. الدورة انتهت، والمواعيد منشورة على الموقع الرسمي لأسبوع القاهرة للمياه، الذي لم يذكر قاعة الانعقاد.",
+        "about_en": "The 7th Arab Water Conference was held in Cairo on 26 and 27 October 2026 in parallel with the 9th Cairo Water Week, under the title \"Water in the Arab region: partnerships for peace and sustainable development\".\n\nThe title points at the heart of the problem: the Arab region is the poorest in the world in fresh water, its per capita share is shrinking with population growth, and more than half of its transboundary water resources come from outside Arab borders. That means no technical fix is enough on its own, because water often crosses the borders of states that do not agree politically.\n\nThe programme covers demand management and cutting losses in distribution networks, seawater desalination with its energy and cost, reusing treated wastewater in agriculture, rationalising use in the agricultural sector that consumes the largest share, regional cooperation in shared basins, and finance and investment in water infrastructure.\n\nAttendees are water ministers, government officials, researchers, international organisations and the private sector. The edition has ended, and the dates are published on the official Cairo Water Week website, which does not name the hall.",
+        "tags": [
+          "مؤتمر"
+        ],
+        "tags_en": [
+          "Conference"
+        ],
+        "extra_facts": [
+          [
+            "الدورة",
+            "السابعة"
+          ],
+          [
+            "المواعيد",
+            "26 – 27 أكتوبر 2026"
+          ],
+          [
+            "المدينة",
+            "القاهرة"
+          ],
+          [
+            "التوقيت",
+            "يُعقد بالتوازي مع أسبوع القاهرة التاسع للمياه"
+          ],
+          [
+            "العنوان",
+            "المياه في المنطقة العربية: شراكات من أجل السلام والتنمية المستدامة"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Edition",
+            "7th"
+          ],
+          [
+            "Dates",
+            "26 – 27 October 2026"
+          ],
+          [
+            "City",
+            "Cairo"
+          ],
+          [
+            "Timing",
+            "Held in parallel with the 9th Cairo Water Week"
+          ],
+          [
+            "Title",
+            "Water in the Arab region: partnerships for peace and sustainable development"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "الموقع الرسمي – أسبوع القاهرة للمياه",
+            "url": "https://www.cairowaterweek.eg/awc-2026-ar/",
+            "label_en": "Official source"
+          }
+        ]
+      },
+      {
+        "slug": "arab-steel-summit-19-2026",
+        "name": "قمة الصلب العربي التاسعة عشرة والمعرض الدولي للحديد والصلب",
+        "name_en": "19th Arab Steel Summit and International Iron and Steel Exhibition",
+        "kind": "x",
+        "group": "g-health",
+        "type": "conf",
+        "dates": "3 – 4 نوفمبر 2026",
+        "dates_en": "3 – 4 November 2026",
+        "date_status": "confirmed",
+        "venue": "لم يتم تحديد المكان",
+        "venue_en": "لم يتم تحديد المكان",
+        "org": "الاتحاد العربي للحديد والصلب",
+        "org_en": "Arab Iron and Steel Union",
+        "org_url": "https://aisusteel.org/",
+        "source_label": "الموقع الرسمي للاتحاد العربي للحديد والصلب",
+        "source_label_en": "Official website",
+        "source_url": "https://aisusteel.org/ar/news/successful-conclusion-of-the-19th-arab-steel-summit-crowned-by-the-cairo-declaration/4164",
+        "last_verified": "2026-12-21",
+        "note": "دورة 2027: لم يتم تحديد الميعاد",
+        "about": "قمة الصلب العربي التاسعة عشرة عُقدت في القاهرة يومي 3 و4 نوفمبر 2026، بتنظيم من الاتحاد العربي للحديد والصلب، وأُختتمت بإصدار «إعلان القاهرة».\n\nصناعة الحديد والصلب في المنطقة العربية تواجه اليوم ضغوطًا من اتجاهين: طاقة إنتاجية عالمية تفوق الطلب، ومنافسة من منتجات مستوردة تُباع بأسعار أقل من تكلفة الإنتاج المحلي، ومن جهة أخرى التزامات خفض الانبعاثات التي تفرض على المصانع تحويل أفرانها وتقنياتها. القمة هي المكان الذي تتفق فيه المصانع العربية على موقف مشترك تجاه هذه الملفات.\n\nالبرنامج تناول الطاقات الإنتاجية الفعلية والمخططة في الدول العربية، وحماية الصناعة من الممارسات التجارية غير العادلة، وتقنيات إنتاج الصلب منخفض الكربون واستخدام الهيدروجين، وتوفير المواد الخام وفي مقدمتها خام الحديد والفحم، وتقلبات أسعار الطاقة، وفرص التصدير إلى أسواق أفريقيا وأوروبا في ظل الرسوم الجديدة.\n\nالحضور من رؤساء شركات الصلب العربية والخبراء الدوليين وممثلي الحكومات. الدورة انتهت، والمواعيد موثقة في خبر الاتحاد العربي للحديد والصلب، ولم يذكر الخبر فندق الانعقاد.\n\nومن مخرجات القمة أن المصانع العربية اتفقت على التنسيق في شراء المواد الخام وفي التفاوض مع موردي التكنولوجيا، وهو تنسيق يصعب تحقيقه على المستوى الثنائي بين دولة وأخرى.",
+        "about_en": "The 19th Arab Steel Summit was held in Cairo on 3 and 4 November 2026, organised by the Arab Iron and Steel Union, and closed with the issuance of the \"Cairo Declaration\".\n\nThe iron and steel industry in the Arab region faces pressure from two directions: global capacity that exceeds demand, and competition from imported products sold below the cost of local production, on one side, and emission reduction obligations forcing plants to convert their furnaces and technologies on the other. The summit is where Arab mills agree a common position on these files.\n\nThe programme addressed actual and planned production capacity in Arab countries, protecting the industry from unfair trade practices, low-carbon steel production technologies and the use of hydrogen, securing raw materials led by iron ore and coal, energy price volatility, and export opportunities to African and European markets under new tariffs.\n\nAttendees are heads of Arab steel companies, international experts and government representatives. The edition has ended, and the dates are documented in the Arab Iron and Steel Union's report, which does not name the conference hotel.",
+        "tags": [
+          "مؤتمر"
+        ],
+        "tags_en": [
+          "Conference"
+        ],
+        "extra_facts": [
+          [
+            "الدورة",
+            "التاسعة عشرة"
+          ],
+          [
+            "المواعيد",
+            "3 – 4 نوفمبر 2026"
+          ],
+          [
+            "المدينة",
+            "القاهرة"
+          ],
+          [
+            "المنظم",
+            "الاتحاد العربي للحديد والصلب"
+          ],
+          [
+            "المخرج",
+            "«إعلان القاهرة» في ختام القمة"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Edition",
+            "19th"
+          ],
+          [
+            "Dates",
+            "3 – 4 November 2026"
+          ],
+          [
+            "City",
+            "Cairo"
+          ],
+          [
+            "Organiser",
+            "Arab Iron and Steel Union"
+          ],
+          [
+            "Outcome",
+            "The Cairo Declaration issued at the close"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "الموقع الرسمي للاتحاد العربي للحديد والصلب",
+            "url": "https://aisusteel.org/ar/news/successful-conclusion-of-the-19th-arab-steel-summit-crowned-by-the-cairo-declaration/4164",
+            "label_en": "Official source"
+          }
+        ]
+      },
+      {
+        "slug": "aea-2026",
+        "name": "المؤتمر الدولي السنوي الثاني لأكاديمية العين العربية (AEA 2026)",
+        "name_en": "Second Annual International Conference of the Arab Eye Academy (AEA 2026)",
+        "kind": "x",
+        "group": "g-health",
+        "type": "conf",
+        "dates": "9 – 11 ديسمبر 2026",
+        "dates_en": "9 – 11 December 2026",
+        "date_status": "confirmed",
+        "venue": "مكتبة الإسكندرية، الإسكندرية",
+        "venue_en": "Bibliotheca Alexandrina, Alexandria",
+        "org": "أكاديمية العين العربية",
+        "org_en": "Arab Eye Academy",
+        "org_url": "https://aea-conference.com/",
+        "source_label": "الموقع الرسمي للمؤتمر – Arab Eye Academy",
+        "source_label_en": "Official website",
+        "source_url": "https://aea-conference.com/",
+        "last_verified": "2026-12-21",
+        "note": "دورة 2027: لم يتم تحديد الميعاد",
+        "about": "المؤتمر الدولي السنوي الثاني لأكاديمية العين العربية أُقيم في مكتبة الإسكندرية من 9 إلى 11 ديسمبر 2026، وهي الدورة الثانية بعد المؤتمر الأول الذي أطلقت به الأكاديمية عملها.\n\nأكاديمية العين العربية تجمع أطباء العيون من الدول العربية في إطار واحد، وهو أمر له معنى عملي في تخصص يعتمد على تبادل الحالات والخبرة الجراحية: طبيب في بلد صغير قد لا يرى من الحالات النادرة ما يراه غيره، والمؤتمر يقرّب هذه المسافة.\n\nالبرنامج يتناول مستجدات طب وجراحة العيون: جراحة الشبكية والجسم الزجاجي، وزراعة القرنية والقرنية الصناعية، والمياه البيضاء وتقنيات الفيمتو، والمياه الزرقاء والجراحات الدقيقة لها، وجراحة تجميل العين ومحجرها، وأمراض العيون الوراثية، وطرق الفحص والتصوير الحديثة، إلى جانب جلسات لحالات معقدة يناقشها الحضور مع أصحابها.\n\nالحضور من أطباء وجراحي العيون والباحثين وطلاب التخصص. الدورة انتهت، والمواعيد والمكان منشوران على الموقع الرسمي للمؤتمر.\n\nواختيار مكتبة الإسكندرية مكانًا للانعقاد يضيف بعدًا للحدث، فالمكتبة نفسها صارت مقرًا لعدد من المؤتمرات العلمية الكبرى في المدينة، وأصبح لها تقليد في استضافة هذا النوع من اللقاءات.",
+        "about_en": "The second annual international conference of the Arab Eye Academy was held at the Bibliotheca Alexandrina from 9 to 11 December 2026, its second edition after the inaugural meeting with which the academy launched.\n\nThe Arab Eye Academy brings ophthalmologists from Arab countries into one framework, which has practical meaning in a specialty built on exchanging cases and surgical experience: a doctor in a small country may not see the rare cases another does, and the conference narrows that distance.\n\nThe programme covers advances in ophthalmology and eye surgery: retinal and vitreous surgery, corneal transplantation and artificial cornea, cataract and femtosecond techniques, glaucoma and its micro-surgery, oculoplastic surgery of the eye and orbit, hereditary eye disease, and modern examination and imaging methods, alongside sessions on complex cases discussed with the doctors who treated them.\n\nAttendees are ophthalmologists, eye surgeons, researchers and trainees. The edition has ended, and the dates and venue are published on the official conference website.",
+        "tags": [
+          "مؤتمر"
+        ],
+        "tags_en": [
+          "Conference"
+        ],
+        "extra_facts": [
+          [
+            "الدورة",
+            "الثانية"
+          ],
+          [
+            "المواعيد",
+            "9 – 11 ديسمبر 2026"
+          ],
+          [
+            "المكان",
+            "مكتبة الإسكندرية، الإسكندرية"
+          ],
+          [
+            "المنظم",
+            "أكاديمية العين العربية"
+          ],
+          [
+            "المشاركة",
+            "أطباء عيون وباحثون من الدول العربية وخارجها"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Edition",
+            "2nd"
+          ],
+          [
+            "Dates",
+            "9 – 11 December 2026"
+          ],
+          [
+            "Venue",
+            "Bibliotheca Alexandrina, Alexandria"
+          ],
+          [
+            "Organiser",
+            "Arab Eye Academy"
+          ],
+          [
+            "Participation",
+            "Ophthalmologists and researchers from Arab countries and beyond"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "الموقع الرسمي للمؤتمر – Arab Eye Academy",
+            "url": "https://aea-conference.com/",
+            "label_en": "Official source"
+          }
+        ]
+      },
+      {
+        "slug": "sohag-ent-7-2026",
+        "name": "المؤتمر السابع لقسم الأنف والأذن والحنجرة – كلية الطب، جامعة سوهاج",
+        "name_en": "7th Conference of the ENT Department, Faculty of Medicine, Sohag University",
+        "kind": "x",
+        "group": "g-health",
+        "type": "conf",
+        "dates": "9 – 14 نوفمبر 2026",
+        "dates_en": "9 – 14 November 2026",
+        "date_status": "confirmed",
+        "venue": "لم يتم تحديد المكان",
+        "venue_en": "لم يتم تحديد المكان",
+        "org": "قسم الأنف والأذن والحنجرة – كلية الطب، جامعة سوهاج",
+        "org_en": "ENT Department, Faculty of Medicine, Sohag University",
+        "org_url": "https://med.sohag-univ.edu.eg/",
+        "source_label": "خبر رسمي – كلية الطب جامعة سوهاج",
+        "source_label_en": "Official website",
+        "source_url": "https://med.sohag-univ.edu.eg/main/%D8%A7%D9%84%D9%85%D8%A4%D8%AA%D9%85%D8%B1-%D8%A7%D9%84%D8%B3%D8%A7%D8%A8%D8%B9-%D9%84%D9%82%D8%B3%D9%85-%D8%A7%D9%84%D8%A3%D9%86%D9%81-%D9%88%D8%A7%D9%84%D8%A3%D8%B0%D9%86-%D9%88%D8%A7%D9%84%D8%AD/",
+        "last_verified": "2026-12-21",
+        "note": "دورة 2027: لم يتم تحديد الميعاد",
+        "about": "المؤتمر السابع لقسم الأنف والأذن والحنجرة بكلية الطب جامعة سوهاج امتد ستة أيام من 9 إلى 14 نوفمبر 2026، وأُقيم ضمن أنشطة قطاع خدمة المجتمع وتنمية البيئة بالكلية، وتحت رعاية رئيس الجمهورية.\n\nطول مدة المؤتمر غير معتاد في مؤتمرات التخصصات الطبية، وهو مقصود: ستة أيام تسمح بجمع الجلسات العلمية مع عمل ميداني، وهو ما يناسب تخصص الأنف والأذن والحنجرة تحديدًا، لأن كثيرًا من أمراضه شائعة في المجتمع ولا تصل إلى المستشفيات الجامعية إلا في مرحلة متأخرة.\n\nالبرنامج يتناول التهابات الأذن الوسطى ومضاعفاتها عند الأطفال، وفقدان السمع وزراعة القوقعة، والطنين ودوار الأذن، والجيوب الأنفية وجراحاتها بالمنظار، وانحراف الوتيرة وتضخم اللحمية عند الأطفال، وأورام الرأس والرقبة، وبحة الصوت ومشكلات الحبال الصوتية، إضافة إلى جلسات عن التأهيل السمعي.\n\nالحضور من أطباء الأنف والأذن والحنجرة بالجامعة والمستشفيات وطلاب الدراسات العليا. الدورة انتهت، والمواعيد موثقة في الخبر الرسمي على موقع الكلية، وهو لا يذكر مكان الانعقاد.\n\nومن التفاصيل التي تستحق الذكر أن المؤتمر يأتي ضمن قطاع خدمة المجتمع وليس البحث العلمي فقط، وهذا اختيار يعكس واقعًا في الصعيد: كثير من حالات ضعف السمع والتهابات الأذن المزمنة تصل متأخرة، والكشف المبكر فيها يوفر على المريض سنوات من العلاج.",
+        "about_en": "The 7th conference of the ENT department at Sohag University's Faculty of Medicine ran six days from 9 to 14 November 2026, held within the faculty's community service and environmental development activities and under the patronage of the President of the Republic.\n\nThe length is unusual for medical specialty conferences and deliberate: six days allow scientific sessions to sit alongside field work, which suits ENT in particular, since many of its conditions are common in the community and reach university hospitals only late.\n\nThe programme covers middle ear infection and its complications in children, hearing loss and cochlear implantation, tinnitus and vertigo, the sinuses and endoscopic sinus surgery, deviated septum and enlarged adenoids in children, head and neck tumours, voice hoarseness and vocal cord problems, plus sessions on hearing rehabilitation.\n\nAttendees are ENT doctors from the university and hospitals and postgraduate students. The edition has ended, and the dates are documented in the official report on the faculty website, which does not name the venue.",
+        "tags": [
+          "مؤتمر"
+        ],
+        "tags_en": [
+          "Conference"
+        ],
+        "extra_facts": [
+          [
+            "الدورة",
+            "السابعة"
+          ],
+          [
+            "المواعيد",
+            "9 – 14 نوفمبر 2026"
+          ],
+          [
+            "المدة",
+            "ستة أيام"
+          ],
+          [
+            "المدينة",
+            "سوهاج"
+          ],
+          [
+            "المنظم",
+            "قسم الأنف والأذن والحنجرة بكلية الطب – جامعة سوهاج"
+          ],
+          [
+            "الرعاية",
+            "تحت رعاية رئيس الجمهورية"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Edition",
+            "7th"
+          ],
+          [
+            "Dates",
+            "9 – 14 November 2026"
+          ],
+          [
+            "Duration",
+            "Six days"
+          ],
+          [
+            "City",
+            "Sohag"
+          ],
+          [
+            "Organiser",
+            "ENT Department, Faculty of Medicine, Sohag University"
+          ],
+          [
+            "Patronage",
+            "Under the patronage of the President of the Republic"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "خبر رسمي – كلية الطب جامعة سوهاج",
+            "url": "https://med.sohag-univ.edu.eg/main/%D8%A7%D9%84%D9%85%D8%A4%D8%AA%D9%85%D8%B1-%D8%A7%D9%84%D8%B3%D8%A7%D8%A8%D8%B9-%D9%84%D9%82%D8%B3%D9%85-%D8%A7%D9%84%D8%A3%D9%86%D9%81-%D9%88%D8%A7%D9%84%D8%A3%D8%B0%D9%86-%D9%88%D8%A7%D9%84%D8%AD/",
+            "label_en": "Official source"
+          }
+        ]
+      },
+      {
+        "slug": "emf-mortgage-conference-2026",
+        "name": "المؤتمر السنوي الأول للاتحاد المصري للتمويل العقاري",
+        "name_en": "First Annual Conference of the Egyptian Mortgage Finance Federation",
+        "kind": "x",
+        "group": "g-build",
+        "type": "conf",
+        "dates": "30 نوفمبر 2026",
+        "dates_en": "30 November 2026",
+        "date_status": "confirmed",
+        "venue": "لم يتم تحديد المكان",
+        "venue_en": "لم يتم تحديد المكان",
+        "org": "الاتحاد المصري للتمويل العقاري – برعاية مجلس الوزراء",
+        "org_en": "الاتحاد المصري للتمويل العقاري – برعاية مجلس الوزراء",
+        "org_url": "https://fra.gov.eg/",
+        "source_label": "خبر رسمي – الهيئة العامة للرقابة المالية",
+        "source_label_en": "Official website",
+        "source_url": "https://fra.gov.eg/fra_news/%D8%A8%D8%B1%D8%B9%D8%A7%D9%8A%D8%A9-%D8%AF%D9%88%D9%84%D8%A9-%D8%B1%D8%A6%D9%8A%D8%B3-%D8%A7%D9%84%D9%88%D8%B2%D8%B1%D8%A7%D8%A1-%D8%AF-%D8%A5%D8%B3%D9%84%D8%A7%D9%85-%D8%B9%D8%B2%D8%A7%D9%85/",
+        "last_verified": "2026-12-21",
+        "note": "دورة 2027: لم يتم تحديد الميعاد",
+        "about": "المؤتمر السنوي الأول للاتحاد المصري للتمويل العقاري عُقد في القاهرة يوم 30 نوفمبر 2026، برعاية دولة رئيس الوزراء، وافتتحه الدكتور إسلام عزام رئيس الهيئة العامة للرقابة المالية.\n\nالتمويل العقاري هو القناة التي يحصل بها المواطن على قرض لشراء مسكن، وهو في مصر ملف يتقاطع فيه أكثر من طرف: البنوك التي تمنح التمويل، وشركات التمويل العقاري، والمطورون الذين يبيعون الوحدات، والهيئة العامة للرقابة المالية التي تضع القواعد وتراقب الالتزام بها، وصندوق دعم وضمان التمويل العقاري الذي يغطي مخاطر الشرائح محدودة الدخل.\n\nالمؤتمر في دورته الأولى يهدف إلى جمع هذه الأطراف في مكان واحد لمناقشة ما يعوق توسع النشاط: ارتفاع تكلفة التمويل مع أسعار الفائدة، وطول إجراءات التسجيل والشهر العقاري، وضعف معرفة المواطن بالمنتجات المتاحة وثقته فيها، ومحدودية الشرائح التي تستطيع الاقتراض في ظل أسعار الوحدات الحالية.\n\nالحضور من مسؤولي البنوك وشركات التمويل العقاري والمطورين والجهات الرقابية. الدورة انتهت، والموعد موثق في الخبر الرسمي على موقع الهيئة العامة للرقابة المالية، وهو لا يذكر قاعة الانعقاد.",
+        "about_en": "The first annual conference of the Egyptian Mortgage Finance Federation was held in Cairo on 30 November 2026 under the patronage of the Prime Minister and opened by Dr. Islam Azzam, Chairman of the Financial Regulatory Authority.\n\nMortgage finance is the channel through which a citizen obtains a loan to buy a home, and in Egypt it brings several parties together: the banks providing finance, the mortgage finance companies, the developers selling units, the Financial Regulatory Authority setting and supervising the rules, and the mortgage finance guarantee and support fund covering the risk of lower-income groups.\n\nIn its first edition, the conference aims to bring these parties into one place to discuss what holds the activity back: the high cost of finance at current interest rates, the length of registration and notarisation procedures, weak public knowledge of the available products and confidence in them, and the limited share of households able to borrow at present unit prices.\n\nAttendees are bank officials, mortgage finance companies, developers and regulators. The edition has ended, and the date is documented in the official report on the Financial Regulatory Authority's website, which does not name the hall.",
+        "tags": [
+          "مؤتمر"
+        ],
+        "tags_en": [
+          "Conference"
+        ],
+        "extra_facts": [
+          [
+            "الدورة",
+            "الأولى"
+          ],
+          [
+            "الموعد",
+            "30 نوفمبر 2026"
+          ],
+          [
+            "المدينة",
+            "القاهرة"
+          ],
+          [
+            "الرعاية",
+            "برعاية دولة رئيس الوزراء"
+          ],
+          [
+            "الافتتاح",
+            "د. إسلام عزام – رئيس الهيئة العامة للرقابة المالية"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Edition",
+            "First"
+          ],
+          [
+            "Date",
+            "30 November 2026"
+          ],
+          [
+            "City",
+            "Cairo"
+          ],
+          [
+            "Patronage",
+            "Under the patronage of the Prime Minister"
+          ],
+          [
+            "Opening",
+            "Dr. Islam Azzam, Chairman of the Financial Regulatory Authority"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "خبر رسمي – الهيئة العامة للرقابة المالية",
+            "url": "https://fra.gov.eg/fra_news/%D8%A8%D8%B1%D8%B9%D8%A7%D9%8A%D8%A9-%D8%AF%D9%88%D9%84%D8%A9-%D8%B1%D8%A6%D9%8A%D8%B3-%D8%A7%D9%84%D9%88%D8%B2%D8%B1%D8%A7%D8%A1-%D8%AF-%D8%A5%D8%B3%D9%84%D8%A7%D9%85-%D8%B9%D8%B2%D8%A7%D9%85/",
+            "label_en": "Official source"
+          }
+        ]
+      },
+      {
+        "slug": "luxor-african-film-festival-2026",
+        "name": "مهرجان الأقصر للسينما الإفريقية – الدورة الخامسة عشرة",
+        "name_en": "Luxor African Film Festival – 15th Edition",
+        "kind": "x",
+        "group": "g-food",
+        "type": "festival",
+        "dates": "29 مارس – 4 أبريل 2026",
+        "dates_en": "29 March – 4 April 2026",
+        "date_status": "confirmed",
+        "venue": "الأقصر",
+        "venue_en": "Luxor",
+        "org": "مهرجان الأقصر للسينما الإفريقية",
+        "org_en": "مهرجان الأقصر للسينما الإفريقية",
+        "org_url": "https://www.luxorafricanfilmfestival.com/ar",
+        "source_label": "الموقع الرسمي للمهرجان – Luxor African Film Festival",
+        "source_label_en": "Official website",
+        "source_url": "https://www.luxorafricanfilmfestival.com/ar",
+        "last_verified": "2026-12-21",
+        "note": "",
+        "about": "مهرجان الأقصر للسينما الإفريقية أقام دورته الخامسة عشرة من 29 مارس إلى 4 أبريل 2026 في مدينة الأقصر، وهو المهرجان الذي تأسس ليكون نافذة مصر على سينما القارة التي تنتمي إليها.\n\nفكرة المهرجان تقوم على أن السينما الإفريقية تُعرف في العالم بأقل مما تستحق، وأن كثيرًا من أفلامها لا تجد طريقًا إلى العرض خارج مهرجانات أوروبية قليلة. ولذلك يخصص برنامجه لأفلام من دول القارة، ومنها ما يُعرض لأول مرة خارج بلد إنتاجه، إلى جانب مسابقات للأفلام الطويلة والقصيرة والوثائقية، وقسم خاص بأفلام الجنوب.\n\nوللمهرجان جانب غير سينمائي مقصود: ورش تدريب للشباب من مصر والدول الإفريقية في التصوير والمونتاج والإنتاج، وندوات عن التوزيع والتمويل، وبرامج تُعقد في قرى الأقصر ومراكزها لنقل العروض خارج القاعات التقليدية. ويعتمد في جزء من تمويله على التعاون مع جهات إفريقية ودولية.\n\nالحضور من صناع الأفلام الأفارقة والنقاد والجمهور المحلي. الدورة انتهت، والمواعيد منشورة على الموقع الرسمي للمهرجان.\n\nواختيار الأقصر مكانًا ليس اعتبارًا سياحيًا فقط، فالمهرجان يعرض أفلامًا في قاعات المدينة وفي مواقع أخرى، ويحرص على حضور طلاب المدارس والجامعات، وهي تفاصيل تجعل الجمهور المحلي شريكًا في الحدث لا متفرجًا عليه.",
+        "about_en": "The Luxor African Film Festival held its 15th edition from 29 March to 4 April 2026 in Luxor, a festival founded to be Egypt's window on the cinema of the continent it belongs to.\n\nThe idea rests on the fact that African cinema is known worldwide for less than it deserves and that many of its films find no route to screening outside a few European festivals. Its programme is therefore devoted to films from the continent's countries, some shown for the first time outside their country of production, alongside competitions for feature, short and documentary films and a section devoted to cinema of the South.\n\nThe festival has a deliberate non-cinema side: training workshops for young people from Egypt and African countries in cinematography, editing and production, seminars on distribution and finance, and programmes held in Luxor's villages and centres to take screenings outside conventional halls. Part of its funding comes from cooperation with African and international bodies.\n\nAttendees are African filmmakers, critics and local audiences. The edition has ended, and the dates are published on the festival's official website.",
+        "tags": [
+          "معرض تجاري"
+        ],
+        "tags_en": [
+          "Trade Exhibition"
+        ],
+        "extra_facts": [
+          [
+            "الدورة",
+            "الخامسة عشرة"
+          ],
+          [
+            "المواعيد",
+            "29 مارس – 4 أبريل 2026"
+          ],
+          [
+            "المكان",
+            "الأقصر"
+          ],
+          [
+            "المدة",
+            "سبعة أيام"
+          ],
+          [
+            "الهوية",
+            "السينما الإفريقية"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Edition",
+            "15th"
+          ],
+          [
+            "Dates",
+            "29 March – 4 April 2026"
+          ],
+          [
+            "Venue",
+            "Luxor"
+          ],
+          [
+            "Duration",
+            "Seven days"
+          ],
+          [
+            "Identity",
+            "African cinema"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "الموقع الرسمي للمهرجان – Luxor African Film Festival",
+            "url": "https://www.luxorafricanfilmfestival.com/ar",
+            "label_en": "Official source"
+          }
+        ]
       }
     ]
   }
