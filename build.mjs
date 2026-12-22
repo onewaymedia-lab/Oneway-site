@@ -1210,12 +1210,12 @@ ${menuJs}
     const tp = `/tags/${encodeURIComponent(tslug(tg))}/`;
     const tagBody = `<p class="ow-crumb"><a href="${url('/')}" title="${s.home}">${s.home}</a> / <a href="${url('/articles/')}" title="${s.articles}">${s.articles}</a></p><h1>${s.tagged}: ${esc(tg)}</h1><div class="ow-grid ow-g${Math.min(list.length, 3)}">${list.map(artCard).join('')}</div><p><a class="ow-link" href="${url('/articles/')}">${s.allArticles}</a></p>`;
     const tagSb = sideBar ? sideBar(tp, { articles: false }) : '';
-    w(`tags/${tslug(tg)}/index.html`, head2({ ttl: `${s.tagged}: ${tg} | ${s.brand}`, dsc: tagDsc(tg, list.length), p: tp, ldList: [crumbs([[s.home, '/'], [s.articles, '/articles/'], [tg, tp]])] }) + shell(tagSb ? `<div class="sb-grid"><div class="ev-main">${tagBody}</div>${tagSb}</div>` : tagBody, tp, tagSb ? 'ow-wide' : ''));
+    w(`tags/${tslug(tg)}/index.html`, head2({ ttl: `${s.tagged}: ${tg} | ${s.brand}`, dsc: tagDsc(tg, list.length), p: tp, noindex: true, ldList: [crumbs([[s.home, '/'], [s.articles, '/articles/'], [tg, tp]])] }) + shell(tagSb ? `<div class="sb-grid"><div class="ev-main">${tagBody}</div>${tagSb}</div>` : tagBody, tp, tagSb ? 'ow-wide' : ''));
   }
 
   for (const p of PATHS[lang]) {
     const last = p.startsWith('/articles/') && p !== '/articles/' ? (((articles.find((a) => `/articles/${a.slug}/` === p) || {}).updated) || artDate(articles.find((a) => `/articles/${a.slug}/` === p) || {}) || today) : today;
-    sitemapEntries.push({ p, lang, last });
+    if (!/^\/tags\//.test(p)) sitemapEntries.push({ p, lang, last });
   }
 }
 
