@@ -1069,9 +1069,9 @@
         "date_status": "confirmed",
         "venue": "مركز مصر للمعارض الدولية (EIEC)، القاهرة الجديدة",
         "org": "ICEC",
-        "source_label": "الموقع الرسمي",
+        "source_label": "الموقع الرسمي للمعرض ومصادر ثانوية",
         "source_url": "https://thedesign-show.com",
-        "last_verified": "2026-12-11",
+        "last_verified": "2026-12-22",
         "note": "",
         "about": "معرض التصميم والأثاث والتشطيبات في مصر، وبيعرض جوّاه بروفايل متخصص في حلول بيئة العمل (Workspace Solutions) بيغطي الأثاث المكتبي والديكورات الداخلية والإضاءة الذكية وتقنيات المكاتب وحلول الصوت والصورة والاجتماعات. الموقع الرسمي بيوصفه كمنصة لعرض مواد التشطيب وحلول التصميم وربط المصنعين بالمشترين، وبيجمع المطورين والمهندسين والمعماريين والمقاولين وصناع القرار.",
         "image": "",
@@ -1079,7 +1079,7 @@
         "dates_en": "10 – 12 June 2027",
         "venue_en": "Egypt International Exhibition Center (EIEC), New Cairo",
         "org_en": "ICEC",
-        "source_label_en": "Official website",
+        "source_label_en": "Official exhibition website and secondary sources",
         "tags": [
           "معرض تجاري"
         ],
@@ -1087,7 +1087,42 @@
           "Trade Exhibition"
         ],
         "about_en": "Egypt's exhibition for design, furniture and finishing, which includes a specialised Workspace Solutions profile covering office furniture, workplace interiors, smart lighting, office technology and audio-visual and conferencing solutions. The official website describes it as a platform to showcase finishing materials and design solutions and to connect manufacturers with buyers, bringing together developers, architects, engineers, contractors and decision makers.",
-        "org_url": "https://www.icec-events.com/"
+        "org_url": "https://www.icec-events.com/",
+        "extra_facts": [
+          [
+            "الدورة",
+            "الثانية عشرة"
+          ],
+          [
+            "القطاعات",
+            "أربعة قطاعات متخصصة (منها حلول تصميم الفنادق)"
+          ],
+          [
+            "الجمهور",
+            "مصنعون وموردون ومعماريون ومصممون ومطورون واستشاريون"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Edition",
+            "12th"
+          ],
+          [
+            "Profiles",
+            "Four dedicated industry profiles, including hotel design solutions"
+          ],
+          [
+            "Audience",
+            "Manufacturers, suppliers, architects, interior designers, developers and consultants"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "تقرير عن الدورة الثانية عشرة",
+            "url": "https://www.propertynewsint.com/news/the-design-show-2027-returns-to-new-cairo-with-four-industry-profiles",
+            "label_en": "Report on the 12th edition"
+          }
+        ]
       },
       {
         "slug": "cityscape-egypt",
@@ -1100,9 +1135,9 @@
         "date_status": "confirmed",
         "venue": "",
         "org": "Informa",
-        "source_label": "موقع المنظم",
+        "source_label": "الموقع الرسمي للمعرض ومصادر ثانوية",
         "source_url": "https://cityscape-events.com",
-        "last_verified": "2026-11-30",
+        "last_verified": "2026-12-22",
         "note": "تاريخ غير مؤكد من المنظم",
         "about": "معرض عقاري من سلسلة Cityscape، اللي بتتقام في السعودية ومصر وقطر وغيرها. معلوماتنا عن نسخة مصر 2027 محدودة، ولسه موعدها بيتأكد.",
         "image": "",
@@ -1110,7 +1145,7 @@
         "dates_en": "29 September – 2 October 2027 (according to bayut.eg); the organizer's website only says September 2027",
         "venue_en": "",
         "org_en": "Informa",
-        "source_label_en": "Organizer website",
+        "source_label_en": "Official exhibition website and secondary sources",
         "tags": [
           "معرض تجاري"
         ],
@@ -1118,7 +1153,42 @@
           "Trade Exhibition"
         ],
         "about_en": "A real estate exhibition from the Cityscape series, which is held in Saudi Arabia, Egypt, Qatar and elsewhere. Our information about the 2027 Egypt edition is limited, and its date is still being confirmed.",
-        "org_url": "https://www.informamarkets.com/"
+        "org_url": "https://www.informamarkets.com/",
+        "extra_facts": [
+          [
+            "الدورة",
+            "السادسة عشرة"
+          ],
+          [
+            "الحجم",
+            "أكبر معرض عقاري في مصر بحسب الموقع الرسمي"
+          ],
+          [
+            "فعاليات مصاحبة",
+            "مؤتمر عقاري ومسابقة PropTech للشركات الناشئة"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Edition",
+            "16th"
+          ],
+          [
+            "Scale",
+            "Egypt's largest real estate exhibition, per the official site"
+          ],
+          [
+            "Co-located",
+            "Real estate conference and a PropTech startup competition"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "صفحة المعرض على Egypt Business",
+            "url": "https://www.egypt-business.com/event/details/cityscape",
+            "label_en": "Show page on Egypt Business"
+          }
+        ]
       },
       {
         "slug": "idex-egypt",
@@ -1161,9 +1231,9 @@
         "date_status": "confirmed",
         "venue": "مركز المنارة الدولي للمؤتمرات ومركز مصر للمعارض الدولية (EIEC)، القاهرة الجديدة",
         "org": "هيئة الشراء الموحد (UPA) بالشراكة مع Informa",
-        "source_label": "الموقع الرسمي للمعرض – Africa Health ExCon",
+        "source_label": "الموقع الرسمي للمعرض ومصادر ثانوية",
         "source_url": "https://www.africahealthexcon.com/",
-        "last_verified": "2026-12-21",
+        "last_verified": "2026-12-22",
         "note": "موقع worldhealthexpo.com يذكر 22 – 27 يونيو، يتراجع قبل النشر",
         "about": "معرض ومؤتمر للرعاية الصحية في أفريقيا. دورة 2027 هي السادسة، وبينظمها هيئة الشراء الموحد بالشراكة مع Informa.",
         "image": "",
@@ -1171,7 +1241,7 @@
         "dates_en": "21 – 24 June 2027",
         "venue_en": "Al Manara International Conference Center and Egypt International Exhibition Center (EIEC), New Cairo",
         "org_en": "Unified Procurement Authority (UPA) in partnership with Informa",
-        "source_label_en": "Official exhibition website",
+        "source_label_en": "Official exhibition website and secondary sources",
         "tags": [
           "معرض تجاري",
           "مؤتمر"
@@ -1181,7 +1251,42 @@
           "Conference"
         ],
         "about_en": "A healthcare exhibition and conference in Africa. The 2027 edition is the sixth, organized by the Unified Procurement Authority in partnership with Informa.",
-        "org_url": "https://upa.gov.eg/"
+        "org_url": "https://upa.gov.eg/",
+        "extra_facts": [
+          [
+            "الدورة",
+            "السادسة"
+          ],
+          [
+            "نسخة 2023 (الثانية)",
+            "39,964 متخصصًا من 113 دولة"
+          ],
+          [
+            "الرعاية",
+            "تحت رعاية رئاسة الجمهورية"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Edition",
+            "6th"
+          ],
+          [
+            "2023 edition (2nd)",
+            "39,964 healthcare and trade professionals from 113 countries"
+          ],
+          [
+            "Patronage",
+            "Held under the patronage of the Egyptian presidency"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "صفحة نسخ المعرض السابقة",
+            "url": "https://www.africahealthexcon.com/",
+            "label_en": "Official page on previous editions"
+          }
+        ]
       },
       {
         "slug": "edex",
@@ -1194,9 +1299,9 @@
         "date_status": "confirmed",
         "venue": "مركز مصر للمعارض الدولية (EIEC)، القاهرة الجديدة",
         "org": "هيئة التسليح بوزارة الدفاع (Egyptian Armament Authority)",
-        "source_label": "الموقع الرسمي",
+        "source_label": "الموقع الرسمي للمعرض ومصادر ثانوية",
         "source_url": "https://egyptdefenceexpo.com",
-        "last_verified": "2026-11-30",
+        "last_verified": "2026-12-22",
         "note": "",
         "about": "معرض الدفاع الأول في مصر لقوات البر والبحر والجو، ودورة 2027 هي الخامسة. الموقع بيقول إنه يغطي أفريقيا والشرق الأوسط ويعرض أحدث التقنيات والمعدات.",
         "image": "",
@@ -1204,14 +1309,57 @@
         "dates_en": "6 – 9 December 2027",
         "venue_en": "Egypt International Exhibition Center (EIEC), New Cairo",
         "org_en": "Egyptian Armament Authority, Ministry of Defence",
-        "source_label_en": "Official website",
+        "source_label_en": "Official exhibition website and secondary sources",
         "tags": [
           "معرض تجاري"
         ],
         "tags_en": [
           "Trade Exhibition"
         ],
-        "about_en": "Egypt's leading defense exhibition for land, sea and air forces. The 2027 edition is the fifth. The website says it covers Africa and the Middle East and shows the latest technologies and equipment."
+        "about_en": "Egypt's leading defense exhibition for land, sea and air forces. The 2027 edition is the fifth. The website says it covers Africa and the Middle East and shows the latest technologies and equipment.",
+        "extra_facts": [
+          [
+            "الدورة",
+            "الخامسة"
+          ],
+          [
+            "العارضون",
+            "أكثر من 450 شركة دفاعية وأمنية"
+          ],
+          [
+            "الزوار",
+            "نحو 40,000 زائر عسكري وصناعي"
+          ],
+          [
+            "برنامج الوفود",
+            "برنامج وفود عسكرية دولية برعاية كاملة"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Edition",
+            "5th"
+          ],
+          [
+            "Exhibitors",
+            "450+ defence and security companies"
+          ],
+          [
+            "Attendance",
+            "About 40,000 military and industry visitors"
+          ],
+          [
+            "Delegations",
+            "Fully hosted international military VIP delegation programme"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "صفحة EDEX 2027 على الموقع الرسمي",
+            "url": "https://www.egyptdefenceexpo.com/what-is-edex",
+            "label_en": "EDEX 2027 official facts page"
+          }
+        ]
       },
       {
         "slug": "hvac-r-egypt",
@@ -1224,9 +1372,9 @@
         "date_status": "confirmed",
         "venue": "مركز مصر للمعارض الدولية (EIEC)، القاهرة الجديدة",
         "org": "Cairo Expo",
-        "source_label": "الموقع الرسمي",
+        "source_label": "الموقع الرسمي للمعرض ومصادر ثانوية",
         "source_url": "https://cairoexpo.net",
-        "last_verified": "2026-11-30",
+        "last_verified": "2026-12-22",
         "note": "",
         "about": "معرض للتكييف والتبريد ينظمه Cairo Expo، شركة تنظيم معارض مصرية. معلوماتنا عن محتواه محدودة حاليًا.",
         "image": "",
@@ -1234,7 +1382,7 @@
         "dates_en": "24 – 26 May 2027",
         "venue_en": "Egypt International Exhibition Center (EIEC), New Cairo",
         "org_en": "Cairo Expo",
-        "source_label_en": "Official website",
+        "source_label_en": "Official exhibition website and secondary sources",
         "tags": [
           "معرض تجاري"
         ],
@@ -1242,7 +1390,42 @@
           "Trade Exhibition"
         ],
         "about_en": "An air conditioning and refrigeration exhibition organized by Cairo Expo, an Egyptian exhibition organizing company. Our information about its content is limited for now.",
-        "org_url": "https://www.cairoexpo.net/"
+        "org_url": "https://www.cairoexpo.net/",
+        "extra_facts": [
+          [
+            "الدورة",
+            "الحادية عشرة"
+          ],
+          [
+            "الشراكة",
+            "بالتعاون مع فرع ASHRAE القاهرة"
+          ],
+          [
+            "النطاق",
+            "المعرض المتخصص الوحيد للتكييف والتبريد في مصر"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Edition",
+            "11th"
+          ],
+          [
+            "Partnership",
+            "In cooperation with ASHRAE Cairo"
+          ],
+          [
+            "Scope",
+            "Egypt's only dedicated HVAC-R exhibition"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "صفحة المعرض على Cairo Expo",
+            "url": "https://cairoexpo.net/exhibitions/hvac-r-egypt-expo/",
+            "label_en": "Show page on Cairo Expo"
+          }
+        ]
       },
       {
         "slug": "afroplast",
