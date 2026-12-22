@@ -4014,9 +4014,9 @@
         "date_status": "confirmed",
         "venue": "قاعات الزعابيل، مركز دبي التجاري العالمي (DWTC)، دبي، الإمارات",
         "org": "DXB Live",
-        "source_label": "الموقع الرسمي للمعرض",
+        "source_label": "الموقع الرسمي للمعرض ومصادر ثانوية",
         "source_url": "https://dubai.worldofcoffee.org/",
-        "last_verified": "2026-12-04",
+        "last_verified": "2026-12-22",
         "note": "",
         "about": "معرض القهوة، وفيه قرية للمنتجين وقرية للمحامص ومنطقة بطولات وغرفة تذوق ومحاضرات وجايزة أفضل منتج جديد وجايزة تصميم القهوة، حسب الموقع الرسمي.",
         "image": "",
@@ -4024,7 +4024,7 @@
         "dates_en": "26 – 28 January 2027",
         "venue_en": "Za'abeel Halls, Dubai World Trade Centre (DWTC), Dubai, UAE",
         "org_en": "DXB Live",
-        "source_label_en": "Official exhibition website",
+        "source_label_en": "Official exhibition website and secondary sources",
         "tags": [
           "الإمارات",
           "دبي"
@@ -4034,7 +4034,55 @@
           "Dubai"
         ],
         "about_en": "A coffee show with a Producer Village, a Roaster Village, a Championship Area, a Cupping Room, lectures, the Best New Product Award and the Coffee Design Award, according to the official website.",
-        "org_url": "https://dxblive.com/"
+        "org_url": "https://dxblive.com/",
+        "extra_facts": [
+          [
+            "الزيارات في نسخة 2026",
+            "أكتر من 20,000 زيارة"
+          ],
+          [
+            "الدول",
+            "أكتر من 80 دولة"
+          ],
+          [
+            "الشركات والعلامات",
+            "أكتر من 2,100 شركة وعلامة"
+          ],
+          [
+            "العارضون الدوليون",
+            "أكتر من 70% من العارضين"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Visits, 2026 edition",
+            "20,000+"
+          ],
+          [
+            "Countries",
+            "80+"
+          ],
+          [
+            "Companies and brands",
+            "2,100+"
+          ],
+          [
+            "International exhibitors",
+            "70%+"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "بيان المنظم عن ختام نسخة 2026",
+            "url": "https://dubai.worldofcoffee.org/world-of-coffee-dubai-2026-concludes-its-fifth-edition-with-a-record-20000-visits/",
+            "label_en": "Organiser release on the 2026 edition"
+          },
+          {
+            "label": "وكالة أنباء الإمارات (وام)",
+            "url": "https://www.wam.ae/en/article/1711n9w-world-of-coffee-dubai-2026-opens-sunday",
+            "label_en": "Emirates News Agency (WAM)"
+          }
+        ]
       },
       {
         "slug": "breakbulk-middle-east-2027",
@@ -4755,9 +4803,9 @@
         "date_status": "confirmed",
         "venue": "مركز دبي للمعارض (إكسبو سيتي)، دبي، الإمارات",
         "org": "inD Events",
-        "source_label": "صفحة الفعالية على موقع مركز دبي للمعارض",
+        "source_label": "الموقع الرسمي للمعرض ومصادر ثانوية",
         "source_url": "https://www.dubaiexhibitioncentre.com/en/whats-on/gulfood-manufacturing-2027",
-        "last_verified": "2026-12-04",
+        "last_verified": "2026-12-22",
         "note": "",
         "about": "معرض تصنيع الأغذية والمشروبات، وبتوصفه صفحة المركز بأنه الأكبر والأكثر تأثيرًا في العالم في المجال ده. الدورة الـ13 في 2027، ومقسمة لخمس قطاعات: المكونات والتصنيع والتغليف وحلول سلاسل الإمداد والتحكم والأتمتة.",
         "image": "",
@@ -4765,7 +4813,7 @@
         "dates_en": "1 – 3 November 2027",
         "venue_en": "Dubai Exhibition Centre (Expo City), Dubai, UAE",
         "org_en": "inD Events",
-        "source_label_en": "Event page on the Dubai Exhibition Centre website",
+        "source_label_en": "Official exhibition website and secondary sources",
         "tags": [
           "الإمارات",
           "دبي"
@@ -4775,7 +4823,50 @@
           "Dubai"
         ],
         "about_en": "A food and beverage manufacturing exhibition that the venue page calls the world's biggest and most influential in its field. The 13th edition in 2027 is divided into five sectors: ingredients, processing, packaging, supply chain solutions, and control and automation.",
-        "org_url": "https://ind-group.com/"
+        "org_url": "https://ind-group.com/",
+        "extra_facts": [
+          [
+            "العارضون في المنصة المشتركة",
+            "2,500 عارض"
+          ],
+          [
+            "الدول",
+            "79 دولة"
+          ],
+          [
+            "القاعات",
+            "21 قاعة"
+          ],
+          [
+            "معارض مشتركة",
+            "GulfHost وISM Middle East وPrivate Label Middle East"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Exhibitors across the co-located platform",
+            "2,500"
+          ],
+          [
+            "Countries",
+            "79"
+          ],
+          [
+            "Halls",
+            "21"
+          ],
+          [
+            "Co-located shows",
+            "GulfHost, ISM Middle East and Private Label Middle East"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "تقرير وكالة أنباء الإمارات عن نسخة 2026",
+            "url": "https://www.wam.ae/en/article/c32irzc-food-manufacturing-leaders-gather-dubai-for",
+            "label_en": "WAM report on the 2026 edition"
+          }
+        ]
       },
       {
         "slug": "world-governments-summit-2027",
@@ -4922,9 +5013,9 @@
         "date_status": "confirmed",
         "venue": "مركز دبي للمعارض (إكسبو سيتي)، دبي، الإمارات",
         "org": "Messe Frankfurt Middle East",
-        "source_label": "صفحة الفعالية على موقع مركز دبي للمعارض",
+        "source_label": "الموقع الرسمي للمعرض ومصادر ثانوية",
         "source_url": "https://www.dubaiexhibitioncentre.com/en/whats-on/automechanika-dubai-2027",
-        "last_verified": "2026-12-04",
+        "last_verified": "2026-12-22",
         "note": "",
         "about": "معرض قطاع السيارات وما بعد البيع، وبينظمه Messe Frankfurt Middle East. الدورة السابقة كانت من 10 لـ 12 نوفمبر 2026 في مركز دبي للمعارض.",
         "image": "",
@@ -4932,7 +5023,7 @@
         "dates_en": "9 – 11 November 2027",
         "venue_en": "Dubai Exhibition Centre (Expo City), Dubai, UAE",
         "org_en": "Messe Frankfurt Middle East",
-        "source_label_en": "Event page on the Dubai Exhibition Centre website",
+        "source_label_en": "Official exhibition website and secondary sources",
         "tags": [
           "الإمارات",
           "دبي"
@@ -4942,7 +5033,55 @@
           "Dubai"
         ],
         "about_en": "An automotive and aftermarket exhibition organised by Messe Frankfurt Middle East. The previous edition ran 10 – 12 November 2026 at Dubai Exhibition Centre.",
-        "org_url": "https://messefrankfurt.com/"
+        "org_url": "https://messefrankfurt.com/",
+        "extra_facts": [
+          [
+            "العارضون في نسخة 2026",
+            "أكتر من 1,300 عارض"
+          ],
+          [
+            "الدول",
+            "أكتر من 50 دولة"
+          ],
+          [
+            "المنصات",
+            "4 منصات"
+          ],
+          [
+            "الفعاليات والبرامج",
+            "أكتر من 12 فعالية وتدريب"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Exhibitors, 2026 edition",
+            "1,300+"
+          ],
+          [
+            "Countries",
+            "50+"
+          ],
+          [
+            "Stages",
+            "Four"
+          ],
+          [
+            "Features and programmes",
+            "12+"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "بيان صحفي عن ختام نسخة 2026 (زاوية)",
+            "url": "https://www.zawya.com/en/press-release/events-conferences/automechanika-dubai-concludes-landmark-23rd-edition-at-new-venue-uniting-over-1300-exhibitors-from-50-countries-2276900",
+            "label_en": "Press release on the 2026 edition (Zawya)"
+          },
+          {
+            "label": "وكالة أنباء الإمارات (وام)",
+            "url": "https://www.wam.ae/en/article/17iq7yh-automechanika-dubai-brings-together-more-than-1300",
+            "label_en": "Emirates News Agency (WAM)"
+          }
+        ]
       },
       {
         "slug": "dubai-airshow-2027",
@@ -5049,9 +5188,9 @@
         "date_status": "confirmed",
         "venue": "مركز دبي للمعارض (إكسبو سيتي)، دبي، الإمارات",
         "org": "DMG Events",
-        "source_label": "الموقع الرسمي للمعرض",
+        "source_label": "الموقع الرسمي للمعرض ومصادر ثانوية",
         "source_url": "https://www.big5global.com/",
-        "last_verified": "2026-12-20",
+        "last_verified": "2026-12-22",
         "note": "",
         "about": "بيج 5 جلوبال 2027 هو أكبر معرض للبناء والتشييد في الشرق الأوسط، وبيتقام في مركز دبي للمعارض بإكسبو سيتي من 22 لـ25 نوفمبر 2027. المعرض بيتقسم لمعارض متخصصة تحت مظلته: Heavy، وTotally Concrete، وMarble & Stone World، وUrban Design & Landscape، وWindows, Doors & Facades، وHVACR World، وLiveableCitiesX، وGeoWorld، وFuture FM. الجمهور: المقاولون والمطورون العقاريون والمكاتب الاستشارية والهندسية ومشتريات المشروعات وموردو مواد البناء والمعدات. التنظيم DMG Events، والتفاصيل والتسجيل من الموقع الرسمي.",
         "image": "",
@@ -5059,7 +5198,7 @@
         "dates_en": "22 – 25 November 2027",
         "venue_en": "Dubai Exhibition Centre (Expo City), Dubai, UAE",
         "org_en": "DMG Events",
-        "source_label_en": "Official exhibition website",
+        "source_label_en": "Official exhibition website and secondary sources",
         "tags": [
           "الإمارات",
           "دبي"
@@ -5074,10 +5213,43 @@
         "desc_en": "Big 5 Global 2027 at Dubai Exhibition Centre, Expo City, 22-25 November: the Middle East's largest construction event, with 9 specialist shows.",
         "sources": [
           {
-            "label": "الموقع الرسمي للمعرض",
-            "url": "https://www.big5global.com/",
-            "label_en": "Official exhibition website"
+            "label": "بيان صحفي عن نسخة 2026 (زاوية)",
+            "url": "https://www.zawya.com/en/press-release/events-conferences/big-5-global-2026-france-to-bring-advanced-construction-solutions-2278253",
+            "label_en": "Press release on the 2026 edition (Zawya)"
+          },
+          {
+            "label": "تقرير Gulf Business News",
+            "url": "https://www.gccbusinessnews.com/big-5-global-2026-opens-in-dubai/",
+            "label_en": "GCC Business News report"
           }
+        ],
+        "extra_facts": [
+          [
+            "الزوار المتوقعون",
+            "أكتر من 65,000 زائر"
+          ],
+          [
+            "العارضون",
+            "1,800 عارض"
+          ],
+          [
+            "المنتجات المعروضة",
+            "أكتر من 55,000 منتج"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Expected visitors",
+            "65,000+"
+          ],
+          [
+            "Exhibitors",
+            "1,800"
+          ],
+          [
+            "Products on show",
+            "55,000+"
+          ]
         ]
       },
       {
