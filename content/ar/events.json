@@ -3769,9 +3769,9 @@
         "date_status": "confirmed",
         "venue": "مركز دبي التجاري العالمي (DWTC)، دبي، الإمارات",
         "org": "Messe Frankfurt Middle East",
-        "source_label": "صفحة الفعالية على موقع مركز دبي التجاري العالمي",
+        "source_label": "الموقع الرسمي للمعرض",
         "source_url": "https://www.dwtc.com/en/events/intersec-global-2027/",
-        "last_verified": "2026-12-04",
+        "last_verified": "2026-12-22",
         "note": "",
         "about": "إنترسيك جلوبال هو المعرض الدولي للأمن والسلامة والدفاع في دبي، وبيتقام في مركز دبي التجاري العالمي من 12 لـ14 يناير 2027 في القاعات من 1 لـ8 وقاعات الشيخ سعيد والشيخ مكتوم والشيخ راشد وقاعة الملتقى وساحة المعرض. المعرض للعاملين في القطاع فقط (Trade Only)، وبيغطي أنظمة المراقبة والأمن السيبراني ومكافحة الحرائق والسلامة الصناعية ومعدات الحماية والدفاع، وبيجمع المصنعين والموزعين والمشترين الحكوميين والخاصين. المنظم Messe Frankfurt Middle East، والتسجيل من خلال الموقع الرسمي للمركز أو المنظم.",
         "image": "",
@@ -3779,7 +3779,7 @@
         "dates_en": "12 – 14 January 2027",
         "venue_en": "Dubai World Trade Centre (DWTC), Dubai, UAE",
         "org_en": "Messe Frankfurt Middle East",
-        "source_label_en": "Event page on the Dubai World Trade Centre website",
+        "source_label_en": "Official exhibition website",
         "tags": [
           "الإمارات",
           "دبي"
@@ -3797,8 +3797,52 @@
           {
             "label": "صفحة المعرض على موقع مركز دبي التجاري العالمي",
             "url": "https://www.dwtc.com/en/events/intersec-global-2027/",
-            "label_en": "Event page on the Dubai World Trade Centre website"
+            "label_en": "Event page on Dubai World Trade Centre"
           }
+        ],
+        "extra_facts": [
+          [
+            "العارضون",
+            "1,094 عارضًا"
+          ],
+          [
+            "الزوار",
+            "أكتر من 44,700 زائر"
+          ],
+          [
+            "الدول العارضة",
+            "56 دولة"
+          ],
+          [
+            "القطاعات",
+            "5 قطاعات أمنية"
+          ],
+          [
+            "المؤتمرات",
+            "16 مؤتمرًا متخصصًا"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Exhibitors",
+            "1,094"
+          ],
+          [
+            "Visitors",
+            "44,700+"
+          ],
+          [
+            "Exhibiting countries",
+            "56"
+          ],
+          [
+            "Sectors",
+            "Five security domains"
+          ],
+          [
+            "Conferences",
+            "16"
+          ]
         ]
       },
       {
@@ -4812,7 +4856,7 @@
         "org": "مركز دبي التجاري العالمي (DWTC)",
         "source_label": "الموقع الرسمي للمعرض",
         "source_url": "https://boatshowdubai.com/",
-        "last_verified": "2026-12-04",
+        "last_verified": "2026-12-22",
         "note": "",
         "about": "معرض للقوارب واليخوت وأسلوب الحياة الفاخر البحري. الدورة الـ33 في 2027 بتتقام من 3 لـ 7 نوفمبر في Dubai Harbour. الدورة السابقة (الـ32) كانت من 25 لـ 29 نوفمبر 2026 في نفس المكان، ونوفمبر بقى الموعد السنوي الثابت للمعرض.",
         "image": "",
@@ -4830,7 +4874,42 @@
           "Dubai"
         ],
         "about_en": "A boat, yacht and marine luxury lifestyle show. The 33rd edition runs 3 – 7 November 2027 at Dubai Harbour. The previous edition (the 32nd) ran 25 – 29 November 2026 at the same venue, and November is now the show's permanent annual slot.",
-        "org_url": "https://www.dwtc.com/"
+        "org_url": "https://www.dwtc.com/",
+        "extra_facts": [
+          [
+            "القوارب واليخوت",
+            "أكتر من 100 قارب"
+          ],
+          [
+            "العلامات العالمية",
+            "أكتر من 1,000 علامة"
+          ],
+          [
+            "مواعيد الزيارة",
+            "المعرض بيفتح يوميًا من 3 العصر"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Boats and craft",
+            "100+"
+          ],
+          [
+            "Global brands",
+            "1,000+"
+          ],
+          [
+            "Opening hours",
+            "Open daily from 3 PM"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "الموقع الرسمي لمعرض دبي الدولي للقوارب",
+            "url": "https://boatshowdubai.com/",
+            "label_en": "Dubai International Boat Show official website"
+          }
+        ]
       },
       {
         "slug": "automechanika-dubai-2027",
@@ -5348,7 +5427,7 @@
         "org": "Nihalani Events Management",
         "source_label": "الموقع الرسمي للمعرض",
         "source_url": "https://www.internationalapparelandtextilefair.com/",
-        "last_verified": "2026-12-06",
+        "last_verified": "2026-12-22",
         "note": "",
         "about": "معرض توريد للأزياء والمنسوجات، الدورة 22، يجمع مصنّعي الأقمشة والملابس مع المشترين في الخليج. وبيستهدف: مصنّعو الأقمشة والملابس، العلامات التجارية، تجّار التجزئة، مسؤولو الشراء.",
         "image": "",
@@ -5356,7 +5435,7 @@
         "dates_en": "12 – 14 April 2027",
         "venue_en": "Dubai World Trade Centre, Dubai, UAE",
         "org_en": "Nihalani Events Management",
-        "source_label_en": "Official website",
+        "source_label_en": "Official exhibition website",
         "tags": [
           "الإمارات",
           "دبي"
@@ -5366,7 +5445,42 @@
           "Dubai"
         ],
         "about_en": "Fashion and textile sourcing fair (22nd edition) bringing fabric and apparel manufacturers together with GCC buyers. Intended for: Fabric and apparel manufacturers, brands, retailers and sourcing buyers.",
-        "org_url": "https://nihalanievents.com/"
+        "org_url": "https://nihalanievents.com/",
+        "extra_facts": [
+          [
+            "مدة المعرض",
+            "3 أيام"
+          ],
+          [
+            "مواعيد الزيارة",
+            "10 الصبح – 6 المغرب"
+          ],
+          [
+            "الدخول",
+            "مجاني للزوار"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Duration",
+            "Three days"
+          ],
+          [
+            "Opening hours",
+            "10 AM – 6 PM"
+          ],
+          [
+            "Entry",
+            "Free for visitors"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "الموقع الرسمي للمعرض الدولي للملابس والمنسوجات",
+            "url": "https://www.internationalapparelandtextilefair.com/",
+            "label_en": "International Apparel & Textile Fair official website"
+          }
+        ]
       },
       {
         "slug": "world-art-dubai-2027",
@@ -5414,7 +5528,7 @@
         "org": "The Opulence Events",
         "source_label": "الموقع الرسمي للمعرض",
         "source_url": "https://jewellerybridearabia.com/",
-        "last_verified": "2026-12-10",
+        "last_verified": "2026-12-22",
         "note": "الموقع الرسمي أعلن تأجيل دورة 3 – 6 ديسمبر 2026، والمواعيد الجديدة هتعلن على نفس الموقع",
         "about": "معرض للمجوهرات والساعات ومستلزمات الأعراس والأزياء في مركز دبي التجاري العالمي، وبيستهدف تجّار المجوهرات والساعات ومصمّمي الأعراس والزوّار. الموقع الرسمي أعلن إن دورة 3 – 6 ديسمبر 2026 اتأجلت، والمواعيد الجديدة لسه ما اتعلنتش.",
         "image": "",
@@ -5422,7 +5536,7 @@
         "dates_en": "Next edition not announced — the 3 – 6 December 2026 edition was postponed",
         "venue_en": "Dubai World Trade Centre, Dubai, UAE",
         "org_en": "The Opulence Events",
-        "source_label_en": "Official website",
+        "source_label_en": "Official exhibition website",
         "tags": [
           "الإمارات",
           "دبي"
@@ -5432,7 +5546,42 @@
           "Dubai"
         ],
         "about_en": "Jewellery, watch and bridal show at Dubai World Trade Centre, aimed at jewellery and watch trade, bridal businesses and visitors. The official website has announced that the 3 – 6 December 2026 edition was postponed, and new dates will be announced on the same site once confirmed.",
-        "org_url": "https://opulenceeventsdubai.com/"
+        "org_url": "https://opulenceeventsdubai.com/",
+        "extra_facts": [
+          [
+            "الزوار",
+            "أكتر من 22,000 زائر"
+          ],
+          [
+            "مساحة العرض",
+            "أكتر من 12,000 متر مربع"
+          ],
+          [
+            "العارضون",
+            "أكتر من 250 عارضًا محليًا ودوليًا"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Visitors",
+            "22,000+"
+          ],
+          [
+            "Exhibition space",
+            "12,000+ sqm"
+          ],
+          [
+            "Exhibitors",
+            "250+ local and international"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "الموقع الرسمي لمعرض المجوهرات والعروس العربية",
+            "url": "https://jewellerybridearabia.com/",
+            "label_en": "Jewellery & Bride Arabia official website"
+          }
+        ]
       },
       {
         "slug": "mro-middle-east-2027",
@@ -5749,7 +5898,7 @@
         "org": "Huan Qiao Event Management (HQMENA)",
         "source_label": "الموقع الرسمي للمعرض",
         "source_url": "https://theforexexpo.com/dubai",
-        "last_verified": "2026-12-06",
+        "last_verified": "2026-12-22",
         "note": "",
         "about": "الدورة العاشرة من معرض تداول العملات والوسطاء والتقنيات المالية. وبيستهدف: الوسطاء ومزوّدو السيولة والوسطاء المعرفون والمتداولون والمستثمرون.",
         "image": "",
@@ -5757,7 +5906,7 @@
         "dates_en": "12 – 13 October 2027",
         "venue_en": "Dubai World Trade Centre, Dubai, UAE",
         "org_en": "Huan Qiao Event Management (HQMENA)",
-        "source_label_en": "Official website",
+        "source_label_en": "Official exhibition website",
         "tags": [
           "الإمارات",
           "دبي"
@@ -5767,7 +5916,42 @@
           "Dubai"
         ],
         "about_en": "10th edition of the forex trading, brokerage and fintech expo. Intended for: Brokers, liquidity providers, IBs, traders and investors.",
-        "org_url": "https://hqmena.com/"
+        "org_url": "https://hqmena.com/",
+        "extra_facts": [
+          [
+            "الدول",
+            "أكتر من 100 دولة"
+          ],
+          [
+            "العلامات المشاركة",
+            "أكتر من 250 علامة عالمية"
+          ],
+          [
+            "مواعيد الزيارة",
+            "10 الصبح – 6 المغرب"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Countries",
+            "100+"
+          ],
+          [
+            "Brands",
+            "250+ global brands"
+          ],
+          [
+            "Opening hours",
+            "10 AM – 6 PM"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "الموقع الرسمي لمعرض الفوركس دبي",
+            "url": "https://theforexexpo.com/dubai",
+            "label_en": "The Forex Expo Dubai official website"
+          }
+        ]
       },
       {
         "slug": "egypt-coating-show-2027",
