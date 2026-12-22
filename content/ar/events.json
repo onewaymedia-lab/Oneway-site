@@ -2712,9 +2712,9 @@
         "date_status": "confirmed",
         "venue": "مركز مصر للمعارض الدولية (EIEC)، القاهرة الجديدة",
         "org": "Informa Markets",
-        "source_label": "الموقع الرسمي لمعرض صحارى",
+        "source_label": "الموقع الرسمي للمعرض ومصادر ثانوية",
         "source_url": "https://www.saharaexpo.com/",
-        "last_verified": "2026-11-30",
+        "last_verified": "2026-12-22",
         "note": "ساعات الزيارة في الموقع ما زالت لدورة 2026، ما اتنقلتش",
         "about": "معرض زراعي بيجمع الشركات والمتخصصين والمستثمرين وأصحاب المزارع. بيعرض حلول إدارة المحاصيل والري والتقنيات الزراعية، وبيفتح مجال للتواصل مع الموردين والخبراء في القطاع.",
         "image": "",
@@ -2722,7 +2722,7 @@
         "dates_en": "19 – 21 September 2027",
         "venue_en": "Egypt International Exhibition Center (EIEC), New Cairo",
         "org_en": "Informa Markets",
-        "source_label_en": "Sahara Expo official website",
+        "source_label_en": "Official exhibition website and secondary sources",
         "tags": [
           "معرض تجاري"
         ],
@@ -2730,7 +2730,55 @@
           "Trade Exhibition"
         ],
         "about_en": "An agricultural exhibition that brings together companies, specialists, investors and farm owners. It shows crop management, irrigation and agricultural technology solutions, and opens a way to connect with suppliers and experts in the sector.",
-        "org_url": "https://www.informamarkets.com/"
+        "org_url": "https://www.informamarkets.com/",
+        "extra_facts": [
+          [
+            "الزوار",
+            "23,931 زائرًا"
+          ],
+          [
+            "العلامات العارضة",
+            "550 علامة"
+          ],
+          [
+            "الدول العارضة",
+            "30 دولة"
+          ],
+          [
+            "مشترون مستضافون",
+            "270 مشتريًا"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Visitors",
+            "23,931"
+          ],
+          [
+            "Exhibiting brands",
+            "550"
+          ],
+          [
+            "Exhibiting countries",
+            "30"
+          ],
+          [
+            "Hosted buyers",
+            "270"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "الموقع الرسمي لمعرض صحارى",
+            "url": "https://www.saharaexpo.com/",
+            "label_en": "Sahara Expo official website"
+          },
+          {
+            "label": "تقرير عن افتتاح نسخة 2026",
+            "url": "https://jarayid.com/en/egypt/1761414/agriculture-minister-opens-sahara-expo",
+            "label_en": "Report on the 2026 opening"
+          }
+        ]
       },
       {
         "slug": "agrena",
@@ -4662,9 +4710,9 @@
         "date_status": "confirmed",
         "venue": "مركز دبي للمعارض (إكسبو سيتي)، دبي، الإمارات",
         "org": "Messe Frankfurt Middle East",
-        "source_label": "بيان المنظم الرسمي",
+        "source_label": "الموقع الرسمي للمعرض ومصادر ثانوية",
         "source_url": "https://beautyworld-dubai.ae.messefrankfurt.com/dubai/en/press/press-releases1/2026/191120261.html",
-        "last_verified": "2026-12-20",
+        "last_verified": "2026-12-22",
         "note": "",
         "about": "بيوتي وورلد دبي 2027 من أكبر معارض مستحضرات التجميل والعناية الشخصية في الشرق الأوسط، وبيتقام في مركز دبي للمعارض بإكسبو سيتي من 19 لـ21 أكتوبر 2027. الدورة الـ30 اتعملت في مركز دبي التجاري العالمي، وغطت سلسلة توريد الجمال كاملة: العطور ومستحضرات التجميل والعناية بالبشرة والشعر والأظافر والعناية الشخصية وتقنيات الجمال والتعبئة والتغليف وحلول سلسلة التوريد. الجمهور: العلامات التجارية والموزعون وتجار التجزئة والمصنعون ومحترفو التجميل وصالونات ومنتجو المحتوى في القطاع. التنظيم Messe Frankfurt Middle East، والتفاصيل والتسجيل من الموقع الرسمي.",
         "image": "",
@@ -4672,7 +4720,7 @@
         "dates_en": "19 – 21 October 2027",
         "venue_en": "Dubai Exhibition Centre (Expo City), Dubai, UAE",
         "org_en": "Messe Frankfurt Middle East",
-        "source_label_en": "Official organizer press release",
+        "source_label_en": "Official exhibition website and secondary sources",
         "tags": [
           "الإمارات",
           "دبي"
@@ -4687,10 +4735,51 @@
         "desc_en": "Beautyworld Dubai 2027 at Dubai Exhibition Centre, Expo City, 19-21 October: one of the region's largest fragrance, cosmetics and personal care show.",
         "sources": [
           {
-            "label": "الموقع الرسمي للمعرض",
-            "url": "https://beautyworld-dubai.ae.messefrankfurt.com/dubai/en.html",
-            "label_en": "Official exhibition website"
+            "label": "بيان ميسي فرانكفورت عن ختام النسخة الثلاثين",
+            "url": "https://beautyworld-dubai.ae.messefrankfurt.com/dubai/en/press/press-releases/all/10092026.html",
+            "label_en": "Messe Frankfurt release on the 30th edition"
+          },
+          {
+            "label": "تقرير Beauty Packaging",
+            "url": "https://www.beautypackaging.com/breaking-news/beautyworld-dubai-concludes-30th-edition-with-1300-exhibitors/",
+            "label_en": "Beauty Packaging report"
           }
+        ],
+        "extra_facts": [
+          [
+            "الزوار في نسخة 2026",
+            "62,130 زائرًا"
+          ],
+          [
+            "العارضون",
+            "1,300 عارض من 56 دولة"
+          ],
+          [
+            "العارضون لأول مرة",
+            "293 عارضًا"
+          ],
+          [
+            "الزوار من بره الإمارات",
+            "42%"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Visitors, 2026 edition",
+            "62,130"
+          ],
+          [
+            "Exhibitors",
+            "1,300 from 56 countries"
+          ],
+          [
+            "First-time exhibitors",
+            "293"
+          ],
+          [
+            "Visitors from outside the UAE",
+            "42%"
+          ]
         ]
       },
       {
@@ -5432,9 +5521,9 @@
         "date_status": "unconfirmed",
         "venue": "لم يتم تحديد مكان دورة 2027 — آخر دورة في مركز دبي التجاري العالمي، دبي",
         "org": "RX",
-        "source_label": "الموقع الرسمي للمعرض",
+        "source_label": "الموقع الرسمي للمعرض ومصادر ثانوية",
         "source_url": "https://www.theairportshow.com/",
-        "last_verified": "2026-12-20",
+        "last_verified": "2026-12-22",
         "note": "الموعد والمكان الرسميان لدورة 2027 لم يُعلنا؛ الصفحة تعرض بيانات آخر دورة فقط.",
         "about": "معرض متخصص في البنية التحتية للمطارات وتشغيلها وأمنها وتجربة المسافر، وبيتقام معه منتدى قادة المطارات العالمي ومؤتمر المرأة في الطيران الشرق الأوسط. الدورة 25 اتعملت في مركز دبي التجاري العالمي من 12 لـ14 أكتوبر 2026، والموقع الرسمي لسه بيعرض بيانات الدورة دي ومعلنش موعد دورة 2027 ولا مكانها لحد الآن. وبيستهدف: مشغلو المطارات، شركات الطيران، شركات الخدمات الأرضية، موردو معدات المطارات، هيئات الطيران المدني.",
         "image": "",
@@ -5442,7 +5531,7 @@
         "dates_en": "Next edition not announced — last held 12 – 14 October 2026",
         "venue_en": "2027 venue not announced — last held at Dubai World Trade Centre, Dubai",
         "org_en": "RX",
-        "source_label_en": "Official website",
+        "source_label_en": "Official exhibition website and secondary sources",
         "tags": [
           "الإمارات",
           "دبي"
@@ -5452,7 +5541,47 @@
           "Dubai"
         ],
         "about_en": "B2B exhibition for airport infrastructure, operations, security and passenger experience, co-located with the Global Airport Leaders' Forum and the Women in Aviation Middle East Conference. The 25th edition was held at Dubai World Trade Centre from 12 to 14 October 2026, and the official site still shows that edition's details with no 2027 date or venue announced so far. Intended for: airport operators, airlines, ground handlers, airport equipment suppliers and civil aviation authorities.",
-        "org_url": "https://rxglobal.com/"
+        "org_url": "https://rxglobal.com/",
+        "extra_facts": [
+          [
+            "العارضون في نسخة 2026",
+            "أكتر من 150 عارضًا"
+          ],
+          [
+            "الدول",
+            "أكتر من 30 دولة"
+          ],
+          [
+            "الزوار",
+            "أكتر من 3,000 زائر"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Exhibitors, 2026 edition",
+            "150+"
+          ],
+          [
+            "Countries",
+            "30+"
+          ],
+          [
+            "Visitors",
+            "3,000+"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "تقرير Travel & Tourism News Middle East",
+            "url": "https://www.ttnworldwide.com/ArticleTA/488062/dubai-airport-show-concludes-with-focus-on-innovation,-expansion",
+            "label_en": "TTN Middle East report"
+          },
+          {
+            "label": "وكالة أنباء الإمارات (وام)",
+            "url": "https://www.wam.ae/en/article/c2qm44e-25th-dubai-airport-show-concludes-overwhelming",
+            "label_en": "Emirates News Agency (WAM)"
+          }
+        ]
       },
       {
         "slug": "propaper-dubai-2027",
