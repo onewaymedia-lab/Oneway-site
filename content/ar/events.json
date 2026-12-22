@@ -12,9 +12,9 @@
         "date_status": "confirmed",
         "venue": "مركز مصر للمعارض الدولية (EIEC)، القاهرة الجديدة",
         "org": "IFP Group وKonzept وMesse Düsseldorf",
-        "source_label": "الموقع الرسمي للمعرض",
+        "source_label": "الموقع الرسمي للمعرض ومصادر ثانوية",
         "source_url": "http://www.foodafrica-expo.com/faq",
-        "last_verified": "2026-11-30",
+        "last_verified": "2026-12-22",
         "note": "",
         "about": "معرض دولي متخصص في الأغذية والمشروبات لأفريقيا والشرق الأوسط. دورة 2026 هي الحادية عشرة، وبتتقام في نفس وقت معرض interpack MEA.",
         "image": "/uploads/events-hero-food.jpg",
@@ -22,14 +22,62 @@
         "dates_en": "7 – 10 December 2026",
         "venue_en": "Egypt International Exhibition Center (EIEC), New Cairo",
         "org_en": "IFP Group, Konzept and Messe Düsseldorf",
-        "source_label_en": "Official exhibition website",
+        "source_label_en": "Official exhibition website and secondary sources",
         "tags": [
           "معرض تجاري"
         ],
         "tags_en": [
           "Trade Exhibition"
         ],
-        "about_en": "An international exhibition specialized in food and beverages for Africa and the Middle East. The 2026 edition is the 11th, and it runs at the same time as interpack MEA."
+        "about_en": "An international exhibition specialized in food and beverages for Africa and the Middle East. The 2026 edition is the 11th, and it runs at the same time as interpack MEA.",
+        "extra_facts": [
+          [
+            "الدورة",
+            "الحادية عشرة"
+          ],
+          [
+            "نسخة 2025",
+            "1,200 عارض من 51 دولة و37,000 زائر"
+          ],
+          [
+            "المساحة الإجمالية",
+            "50,000 متر مربع في نسخة 2025"
+          ],
+          [
+            "نسخة 2026",
+            "نحو 1,300 – 1,400 عارض من 51 – 52 دولة حسب تغطية ديسمبر 2026"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Edition",
+            "11th"
+          ],
+          [
+            "2025 edition",
+            "1,200 exhibitors from 51 countries and 37,000 visitors"
+          ],
+          [
+            "Gross space",
+            "50,000 sqm at the 2025 edition"
+          ],
+          [
+            "2026 edition",
+            "About 1,300 – 1,400 exhibitors from 51 – 52 countries per December 2026 coverage"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "أخبارك – تغطية نسخة 2026",
+            "url": "https://www.arddak.com/11669",
+            "label_en": "Akhbarak coverage of the 2026 edition"
+          },
+          {
+            "label": "السعودية اليوم – تغطية المعرض",
+            "url": "https://alsaudiday.com/en/news/5958",
+            "label_en": "Alsaudiday coverage"
+          }
+        ]
       },
       {
         "slug": "interpack-mea",
@@ -42,9 +90,9 @@
         "date_status": "confirmed",
         "venue": "مركز مصر للمعارض الدولية (EIEC)، القاهرة الجديدة",
         "org": "Messe Düsseldorf وIFP Egypt وKonzept",
-        "source_label": "الموقع الرسمي للمعرض",
+        "source_label": "الموقع الرسمي للمعرض ومصادر ثانوية",
         "source_url": "https://mea.interpack.com/",
-        "last_verified": "2026-12-02",
+        "last_verified": "2026-12-22",
         "note": "الاسم الجديد لمعرض pacprocess MEA اعتبارا من دورة 2026",
         "about": "معرض دولي متخصص في تكنولوجيا التصنيع والتعبئة والتغليف والطباعة لمنطقة الشرق الأوسط وأفريقيا، وده الاسم الجديد لمعرض pacprocess MEA من دورة 2026. بيخدم قطاعات الأغذية والمشروبات والحلويات والمخبوزات والأدوية ومستحضرات التجميل والسلع الصناعية، وبيتقام في نفس وقت ومكان معرض فود أفريكا.",
         "image": "",
@@ -52,14 +100,49 @@
         "dates_en": "7 – 10 December 2026",
         "venue_en": "Egypt International Exhibition Center (EIEC), New Cairo",
         "org_en": "Messe Düsseldorf, IFP Egypt and Konzept",
-        "source_label_en": "Official exhibition website",
+        "source_label_en": "Official exhibition website and secondary sources",
         "tags": [
           "معرض تجاري"
         ],
         "tags_en": [
           "Trade Exhibition"
         ],
-        "about_en": "An international exhibition specialized in processing, packaging and printing technologies for the Middle East and Africa, the new name of pacprocess MEA starting with the 2026 edition. It serves the food, beverage, confectionery, bakery, pharmaceuticals, cosmetics and industrial goods sectors, and runs at the same time and place as Food Africa."
+        "about_en": "An international exhibition specialized in processing, packaging and printing technologies for the Middle East and Africa, the new name of pacprocess MEA starting with the 2026 edition. It serves the food, beverage, confectionery, bakery, pharmaceuticals, cosmetics and industrial goods sectors, and runs at the same time and place as Food Africa.",
+        "extra_facts": [
+          [
+            "الاسم السابق",
+            "pacprocess MEA"
+          ],
+          [
+            "نسخة 2025",
+            "عارضون من 51 دولة"
+          ],
+          [
+            "برامج مصاحبة",
+            "برنامج Hosted Buyers ومؤتمر صناعي"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Former name",
+            "pacprocess MEA"
+          ],
+          [
+            "2025 edition",
+            "Exhibitors from 51 countries"
+          ],
+          [
+            "Programmes",
+            "Hosted Buyers programme and industry conference"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "صفحة الحدث على تحالف interpack",
+            "url": "https://www.interpackalliance.com/en/Events/interpack_MEA",
+            "label_en": "Event page on the interpack alliance"
+          }
+        ]
       },
       {
         "slug": "africa-agro-soil",
@@ -267,9 +350,9 @@
         "date_status": "confirmed",
         "venue": "مركز مصر للمعارض الدولية (EIEC)، القاهرة الجديدة",
         "org": "dmg events",
-        "source_label": "الموقع الرسمي",
+        "source_label": "الموقع الرسمي للمعرض ومصادر ثانوية",
         "source_url": "https://big5constructegypt.com",
-        "last_verified": "2026-11-30",
+        "last_verified": "2026-12-22",
         "note": "",
         "about": "حدث للإنشاءات والبنية التحتية، والمنظم بيوصفه بأنه الأكثر تأثيرًا في مصر. دورة 2026 (الثامنة) استقبلت أكتر من 19 ألف زائر وأكتر من 268 عارض من أكتر من 20 دولة.",
         "image": "",
@@ -277,7 +360,7 @@
         "dates_en": "14 – 16 June 2027",
         "venue_en": "Egypt International Exhibition Center (EIEC), New Cairo",
         "org_en": "dmg events",
-        "source_label_en": "Official website",
+        "source_label_en": "Official exhibition website and secondary sources",
         "tags": [
           "معرض تجاري"
         ],
@@ -285,7 +368,47 @@
           "Trade Exhibition"
         ],
         "about_en": "A construction and infrastructure event that the organizer describes as the most influential in Egypt. According to the organizer, the 2026 edition (the 8th) welcomed more than 19,000 visitors and more than 268 exhibitors from more than 20 countries.",
-        "org_url": "https://www.dmgevents.com/"
+        "org_url": "https://www.dmgevents.com/",
+        "extra_facts": [
+          [
+            "الدورة",
+            "الثامنة"
+          ],
+          [
+            "العارضون المتوقعون",
+            "أكثر من 300 شركة عارضة"
+          ],
+          [
+            "النسخة السابقة",
+            "19,000 صانع قرار و268 شركة عارضة من 20 دولة"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Edition",
+            "8th"
+          ],
+          [
+            "Expected exhibitors",
+            "300+ exhibiting companies"
+          ],
+          [
+            "Previous edition",
+            "19,000 decision-makers and 268 exhibitors from 20 countries"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "بيان المنظم عن الدورة الثامنة",
+            "url": "https://www.big5constructegypt.com/big-5-construct-egypt-returns-for-its-8th-edition-with-over-300-exhibiting-companies-highlighting-opportunities-in-egypts-multi-billion-dollar-construction-market/",
+            "label_en": "Organiser release on the 8th edition"
+          },
+          {
+            "label": "الجهة المنظمة على لينكدإن – أرقام النسخة السابقة",
+            "url": "https://ae.linkedin.com/posts/big-5-construct-egypt_big-5-construct-activity-7508533754395807744-eeex",
+            "label_en": "Organiser on LinkedIn – previous edition figures"
+          }
+        ]
       },
       {
         "slug": "pharmaconex",
@@ -329,9 +452,9 @@
         "date_status": "confirmed",
         "venue": "مركز مصر للمعارض الدولية (EIEC)، القاهرة الجديدة",
         "org": "Tradefairs International",
-        "source_label": "الموقع الرسمي للمعرض",
+        "source_label": "الموقع الرسمي للمعرض ومصادر ثانوية",
         "source_url": "https://cairoict.com/exhibit",
-        "last_verified": "2026-12-10",
+        "last_verified": "2026-12-22",
         "note": "",
         "about": "معرض ومؤتمر تكنولوجيا المعلومات والاتصالات للشرق الأوسط وأفريقيا. دورة 2026 (الثلاثين) كان شعارها \"AI in Action\" وزارها أكتر من 184 ألف زائر في أربع أيام. الموقع الرسمي بيعرض حجز المساحات للدورة 31 اللي اتعلن موعدها من 7 لـ 10 نوفمبر 2027 في مركز مصر للمعارض الدولية.",
         "image": "",
@@ -339,7 +462,7 @@
         "dates_en": "7 – 10 November 2027 (31st edition)",
         "venue_en": "Egypt International Exhibition Center (EIEC), New Cairo",
         "org_en": "Tradefairs International",
-        "source_label_en": "Official exhibition website",
+        "source_label_en": "Official exhibition website and secondary sources",
         "tags": [
           "معرض تجاري",
           "مؤتمر"
@@ -348,7 +471,50 @@
           "Trade Exhibition",
           "Conference"
         ],
-        "about_en": "The information and communications technology exhibition and conference for the Middle East and Africa. The 2026 edition (the 30th) used the theme \"AI in Action\" and, according to the organizer, drew more than 184,000 visitors over four days. The official website is selling stand space for the 31st edition, announced for 7 to 10 November 2027 at the Egypt International Exhibition Center."
+        "about_en": "The information and communications technology exhibition and conference for the Middle East and Africa. The 2026 edition (the 30th) used the theme \"AI in Action\" and, according to the organizer, drew more than 184,000 visitors over four days. The official website is selling stand space for the 31st edition, announced for 7 to 10 November 2027 at the Egypt International Exhibition Center.",
+        "extra_facts": [
+          [
+            "الدورة",
+            "الحادية والثلاثون"
+          ],
+          [
+            "النسخة السابقة (30)",
+            "184,600 زائر على أربعة أيام في أربع قاعات"
+          ],
+          [
+            "اتفاقيات الشراكة",
+            "18 اتفاقية وُقعت في نسخة 2026"
+          ],
+          [
+            "معارض مصاحبة",
+            "AIDC² Expo وPAFIX وConnecta"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Edition",
+            "31st"
+          ],
+          [
+            "Previous edition (30th)",
+            "184,600 visitors over four days across four halls"
+          ],
+          [
+            "Partnerships",
+            "18 agreements signed at the 2026 edition"
+          ],
+          [
+            "Co-located shows",
+            "AIDC² Expo, PAFIX and Connecta"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "بيان إغلاق نسخة 2026 على الموقع الرسمي",
+            "url": "https://cairoict.com/news/cairo-ict-2026-closes-its-30th-edition-with-184-600-visitors-in-four-days",
+            "label_en": "Official closing release for the 2026 edition"
+          }
+        ]
       },
       {
         "slug": "egypt-energy",
@@ -361,9 +527,9 @@
         "date_status": "confirmed",
         "venue": "مركز مصر للمعارض الدولية (EIEC)، القاهرة الجديدة",
         "org": "إنفورما ماركتس (Informa Markets)",
-        "source_label": "الموقع الرسمي",
+        "source_label": "الموقع الرسمي للمعرض ومصادر ثانوية",
         "source_url": "https://www.egypt-energy.com/",
-        "last_verified": "2026-11-30",
+        "last_verified": "2026-12-22",
         "note": "",
         "about": "معرض الطاقة الرئيسي في شمال أفريقيا حسب موقعه، وعمره 35 سنة. بيعرض مولدات وتخزين طاقة وكابلات ونقل وتوزيع كهرباء وألواح شمسية.",
         "image": "",
@@ -371,7 +537,7 @@
         "dates_en": "15 – 17 November 2027",
         "venue_en": "Egypt International Exhibition Center (EIEC), New Cairo",
         "org_en": "Informa Markets",
-        "source_label_en": "Official website",
+        "source_label_en": "Official exhibition website and secondary sources",
         "tags": [
           "معرض تجاري"
         ],
@@ -379,7 +545,55 @@
           "Trade Exhibition"
         ],
         "about_en": "The main energy exhibition in North Africa, according to its website, now in its 35th year. It shows generators, energy storage, cables, power transmission and distribution, and solar panels.",
-        "org_url": "https://www.informamarkets.com/"
+        "org_url": "https://www.informamarkets.com/",
+        "extra_facts": [
+          [
+            "العارضون",
+            "أكثر من 200 عارض"
+          ],
+          [
+            "القطاعات",
+            "6 قطاعات منتجات"
+          ],
+          [
+            "مدة المعرض",
+            "3 أيام"
+          ],
+          [
+            "نسخة 2026",
+            "250 عارضًا من 25 دولة"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Exhibitors",
+            "200+ exhibitors"
+          ],
+          [
+            "Sectors",
+            "6 product sectors"
+          ],
+          [
+            "Duration",
+            "3 days"
+          ],
+          [
+            "2026 edition",
+            "250 exhibitors from 25 countries"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "صفحة الحضور على الموقع الرسمي",
+            "url": "https://www.egypt-energy.com/visit/who-attends/",
+            "label_en": "Official visitor profile page"
+          },
+          {
+            "label": "تغطية إطلاق نسخة 2026",
+            "url": "https://ccsr-eg.net/news/news.aspx?id=23404",
+            "label_en": "Coverage of the 2026 launch"
+          }
+        ]
       },
       {
         "slug": "print-2-pack",
@@ -394,7 +608,7 @@
         "org": "نايل تريد فيرز (Nile Trade Fairs)",
         "source_label": "الموقع الرسمي",
         "source_url": "https://print2packexpo.com",
-        "last_verified": "2026-11-30",
+        "last_verified": "2026-12-22",
         "note": "",
         "about": "معرض دولي للطباعة والتغليف والبلاستيك. المنظم بيقول إنه بيجمع الشركات وقادة القطاع في ثلاث قاعات في مركز مصر للمعارض.",
         "image": "",
@@ -410,7 +624,35 @@
           "Trade Exhibition"
         ],
         "about_en": "An international exhibition for printing, packaging and plastics. The organizer says it brings companies and industry leaders together in three halls at the Egypt International Exhibition Center.",
-        "org_url": "https://www.nilefairs.com/"
+        "org_url": "https://www.nilefairs.com/",
+        "extra_facts": [
+          [
+            "الدورة",
+            "التاسعة عشرة"
+          ],
+          [
+            "القاعات",
+            "قاعات 1 و2 و3 – مركز مصر للمعارض الدولية"
+          ],
+          [
+            "القطاعات",
+            "الطباعة والتغليف وصناعات البلاستيك"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Edition",
+            "19th"
+          ],
+          [
+            "Halls",
+            "Halls 1, 2 and 3 – Egypt International Exhibition Center"
+          ],
+          [
+            "Sectors",
+            "Printing, packaging and plastics industries"
+          ]
+        ]
       },
       {
         "slug": "cafex-hotelier",
@@ -423,9 +665,9 @@
         "date_status": "confirmed",
         "venue": "مركز مصر للمعارض الدولية (EIEC)، القاعتان 3 و4",
         "org": "Events Middle East",
-        "source_label": "الموقع الرسمي",
+        "source_label": "الموقع الرسمي للمعرض ومصادر ثانوية",
         "source_url": "https://cafex-me.com",
-        "last_verified": "2026-11-30",
+        "last_verified": "2026-12-22",
         "note": "المنظم من مصدر تجميعي، يتراجع قبل النشر",
         "about": "معرض للكافيهات والمطاعم والمخابز والضيافة. Caféx بدأ في 2014 وHotelier في 2019، ودلوقتي الاتنين مع بعض على مساحة 20 ألف متر.",
         "image": "",
@@ -433,14 +675,49 @@
         "dates_en": "26 – 28 April 2027",
         "venue_en": "Egypt International Exhibition Center (EIEC), Halls 3 and 4",
         "org_en": "Events Middle East",
-        "source_label_en": "Official website",
+        "source_label_en": "Official exhibition website and secondary sources",
         "tags": [
           "معرض تجاري"
         ],
         "tags_en": [
           "Trade Exhibition"
         ],
-        "about_en": "An exhibition for cafés, restaurants, bakeries and hospitality. Caféx started in 2014 and Hotelier in 2019, and the two now run together over 20,000 square meters."
+        "about_en": "An exhibition for cafés, restaurants, bakeries and hospitality. Caféx started in 2014 and Hotelier in 2019, and the two now run together over 20,000 square meters.",
+        "extra_facts": [
+          [
+            "الدورة",
+            "الثالثة عشرة"
+          ],
+          [
+            "القاعات",
+            "قاعتا 3 و4 – مركز مصر للمعارض الدولية"
+          ],
+          [
+            "القطاعات",
+            "المقاهي والفنادق وتجهيزات الضيافة"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Edition",
+            "13th"
+          ],
+          [
+            "Halls",
+            "Halls 3 and 4 – Egypt International Exhibition Center"
+          ],
+          [
+            "Sectors",
+            "Cafés, hotels and hospitality equipment"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "ملف المعرض الرسمي 2027",
+            "url": "https://cafex-me.com/Cafex-Hotelier-2027-INT.pdf",
+            "label_en": "Official 2027 show file"
+          }
+        ]
       },
       {
         "slug": "cairo-fashiontex",
@@ -523,9 +800,9 @@
         "date_status": "confirmed",
         "venue": "مركز مصر للمعارض الدولية (EIEC)، القاهرة الجديدة",
         "org": "إنفورما ماركتس (Informa Markets)",
-        "source_label": "الموقع الرسمي",
+        "source_label": "الموقع الرسمي للمعرض ومصادر ثانوية",
         "source_url": "https://autotechegypt.com",
-        "last_verified": "2026-11-30",
+        "last_verified": "2026-12-22",
         "note": "",
         "about": "حدث لقطاع السيارات وخدمات ما بعد البيع. الموقع الرسمي بيقول إنه للتعرف على المنتجات وبناء علاقات الموردين، ومعلوماتنا التفصيلية عنه محدودة حاليًا.",
         "image": "",
@@ -533,7 +810,7 @@
         "dates_en": "8 – 10 October 2027",
         "venue_en": "Egypt International Exhibition Center (EIEC), New Cairo",
         "org_en": "Informa Markets",
-        "source_label_en": "Official website",
+        "source_label_en": "Official exhibition website and secondary sources",
         "tags": [
           "معرض تجاري"
         ],
@@ -541,7 +818,42 @@
           "Trade Exhibition"
         ],
         "about_en": "An event for the automotive sector and after-sales services. The official website says it is for discovering products and building supplier relationships. Our detailed information about it is limited for now.",
-        "org_url": "https://www.informamarkets.com/"
+        "org_url": "https://www.informamarkets.com/",
+        "extra_facts": [
+          [
+            "النسخة السابقة (30)",
+            "550 عارضًا من 40 دولة في أكتوبر 2026"
+          ],
+          [
+            "القطاعات",
+            "خدمات وصناعة السيارات ومكوناتها"
+          ],
+          [
+            "برامج مصاحبة",
+            "مؤتمر فني وتطبيق للزائر بجدول الجلسات والاجتماعات"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Previous edition (30th)",
+            "550 exhibitors from 40 countries in October 2026"
+          ],
+          [
+            "Sectors",
+            "Automotive services, manufacturing and components"
+          ],
+          [
+            "Programmes",
+            "Technical conference and a visitor app for agendas and meetings"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "تغطية ختام نسخة 2026",
+            "url": "https://eg.instadriv.com/en/news/egyptian-market/autotech-2026-concludes-550-exhibitors-egyptian-polish-cooperation-4461",
+            "label_en": "Coverage of the 2026 edition close"
+          }
+        ]
       },
       {
         "slug": "automorrow-egypt",
