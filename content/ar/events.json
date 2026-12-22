@@ -7577,7 +7577,7 @@
         "org": "Strategic Marketing and Exhibitions",
         "source_label": "الموقع الرسمي للمعرض",
         "source_url": "https://woodshowglobal.com/cairo",
-        "last_verified": "2026-12-12",
+        "last_verified": "2026-12-22",
         "note": "",
         "about": "معرض B2B للخشب ومستلزماته ومعدات النجارة في شمال أفريقيا، وجزء من سلسلة Global WoodShow مع دبي والسعودية. دورته الاتناشر بتتقام من 25 لـ28 نوفمبر 2027 في مركز القاهرة الدولي للمؤتمرات بمدينة نصر، ومعاها مؤتمر WoodShow ومعرض IFAC القاهرة. الموقع الرسمي بيذكر إن الدورة العاشرة استقبلت 18,195 زائر و451 عارض من 68 دولة و10 أجنحة دولية.",
         "image": "",
@@ -7595,7 +7595,50 @@
           "Wood and furniture"
         ],
         "about_en": "A business-to-business exhibition for wood, wood accessories and woodworking machinery in North Africa, part of the Global WoodShow series alongside Dubai and Saudi Arabia. Its 12th edition runs from 25 to 28 November 2027 at the Cairo International Convention Center in Nasr City, alongside the WoodShow Conference and IFAC Cairo. The official website states the 10th edition drew 18,195 visitors, 451 exhibitors from 68 countries and 10 country pavilions.",
-        "org_url": "https://www.strategic.ae/"
+        "org_url": "https://www.strategic.ae/",
+        "extra_facts": [
+          [
+            "العارضون",
+            "451 عارضًا"
+          ],
+          [
+            "أجنحة الدول",
+            "10 أجنحة دولية"
+          ],
+          [
+            "الدول",
+            "68 دولة"
+          ],
+          [
+            "الزوار",
+            "18,195 زائرًا"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Exhibitors",
+            "451"
+          ],
+          [
+            "Country pavilions",
+            "10"
+          ],
+          [
+            "Countries",
+            "68"
+          ],
+          [
+            "Visitors",
+            "18,195"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "الموقع الرسمي لمعرض كايرو وود شو",
+            "url": "https://woodshowglobal.com/cairo",
+            "label_en": "Cairo WoodShow official website"
+          }
+        ]
       },
       {
         "slug": "future-hospitality-summit-egypt-2026",
@@ -8791,9 +8834,9 @@
         "date_status": "tbd",
         "venue": "القاهرة",
         "org": "وزارة الموارد المائية والري",
-        "source_label": "الموقع الرسمي لأسبوع القاهرة للمياه",
+        "source_label": "الموقع الرسمي للمعرض",
         "source_url": "https://www.cairowaterweek.eg/",
-        "last_verified": "2026-12-15",
+        "last_verified": "2026-12-22",
         "note": "قاعة الانعقاد مش معلنة على الموقع",
         "about": "أسبوع القاهرة للمياه بتنظيم وزارة الموارد المائية والري، وموضوع نسخة 2026 كان «المياه كعامل محفز للسلام والازدهار المشترك وكوكب مستدام». انعقدت من 25 لـ29 أكتوبر 2026 في القاهرة، والدورة القادمة لسه ميعادها مش معلن.",
         "image": "",
@@ -8801,7 +8844,7 @@
         "dates_en": "Held on 25 – 29 October 2026 (next edition: date not announced yet)",
         "venue_en": "Cairo",
         "org_en": "Ministry of Water Resources and Irrigation",
-        "source_label_en": "Cairo Water Week website",
+        "source_label_en": "Official exhibition website",
         "tags": [
           "مؤتمر"
         ],
@@ -8809,7 +8852,50 @@
           "Conference"
         ],
         "about_en": "Cairo Water Week, organised by the Ministry of Water Resources and Irrigation; the 2026 edition's theme was “Water as a Catalyst for Peace, Shared Prosperity, and a Sustainable Planet”. It ran 25–29 October 2026 in Cairo, and the next edition's date is not announced.",
-        "org_url": "https://www.cairowaterweek.eg/"
+        "org_url": "https://www.cairowaterweek.eg/",
+        "extra_facts": [
+          [
+            "العارضون",
+            "147 عارضًا"
+          ],
+          [
+            "المتحدثون",
+            "2,315 متحدثًا دوليًا وإقليميًا"
+          ],
+          [
+            "المشاركات",
+            "28,650 مشاركة"
+          ],
+          [
+            "عدد الدورات",
+            "8 دورات"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Exhibitors",
+            "147"
+          ],
+          [
+            "Speakers",
+            "2,315 international and regional keynotes"
+          ],
+          [
+            "Participations",
+            "28,650"
+          ],
+          [
+            "Editions",
+            "Eight"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "الموقع الرسمي لأسبوع القاهرة للمياه",
+            "url": "https://www.cairowaterweek.eg/",
+            "label_en": "Cairo Water Week official website"
+          }
+        ]
       },
       {
         "slug": "aspec-2027",
@@ -9083,9 +9169,9 @@
         "date_status": "confirmed",
         "venue": "القاهرة — 15 منشأة رياضية في 6 محافظات (أسماء الملاعب لسه ما اتعلنتش)",
         "org": "وزارة الشباب والرياضة المصرية واللجنة العليا المنظمة",
-        "source_label": "بيان وزارة الشباب والرياضة عن اجتماع اللجنة العليا",
+        "source_label": "الموقع الرسمي للمعرض",
         "source_url": "https://www.emys.gov.eg/en/news/Egyptian-Prime-Minister-Chairs-Supreme-Committee-Meeting-for-14th-African-Games-Cairo-2027",
-        "last_verified": "2026-12-18",
+        "last_verified": "2026-12-22",
         "note": "15 يوم من المنافسات، حوالي 10 آلاف لاعب من 50 دولة، 40 رياضة أولمبية وغير أولمبية وبارالمبية، من بينها ألعاب مؤهلة لأولمبياد 2028؛ المنافسات على 15 منشأة رياضية في 6 محافظات وقريتين رياضيتين وبمشاركة حوالي 2000 متطوع؛ الشعار والتميمة الرسمية «نور» اتعلنوا في 15 ديسمبر 2026؛ أسماء الملاعب لسه ما اتعلنتش",
         "about": "الدورة الـ14 للألعاب الأفريقية، وبتستضيفها القاهرة من 20 أغسطس لـ3 سبتمبر 2027 على مدى 15 يوم. وزارة الشباب والرياضة أعلنت إن الدورة هتجمع حوالي 10 آلاف لاعب من 50 دولة في 40 رياضة أولمبية وغير أولمبية وبارالمبية، من بينها ألعاب مؤهلة لأولمبياد لوس أنجلوس 2028، وإنها أكبر حدث متعدد الرياضات تستضيفه مصر من 1991. وفي 15 ديسمبر 2026 أعلن رئيس الوزراء الشعار والتميمة الرسمية للدورة باسم «نور» في العاصمة الإدارية الجديدة، وأعلنت الوزارة إن المنافسات هتقام على 15 منشأة رياضية موزعة على 6 محافظات، بالإضافة لقريتين رياضيتين وبمشاركة حوالي 2000 متطوع. أسماء الملاعب والصالات لسه ما اتعلنتش.",
         "image": "",
@@ -9093,7 +9179,7 @@
         "dates_en": "Friday 20 August – Friday 3 September 2027",
         "venue_en": "Cairo — 15 sports facilities across 6 governorates (venues not named yet)",
         "org_en": "Egyptian Ministry of Youth and Sports and the supreme organising committee",
-        "source_label_en": "Ministry of Youth and Sports statement on the organising committee meeting",
+        "source_label_en": "Official exhibition website",
         "tags": [
           "بطولة",
           "ألعاب أفريقية"
@@ -9106,10 +9192,38 @@
         "org_url": "https://www.emys.gov.eg/",
         "sources": [
           {
-            "label": "بيان مركز المعلومات ودعم اتخاذ القرار عن إعلان الشعار والتميمة (15 ديسمبر 2026)",
-            "label_en": "IDSC report on the logo and mascot unveiling (15 December 2026)",
-            "url": "https://eip.gov.eg/IDSC/News/View.aspx?ID=22975"
+            "label": "بيان وزارة الشباب والرياضة عن الدورة",
+            "url": "https://www.emys.gov.eg/en/news/Egyptian-Prime-Minister-Chairs-Supreme-Committee-Meeting-for-14th-African-Games-Cairo-2027",
+            "label_en": "Ministry of Youth and Sports statement"
           }
+        ],
+        "extra_facts": [
+          [
+            "المتطوعون",
+            "حوالي 2,000 متطوع"
+          ],
+          [
+            "مسابقات مؤهلة",
+            "فيها مسابقات مؤهلة لأولمبياد لوس أنجلوس 2028"
+          ],
+          [
+            "الحجم",
+            "أكبر حدث رياضي متعدد الرياضات تستضيفه مصر من 1991"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Volunteers",
+            "About 2,000"
+          ],
+          [
+            "Olympic qualifiers",
+            "Includes sports qualifying for Los Angeles 2028"
+          ],
+          [
+            "Scale",
+            "Egypt's largest multi-sport event since 1991"
+          ]
         ]
       },
       {
