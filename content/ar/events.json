@@ -1771,7 +1771,7 @@
         "type": "champ",
         "dates": "8 – 12 ديسمبر 2026",
         "date_status": "confirmed",
-        "venue": "صالة استاد القاهرة المغطاة",
+        "venue": "ذا كلوب – العاصمة الإدارية الجديدة، القاهرة",
         "org": "الاتحاد المصري للريشة الطائرة (سلسلة BWF)",
         "source_label": "الموقع الرسمي ومصادر ثانوية",
         "source_url": "https://bwfbadminton.com/tournament/5886/egypt-international-2026/info",
@@ -1781,7 +1781,7 @@
         "image": "",
         "video": "",
         "dates_en": "8 – 12 December 2026",
-        "venue_en": "Cairo Stadium Indoor Hall",
+        "venue_en": "The Club, New Administrative Capital, Cairo",
         "org_en": "Egyptian Badminton Federation (BWF series)",
         "source_label_en": "Official website and secondary sources",
         "tags": [
@@ -1794,19 +1794,31 @@
         "org_url": "https://ebfbadminton.com/",
         "extra_facts": [
           [
+            "الدورة",
+            "الحادية عشرة"
+          ],
+          [
+            "المشاركون",
+            "120 لاعبًا ولاعبة من 29 دولة"
+          ],
+          [
             "جوائز البطولة",
             "10,000 دولار"
           ],
           [
             "التصنيف",
             "International Series"
-          ],
-          [
-            "المنظم القاري",
-            "اتحاد الريشة الطائرة الأفريقي (BCA)"
           ]
         ],
         "extra_facts_en": [
+          [
+            "Edition",
+            "11th"
+          ],
+          [
+            "Players",
+            "120 players from 29 countries"
+          ],
           [
             "Prize money",
             "USD 10,000"
@@ -1814,17 +1826,18 @@
           [
             "Grade",
             "International Series"
-          ],
-          [
-            "Continental body",
-            "Badminton Confederation of Africa (BCA)"
           ]
         ],
         "sources": [
           {
             "label": "صفحة البطولة على الاتحاد الدولي للريشة الطائرة",
-            "url": "https://bwfbadminton.com/tournament/5886/victor-egypt-international-2026/players",
+            "url": "https://bwfbadminton.com/tournament/5886/victor-egypt-international-2026/info",
             "label_en": "Tournament page on the BWF"
+          },
+          {
+            "label": "تقرير الجريدة المصرية عن البطولة",
+            "url": "https://egyptian-gazette.com/sports/29-nations-gear-up-for-egypts-intl-badminton-showdown/",
+            "label_en": "Egyptian Gazette report"
           },
           {
             "label": "جدول البطولة – الاتحاد الأفريقي",
