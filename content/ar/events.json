@@ -943,9 +943,9 @@
         "date_status": "tbd",
         "venue": "مركز مصر للمعارض الدولية (EIEC)، القاهرة الجديدة",
         "org": "GreenLand",
-        "source_label": "الموقع الرسمي للمنظم",
+        "source_label": "الموقع الرسمي للمنظم ومصادر ثانوية",
         "source_url": "https://greenlandexpo.net",
-        "last_verified": "2026-11-30",
+        "last_verified": "2026-12-22",
         "note": "",
         "about": "معرض بيع مباشر للسيراميك والبورسلين والأدوات الصحية. المنظم (GreenLand) بيقول إن آخر نسخة مع هوميكس زارها أكتر من 150 ألف زائر.",
         "image": "",
@@ -953,7 +953,7 @@
         "dates_en": "Dates not announced yet (last edition, the 19th: 19 – 22 November 2026)",
         "venue_en": "Egypt International Exhibition Center (EIEC), New Cairo",
         "org_en": "GreenLand",
-        "source_label_en": "Official organizer website",
+        "source_label_en": "Organiser official website and secondary sources",
         "tags": [
           "معرض تجاري"
         ],
@@ -961,7 +961,50 @@
           "Trade Exhibition"
         ],
         "about_en": "A direct-sales exhibition for ceramics, porcelain and sanitary ware. The organizer (GreenLand) says the last edition, held together with HOMEX, drew more than 150,000 visitors.",
-        "org_url": "https://www.greenlandexpo.net/"
+        "org_url": "https://www.greenlandexpo.net/",
+        "extra_facts": [
+          [
+            "الزوار",
+            "أكتر من 150 ألف زائر في آخر نسخة (مع هومكس)"
+          ],
+          [
+            "حجم التعاملات",
+            "أكتر من مليار جنيه في 4 أيام المعرض"
+          ],
+          [
+            "إعادة الحجز",
+            "90% من العارضين بيحجزوا الدورة اللي بعدها"
+          ],
+          [
+            "خبرة المنظم",
+            "بينظم معارض في مصر من 1997"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Visitors",
+            "150,000+ at the last edition (with Homex)"
+          ],
+          [
+            "Transaction volume",
+            "EGP 1B+ over four exhibition days"
+          ],
+          [
+            "Re-booking",
+            "90% of exhibitors re-book the next edition"
+          ],
+          [
+            "Organiser experience",
+            "Organising exhibitions in Egypt since 1997"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "الموقع الرسمي للمنظم GreenLand",
+            "url": "https://greenlandexpo.net",
+            "label_en": "GreenLand official website"
+          }
+        ]
       },
       {
         "slug": "homex",
@@ -974,9 +1017,9 @@
         "date_status": "tbd",
         "venue": "مركز مصر للمعارض الدولية (EIEC)، القاهرة الجديدة",
         "org": "GreenLand",
-        "source_label": "الموقع الرسمي للمنظم",
+        "source_label": "الموقع الرسمي للمنظم ومصادر ثانوية",
         "source_url": "https://greenlandexpo.net",
-        "last_verified": "2026-11-30",
+        "last_verified": "2026-12-22",
         "note": "",
         "about": "معرض لتجهيزات المنزل بيتقام مع سيراميكا ماركت عند نفس المنظم. معلوماتنا عنه محدودة، والنسخة القادمة لسه ماتحددتش.",
         "image": "",
@@ -984,7 +1027,7 @@
         "dates_en": "Dates not announced yet (last edition: 19 – 22 November 2026)",
         "venue_en": "Egypt International Exhibition Center (EIEC), New Cairo",
         "org_en": "GreenLand",
-        "source_label_en": "Official organizer website",
+        "source_label_en": "Organiser official website and secondary sources",
         "tags": [
           "معرض تجاري"
         ],
@@ -992,7 +1035,50 @@
           "Trade Exhibition"
         ],
         "about_en": "A home furnishing exhibition that runs together with Ceramica Market under the same organizer. Our information about it is limited, and the next edition has not been set yet.",
-        "org_url": "https://www.greenlandexpo.net/"
+        "org_url": "https://www.greenlandexpo.net/",
+        "extra_facts": [
+          [
+            "الدورة",
+            "السابعة"
+          ],
+          [
+            "الزوار",
+            "أكتر من 150 ألف زائر في آخر نسخة (مع سيراميكا ماركت)"
+          ],
+          [
+            "حجم التعاملات",
+            "أكتر من مليار جنيه في 4 أيام المعرض"
+          ],
+          [
+            "إعادة الحجز",
+            "90% من العارضين"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Edition",
+            "7th"
+          ],
+          [
+            "Visitors",
+            "150,000+ at the last edition (with Ceramica Market)"
+          ],
+          [
+            "Transaction volume",
+            "EGP 1B+ over four exhibition days"
+          ],
+          [
+            "Re-booking",
+            "90% of exhibitors"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "الموقع الرسمي للمنظم GreenLand",
+            "url": "https://greenlandexpo.net",
+            "label_en": "GreenLand official website"
+          }
+        ]
       },
       {
         "slug": "stone-africa",
@@ -1038,7 +1124,7 @@
         "org": "الشركة العربية الألمانية للمعارض والنشر (AGEX)",
         "source_label": "الموقع الرسمي للمعرض",
         "source_url": "https://www.egypt-projects.com/",
-        "last_verified": "2026-12-12",
+        "last_verified": "2026-12-22",
         "note": "",
         "about": "المعرض الدولي العاشر لمواد البناء والتشييد، بيتقام من 18 لـ20 سبتمبر 2027 في مركز مصر للمعارض الدولية بالقاهرة الجديدة. بيغطي الأسمنت والخرسانة ومعداتها وأدوات البناء ومواد الطلاء والكيماويات والتكييف والأرضيات والتشطيبات والمواسير. الموقع الرسمي بيقول إن المعرض شغال من 2016 وإن 80% من العارضين بيحجزوا الدورة اللي بعدها، والتنظيم من AGEX.",
         "image": "",
@@ -1056,7 +1142,42 @@
           "Construction"
         ],
         "about_en": "The 10th international exhibition for construction and building materials, held from 18 to 20 September 2027 at the Egypt International Exhibition Center in New Cairo. It covers cement and concrete, machinery and construction tools, coatings and construction chemicals, HVAC, paints, flooring and finishing materials, and pipes. The official website says it has run since 2016 and that 80% of exhibitors rebook, and it is organised by AGEX.",
-        "org_url": "https://arabian-german.com/"
+        "org_url": "https://arabian-german.com/",
+        "extra_facts": [
+          [
+            "العارضون",
+            "أكتر من 400 عارض"
+          ],
+          [
+            "الزوار",
+            "17,500 زائر"
+          ],
+          [
+            "أول دورة",
+            "2016"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Exhibitors",
+            "400+"
+          ],
+          [
+            "Visitors",
+            "17,500"
+          ],
+          [
+            "First edition",
+            "2016"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "الموقع الرسمي لمعرض إيجيبت بروجكتس",
+            "url": "https://www.egypt-projects.com/",
+            "label_en": "Egypt Projects official website"
+          }
+        ]
       },
       {
         "slug": "the-design-show",
@@ -2622,9 +2743,9 @@
         "date_status": "tbd",
         "venue": "مركز القاهرة الدولي للمؤتمرات (CICC)، مدينة نصر",
         "org": "Cruse",
-        "source_label": "الموقع الرسمي لأجرينا",
+        "source_label": "الموقع الرسمي للمعرض",
         "source_url": "https://agrena.net/",
-        "last_verified": "2026-12-10",
+        "last_verified": "2026-12-22",
         "note": "صفحة الفعاليات على الموقع الرسمي بتأكد CICC لتاريخ 15 – 17 أكتوبر 2026؛ مواعيد الدورة القادمة لسه ما اتعلنتش",
         "about": "معرض متخصص في إدارة وإنتاج الدواجن والثروة الحيوانية والأسماك. بيعرض تقنيات ومنتجات وخدمات للشركات والعاملين في القطاعات دي، وبيساعدهم يتعرفوا على الموردين والحلول المتاحة.",
         "image": "",
@@ -2632,14 +2753,57 @@
         "dates_en": "Dates not announced yet (last edition shown on the home page: 15 – 17 October 2026)",
         "venue_en": "Cairo International Convention Center (CICC), Nasr City",
         "org_en": "Cruse",
-        "source_label_en": "AGRENA official website",
+        "source_label_en": "Official exhibition website",
         "tags": [
           "معرض تجاري"
         ],
         "tags_en": [
           "Trade Exhibition"
         ],
-        "about_en": "An exhibition specialized in poultry, livestock and fish management and production. It shows technologies, products and services for companies and workers in these sectors, and helps them find suppliers and available solutions."
+        "about_en": "An exhibition specialized in poultry, livestock and fish management and production. It shows technologies, products and services for companies and workers in these sectors, and helps them find suppliers and available solutions.",
+        "extra_facts": [
+          [
+            "زوار آخر نسخة (21)",
+            "21,000 زائر"
+          ],
+          [
+            "عارضي آخر نسخة",
+            "685 عارضًا"
+          ],
+          [
+            "الدول المشاركة",
+            "24 دولة"
+          ],
+          [
+            "عمر المعرض",
+            "26 سنة"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Visitors, last edition (21st)",
+            "21,000"
+          ],
+          [
+            "Exhibitors, last edition",
+            "685"
+          ],
+          [
+            "Participating countries",
+            "24"
+          ],
+          [
+            "Exhibition age",
+            "26 years"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "الموقع الرسمي لمعرض أجرينا",
+            "url": "https://agrena.net/",
+            "label_en": "Agrena official website"
+          }
+        ]
       },
       {
         "slug": "alamein-agric-expo",
@@ -6722,7 +6886,7 @@
         "org": "إنفورما ماركتس (Informa Markets)",
         "source_label": "الموقع الرسمي للمعرض",
         "source_url": "https://www.propakmena.com/",
-        "last_verified": "2026-12-09",
+        "last_verified": "2026-12-22",
         "note": "",
         "about": "معرض متخصص في تكنولوجيا التصنيع والتعبئة والتغليف لقطاع الأغذية والمشروبات في مصر والشرق الأوسط وأفريقيا، وبيتقام على تلات أيام في مركز مصر للمعارض الدولية بالقاهرة الجديدة. بيغطي ماكينات التصنيع وخطوط التعبئة والتغليف ومواد التغليف وحلول الطباعة والملصقات والتكويد. في دورة 2026 جمع أكتر من 17 ألف زائر، وبيتقام في نفس الموعد مع معرض Fi Africa لتغطية سلسلة الأغذية والمشروبات من المكوّنات لحد التغليف. التنظيم من إنفورما ماركتس.",
         "image": "",
@@ -6738,7 +6902,58 @@
           "Exhibition"
         ],
         "about_en": "An exhibition for processing and packaging technologies for the food and beverage industry across Egypt, the Middle East and Africa, running over three days at the Egypt International Exhibition Center in New Cairo. It covers processing machinery, packaging lines, packaging materials and printing, labelling and coding solutions. Its 2026 edition drew more than 17,000 attendees, and it is co-located with Fi Africa to cover the food and beverage chain from ingredients to final pack. Organized by Informa Markets.",
-        "org_url": "https://www.informamarkets.com/"
+        "org_url": "https://www.informamarkets.com/",
+        "extra_facts": [
+          [
+            "العارضون",
+            "أكتر من 400 عارض"
+          ],
+          [
+            "الزوار المتوقعون",
+            "أكتر من 20 ألف زائر"
+          ],
+          [
+            "الدول",
+            "أكتر من 40 دولة"
+          ],
+          [
+            "زوار دوليون",
+            "أكتر من 2,550"
+          ],
+          [
+            "القاعات",
+            "3 قاعات، مع معرض Fi Africa"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Exhibitors",
+            "400+"
+          ],
+          [
+            "Expected visitors",
+            "20,000+"
+          ],
+          [
+            "Countries",
+            "40+"
+          ],
+          [
+            "International attendees",
+            "2,550+"
+          ],
+          [
+            "Halls",
+            "Three halls, co-located with Fi Africa"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "الموقع الرسمي لمعرض بروباك الشرق الأوسط",
+            "url": "https://www.propakmena.com/",
+            "label_en": "ProPak MENA official website"
+          }
+        ]
       },
       {
         "slug": "global-entrepreneurship-festival-2026",
