@@ -24604,6 +24604,99 @@
             "label_en": "Official source"
           }
         ]
+      },
+      {
+        "slug": "egypt-para-badminton-international-2027",
+        "name": "بطولة مصر الدولية للريشة الطائرة البارالمبية 2027 (Egypt Para Badminton International)",
+        "name_en": "Egypt Para Badminton International 2027",
+        "kind": "s",
+        "group": "s-racket",
+        "type": "champ",
+        "dates": "18 – 24 يناير 2027",
+        "dates_en": "18 – 24 January 2027",
+        "date_status": "confirmed",
+        "venue": "القاهرة",
+        "venue_en": "Cairo",
+        "org": "الاتحاد المصري للريشة الطائرة والاتحاد الأفريقي للريشة الطائرة",
+        "org_en": "Egyptian Badminton Federation and Badminton Confederation of Africa",
+        "org_url": "https://badmintonegypt.sportyhq.com/",
+        "source_label": "تقويم الاتحاد الأفريقي للريشة الطائرة 2027",
+        "source_label_en": "Badminton Confederation of Africa 2027 calendar",
+        "source_url": "https://badmintonafrica.com/events-calendar-3/",
+        "last_verified": "2026-12-22",
+        "note": "التقويم بيذكر القاهرة بس، والصالة لسه ما اتعلنتش",
+        "about": "بطولة دولية للريشة الطائرة البارالمبية (Para Badminton) بمستوى Level 2، بتقام في القاهرة من 18 لـ24 يناير 2027 حسب تقويم الاتحاد الأفريقي للريشة الطائرة، ونفس الموعد متسجل في تقويم الاتحاد المصري للريشة الطائرة. البطولات البارالمبية بتلعب في فئات حسب نوع الإعاقة، وبتجمع لاعبين من دول مختلفة في نفس الصالة على مدى أسبوع كامل، وده اللي بيخليها محطة مهمة لتغطية الرياضة البارالمبية في مصر.",
+        "about_en": "An international para badminton tournament at Level 2, held in Cairo from 18 to 24 January 2027 according to the Badminton Confederation of Africa calendar, with the same dates listed on the Egyptian Badminton Federation calendar. Para badminton events are played in sport classes according to impairment and bring players from several countries into one hall over a full week, which makes it a significant stop for para sport coverage in Egypt.",
+        "image": "",
+        "video": "",
+        "tags": [
+          "بطولة"
+        ],
+        "tags_en": [
+          "Championship"
+        ]
+      },
+      {
+        "slug": "comeba-mediterranean-badminton-championships-2027",
+        "name": "بطولة البحر المتوسط للريشة الطائرة 2027 (COMEBA)",
+        "name_en": "COMEBA Mediterranean Badminton Championships 2027",
+        "kind": "s",
+        "group": "s-racket",
+        "type": "champ",
+        "dates": "23 – 25 أكتوبر 2027",
+        "dates_en": "23 – 25 October 2027",
+        "date_status": "confirmed",
+        "venue": "القاهرة",
+        "venue_en": "Cairo",
+        "org": "الاتحاد المصري للريشة الطائرة واتحاد البحر المتوسط للريشة الطائرة (COMEBA)",
+        "org_en": "Egyptian Badminton Federation and the Mediterranean Badminton Confederation (COMEBA)",
+        "org_url": "https://badmintonegypt.sportyhq.com/",
+        "source_label": "تقويم الاتحاد الأفريقي للريشة الطائرة 2027",
+        "source_label_en": "Badminton Confederation of Africa 2027 calendar",
+        "source_url": "https://badmintonafrica.com/events-calendar-3/",
+        "last_verified": "2026-12-22",
+        "note": "التقويم بيذكر القاهرة بس، والصالة لسه ما اتعلنتش. البطولة بعدها بيومين بطولة مصر الدولية للناشئين في نفس المدينة",
+        "about": "بطولة البحر المتوسط للريشة الطائرة (COMEBA) بتقام في القاهرة من 23 لـ25 أكتوبر 2027 حسب تقويم الاتحاد الأفريقي للريشة الطائرة، وهي بطولة إقليمية لمنتخبات ولاعبي دول حوض المتوسط. الموعد بيجي في نفس أسبوع بطولة مصر الدولية للريشة الطائرة (19–23 أكتوبر) وبطولة مصر الدولية للناشئين (25–27 أكتوبر)، يعني أسبوع ريادة كامل للعبة في القاهرة.",
+        "about_en": "The COMEBA Mediterranean Badminton Championships take place in Cairo from 23 to 25 October 2027 according to the Badminton Confederation of Africa calendar, a regional championship for players and teams from Mediterranean countries. It falls in the same week as the Egypt International (19 to 23 October) and the Egypt Junior International (25 to 27 October), making it a full week of badminton in Cairo.",
+        "image": "",
+        "video": "",
+        "tags": [
+          "بطولة"
+        ],
+        "tags_en": [
+          "Championship"
+        ]
+      },
+      {
+        "slug": "egypt-junior-international-badminton-2027",
+        "name": "بطولة مصر الدولية للناشئين للريشة الطائرة 2027 (Egypt Junior International)",
+        "name_en": "Egypt Junior International 2027",
+        "kind": "s",
+        "group": "s-racket",
+        "type": "champ",
+        "dates": "25 – 27 أكتوبر 2027",
+        "dates_en": "25 – 27 October 2027",
+        "date_status": "confirmed",
+        "venue": "القاهرة",
+        "venue_en": "Cairo",
+        "org": "الاتحاد المصري للريشة الطائرة والاتحاد الأفريقي للريشة الطائرة",
+        "org_en": "Egyptian Badminton Federation and Badminton Confederation of Africa",
+        "org_url": "https://badmintonegypt.sportyhq.com/",
+        "source_label": "تقويم الاتحاد الأفريقي للريشة الطائرة 2027",
+        "source_label_en": "Badminton Confederation of Africa 2027 calendar",
+        "source_url": "https://badmintonafrica.com/events-calendar-3/",
+        "last_verified": "2026-12-22",
+        "note": "التقويم بيذكر القاهرة بس، والصالة لسه ما اتعلنتش",
+        "about": "بطولة مصر الدولية للناشئين للريشة الطائرة بتقام في القاهرة من 25 لـ27 أكتوبر 2027 حسب تقويم الاتحاد الأفريقي للريشة الطائرة، ونفس الموعد في تقويم الاتحاد المصري. البطولة مخصصة للاعبين الناشئين وبتدخل في سلسلة البطولات الدولية للاتحاد الدولي للريشة الطائرة، وبتيجي في نفس أسبوع بطولة مصر الدولية وبطولة البحر المتوسط، فبتخلي القاهرة محطة واحدة لثلاث بطولات على التوالي.",
+        "about_en": "The Egypt Junior International takes place in Cairo from 25 to 27 October 2027 according to the Badminton Confederation of Africa calendar, with the same dates on the Egyptian federation calendar. The tournament is for junior players and is part of the international series structure, and it follows the Egypt International and the COMEBA Mediterranean Championships in the same week, making Cairo a single stop for three back-to-back tournaments.",
+        "image": "",
+        "video": "",
+        "tags": [
+          "بطولة"
+        ],
+        "tags_en": [
+          "Championship"
+        ]
       }
     ]
   }
