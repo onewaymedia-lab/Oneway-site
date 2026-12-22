@@ -1213,9 +1213,25 @@ ${menuJs}
     w(`tags/${tslug(tg)}/index.html`, head2({ ttl: `${s.tagged}: ${tg} | ${s.brand}`, dsc: tagDsc(tg, list.length), p: tp, noindex: true, ldList: [crumbs([[s.home, '/'], [s.articles, '/articles/'], [tg, tp]])] }) + shell(tagSb ? `<div class="sb-grid"><div class="ev-main">${tagBody}</div>${tagSb}</div>` : tagBody, tp, tagSb ? 'ow-wide' : ''));
   }
 
+  const evData = evOf(d);
+  const thinTagPaths = new Set();
+  if (evData) {
+    const src = lang === 'en' ? ((evOkEn(evData) || {}).its || []) : evData.items;
+    const counts = new Map();
+    for (const i of src) {
+      const seen = new Set();
+      for (const t of evTags(i)) {
+        if (lang === 'en' && !t.en) continue;
+        if (seen.has(t.slug)) continue;
+        seen.add(t.slug);
+        counts.set(t.slug, (counts.get(t.slug) || 0) + 1);
+      }
+    }
+    for (const [sl, n] of counts) if (n < 8) thinTagPaths.add(evTagPath(sl));
+  }
   for (const p of PATHS[lang]) {
     const last = p.startsWith('/articles/') && p !== '/articles/' ? (((articles.find((a) => `/articles/${a.slug}/` === p) || {}).updated) || artDate(articles.find((a) => `/articles/${a.slug}/` === p) || {}) || today) : today;
-    if (!/^\/tags\//.test(p)) sitemapEntries.push({ p, lang, last });
+    if (!/^\/tags\//.test(p) && !thinTagPaths.has(p)) sitemapEntries.push({ p, lang, last });
   }
 }
 
