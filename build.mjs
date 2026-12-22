@@ -1233,6 +1233,13 @@ ${menuJs}
     const last = p.startsWith('/articles/') && p !== '/articles/' ? (((articles.find((a) => `/articles/${a.slug}/` === p) || {}).updated) || artDate(articles.find((a) => `/articles/${a.slug}/` === p) || {}) || today) : today;
     if (!/^\/tags\//.test(p) && !thinTagPaths.has(p)) sitemapEntries.push({ p, lang, last });
   }
+  // ----- 404 page (served with status 404 by assets not_found_handling / worker.js) -----
+  const NF = lang === 'ar'
+    ? { ttl: 'الصفحة غير موجودة | ون واي ميديا', dsc: 'الصفحة اللي بتدور عليها مش موجودة. ابدأ من الرئيسية أو شوف الفعاليات أو كلمنا.', h1: 'الصفحة غير موجودة', p1: 'الرابط اللي فتحته مش موجود — يمكن الصفحة اتغير اسمها، أو الرابط فيه غلطة في الكتابة.', p2: 'تقدر تبدأ من الرئيسية، أو تشوف الفعاليات، أو تكلمنا ونساعدك توصل للي بتدور عليه.', b1: 'الرئيسية', b2: 'الفعاليات', b3: 'تواصل معنا' }
+    : { ttl: 'Page not found | OneWay Media', dsc: 'The page you are looking for does not exist. Start from the home page, browse the events, or get in touch.', h1: 'Page not found', p1: 'The link you opened does not exist — the page may have been renamed, or the address has a typo.', p2: 'You can start from the home page, browse the events, or message us and we will help you find what you need.', b1: 'Home', b2: 'Events', b3: 'Contact us' };
+  const nfInner = `<h1>${NF.h1}</h1><p>${NF.p1}</p><p>${NF.p2}</p><div class="ow-cta"><a class="ow-btn" href="${url('/')}">${NF.b1}</a><a class="ow-btn2" href="${url('/events/')}">${NF.b2}</a><a class="ow-btn2" href="${url('/contact/')}">${NF.b3}</a></div>`;
+  fs.writeFileSync(`dist${PFX[lang]}/404.html`, (head2({ ttl: NF.ttl, dsc: NF.dsc, p: '/404/', noindex: true }) + shell(nfInner, '/404/', '', {}))
+    .replace(/<link rel="canonical"[^>]*>\n?/g, '').replace(/<link rel="alternate"[^>]*>\n?/g, ''));
 }
 
 const FBMAP = {};
@@ -1265,7 +1272,13 @@ const REDIRECTS = [
   ['/events/middle-east-lighting-expo-2026/', '/events/middle-east-lighting-expo-2027/'],
   ['/en/events/middle-east-lighting-expo-2026/', '/en/events/middle-east-lighting-expo-2027/'],
 ];
-fs.writeFileSync('dist/_redirects', REDIRECTS.map(([a, b]) => `${a} ${b} 301`).join('\n') + '\n');
+const walkDir = (dir) => fs.readdirSync(dir, { withFileTypes: true }).flatMap((e) => e.isDirectory() ? walkDir(path.join(dir, e.name)) : [path.join(dir, e.name)]);
+const pagePaths = walkDir('dist').filter((f) => f.endsWith(path.sep + 'index.html'))
+  .map((f) => '/' + path.relative('dist', f).split(path.sep).join('/').replace(/index\.html$/, ''))
+  .filter((u) => u !== '/');
+const slashRules = pagePaths.map((u) => `${u.replace(/\/$/, '')} ${u} 301`);
+fs.writeFileSync('dist/_redirects', [...REDIRECTS.map(([a, b]) => `${a} ${b} 301`), ...slashRules].join('\n') + '\n');
+console.log(`redirects: ${REDIRECTS.length} merged-page + ${slashRules.length} trailing-slash 301s`);
 fs.writeFileSync('dist/robots.txt', `User-agent: *\nAllow: /\nDisallow: /admin/\nDisallow: /content/\n\nSitemap: ${SITE}/sitemap.xml\n`);
 const entry = (e) => {
   const alts = alternates(e.p);
