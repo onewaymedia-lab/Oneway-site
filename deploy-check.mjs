@@ -35,8 +35,10 @@ async function deployedSha() {
     });
     const j = await r.json();
     const d = (j.result?.deployments || [])[0];
-    const msg = d?.annotations?.['workers/message'] || '';
-    const m = /sha=([0-9a-f]{7,40})/.exec(msg);
+    const ann = d?.annotations || {};
+    const tag = ann['workers/tag'] || '';
+    const msg = ann['workers/message'] || '';
+    const m = /([0-9a-f]{7,40})/.exec(tag) || /sha=([0-9a-f]{7,40})/.exec(msg);
     return { sha: m ? m[1] : null, from: 'api', created: d?.created_on };
   } catch (e) {
     return { sha: null, from: 'error', error: String(e).slice(0, 200) };
@@ -58,9 +60,16 @@ function lockFresh() {
 }
 
 async function verify(localSha, changedFiles) {
-  const res = { home: null, sitemap: null, page: null, schema: null };
-  const code = async (u) => (await fetch(u, { redirect: 'manual' })).status;
-  res.home = await code(SITE + '/');
+  const res = { home: null, sitemap: null, page: null, schema: null, core: {} };
+  const code = async (u) => (await fetch(u + (u.includes('?') ? '&' : '?') + 'cb=' + Date.now(), { redirect: 'manual' })).status;
+  res.core = {
+    home: await code(SITE + '/'),
+    events: await code(SITE + '/events/'),
+    en: await code(SITE + '/en/'),
+    admin: await code(SITE + '/admin/'),
+    notFound: await code(SITE + '/nope'),
+    aboutRedirect: await code(SITE + '/about'),
+  };
   const sm = await (await fetch(SITE + '/sitemap.xml')).text();
   res.sitemap = { live: (sm.match(/<loc>/g) || []).length, local: (fs.readFileSync('dist/sitemap.xml', 'utf8').match(/<loc>/g) || []).length };
 
@@ -98,11 +107,16 @@ async function deploy() {
     const localSha = run('git', ['rev-parse', 'HEAD']).trim();
     const known = before && tryRun('git', ['cat-file', '-e', before + '^{commit}']) !== null;
     const changed = (known ? tryRun('git', ['diff', '--name-only', before, localSha]) : tryRun('git', ['diff', '--name-only', 'HEAD~1', 'HEAD'])) || '';
+    fs.rmSync('dist', { recursive: true, force: true });
     run('node', ['build.mjs']);
-    const deployOut = run('npx', ['wrangler@3.114.0', 'deploy', '--message', `sha=${localSha}`]);
-    const version = (/Current Version ID:\s*([0-9a-f-]+)/.exec(deployOut) || [])[1] || null;
+    const deployOut = run('npx', ['--yes', 'wrangler@4', 'deploy', '--tag', localSha.slice(0, 7)], {
+      env: { ...process.env, CLOUDFLARE_ACCOUNT_ID: ACCOUNT, CI: '1' },
+    });
+    const version = (/Current Version ID:\s*([0-9a-f-]+)/.exec(deployOut) || /Version ID:\s*([0-9a-f-]+)/.exec(deployOut) || [])[1] || null;
     const ver = await verify(localSha, changed.split('\n').filter(Boolean));
-    const ok = ver.home === 200 && ver.page.ar === 200 && ver.page.en === 200 && ver.sitemap.live === ver.sitemap.local && (ver.schema.errors ?? 1) === 0;
+    const k = ver.core;
+    const ok = k.home === 200 && k.events === 200 && k.en === 200 && k.admin === 200 && k.notFound === 404 && k.aboutRedirect === 301
+      && ver.page.ar === 200 && ver.page.en === 200 && ver.sitemap.live === ver.sitemap.local && (ver.schema.errors ?? 1) === 0;
     if (ok) fs.writeFileSync(STATE, localSha + '\n');
     return { action: ok ? 'deployed' : 'deployed-with-problems', local: localSha, previous: before, version, verified: ver, changed: changed.split('\n').filter(Boolean) };
   } finally {
