@@ -4480,18 +4480,18 @@
         "kind": "g",
         "group": "g-gulf",
         "type": "trade",
-        "dates": "22 – 24 يونيو 2027",
+        "dates": "29 يونيو – 1 يوليو 2027",
         "date_status": "confirmed",
         "venue": "مركز دبي للمعارض (إكسبو سيتي)، دبي، الإمارات",
         "org": "",
         "source_label": "صفحة الفعالية على موقع مركز دبي للمعارض",
         "source_url": "https://www.dubaiexhibitioncentre.com/en/whats-on/gulf-information-security-expo-conference-gisec-2027",
-        "last_verified": "2026-12-04",
+        "last_verified": "2026-12-23",
         "note": "",
         "about": "معرض ومؤتمر للأمن السيبراني، وبتوصفه صفحة المركز بأنه أكبر حدث للأمن السيبراني في الشرق الأوسط وأفريقيا. بيجمع قيادات حكومية ومسؤولي أمن المعلومات وشركات التقنية، وفيه أكتر من 750 علامة عالمية ومتخصصين من أكتر من 180 دولة.",
         "image": "",
         "video": "",
-        "dates_en": "22 – 24 June 2027",
+        "dates_en": "29 June – 1 July 2027",
         "venue_en": "Dubai Exhibition Centre (Expo City), Dubai, UAE",
         "org_en": "",
         "source_label_en": "Event page on the Dubai Exhibition Centre website",
@@ -19867,6 +19867,192 @@
             "Edition",
             "26th"
           ]
+        ]
+      },
+      {
+        "slug": "world-future-energy-summit-2027",
+        "name": "القمة العالمية لطاقة المستقبل 2027 (World Future Energy Summit)",
+        "name_en": "World Future Energy Summit 2027",
+        "kind": "g",
+        "group": "g-gulf",
+        "type": "trade",
+        "dates": "12 – 14 يناير 2027",
+        "date_status": "confirmed",
+        "venue": "مركز أبوظبي الوطني للمعارض (ADNEC)، أبوظبي، الإمارات",
+        "org": "آر إكس (RX)، وتستضيفها مصدر ضمن أسبوع أبوظبي للاستدامة",
+        "source_label": "الموقع الرسمي للقمة ومصادر ثانوية",
+        "source_url": "https://www.worldfutureenergysummit.com/",
+        "last_verified": "2026-12-23",
+        "note": "",
+        "about": "القمة العالمية لطاقة المستقبل 2027 هي الدورة التاسعة عشرة من معرض ومؤتمر الطاقة النظيفة في أبوظبي، وبتتقام من 12 لـ14 يناير 2027 في مركز أبوظبي الوطني للمعارض (ADNEC)، ضمن أسبوع أبوظبي للاستدامة. بتنظيم RX وبتستضيفها مصدر. المعرض بيجمع أكتر من 500 عارض عالمي وأكتر من 50 ألف زائر ومشارك من الحكومات والمرافق والبنوك والمطورين والمستثمرين، والقطاعات اللي بيغطيها: الطاقة المتجددة وكفاءة الطاقة والهيدروجين والمدن المستدامة وأمن المياه والاقتصاد الدائري والتمويل الأخضر والذكاء الاصطناعي. الموقع الرسمي بيقول إن المشروعات النشطة اللي بتدور على تقنيات في القمة بتتحسب بحوالي 10 مليارات دولار. اليوم الأول بيفتح 7:30 الصبح، واليومين التاني والتالت من 9 الصبح لـ5 العصر.",
+        "about_en": "The World Future Energy Summit 2027 is the 19th edition of Abu Dhabi's clean energy exhibition and conference, running from 12 to 14 January 2027 at the Abu Dhabi National Exhibition Centre (ADNEC) as part of Abu Dhabi Sustainability Week. It is organised by RX and hosted by Masdar. The show brings together more than 500 global exhibitors and more than 50,000 visitors and participants from governments, utilities, banks, developers and investors, covering renewables, energy efficiency, hydrogen, sustainable cities, water security, the circular economy, green finance and AI. The official site estimates that active projects looking for technologies at the summit are worth around 10 billion US dollars. Day one opens at 7:30 AM, and days two and three run from 9 AM to 5 PM.",
+        "image": "",
+        "video": "",
+        "dates_en": "12 – 14 January 2027",
+        "venue_en": "Abu Dhabi National Exhibition Centre (ADNEC), Abu Dhabi, UAE",
+        "org_en": "RX, hosted by Masdar as part of Abu Dhabi Sustainability Week",
+        "source_label_en": "Official summit website and secondary sources",
+        "tags": [
+          "الإمارات",
+          "أبوظبي",
+          "الطاقة المتجددة"
+        ],
+        "tags_en": [
+          "UAE",
+          "Abu Dhabi",
+          "renewable energy"
+        ],
+        "extra_facts": [
+          [
+            "الدورة",
+            "التاسعة عشرة"
+          ],
+          [
+            "العارضون",
+            "أكتر من 500 عارض عالمي"
+          ],
+          [
+            "الحضور المتوقع",
+            "أكتر من 50 ألف زائر ومشارك"
+          ],
+          [
+            "مواعيد الزيارة",
+            "اليوم الأول 7:30ص–5م، والباقي 9ص–5م"
+          ],
+          [
+            "الإطار",
+            "جزء من أسبوع أبوظبي للاستدامة"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Edition",
+            "19th"
+          ],
+          [
+            "Exhibitors",
+            "500+ global exhibitors"
+          ],
+          [
+            "Expected attendance",
+            "50,000+ visitors and participants"
+          ],
+          [
+            "Opening hours",
+            "Day one 7:30 AM – 5 PM, other days 9 AM – 5 PM"
+          ],
+          [
+            "Context",
+            "Part of Abu Dhabi Sustainability Week"
+          ]
+        ],
+        "desc": "القمة العالمية لطاقة المستقبل 2027 في ADNEC أبوظبي 12–14 يناير: الدورة 19، +500 عارض و+50 ألف مشارك، ضمن أسبوع أبوظبي للاستدامة.",
+        "desc_en": "World Future Energy Summit 2027 at ADNEC Abu Dhabi, 12-14 January: the 19th edition with 500+ exhibitors and 50,000+ participants, part of Abu Dhabi Sustainability Week.",
+        "org_url": "https://www.worldfutureenergysummit.com/",
+        "sources": [
+          {
+            "label": "صفحة القمة على مركز أبوظبي الوطني للمعارض",
+            "url": "https://www.adnec.ae/en/eventlisting/world-future-energy-summit-2027",
+            "label_en": "Summit listing on ADNEC"
+          },
+          {
+            "label": "صفحة الأسئلة الشائعة على الموقع الرسمي (الدورة 19)",
+            "url": "https://www.worldfutureenergysummit.com/en-gb/help.html",
+            "label_en": "Official FAQ page (19th edition)"
+          }
+        ]
+      },
+      {
+        "slug": "steelfab-2027",
+        "name": "معرض ستيل فاب 2027 (SteelFab) لتشكيل المعادن وتصنيع الصلب",
+        "name_en": "SteelFab 2027",
+        "kind": "g",
+        "group": "g-gulf",
+        "type": "trade",
+        "dates": "11 – 14 يناير 2027",
+        "date_status": "confirmed",
+        "venue": "مركز إكسبو الشارقة، الشارقة، الإمارات",
+        "org": "مركز إكسبو الشارقة (Expo Centre Sharjah)",
+        "source_label": "الموقع الرسمي للمعرض ومصادر ثانوية",
+        "source_url": "https://steelfabme.com/",
+        "last_verified": "2026-12-23",
+        "note": "",
+        "about": "ستيل فاب 2027 هو الدورة الثانية والعشرين من أكبر معرض في الشرق الأوسط لتصنيع وتشكيل المعادن وتصنيع الصلب، وبيتقام من 11 لـ14 يناير 2027 في مركز إكسبو الشارقة، وبيفتح يوميًا من 10 الصبح لـ6 المغرب. المنظم مركز إكسبو الشارقة، والبيان الصحفي بيقول إن الدورة دي فيها أكتر من 200 عارض و500 علامة عالمية وأكتر من 100 مشتري من دول الخليج. المعرض بيغطي أربع محاور: المواسير والأنابيب، واللحام والتقطيع، وماكينات التشغيل، وتشطيب الأسطح، ومعاها عروض حية للحام والتقطيع. الجمهور: مصانع تشكيل المعادن والصلب، ومقاولو الإنشاءات والصناعة، وموردو المعدات والماكينات، والمهندسون والفنيون في التصنيع.",
+        "about_en": "SteelFab 2027 is the 22nd edition of the Middle East's largest exhibition for manufacturing, metalworking and steel fabrication, running from 11 to 14 January 2027 at Expo Centre Sharjah, open daily from 10 AM to 6 PM. It is organised by Expo Centre Sharjah, and the press release says this edition brings more than 200 exhibitors, 500 global brands and more than 100 buyers from GCC countries. The show covers four focus areas: pipe and tube, welding and cutting, machine tools, and surface finishing, alongside live welding and cutting demonstrations. The audience is metal fabrication and steel plants, construction and industrial contractors, equipment and machinery suppliers, and manufacturing engineers and technicians.",
+        "image": "",
+        "video": "",
+        "dates_en": "11 – 14 January 2027",
+        "venue_en": "Expo Centre Sharjah, Sharjah, UAE",
+        "org_en": "Expo Centre Sharjah",
+        "source_label_en": "Official exhibition website and secondary sources",
+        "tags": [
+          "الإمارات",
+          "الشارقة",
+          "الحديد والصلب"
+        ],
+        "tags_en": [
+          "UAE",
+          "Sharjah",
+          "steel and metal"
+        ],
+        "extra_facts": [
+          [
+            "الدورة",
+            "الثانية والعشرون"
+          ],
+          [
+            "العارضون",
+            "أكتر من 200 عارض"
+          ],
+          [
+            "العلامات العالمية",
+            "أكتر من 500 علامة"
+          ],
+          [
+            "مشترون من الخليج",
+            "أكتر من 100 مشتري"
+          ],
+          [
+            "مواعيد الزيارة",
+            "10 الصبح – 6 المغرب"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Edition",
+            "22nd"
+          ],
+          [
+            "Exhibitors",
+            "200+"
+          ],
+          [
+            "Global brands",
+            "500+"
+          ],
+          [
+            "GCC buyers",
+            "100+"
+          ],
+          [
+            "Opening hours",
+            "10 AM – 6 PM"
+          ]
+        ],
+        "desc": "ستيل فاب 2027 في مركز إكسبو الشارقة 11–14 يناير: الدورة 22، +200 عارض و+500 علامة عالمية، لتشكيل المعادن واللحام وماكينات التشغيل.",
+        "desc_en": "SteelFab 2027 at Expo Centre Sharjah, 11-14 January: the 22nd edition with 200+ exhibitors and 500+ global brands for metalworking, welding and machine tools.",
+        "org_url": "https://expo-centre.ae/",
+        "sources": [
+          {
+            "label": "صفحة المعرض على مركز إكسبو الشارقة",
+            "url": "https://expo-centre.ae/event/steelfab-2027/",
+            "label_en": "Event page on Expo Centre Sharjah"
+          },
+          {
+            "label": "بيان صحفي عن الدورة 22 (زاوية)",
+            "url": "https://www.zawya.com/en/press-release/events-conferences/steelfab-2027-to-attract-more-than-200-exhibitors-and-500-global-brands-in-sharjah-2827767",
+            "label_en": "Press release on the 22nd edition (Zawya)"
+          }
         ]
       }
     ]
