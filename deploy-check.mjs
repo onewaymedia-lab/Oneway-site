@@ -58,7 +58,6 @@ function gate(from, to) {
   const problems = [];
   for (const c of commits) {
     const short = c.sha.slice(0, 7);
-    if (/noindex/i.test(c.subject)) problems.push(`${short} sets noindex: ${c.subject}`);
     const files = (tryGit('diff', '--name-status', `${c.sha}^`, c.sha) || '').split('\n').filter(Boolean);
     for (const line of files) {
       const parts = line.split('\t');
@@ -67,6 +66,12 @@ function gate(from, to) {
       if (status.startsWith('D')) problems.push(`${short} deletes ${file}`);
       if (status.startsWith('R')) problems.push(`${short} renames ${file}`);
       if (/(^|\/)_redirects$/.test(file)) problems.push(`${short} touches ${file}`);
+      if (file === 'build.mjs' || file.startsWith('content/')) {
+        const d = tryGit('diff', `${c.sha}^`, c.sha, '--', file) || '';
+        if (d.split('\n').some((l) => l.startsWith('+') && !l.startsWith('+++') && /noindex/i.test(l))) {
+          problems.push(`${short} adds a noindex rule in ${file}`);
+        }
+      }
     }
     if (files.some((l) => l.includes('content/ar/events.json'))) {
       const diff = tryGit('diff', `${c.sha}^`, c.sha, '--', 'content/ar/events.json') || '';
