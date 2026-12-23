@@ -19703,6 +19703,171 @@
             "label_en": "Official invitation letter"
           }
         ]
+      },
+      {
+        "slug": "caisec-27",
+        "name": "كايسك 2027 – مؤتمر الأمن السيبراني",
+        "name_en": "caisec '27 – Cybersecurity Conference",
+        "kind": "x",
+        "group": "g-tech",
+        "type": "conf",
+        "dates": "19 – 20 أبريل 2027",
+        "date_status": "confirmed",
+        "venue": "فندق سانت ريجيس، العاصمة الإدارية الجديدة",
+        "org": "Mercury Communications",
+        "source_label": "الموقع الرسمي",
+        "source_url": "https://caisec.org/about",
+        "last_verified": "2026-12-23",
+        "note": "الحضور بالموافقة: الطلبات بتتراجع حسب المسمى الوظيفي والجهة، ومش بيتم قبول طلبات الطلبة",
+        "about": "النسخة السادسة من مؤتمر الأمن السيبراني المصري caisec، وميعادها المعلن على الموقع الرسمي 19–20 أبريل 2027 في فندق سانت ريجيس بالعاصمة الإدارية الجديدة. المؤتمر بينظمه Mercury Communications (الشركة اللي نظمت ست نسخ من المؤتمر) وبالتعاون مع منظمة AICTO العربية لتقنية المعلومات والاتصالات، وده بيوسّع النقاش على مستوى الوطن العربي وأفريقيا. الحضور بالموافقة: كل طلب بيتراجع حسب المسمى الوظيفي والجهة، والطلبات مفتوحة للمهنيين العاملين في الأمن السيبراني والتقنية والحكومة والأعمال، وطلبات الطلبة مش بتتقبل.",
+        "image": "",
+        "video": "",
+        "dates_en": "19 – 20 April 2027",
+        "venue_en": "The St. Regis, New Administrative Capital",
+        "org_en": "Mercury Communications",
+        "source_label_en": "Official website",
+        "tags": [
+          "مؤتمر",
+          "أمن سيبراني"
+        ],
+        "tags_en": [
+          "Conference",
+          "Cybersecurity"
+        ],
+        "about_en": "The sixth edition of Egypt's caisec cybersecurity conference, with the dates published on the official site: 19–20 April 2027 at The St. Regis in the New Administrative Capital. It is organised by Mercury Communications, the team behind six editions of the conference, in collaboration with AICTO, the Arab Information and Communication Technologies Organization, which extends the conversation across the Arab world and Africa. Attendance is by approval: applications are reviewed on job title and organisation and are open to working professionals in cybersecurity, technology, government and business, while student applications are not approved.",
+        "org_url": "https://caisec.org",
+        "desc": "كايسك 2027 للأمن السيبراني في العاصمة الإدارية 19–20 أبريل، بتنظيم Mercury Communications وبالتعاون مع AICTO.",
+        "desc_en": "caisec '27 cybersecurity conference at the New Administrative Capital, 19–20 April, organised by Mercury Communications with AICTO.",
+        "extra_facts": [
+          [
+            "النسخة",
+            "السادسة"
+          ],
+          [
+            "بالتعاون مع",
+            "منظمة AICTO"
+          ],
+          [
+            "الحضور",
+            "بالموافقة — للمهنيين العاملين"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Edition",
+            "6th"
+          ],
+          [
+            "In collaboration with",
+            "AICTO"
+          ],
+          [
+            "Attendance",
+            "By approval — working professionals"
+          ]
+        ]
+      },
+      {
+        "slug": "highered-egypt-2027",
+        "name": "معرض HigherEd Egypt للتعليم العالي 2027",
+        "name_en": "HigherEd Egypt 2027",
+        "kind": "x",
+        "group": "g-tech",
+        "type": "trade",
+        "dates": "13 – 14 أبريل 2027",
+        "date_status": "confirmed",
+        "venue": "قاعة النيل، فندق موفنبيك القاهرة – مدينة الإعلام",
+        "org": "",
+        "source_label": "الموقع الرسمي",
+        "source_url": "https://higheredegypt.com/",
+        "last_verified": "2026-12-23",
+        "note": "مواعيد الزيارة المعلنة: 9 صباحًا – 12 ظهرًا لرحلات المدارس والجامعات، و4:30 – 8 مساءً للطلبة وأولياء الأمور والمهنيين",
+        "about": "معرض التعليم العالي HigherEd Egypt في القاهرة، وميعاده المعلن على الموقع الرسمي 13–14 أبريل 2027 في قاعة النيل بفندق موفنبيك القاهرة – مدينة الإعلام. المعرض بيتناول الدراسة في مصر أو في الخارج، والمواعيد المعلنة للزيارة: من 9 صباحًا لـ12 ظهرًا مخصصة لرحلات المدارس والجامعات، ومن 4:30 لـ8 مساءً للطلبة وأولياء الأمور والمهنيين.",
+        "image": "",
+        "video": "",
+        "dates_en": "13 – 14 April 2027",
+        "venue_en": "Nile Ballroom, Mövenpick Hotel Cairo-Media City",
+        "org_en": "",
+        "source_label_en": "Official website",
+        "tags": [
+          "معرض",
+          "تعليم عالي"
+        ],
+        "tags_en": [
+          "Exhibition",
+          "Higher education"
+        ],
+        "about_en": "HigherEd Egypt, the higher education exhibition in Cairo, with the dates published on the official site: 13–14 April 2027 in the Nile Ballroom at the Mövenpick Hotel Cairo-Media City. The fair covers studying in Egypt or abroad, with published visiting hours of 9:00 AM–12:00 PM for school and college trips and 4:30–8:00 PM for students, parents and professionals.",
+        "org_url": "https://higheredegypt.com",
+        "desc": "معرض HigherEd Egypt للتعليم العالي في القاهرة 13–14 أبريل 2027، بفندق موفنبيك مدينة الإعلام.",
+        "desc_en": "HigherEd Egypt higher education exhibition in Cairo, 13–14 April 2027, at the Mövenpick Hotel Cairo-Media City.",
+        "extra_facts": [
+          [
+            "الزيارة",
+            "9–12 ظهرًا رحلات مدارس وجامعات، 4:30–8 مساءً للطلبة والأهالي"
+          ],
+          [
+            "التخصص",
+            "الدراسة في مصر أو الخارج"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Visiting hours",
+            "9–12 AM school and college trips, 4:30–8 PM students and parents"
+          ],
+          [
+            "Focus",
+            "Studying in Egypt or abroad"
+          ]
+        ]
+      },
+      {
+        "slug": "handling-expo-2026",
+        "name": "هاندلينج إكسبو 2026 لمعدات المناولة والتخزين",
+        "name_en": "Handling Expo 2026",
+        "kind": "x",
+        "group": "g-industry",
+        "type": "trade",
+        "dates": "17 – 20 ديسمبر 2026",
+        "date_status": "confirmed",
+        "venue": "مركز مصر للمعارض الدولية (EIEC)، القاهرة الجديدة",
+        "org": "IFG",
+        "source_label": "الموقع الرسمي",
+        "source_url": "https://handlingexpo.com/",
+        "last_verified": "2026-12-23",
+        "note": "",
+        "about": "الدورة السادسة والعشرين من المعرض الدولي لمعدات المناولة والتخزين، وميعادها المعلن على الموقع الرسمي 17–20 ديسمبر 2026 في مركز مصر للمعارض الدولية (EIEC) بالقاهرة الجديدة. المعرض متخصص في معدات المناولة والتخزين للمخازن والمصانع، وده بيخليه موعد مهم لقطاع اللوجستيات وسلاسل الإمداد في مصر.",
+        "image": "",
+        "video": "",
+        "dates_en": "17 – 20 December 2026",
+        "venue_en": "Egypt International Exhibition Center (EIEC), New Cairo",
+        "org_en": "IFG",
+        "source_label_en": "Official website",
+        "tags": [
+          "معرض تجاري",
+          "لوجستيات"
+        ],
+        "tags_en": [
+          "Trade Exhibition",
+          "Logistics"
+        ],
+        "about_en": "The 26th International Exhibition for Material Handling and Storage Equipment, with the dates published on the official site: 17–20 December 2026 at the Egypt International Exhibition Center (EIEC) in New Cairo. The show is dedicated to handling and storage equipment for warehouses and factories, which makes it a key date for Egypt's logistics and supply chain sector.",
+        "org_url": "https://handlingexpo.com",
+        "desc": "هاندلينج إكسبو 2026 لمعدات المناولة والتخزين في مركز مصر للمعارض الدولية 17–20 ديسمبر.",
+        "desc_en": "Handling Expo 2026 for material handling and storage equipment at EIEC, 17–20 December.",
+        "extra_facts": [
+          [
+            "الدورة",
+            "26"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Edition",
+            "26th"
+          ]
+        ]
       }
     ]
   }
