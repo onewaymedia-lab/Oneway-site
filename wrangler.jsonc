@@ -3,7 +3,7 @@
   "name": "oneway-site",
   "main": "worker.js",
   "compatibility_date": "2026-11-26",
-  "compatibility_flags": ["nodejs_compat"],
+  "kv_namespaces": [{ "binding": "CARDS", "id": "946c9b857e414be39561229f4ac5248a" }],
   "assets": {
     "directory": "./dist",
     "binding": "ASSETS",
