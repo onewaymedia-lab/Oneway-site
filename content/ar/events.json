@@ -2036,17 +2036,17 @@
         "type": "champ",
         "dates": "21 – 24 يناير 2027",
         "date_status": "confirmed",
-        "venue": "القاهرة",
+        "venue": "ذا كلوب – العاصمة الإدارية الجديدة، القاهرة",
         "org": "الاتحاد الدولي للمبارزة FIE",
         "source_label": "موقع FIE",
         "source_url": "https://fie.org/tournaments/2027/142",
-        "last_verified": "2026-11-30",
+        "last_verified": "2026-12-22",
         "note": "",
-        "about": "كأس العالم للمبارزة في القاهرة 2027 بطولة دولية لسلاح الإيبيه لفئتي الناشئين والشباب، وبتتقام من 21 لـ24 يناير 2027 في القاهرة ضمن روزنامة الاتحاد الدولي للمبارزة (FIE). البرنامج الرسمي على موقع الاتحاد: 22 يناير إيبيه فردي ناشئين، 23 يناير إيبيه فردي ناشئات، 24 يناير مسابقتي الفرق للرجال والسيدات. البطولة مسجلة بـ17 دولة و138 لاعبًا ولاعبة، والمشرف الفني عليها من الاتحاد الدولي. البطولات دي بتقام بنظام دعوات وبيانات مشاركة لكل وفد، والتفاصيل التنظيمية والتذاكر بتتحدد من اللجنة المنظمة والاتحاد المصري للمبارزة. أهمية البطولة إنها نقطة تجميع نقاط للاعبين الناشئين على المستوى الدولي، وبتجمع وفود من قارات مختلفة في صالة واحدة على مدار 4 أيام.",
+        "about": "كأس العالم للمبارزة للناشئين والناشئات في سلاح سيف المبارزة تُقام في القاهرة من 21 إلى 24 يناير 2027، وينظمها الاتحاد المصري للمبارزة تحت مظلة الاتحاد الدولي للمبارزة.\n\nالبطولة تقام للفردي والفرق في فئتي الناشئين والكاديت، للرجال والسيدات، ومكانها «ذا كلوب» في العاصمة الإدارية الجديدة. يوم 20 يناير مخصص لفحص الأسلحة وتسجيل الرسوم، وتنطلق المنافسات رسميًا في 21 يناير وتستمر أربعة أيام.\n\nأهمية البطولة أنها محطة في مسار التصنيف الدولي للناشئين، فنتائجها تُحتسب في ترتيب الاتحاد الدولي وتؤثر في مشاركات اللاعبين في المحطات التالية. ولمصر، التي تستضيف محطات مبارزة دولية بشكل منتظم، فإن الحدث يعني حضور وفود من عشرات الدول وأجهزتها الفنية، وهو ما يجعل المتابعة الإعلامية للبطولة فرصة للاتحاد والرعاة في الوقت نفسه.\n\nلمن يخطط لحضور أو تغطية، فإن الأيام الأربعة موزعة بين فئات وأسلحة مختلفة، والجدول التفصيلي منشور في خطاب الدعوة الرسمي للبطولة على موقع الاتحاد الدولي.",
         "image": "",
         "video": "",
         "dates_en": "21 – 24 January 2027",
-        "venue_en": "Cairo",
+        "venue_en": "The Club – New Administrative Capital, Cairo",
         "org_en": "International Fencing Federation (FIE)",
         "source_label_en": "FIE website",
         "tags": [
@@ -2094,6 +2094,13 @@
             "Schedule",
             "22 January men's individual, 23 January women's individual, 24 January team events"
           ]
+        ],
+        "sources": [
+          {
+            "label": "خطاب الدعوة الرسمي للبطولة",
+            "url": "https://static.fie.org/uploads/42/212134-Epee%20Cairo%20WC%2027112026.docx.pdf",
+            "label_en": "Official invitation letter"
+          }
         ]
       },
       {
@@ -3209,17 +3216,17 @@
         "type": "trade",
         "dates": "17 – 20 ديسمبر 2026",
         "date_status": "confirmed",
-        "venue": "مركز مصر للمعارض الدولية (EIEC)، القاهرة",
+        "venue": "مركز مصر للمعارض الدولية (EIEC)، القاهرة الجديدة",
         "org": "الشركة الدولية لتنظيم المعارض (IFG)",
         "source_label": "الموقع الرسمي للمعرض",
         "source_url": "https://handlingexpo.com/",
-        "last_verified": "2026-12-03",
+        "last_verified": "2026-12-23",
         "note": "",
-        "about": "الدورة 26 من المعرض الدولي المتخصص في معدات مناولة وتخزين الخامات والمنتجات. بيدي الشركات العاملة في القطاع منصة مباشرة قدام جمهور متخصص من منطقة الشرق الأوسط وشمال أفريقيا، وبينعقد بالتوازي مع معارض صناعية تانية في نفس الميعاد والمكان.",
+        "about": "الدورة السادسة والعشرين من المعرض الدولي لمعدات المناولة والتخزين، وميعادها المعلن على الموقع الرسمي 17–20 ديسمبر 2026 في مركز مصر للمعارض الدولية (EIEC) بالقاهرة الجديدة. المعرض متخصص في معدات المناولة والتخزين للمخازن والمصانع، وده بيخليه موعد مهم لقطاع اللوجستيات وسلاسل الإمداد في مصر.",
         "image": "",
         "video": "",
         "dates_en": "17 – 20 December 2026",
-        "venue_en": "Egypt International Exhibition Center (EIEC), Cairo",
+        "venue_en": "Egypt International Exhibition Center (EIEC), New Cairo",
         "org_en": "International Fairs Group (IFG)",
         "source_label_en": "Official exhibition website",
         "tags": [
@@ -3228,8 +3235,22 @@
         "tags_en": [
           "Trade Exhibition"
         ],
-        "about_en": "The 26th international exhibition specialized in material handling and storage equipment. It gives sector companies a direct platform in front of a specialized audience from the Middle East and North Africa, and is held in parallel with other industrial exhibitions at the same time and venue.",
-        "org_url": "https://ifg-eg.com/"
+        "about_en": "The 26th International Exhibition for Material Handling and Storage Equipment, with the dates published on the official site: 17–20 December 2026 at the Egypt International Exhibition Center (EIEC) in New Cairo. The show is dedicated to handling and storage equipment for warehouses and factories, which makes it a key date for Egypt's logistics and supply chain sector.",
+        "org_url": "https://ifg-eg.com/",
+        "desc": "هاندلينج إكسبو 2026 لمعدات المناولة والتخزين في مركز مصر للمعارض الدولية 17–20 ديسمبر.",
+        "desc_en": "Handling Expo 2026 for material handling and storage equipment at EIEC, 17–20 December.",
+        "extra_facts": [
+          [
+            "الدورة",
+            "26"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Edition",
+            "26th"
+          ]
+        ]
       },
       {
         "slug": "earth-moving-expo",
@@ -7389,9 +7410,9 @@
         "org": "Arabian German Exhibitions (AGEX)",
         "source_label": "الموقع الرسمي للمعرض",
         "source_url": "https://www.metalsteelegy.com/",
-        "last_verified": "2026-12-10",
+        "last_verified": "2026-12-21",
         "note": "",
-        "about": "المعرض المتخصص في الصلب وتشكيل المعادن والمواسير والأسلاك والكابلات والأعمال المعدنية في الشرق الأوسط وشمال أفريقيا، وبيتقام على تلات أيام في مركز مصر للمعارض الدولية بالقاهرة الجديدة من 4 لـ 6 سبتمبر 2027 في دورته الـ15. بيتقام في نفس الموعد مع معارض Tube وWire وMETEC وGIFA، فبيجمع سلسلة قيمة المعادن الثقيلة في مكان واحد. التنظيم من Arabian German Exhibitions.",
+        "about": "معرض مصر للمعادن والصلب 2027 هو معرض متخصص في صناعة الصلب والمعادن وتشكيلها، وبيتقام في مركز مصر للمعارض الدولية بالقاهرة الجديدة من 4 لـ6 سبتمبر 2027 على مدى ثلاثة أيام. المعرض بيجمع مصنّعي الحديد والصلب وموردي الماكينات ومعدات التشكيل واللحام والقطع والتشطيب وخدمات الاختبار، والجمهور المستهدف فيه مصانع الصلب والدرفلة والمسبوكات ومقاولو الإنشاءات المعدنية ومشتريات المشروعات ومهندسو الإنتاج والجودة. المعرض منصة للتعاقدات ومشروعات التوسع الصناعي في السوق المصري، والتفاصيل والتسجيل من الموقع الرسمي.",
         "image": "",
         "video": "",
         "dates_en": "4 – 6 September 2027",
@@ -7404,8 +7425,45 @@
         "tags_en": [
           "Exhibition"
         ],
-        "about_en": "An exhibition for steel, steel fabrication, tube, wire, cable and metal works across the Middle East and North Africa, running over three days at the Egypt International Exhibition Center in New Cairo from 4 to 6 September 2027 in its 15th edition. It runs alongside Tube, Wire, METEC and GIFA, bringing the heavy metals value chain together in one place. Organized by Arabian German Exhibitions.",
-        "org_url": "https://arabian-german.com/"
+        "about_en": "Metal & Steel Egypt 2027 is the exhibition dedicated to the steel and metals industry and metal forming, and runs at Egypt International Exhibition Center in New Cairo from 4 to 6 September 2027 over three days. It brings together iron and steel producers with suppliers of machinery, forming, welding, cutting and finishing equipment and testing services. The audience is steel and rolling mills, foundries, structural-steel contractors, project procurement teams, and production and quality engineers. The show is a platform for contracts and industrial expansion projects in the Egyptian market, with details and registration on the official site.",
+        "org_url": "https://arabian-german.com/",
+        "desc": "معرض مصر للمعادن والصلب 2027 في EIEC القاهرة الجديدة 4–6 سبتمبر: صناعة الصلب وتشكيل المعادن ومعداتها.",
+        "desc_en": "Metal & Steel Egypt 2027 at EIEC New Cairo, 4-6 September: the steel industry, metal forming and equipment exhibition.",
+        "extra_facts": [
+          [
+            "المدة",
+            "3 أيام"
+          ],
+          [
+            "التغطية",
+            "حديد وصلب، ماكينات تشكيل ولحام وقطع، اختبارات وتشطيب"
+          ],
+          [
+            "الجمهور",
+            "مصانع الصلب والدرفلة والمسبوكات ومقاولو الإنشاءات المعدنية"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Duration",
+            "3 days"
+          ],
+          [
+            "Coverage",
+            "Steel, forming, welding and cutting machinery, testing and finishing"
+          ],
+          [
+            "Audience",
+            "Steel mills, rolling mills, foundries, structural-steel contractors"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "الموقع الرسمي للمعرض",
+            "url": "https://www.metalsteeleggy.com/",
+            "label_en": "Official exhibition website"
+          }
+        ]
       },
       {
         "slug": "arab-security-conference-2026",
@@ -9756,75 +9814,6 @@
           "Trade Exhibition"
         ],
         "geo": "30.013845,31.385266"
-      },
-      {
-        "kind": "x",
-        "type": "trade",
-        "date_status": "confirmed",
-        "image": "",
-        "video": "",
-        "note": "",
-        "source_label": "الموقع الرسمي للمعرض",
-        "source_label_en": "Official exhibition website",
-        "last_verified": "2026-12-21",
-        "slug": "metals-steel-egypt-2027",
-        "name": "معرض مصر للمعادن والصلب 2027 (Metal & Steel Egypt)",
-        "name_en": "Metal & Steel Egypt 2027",
-        "group": "g-industry",
-        "dates": "4 – 6 سبتمبر 2027",
-        "dates_en": "4 – 6 September 2027",
-        "venue": "مركز مصر للمعارض الدولية (EIEC)، القاهرة الجديدة",
-        "venue_en": "Egypt International Exhibition Center (EIEC), New Cairo",
-        "org": "Metal & Steel Egypt",
-        "org_en": "Metal & Steel Egypt",
-        "org_url": "https://www.metalsteeleggy.com/",
-        "source_url": "https://www.metalsteelegy.com/",
-        "about": "معرض مصر للمعادن والصلب 2027 هو معرض متخصص في صناعة الصلب والمعادن وتشكيلها، وبيتقام في مركز مصر للمعارض الدولية بالقاهرة الجديدة من 4 لـ6 سبتمبر 2027 على مدى ثلاثة أيام. المعرض بيجمع مصنّعي الحديد والصلب وموردي الماكينات ومعدات التشكيل واللحام والقطع والتشطيب وخدمات الاختبار، والجمهور المستهدف فيه مصانع الصلب والدرفلة والمسبوكات ومقاولو الإنشاءات المعدنية ومشتريات المشروعات ومهندسو الإنتاج والجودة. المعرض منصة للتعاقدات ومشروعات التوسع الصناعي في السوق المصري، والتفاصيل والتسجيل من الموقع الرسمي.",
-        "about_en": "Metal & Steel Egypt 2027 is the exhibition dedicated to the steel and metals industry and metal forming, and runs at Egypt International Exhibition Center in New Cairo from 4 to 6 September 2027 over three days. It brings together iron and steel producers with suppliers of machinery, forming, welding, cutting and finishing equipment and testing services. The audience is steel and rolling mills, foundries, structural-steel contractors, project procurement teams, and production and quality engineers. The show is a platform for contracts and industrial expansion projects in the Egyptian market, with details and registration on the official site.",
-        "desc": "معرض مصر للمعادن والصلب 2027 في EIEC القاهرة الجديدة 4–6 سبتمبر: صناعة الصلب وتشكيل المعادن ومعداتها.",
-        "desc_en": "Metal & Steel Egypt 2027 at EIEC New Cairo, 4-6 September: the steel industry, metal forming and equipment exhibition.",
-        "tags": [
-          "معرض تجاري"
-        ],
-        "tags_en": [
-          "Trade Exhibition"
-        ],
-        "geo": "30.013845,31.385266",
-        "extra_facts": [
-          [
-            "المدة",
-            "3 أيام"
-          ],
-          [
-            "التغطية",
-            "حديد وصلب، ماكينات تشكيل ولحام وقطع، اختبارات وتشطيب"
-          ],
-          [
-            "الجمهور",
-            "مصانع الصلب والدرفلة والمسبوكات ومقاولو الإنشاءات المعدنية"
-          ]
-        ],
-        "extra_facts_en": [
-          [
-            "Duration",
-            "3 days"
-          ],
-          [
-            "Coverage",
-            "Steel, forming, welding and cutting machinery, testing and finishing"
-          ],
-          [
-            "Audience",
-            "Steel mills, rolling mills, foundries, structural-steel contractors"
-          ]
-        ],
-        "sources": [
-          {
-            "label": "الموقع الرسمي للمعرض",
-            "url": "https://www.metalsteeleggy.com/",
-            "label_en": "Official exhibition website"
-          }
-        ]
       },
       {
         "kind": "x",
@@ -13446,64 +13435,6 @@
           [
             "Organisation",
             "RM Company"
-          ]
-        ]
-      },
-      {
-        "slug": "aea-arab-eye-academy-2026",
-        "name": "المؤتمر الدولي السنوي الثاني للأكاديمية العربية لطب العيون (AEA 2026)",
-        "name_en": "AEA 2026 – Second Annual International Conference of the Arab Eye Academy",
-        "kind": "x",
-        "group": "g-health",
-        "type": "conf",
-        "dates": "9 – 11 ديسمبر 2026",
-        "dates_en": "9 – 11 December 2026",
-        "date_status": "confirmed",
-        "venue": "مركز مؤتمرات مكتبة الإسكندرية، الشاطبي، الإسكندرية",
-        "venue_en": "Bibliotheca Alexandrina, Shatby, Alexandria",
-        "org": "الأكاديمية العربية لطب العيون (AEA)",
-        "org_en": "Arab Eye Academy (AEA)",
-        "org_url": "https://aea-conference.com/",
-        "source_label": "الموقع الرسمي للمؤتمر – الأكاديمية العربية لطب العيون",
-        "source_label_en": "Official website",
-        "source_url": "https://aea-conference.com/",
-        "last_verified": "2026-12-20",
-        "note": "دورة 2027: لم يتم تحديد الميعاد",
-        "about": "المؤتمر السنوي الثاني للأكاديمية العربية لطب العيون أُقيم في مكتبة الإسكندرية من 9 إلى 11 ديسمبر 2026، بعد نجاح الدورة الأولى، ويجمع أطباء العيون والباحثين والعاملين في رعاية العين من الدول العربية ومن خارجها.\n\nالأكاديمية تأسست لتكون إطارًا عربيًا يجمع التخصص تحت مظلة واحدة، والمؤتمر هو أداتها الأساسية في ذلك: منصة لعرض أحدث ما وصلت إليه جراحات العيون وتشخيص أمراضها، وبناء تعاون علمي بين مراكز الدول العربية، ورفع مستوى الممارسة الإكلينيكية والبحث. البرنامج يغطي التخصصات الفرعية المعتادة: الشبكية، والقرنية، والجلوكوما، وعيون الأطفال، وتصحيح الإبصار، إلى جانب جلسات عن التقنيات الجراحية الحديثة.\n\nاختيار مكتبة الإسكندرية مكانًا للانعقاد يضيف بُعدًا خاصًا، فالمدينة نفسها مركز تاريخي للعلم، والمكتبة تحتضن مؤتمرات طبية ودولية كثيرة.\n\nالمؤتمر موجّه لأطباء العيون في مصر والعالم العربي وطلاب الدراسات العليا، ولشركات الأجهزة والمستلزمات. الدورة الثانية انتهت، وتفاصيلها وبرنامجها منشورة على الموقع الرسمي للأكاديمية. ويأتي المؤتمر في نهاية عام حافل بمؤتمرات العيون في مصر، لكنه يختلف عنها في أنه عربي التوجه بالأساس، وهو ما يجعل الجلسات فرصة لمقارنة الممارسة بين أنظمة صحية مختلفة في المنطقة.",
-        "about_en": "The second annual international conference of the Arab Eye Academy was held at the Bibliotheca Alexandrina from 9 to 11 December 2026, following the success of the first edition, bringing together ophthalmologists, researchers and eye care professionals from Arab countries and beyond.\n\nThe Academy was founded to be an Arab framework gathering the specialty under one roof, and the conference is its main instrument for that: a platform to present the latest in eye surgery and diagnosis, build scientific cooperation between centres across Arab countries, and raise the level of clinical practice and research. The programme covers the usual subspecialties: retina, cornea, glaucoma, paediatric ophthalmology and refractive correction, alongside sessions on modern surgical techniques.\n\nChoosing the Bibliotheca Alexandrina as the venue adds a particular dimension, since the city is a historic centre of learning and the library hosts many medical and international conferences.\n\nThe conference serves ophthalmologists in Egypt and the Arab world, postgraduate students and device companies. The second edition has ended, and its details and programme are published on the Academy's official website.",
-        "desc": "المؤتمر الدولي الثاني للأكاديمية العربية لطب العيون AEA 2026 بمكتبة الإسكندرية، 9–11 ديسمبر 2026. المواعيد والمكان والتفاصيل.",
-        "tags": [
-          "مؤتمر"
-        ],
-        "tags_en": [
-          "Conference"
-        ],
-        "extra_facts": [
-          [
-            "الدورة",
-            "الثانية"
-          ],
-          [
-            "الجمهور",
-            "أطباء عيون وباحثون من الدول العربية وخارجها"
-          ],
-          [
-            "لجان المؤتمر",
-            "رئاسة علمية من أساتذة طب العيون بجامعة القاهرة"
-          ]
-        ],
-        "extra_facts_en": [
-          [
-            "Edition",
-            "Second"
-          ],
-          [
-            "Audience",
-            "Ophthalmologists and researchers from Arab countries and beyond"
-          ],
-          [
-            "Committees",
-            "Scientific leadership from Cairo University ophthalmology professors"
           ]
         ]
       },
@@ -18886,23 +18817,52 @@
         "dates": "9 – 11 ديسمبر 2026",
         "dates_en": "9 – 11 December 2026",
         "date_status": "confirmed",
-        "venue": "مكتبة الإسكندرية، الإسكندرية",
-        "venue_en": "Bibliotheca Alexandrina, Alexandria",
-        "org": "أكاديمية العين العربية",
-        "org_en": "Arab Eye Academy",
+        "venue": "مركز مؤتمرات مكتبة الإسكندرية، الشاطبي، الإسكندرية",
+        "venue_en": "Bibliotheca Alexandrina, Shatby, Alexandria",
+        "org": "الأكاديمية العربية لطب العيون (AEA)",
+        "org_en": "Arab Eye Academy (AEA)",
         "org_url": "https://aea-conference.com/",
         "source_label": "الموقع الرسمي للمؤتمر – Arab Eye Academy",
         "source_label_en": "Official website",
         "source_url": "https://aea-conference.com/",
         "last_verified": "2026-12-21",
         "note": "دورة 2027: لم يتم تحديد الميعاد",
-        "about": "المؤتمر الدولي السنوي الثاني لأكاديمية العين العربية أُقيم في مكتبة الإسكندرية من 9 إلى 11 ديسمبر 2026، وهي الدورة الثانية بعد المؤتمر الأول الذي أطلقت به الأكاديمية عملها.\n\nأكاديمية العين العربية تجمع أطباء العيون من الدول العربية في إطار واحد، وهو أمر له معنى عملي في تخصص يعتمد على تبادل الحالات والخبرة الجراحية: طبيب في بلد صغير قد لا يرى من الحالات النادرة ما يراه غيره، والمؤتمر يقرّب هذه المسافة.\n\nالبرنامج يتناول مستجدات طب وجراحة العيون: جراحة الشبكية والجسم الزجاجي، وزراعة القرنية والقرنية الصناعية، والمياه البيضاء وتقنيات الفيمتو، والمياه الزرقاء والجراحات الدقيقة لها، وجراحة تجميل العين ومحجرها، وأمراض العيون الوراثية، وطرق الفحص والتصوير الحديثة، إلى جانب جلسات لحالات معقدة يناقشها الحضور مع أصحابها.\n\nالحضور من أطباء وجراحي العيون والباحثين وطلاب التخصص. الدورة انتهت، والمواعيد والمكان منشوران على الموقع الرسمي للمؤتمر.\n\nواختيار مكتبة الإسكندرية مكانًا للانعقاد يضيف بعدًا للحدث، فالمكتبة نفسها صارت مقرًا لعدد من المؤتمرات العلمية الكبرى في المدينة، وأصبح لها تقليد في استضافة هذا النوع من اللقاءات.",
-        "about_en": "The second annual international conference of the Arab Eye Academy was held at the Bibliotheca Alexandrina from 9 to 11 December 2026, its second edition after the inaugural meeting with which the academy launched.\n\nThe Arab Eye Academy brings ophthalmologists from Arab countries into one framework, which has practical meaning in a specialty built on exchanging cases and surgical experience: a doctor in a small country may not see the rare cases another does, and the conference narrows that distance.\n\nThe programme covers advances in ophthalmology and eye surgery: retinal and vitreous surgery, corneal transplantation and artificial cornea, cataract and femtosecond techniques, glaucoma and its micro-surgery, oculoplastic surgery of the eye and orbit, hereditary eye disease, and modern examination and imaging methods, alongside sessions on complex cases discussed with the doctors who treated them.\n\nAttendees are ophthalmologists, eye surgeons, researchers and trainees. The edition has ended, and the dates and venue are published on the official conference website.",
+        "about": "المؤتمر السنوي الثاني للأكاديمية العربية لطب العيون أُقيم في مكتبة الإسكندرية من 9 إلى 11 ديسمبر 2026، بعد نجاح الدورة الأولى، ويجمع أطباء العيون والباحثين والعاملين في رعاية العين من الدول العربية ومن خارجها.\n\nالأكاديمية تأسست لتكون إطارًا عربيًا يجمع التخصص تحت مظلة واحدة، والمؤتمر هو أداتها الأساسية في ذلك: منصة لعرض أحدث ما وصلت إليه جراحات العيون وتشخيص أمراضها، وبناء تعاون علمي بين مراكز الدول العربية، ورفع مستوى الممارسة الإكلينيكية والبحث. البرنامج يغطي التخصصات الفرعية المعتادة: الشبكية، والقرنية، والجلوكوما، وعيون الأطفال، وتصحيح الإبصار، إلى جانب جلسات عن التقنيات الجراحية الحديثة.\n\nاختيار مكتبة الإسكندرية مكانًا للانعقاد يضيف بُعدًا خاصًا، فالمدينة نفسها مركز تاريخي للعلم، والمكتبة تحتضن مؤتمرات طبية ودولية كثيرة.\n\nالمؤتمر موجّه لأطباء العيون في مصر والعالم العربي وطلاب الدراسات العليا، ولشركات الأجهزة والمستلزمات. الدورة الثانية انتهت، وتفاصيلها وبرنامجها منشورة على الموقع الرسمي للأكاديمية. ويأتي المؤتمر في نهاية عام حافل بمؤتمرات العيون في مصر، لكنه يختلف عنها في أنه عربي التوجه بالأساس، وهو ما يجعل الجلسات فرصة لمقارنة الممارسة بين أنظمة صحية مختلفة في المنطقة.",
+        "about_en": "The second annual international conference of the Arab Eye Academy was held at the Bibliotheca Alexandrina from 9 to 11 December 2026, following the success of the first edition, bringing together ophthalmologists, researchers and eye care professionals from Arab countries and beyond.\n\nThe Academy was founded to be an Arab framework gathering the specialty under one roof, and the conference is its main instrument for that: a platform to present the latest in eye surgery and diagnosis, build scientific cooperation between centres across Arab countries, and raise the level of clinical practice and research. The programme covers the usual subspecialties: retina, cornea, glaucoma, paediatric ophthalmology and refractive correction, alongside sessions on modern surgical techniques.\n\nChoosing the Bibliotheca Alexandrina as the venue adds a particular dimension, since the city is a historic centre of learning and the library hosts many medical and international conferences.\n\nThe conference serves ophthalmologists in Egypt and the Arab world, postgraduate students and device companies. The second edition has ended, and its details and programme are published on the Academy's official website.",
         "tags": [
           "مؤتمر"
         ],
         "tags_en": [
           "Conference"
+        ],
+        "desc": "المؤتمر الدولي الثاني للأكاديمية العربية لطب العيون AEA 2026 بمكتبة الإسكندرية، 9–11 ديسمبر 2026. المواعيد والمكان والتفاصيل.",
+        "extra_facts": [
+          [
+            "الدورة",
+            "الثانية"
+          ],
+          [
+            "الجمهور",
+            "أطباء عيون وباحثون من الدول العربية وخارجها"
+          ],
+          [
+            "لجان المؤتمر",
+            "رئاسة علمية من أساتذة طب العيون بجامعة القاهرة"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Edition",
+            "Second"
+          ],
+          [
+            "Audience",
+            "Ophthalmologists and researchers from Arab countries and beyond"
+          ],
+          [
+            "Committees",
+            "Scientific leadership from Cairo University ophthalmology professors"
+          ]
         ]
       },
       {
@@ -19639,72 +19599,6 @@
         ]
       },
       {
-        "slug": "cairo-junior-epee-world-cup-2027",
-        "name": "كأس العالم للمبارزة – سلاح سيف المبارزة للناشئين والناشئات 2027",
-        "name_en": "Cairo Junior & Cadet Epee World Cup 2027",
-        "kind": "s",
-        "group": "s-combat",
-        "type": "champ",
-        "dates": "21 – 24 يناير 2027",
-        "dates_en": "21 – 24 January 2027",
-        "date_status": "confirmed",
-        "venue": "ذا كلوب – العاصمة الإدارية الجديدة، القاهرة",
-        "venue_en": "The Club – New Administrative Capital, Cairo",
-        "org": "الاتحاد المصري للمبارزة",
-        "org_en": "Egyptian Fencing Federation",
-        "org_url": "https://fie.org/",
-        "source_label": "الاتحاد الدولي للمبارزة (FIE)",
-        "source_label_en": "International Fencing Federation (FIE)",
-        "source_url": "https://fie.org/tournaments/2027/142",
-        "last_verified": "2026-12-22",
-        "note": "",
-        "about": "كأس العالم للمبارزة للناشئين والناشئات في سلاح سيف المبارزة تُقام في القاهرة من 21 إلى 24 يناير 2027، وينظمها الاتحاد المصري للمبارزة تحت مظلة الاتحاد الدولي للمبارزة.\n\nالبطولة تقام للفردي والفرق في فئتي الناشئين والكاديت، للرجال والسيدات، ومكانها «ذا كلوب» في العاصمة الإدارية الجديدة. يوم 20 يناير مخصص لفحص الأسلحة وتسجيل الرسوم، وتنطلق المنافسات رسميًا في 21 يناير وتستمر أربعة أيام.\n\nأهمية البطولة أنها محطة في مسار التصنيف الدولي للناشئين، فنتائجها تُحتسب في ترتيب الاتحاد الدولي وتؤثر في مشاركات اللاعبين في المحطات التالية. ولمصر، التي تستضيف محطات مبارزة دولية بشكل منتظم، فإن الحدث يعني حضور وفود من عشرات الدول وأجهزتها الفنية، وهو ما يجعل المتابعة الإعلامية للبطولة فرصة للاتحاد والرعاة في الوقت نفسه.\n\nلمن يخطط لحضور أو تغطية، فإن الأيام الأربعة موزعة بين فئات وأسلحة مختلفة، والجدول التفصيلي منشور في خطاب الدعوة الرسمي للبطولة على موقع الاتحاد الدولي.",
-        "about_en": "The Cairo Junior and Cadet Epee World Cup takes place from 21 to 24 January 2027 at The Club in the New Administrative Capital, organised by the Egyptian Fencing Federation under the International Fencing Federation. The event covers individual and team competitions for junior and cadet fencers, men and women. Weapon control and entry fee acceptance take place on 20 January, with competition running over the following four days. Results count towards the international junior ranking.",
-        "tags": [
-          "بطولة",
-          "مبارزة"
-        ],
-        "tags_en": [
-          "Championship",
-          "Fencing"
-        ],
-        "extra_facts": [
-          [
-            "الفئات",
-            "ناشئون وكاديت – رجال وسيدات"
-          ],
-          [
-            "النظام",
-            "فردي وفرق"
-          ],
-          [
-            "فحص الأسلحة",
-            "20 يناير 2027"
-          ]
-        ],
-        "extra_facts_en": [
-          [
-            "Categories",
-            "Junior and cadet, men and women"
-          ],
-          [
-            "Format",
-            "Individual and team"
-          ],
-          [
-            "Weapon control",
-            "20 January 2027"
-          ]
-        ],
-        "sources": [
-          {
-            "label": "خطاب الدعوة الرسمي للبطولة",
-            "url": "https://static.fie.org/uploads/42/212134-Epee%20Cairo%20WC%2027112026.docx.pdf",
-            "label_en": "Official invitation letter"
-          }
-        ]
-      },
-      {
         "slug": "caisec-27",
         "name": "كايسك 2027 – مؤتمر الأمن السيبراني",
         "name_en": "caisec '27 – Cybersecurity Conference",
@@ -19819,53 +19713,6 @@
           [
             "Focus",
             "Studying in Egypt or abroad"
-          ]
-        ]
-      },
-      {
-        "slug": "handling-expo-2026",
-        "name": "هاندلينج إكسبو 2026 لمعدات المناولة والتخزين",
-        "name_en": "Handling Expo 2026",
-        "kind": "x",
-        "group": "g-industry",
-        "type": "trade",
-        "dates": "17 – 20 ديسمبر 2026",
-        "date_status": "confirmed",
-        "venue": "مركز مصر للمعارض الدولية (EIEC)، القاهرة الجديدة",
-        "org": "IFG",
-        "source_label": "الموقع الرسمي",
-        "source_url": "https://handlingexpo.com/",
-        "last_verified": "2026-12-23",
-        "note": "",
-        "about": "الدورة السادسة والعشرين من المعرض الدولي لمعدات المناولة والتخزين، وميعادها المعلن على الموقع الرسمي 17–20 ديسمبر 2026 في مركز مصر للمعارض الدولية (EIEC) بالقاهرة الجديدة. المعرض متخصص في معدات المناولة والتخزين للمخازن والمصانع، وده بيخليه موعد مهم لقطاع اللوجستيات وسلاسل الإمداد في مصر.",
-        "image": "",
-        "video": "",
-        "dates_en": "17 – 20 December 2026",
-        "venue_en": "Egypt International Exhibition Center (EIEC), New Cairo",
-        "org_en": "IFG",
-        "source_label_en": "Official website",
-        "tags": [
-          "معرض تجاري",
-          "لوجستيات"
-        ],
-        "tags_en": [
-          "Trade Exhibition",
-          "Logistics"
-        ],
-        "about_en": "The 26th International Exhibition for Material Handling and Storage Equipment, with the dates published on the official site: 17–20 December 2026 at the Egypt International Exhibition Center (EIEC) in New Cairo. The show is dedicated to handling and storage equipment for warehouses and factories, which makes it a key date for Egypt's logistics and supply chain sector.",
-        "org_url": "https://handlingexpo.com",
-        "desc": "هاندلينج إكسبو 2026 لمعدات المناولة والتخزين في مركز مصر للمعارض الدولية 17–20 ديسمبر.",
-        "desc_en": "Handling Expo 2026 for material handling and storage equipment at EIEC, 17–20 December.",
-        "extra_facts": [
-          [
-            "الدورة",
-            "26"
-          ]
-        ],
-        "extra_facts_en": [
-          [
-            "Edition",
-            "26th"
           ]
         ]
       },
