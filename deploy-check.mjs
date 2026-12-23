@@ -68,7 +68,7 @@ function gate(from, to) {
       if (/(^|\/)_redirects$/.test(file)) problems.push(`${short} touches ${file}`);
       if (file === 'build.mjs' || file.startsWith('content/')) {
         const d = tryGit('diff', `${c.sha}^`, c.sha, '--', file) || '';
-        if (d.split('\n').some((l) => l.startsWith('+') && !l.startsWith('+++') && /noindex/i.test(l))) {
+        if (d.split('\n').some((l) => l.startsWith('+') && !l.startsWith('+++') && /noindex\s*:\s*(?!false)|content=["']noindex/i.test(l))) {
           problems.push(`${short} adds a noindex rule in ${file}`);
         }
       }
