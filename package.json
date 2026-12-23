@@ -6,6 +6,8 @@
     "build": "node build.mjs"
   },
   "dependencies": {
+    "@resvg/resvg-wasm": "^2.6.2",
+    "jpeg-js": "^0.4.4",
     "sharp": "^0.33.5"
   }
 }

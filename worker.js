@@ -1,12 +1,19 @@
+import { renderShare } from './share-render.mjs';
+
 const notFound = (html, status = 404) =>
   new Response(html, { status, headers: { "content-type": "text/html; charset=utf-8", "cache-control": "no-store" } });
 
 export default {
-  async fetch(request, env) {
+  async fetch(request, env, ctx) {
     const url = new URL(request.url);
     if (url.hostname === "www.onewayeg.com") {
       url.hostname = "onewayeg.com";
       return Response.redirect(url.toString(), 301);
+    }
+    const share = url.pathname.match(/^\/share\/(ar|en)\/([A-Za-z0-9_-]+)\.jpg$/);
+    if (share) {
+      const card = await renderShare(request, env, ctx, share[1], share[2]);
+      if (card) return card;
     }
     if (!env.ASSETS) return notFound("<!doctype html><title>Not found</title><h1>Page not found</h1>");
 
