@@ -183,6 +183,10 @@ const evTags = (i) => { const a = Array.isArray(i.tags) ? i.tags : [], e = Array
 const evTagPath = (slug) => `/events/tags/${encodeURIComponent(slug)}/`;
 // ---------- events section (Arabic only): paths ----------
 const EV_SEC = { x: ['exhibitions', 'معارض ومؤتمرات'], s: ['championships', 'البطولات الرياضية'], g: ['gulf', 'معارض ومؤتمرات الخليج'] };
+// Section pages carry their own share card. /events/ has no card of its own, so it takes the
+// exhibitions card (the largest section); the gulf hub takes the gulf card.
+const SEC_CARD = { '/events/': '/uploads/events-card-exhibitions.jpg', '/events/exhibitions/': '/uploads/events-card-exhibitions.jpg', '/events/championships/': '/uploads/events-card-championships.jpg', '/events/gulf/': '/uploads/events-card-gulf.jpg' };
+const PAGE_IMG = { about: '/uploads/about-onair.jpg', contact: '/uploads/contact-studio.jpg' };
 const evOf0 = (d) => { const e = d && d.events; if (!e || !Array.isArray(e.items)) return null; const groups = (d.eventGroups || []).filter((g) => g && g.id && g.slug); const items = e.items.filter((i) => i && i.slug && i.name && groups.some((g) => g.id === i.group)); return items.length ? { groups, items } : null; };
 const AMN = ['يناير','فبراير','مارس','أبريل','مايو','يونيو','يوليو','أغسطس','سبتمبر','أكتوبر','نوفمبر','ديسمبر']; const evKey = (x) => { const s = String(x || '').trim(); if (/^لم يتم/.test(s)) return 9e9; const y = s.match(/(\d{4})/), dn = s.match(/(\d{1,2})/); let m = -1, pos = 1e9; AMN.forEach((n, k) => { const q = s.indexOf(n); if (q >= 0 && q < pos) { pos = q; m = k; } }); return y && m >= 0 ? (+y[1]) * 10000 + (m + 1) * 100 + (dn ? +dn[1] : 1) : 9e9; };
 const evSorted = (arr) => arr.map((x, k) => [x, k]).sort((p, q) => (evKey(p[0].dates) - evKey(q[0].dates)) || (p[1] - q[1])).map((p) => p[0]);
@@ -544,7 +548,7 @@ function buildLang(lang) {
   })() : '';
   const faqHtml = faqs.map((f) => `<details class="ow-faq"><summary>${esc(f.q)}</summary><p>${esc(f.a)}</p></details>`).join('');
 
-  const head2 = ({ ttl, dsc, p, type = 'website', image = '', ldList = [], noindex = false }) => `<!doctype html>
+  const head2 = ({ ttl, dsc, p, type = 'website', image = '', imgW = 0, imgH = 0, ldList = [], noindex = false }) => `<!doctype html>
 <html lang="${lang}" dir="${s.dir}">
 <head>
 <meta charset="utf-8">
@@ -562,7 +566,7 @@ ${d.favicon ? `<link rel="icon" href="${esc(d.favicon)}">` : ''}
 <meta property="og:title" content="${esc(ttl)}">
 <meta property="og:description" content="${esc(dsc)}">
 <meta property="og:url" content="${SITE}${url(p)}">
-${(() => { const og = abs(image || seo.shareImage || ''); return og ? `<meta property="og:image" content="${esc(og)}">\n<meta name="twitter:card" content="summary_large_image">\n<meta name="twitter:image" content="${esc(og)}">` : '<meta name="twitter:card" content="summary">'; })()}
+${(() => { const og = abs(image || seo.shareImage || ''); return og ? `<meta property="og:image" content="${esc(og)}">${imgW && imgH ? `\n<meta property="og:image:width" content="${imgW}">\n<meta property="og:image:height" content="${imgH}">` : ''}\n<meta name="twitter:card" content="summary_large_image">\n<meta name="twitter:image" content="${esc(og)}">` : '<meta name="twitter:card" content="summary">'; })()}
 <meta name="twitter:title" content="${esc(ttl)}">
 <meta name="twitter:description" content="${esc(dsc)}">
 ${ldList.map((x) => `<script type="application/ld+json">${JSON.stringify(x).replace(/</g, '\\u003c')}</script>`).join('\n')}
@@ -762,7 +766,7 @@ ${menuJs}
       const h = lang === 'ar' ? 'موقعنا على الخريطة' : 'Our location on the map';
       return `<h2 class="ow-cmap-h">${esc(h)}</h2><div class="ow-card ow-cmap"><iframe src="${esc(src)}" title="${esc(ttl)}" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>`;
     })() : '';
-    w(`${pgd.slug}/index.html`, head2({ ttl: `${pgd.title} | ${s.brand}`, dsc: pgd.description, p, ldList: [crumbs([[s.home, '/'], [pgd.title, p]])] }) + shell(DEF_HERO + `<article class="ow-article"><h1>${esc(pgd.title)}</h1>${md(pgd.body)}${extra}${cmap}</article>`, p));
+    w(`${pgd.slug}/index.html`, head2({ ttl: `${pgd.title} | ${s.brand}`, dsc: pgd.description, p, image: PAGE_IMG[pgd.slug] || '', imgW: PAGE_IMG[pgd.slug] ? 1536 : 0, imgH: PAGE_IMG[pgd.slug] ? 1024 : 0, ldList: [crumbs([[s.home, '/'], [pgd.title, p]])] }) + shell(DEF_HERO + `<article class="ow-article"><h1>${esc(pgd.title)}</h1>${md(pgd.body)}${extra}${cmap}</article>`, p));
   }
 
   // ----- FAQ page (FAQPage data only for answered questions, so placeholders never reach Google) -----
@@ -994,7 +998,7 @@ ${menuJs}
     const crumbHtml = (items) => `<p class="ow-crumb">${items.map(([n, u], i) => (i < items.length - 1 ? `<a href="${url(u)}" title="${esc(n)}">${esc(n)}</a>` : esc(n))).join(' / ')}</p>`;
     const evCard = (i) => `<a class="ev-card" href="${url(`/events/${i.slug}/`)}" title="${esc(i.name)}"><b>${esc(i.name)}</b><small>${esc(i.dates)}</small></a>`;
     const secName = (k) => EV_SEC[k][1];
-    const evPage = (p, ttl, dsc, crumbItems, inner, { noindex = false, ld2 = [], img = '', heroCrumb = false, type = 'website' } = {}) => w(`${p.replace(/^\//, '')}index.html`, head2({ ttl, dsc, p, noindex, type, image: img, ldList: [{ '@context': 'https://schema.org', '@type': 'WebPage', name: ttl, description: dsc, url: SITE + url(p), inLanguage: 'ar-EG' }, crumbs(crumbItems), ...ld2] }) + shell(wrapEv(heroCrumb && inner.startsWith('<div class="ev-hero">') ? inner.replace(/(<div class="ev-hero">[\s\S]*?<\/div>)/, '$1' + crumbHtml(crumbItems).replace('class="ow-crumb"', 'class="ow-crumb ev-hcrumb"')) : defHero(img) + crumbHtml(crumbItems) + inner, p), p, 'ow-wide'));
+    const evPage = (p, ttl, dsc, crumbItems, inner, { noindex = false, ld2 = [], img = '', heroCrumb = false, type = 'website' } = {}) => w(`${p.replace(/^\//, '')}index.html`, head2({ ttl, dsc, p, noindex, type, image: img || SEC_CARD[p] || '', imgW: (img || SEC_CARD[p] || '').includes('events-card') ? 800 : 0, imgH: (img || SEC_CARD[p] || '').includes('events-card') ? 600 : 0, ldList: [{ '@context': 'https://schema.org', '@type': 'WebPage', name: ttl, description: dsc, url: SITE + url(p), inLanguage: 'ar-EG' }, crumbs(crumbItems), ...ld2] }) + shell(wrapEv(heroCrumb && inner.startsWith('<div class="ev-hero">') ? inner.replace(/(<div class="ev-hero">[\s\S]*?<\/div>)/, '$1' + crumbHtml(crumbItems).replace('class="ow-crumb"', 'class="ow-crumb ev-hcrumb"')) : defHero(img) + crumbHtml(crumbItems) + inner, p), p, 'ow-wide'));
     const HOME = ['الرئيسية', '/'], EVH = ['الفعاليات', '/events/'];
     const cntX = ev.items.filter((i) => i.kind === 'x' && gOf(i.group).kind !== 'g').length, cntS = ev.items.filter((i) => i.kind === 's').length, cntG = ev.items.filter((i) => gOf(i.group).kind === 'g').length;
     const tagRow = (i) => { const t = evTags(i); return t.length ? `<div class="ow-tags ev-tags">${t.map((x) => `<a class="ow-tag" href="${url(evTagPath(x.slug))}" title="${esc(x.ar)}">${esc(x.ar)}</a>`).join('')}</div>` : ''; };
@@ -1095,7 +1099,7 @@ ${menuJs}
       const cards = list.map((i) => `<a class="ev-card ev-card-u" href="${url(`/events/${i.slug}/`)}" title="${esc(i.name_en)}"><b>${esc(i.name_en)}</b><small class="ev-u-d">${esc(i.dates_en)}</small><small class="ev-u-v">${esc(i.venue_en || 'Venue not confirmed yet')}</small></a>`).join('');
       return `<h2 class="ev-u-h">The next ${list.length} upcoming events</h2><p class="ev-u-p">Sorted by date, and updated automatically every time the site updates.</p><div class="ev-list ev-list-u">${cards}</div>`;
     };
-    const evPage = (p, ttl, dsc, crumbItems, inner, { noindex = false, ld2 = [], img = '', heroCrumb = false, type = 'website' } = {}) => w(`${p.replace(/^\//, '')}index.html`, head2({ ttl, dsc, p, noindex, type, image: img, ldList: [{ '@context': 'https://schema.org', '@type': 'WebPage', name: ttl, description: dsc, url: SITE + url(p), inLanguage: 'en' }, crumbs(crumbItems), ...ld2] }) + shell(wrapEvEn(heroCrumb && inner.startsWith('<div class="ev-hero">') ? inner.replace(/(<div class="ev-hero">[\s\S]*?<\/div>)/, '$1' + crumbHtml(crumbItems).replace('class="ow-crumb"', 'class="ow-crumb ev-hcrumb"')) : defHero(img) + crumbHtml(crumbItems) + inner, p), p, 'ow-wide'));
+    const evPage = (p, ttl, dsc, crumbItems, inner, { noindex = false, ld2 = [], img = '', heroCrumb = false, type = 'website' } = {}) => w(`${p.replace(/^\//, '')}index.html`, head2({ ttl, dsc, p, noindex, type, image: img || SEC_CARD[p] || '', imgW: (img || SEC_CARD[p] || '').includes('events-card') ? 800 : 0, imgH: (img || SEC_CARD[p] || '').includes('events-card') ? 600 : 0, ldList: [{ '@context': 'https://schema.org', '@type': 'WebPage', name: ttl, description: dsc, url: SITE + url(p), inLanguage: 'en' }, crumbs(crumbItems), ...ld2] }) + shell(wrapEvEn(heroCrumb && inner.startsWith('<div class="ev-hero">') ? inner.replace(/(<div class="ev-hero">[\s\S]*?<\/div>)/, '$1' + crumbHtml(crumbItems).replace('class="ow-crumb"', 'class="ow-crumb ev-hcrumb"')) : defHero(img) + crumbHtml(crumbItems) + inner, p), p, 'ow-wide'));
     const card = (i) => `<a class="ev-card" href="${url(`/events/${i.slug}/`)}" title="${esc(i.name_en)}"><b>${esc(i.name_en)}</b><small>${esc(i.dates_en)}</small></a>`;
     const sbEnHash = (str) => { let h = 2166136261; for (let k = 0; k < str.length; k++) { h ^= str.charCodeAt(k); h = Math.imul(h, 16777619); } return h >>> 0; };
     const sbEnShuffle = (arr, seed) => { let a = sbEnHash(seed) >>> 0; const r = () => { a = (a + 0x6D2B79F5) >>> 0; let t = a; t = Math.imul(t ^ (t >>> 15), t | 1); t ^= t + Math.imul(t ^ (t >>> 7), t | 61); return ((t ^ (t >>> 14)) >>> 0) / 4294967296; }; const o = arr.slice(); for (let i = o.length - 1; i > 0; i--) { const j = Math.floor(r() * (i + 1)); const t = o[i]; o[i] = o[j]; o[j] = t; } return o; };
