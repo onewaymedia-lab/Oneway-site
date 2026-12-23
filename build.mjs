@@ -1276,14 +1276,6 @@ for (const lang of LANGS) buildLang(lang);
 // Two pages for one event were merged into the page named as the organiser names it.
 // Cloudflare Pages reads dist/_redirects, so the old URLs keep working as 301s.
 const REDIRECTS = [
-  ['/events/handling-expo-2026/', '/events/handling-expo/'],
-  ['/en/events/handling-expo-2026/', '/en/events/handling-expo/'],
-  ['/events/metals-steel-egypt-2027/', '/events/metal-steel-egypt-2027/'],
-  ['/en/events/metals-steel-egypt-2027/', '/en/events/metal-steel-egypt-2027/'],
-  ['/events/aea-arab-eye-academy-2026/', '/events/aea-2026/'],
-  ['/en/events/aea-arab-eye-academy-2026/', '/en/events/aea-2026/'],
-  ['/events/cairo-junior-epee-world-cup-2027/', '/events/fie-cairo-world-cup-junior/'],
-  ['/en/events/cairo-junior-epee-world-cup-2027/', '/en/events/fie-cairo-world-cup-junior/'],
   ['/events/windoorex-middle-east-2027/', '/events/windoorex-egypt-2027/'],
   ['/en/events/windoorex-middle-east-2027/', '/en/events/windoorex-egypt-2027/'],
   ['/events/lift-city-expo/', '/events/lift-city-expo-egypt-2027/'],
