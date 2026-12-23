@@ -45,9 +45,12 @@ async function deployedSha() {
   }
 }
 
+// Publishing happens from the release branch; main is development.
+const base = () => (tryRun('git', ['rev-parse', '--verify', 'origin/release']) ? 'origin/release' : 'origin/main');
+
 async function check() {
   run('git', ['fetch', '-q', 'origin']);
-  const local = run('git', ['rev-parse', 'origin/main']).trim();
+  const local = run('git', ['rev-parse', base()]).trim();
   const dep = await deployedSha();
   const same = dep.sha && (dep.sha === local || local.startsWith(dep.sha) || dep.sha.startsWith(local));
   return { local, deployed: dep.sha, deployedFrom: dep.from, action: same ? 'none' : 'deploy' };
@@ -103,7 +106,7 @@ async function deploy() {
     const c = await check();
     if (c.action === 'none') return { action: 'none', ...c };
     const before = c.deployed;
-    run('git', ['reset', '--hard', 'origin/main']);
+    run('git', ['reset', '--hard', base()]);
     const localSha = run('git', ['rev-parse', 'HEAD']).trim();
     const known = before && tryRun('git', ['cat-file', '-e', before + '^{commit}']) !== null;
     const changed = (known ? tryRun('git', ['diff', '--name-only', before, localSha]) : tryRun('git', ['diff', '--name-only', 'HEAD~1', 'HEAD'])) || '';
