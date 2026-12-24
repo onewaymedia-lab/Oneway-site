@@ -1652,33 +1652,35 @@
       },
       {
         "slug": "chess-africa-region-a",
-        "name": "بطولة أفريقيا (المنطقة أ) للشطرنج",
-        "name_en": "2027 African Region A Chess Championships",
+        "name": "بطولة أفريقيا للشطرنج للناشئين – المنطقة أ 2027",
+        "name_en": "2027 African Region A Youth Chess Championships",
         "kind": "s",
         "group": "s-mind",
         "type": "champ",
-        "dates": "1 – 8 مايو 2027",
+        "dates": "23 – 30 مارس 2027",
         "date_status": "confirmed",
-        "venue": "القاهرة",
+        "venue": "تونس العاصمة، تونس",
         "org": "الاتحاد الأفريقي للشطرنج",
-        "source_label": "تقويم الاتحاد الأفريقي للشطرنج 2027",
-        "source_url": "https://africachessconfederation.org/pdfs/ACC_2027_Tournament_Calendar.pdf",
-        "last_verified": "2026-11-30",
-        "note": "",
-        "about": "بطولة أفريقيا للشطرنج (المنطقة أ) في القاهرة. معلوماتنا عنها من تقويم الاتحاد الأفريقي بس.",
+        "source_label": "صفحة الاتحاد الأفريقي للشطرنج الرسمية",
+        "source_url": "https://africachessconfederation.org/",
+        "last_verified": "2026-12-24",
+        "note": "المصدر القديم (PDF تقويم 2027) بقى 404؛ التصحيح مبني على صفحة الاتحاد الأفريقي اللي بتحدد Region A كبطولة ناشئين في تونس 23 – 30 مارس 2027.",
+        "about": "بطولة أفريقيا للشطرنج للناشئين في المنطقة أ، وبيوصفها الاتحاد الأفريقي للشطرنج إنها بطولة شباب إقليمية (تجريبية) بتمنح ميداليات وكؤوس وتصنيف قاري للناشئين. الاتحاد حددها في تونس من 23 لـ30 مارس 2027. البطولة واحدة من بطولات المناطق الخمس اللي بينظمها الاتحاد، واللي بيضم 51 دولة عضو.",
         "image": "",
         "video": "",
-        "dates_en": "1 – 8 May 2027",
-        "venue_en": "Cairo",
+        "dates_en": "23 – 30 March 2027",
+        "venue_en": "Tunis, Tunisia",
         "org_en": "African Chess Confederation",
-        "source_label_en": "African Chess Confederation 2027 calendar",
+        "source_label_en": "African Chess Confederation official page",
         "tags": [
-          "بطولة"
+          "بطولة",
+          "تونس"
         ],
         "tags_en": [
-          "Championship"
+          "Championship",
+          "Tunisia"
         ],
-        "about_en": "The African chess championship (Region A) in Cairo. Our information comes from the African Chess Confederation calendar only.",
+        "about_en": "The African Region A Youth Chess Championships, which the African Chess Confederation describes as a regional youth (pilot) championship awarding medals, trophies and continental youth seeding. The Confederation lists it in Tunis from 23 to 30 March 2027. It is one of the championships run across the Confederation’s five zones, which cover 51 member nations.",
         "org_url": "https://africachessconfederation.org/"
       },
       {
@@ -1946,7 +1948,7 @@
         "source_label": "تقويم الاتحاد الدولي لتنس الطاولة 2027",
         "source_url": "https://www.ittf.com/2027-events-calendar/",
         "last_verified": "2026-12-24",
-        "note": "قيد التأكد، المصدر الصريح تقويم تشيكي ثانوي",
+        "note": "",
         "about": "بطولة شباب من سلسلة WTT Youth Contender، وبتتقام في القاهرة من 9 لـ12 أبريل 2027 حسب تقويم الاتحاد الدولي لتنس الطاولة (ITTF) الرسمي، اللي مصنّفها باسم «ITTF | WTT Youth Contender Cairo 2027» وتحت مصر. والاتحاد المصري لتنس الطاولة هو المنظم المحلي، والبطولة بتدخل في ترتيب لاعبي الشباب على مستوى العالم.",
         "image": "",
         "video": "",
@@ -20995,6 +20997,37 @@
         "desc": "المؤتمر السنوي لـ AMEPPA حول السياسات العامة والحوكمة في زمن عدم اليقين، 26–27 نوفمبر 2026 بالجامعة الأمريكية بالقاهرة.",
         "org_url": "https://www.ippapublicpolicy.org/announcement/ameppa-annual-conference-2026/1232",
         "sources": []
+      },
+      {
+        "slug": "ittf-world-para-challenger-giza-2027",
+        "name": "بطولة ITTF العالمية للبارا – تحدي الجيزة 2027",
+        "name_en": "ITTF World Para Challenger Giza 2027",
+        "kind": "s",
+        "group": "s-racket",
+        "type": "champ",
+        "dates": "8 – 12 نوفمبر 2027",
+        "date_status": "confirmed",
+        "venue": "الجيزة",
+        "org": "الاتحاد الدولي لتنس الطاولة (ITTF)",
+        "source_label": "تقويم الاتحاد الدولي لتنس الطاولة 2027",
+        "source_url": "https://www.ittf.com/2027-events-calendar/",
+        "last_verified": "2026-12-24",
+        "note": "",
+        "about": "بطولة بارا لتنس الطاولة ضمن سلسلة ITTF Para، وبيحطها تقويم الاتحاد الدولي لتنس الطاولة الرسمي في الجيزة من 8 لـ12 نوفمبر 2027، ومصنّفها كفعالية جديدة في تقويم 2027. البطولة ضمن مسار البارا في تنس الطاولة، والاتحاد المصري لتنس الطاولة هو المنظم المحلي.",
+        "image": "",
+        "video": "",
+        "dates_en": "8 – 12 November 2027",
+        "venue_en": "Giza",
+        "org_en": "International Table Tennis Federation (ITTF)",
+        "source_label_en": "ITTF 2027 calendar",
+        "tags": [
+          "بطولة"
+        ],
+        "tags_en": [
+          "Championship"
+        ],
+        "about_en": "A para table tennis event on the ITTF Para series, listed on the official ITTF 2027 calendar in Giza from 8 to 12 November 2027 and flagged there as new for 2027. The event sits on the para pathway of the sport, and the Egyptian Table Tennis Federation is the local organiser.",
+        "org_url": "https://www.ittf.com/"
       }
     ]
   }
