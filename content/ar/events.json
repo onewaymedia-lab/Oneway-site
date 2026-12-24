@@ -20054,6 +20054,192 @@
             "label_en": "Press release on the 22nd edition (Zawya)"
           }
         ]
+      },
+      {
+        "slug": "acres-2027",
+        "name": "معرض العقارات الدولي بالشارقة 2027 (ACRES)",
+        "name_en": "Sharjah Real Estate Exhibition – ACRES 2027",
+        "kind": "g",
+        "group": "g-gulf",
+        "type": "trade",
+        "dates": "27 – 30 يناير 2027",
+        "date_status": "confirmed",
+        "venue": "مركز إكسبو الشارقة، الشارقة، الإمارات",
+        "org": "مركز إكسبو الشارقة (Expo Centre Sharjah)",
+        "source_label": "الموقع الرسمي للمعرض ومصادر ثانوية",
+        "source_url": "https://acresme.com/",
+        "last_verified": "2026-12-24",
+        "note": "",
+        "about": "معرض العقارات الدولي بالشارقة ACRES 2027 هو أكبر معرض عقاري في الإمارات، وبيتقام على أربع أيام من 27 لـ30 يناير 2027 في مركز إكسبو الشارقة، وبيفتح من 10 الصبح لـ8 بالليل. المعرض تحت رعاية الشيخ سلطان بن محمد بن سلطان القاسمي ولي عهد الشارقة وإمارة الشارقة، وبيشارك فيه أكتر من 110 مطور عقاري من كل الإمارات، بيعرضوا وحدات سكنية وتجارية وصناعية وفرص استثمار في أراضي، ومعاها عروض تمويل وحلول بنكية. الجمهور: المستثمرون والمشترون والمطورون والمكاتب الاستشارية والجهات الحكومية، وفيه ورش عمل للمستثمرين على هامش المعرض. الموقع الرسمي بيقول إن سوق العقار في الإمارات بيتقدّر بحوالي 900 مليار دولار.",
+        "about_en": "The Sharjah Real Estate Exhibition ACRES 2027 is the UAE's largest property show, running over four days from 27 to 30 January 2027 at Expo Centre Sharjah, open from 10 AM to 8 PM. It is held under the patronage of Sheikh Sultan bin Mohammed bin Sultan Al Qasimi, Crown Prince and Deputy Ruler of Sharjah, and brings together more than 110 developers from across the UAE showing residential, commercial and industrial units and land investment opportunities, alongside financing offers and banking solutions. The audience is investors, buyers, developers, consultants and government entities, with investor workshops running alongside the show. The official site estimates the UAE real estate market at around 900 billion US dollars.",
+        "image": "",
+        "video": "",
+        "dates_en": "27 – 30 January 2027",
+        "venue_en": "Expo Centre Sharjah, Sharjah, UAE",
+        "org_en": "Expo Centre Sharjah",
+        "source_label_en": "Official exhibition website and secondary sources",
+        "tags": [
+          "الإمارات",
+          "الشارقة",
+          "العقارات"
+        ],
+        "tags_en": [
+          "UAE",
+          "Sharjah",
+          "real estate"
+        ],
+        "extra_facts": [
+          [
+            "المطورون المشاركون",
+            "أكتر من 110 مطور عقاري"
+          ],
+          [
+            "مدة المعرض",
+            "4 أيام"
+          ],
+          [
+            "مواعيد الزيارة",
+            "10 الصبح – 8 بالليل"
+          ],
+          [
+            "الرعاية",
+            "ولي عهد الشارقة"
+          ],
+          [
+            "حجم السوق",
+            "سوق العقار الإماراتي ~900 مليار دولار"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Developers",
+            "110+ developers"
+          ],
+          [
+            "Duration",
+            "Four days"
+          ],
+          [
+            "Opening hours",
+            "10 AM – 8 PM"
+          ],
+          [
+            "Patronage",
+            "Crown Prince of Sharjah"
+          ],
+          [
+            "Market size",
+            "UAE real estate ~US$900 billion"
+          ]
+        ],
+        "desc": "معرض العقارات الدولي بالشارقة ACRES 2027 في مركز إكسبو الشارقة 27–30 يناير: +110 مطور عقاري، أربعة أيام، برعاية ولي عهد الشارقة.",
+        "desc_en": "Sharjah Real Estate Exhibition ACRES 2027 at Expo Centre Sharjah, 27-30 January: 110+ developers over four days, under the patronage of Sharjah's Crown Prince.",
+        "org_url": "https://acresme.com/",
+        "sources": [
+          {
+            "label": "صفحة المعرض على مركز إكسبو الشارقة",
+            "url": "https://expo-centre.ae/event/sharjah-real-estate-exhibition-acres-2/",
+            "label_en": "Event page on Expo Centre Sharjah"
+          },
+          {
+            "label": "تقرير عن رعاية المعرض (Federal Despatch)",
+            "url": "https://www.federaldespatch.com/news/property-transaction-fee-cuts-boost-momentum-for-acres-2027-in-sharjah202612011005130010/",
+            "label_en": "Report on the exhibition patronage (Federal Despatch)"
+          }
+        ]
+      },
+      {
+        "slug": "watch-jewellery-middle-east-show-2027",
+        "name": "معرض الساعات والمجوهرات الشرق الأوسط 2027 (الدورة 59)",
+        "name_en": "59th Watch & Jewellery Middle East Show 2027",
+        "kind": "g",
+        "group": "g-gulf",
+        "type": "trade",
+        "dates": "28 أبريل – 2 مايو 2027",
+        "date_status": "confirmed",
+        "venue": "مركز إكسبو الشارقة، الشارقة، الإمارات",
+        "org": "مركز إكسبو الشارقة (Expo Centre Sharjah)",
+        "source_label": "الموقع الرسمي للمعرض ومصادر ثانوية",
+        "source_url": "https://mideastjewellery.com/en/",
+        "last_verified": "2026-12-24",
+        "note": "",
+        "about": "معرض الساعات والمجوهرات الشرق الأوسط في الشارقة هو أكبر معرض متخصص في المجوهرات والساعات في المنطقة، وبيتقام مرتين في السنة، والدورة 59 منه من 28 أبريل لـ2 مايو 2027 في مركز إكسبو الشارقة. المنظم مركز إكسبو الشارقة، والمعرض شغال من 1993. بيعرض أحدث تصاميم الساعات والمجوهرات والذهب والأحجار الكريمة والألماس، وبيجمع تجار الجملة والمشترين المحترفين والموزعين من المنطقة والعالم مع العلامات والمصانع والمصممين. الدورة اللي بعدها معلنة على الموقع الرسمي من 29 سبتمبر لـ3 أكتوبر 2027.",
+        "about_en": "The Watch & Jewellery Middle East Show in Sharjah is the region's largest specialised jewellery and watch exhibition and runs twice a year, with its 59th edition from 28 April to 2 May 2027 at Expo Centre Sharjah. It is organised by Expo Centre Sharjah and has run since 1993. It showcases the latest designs in watches, jewellery, gold, precious stones and diamonds, and connects wholesalers, professional buyers and distributors from the region and beyond with brands, manufacturers and designers. The next edition is listed on the official site for 29 September to 3 October 2027.",
+        "image": "",
+        "video": "",
+        "dates_en": "28 April – 2 May 2027",
+        "venue_en": "Expo Centre Sharjah, Sharjah, UAE",
+        "org_en": "Expo Centre Sharjah",
+        "source_label_en": "Official exhibition website and secondary sources",
+        "tags": [
+          "الإمارات",
+          "الشارقة",
+          "المجوهرات والساعات"
+        ],
+        "tags_en": [
+          "UAE",
+          "Sharjah",
+          "jewellery and watches"
+        ],
+        "extra_facts": [
+          [
+            "الدورة",
+            "التاسعة والخمسون"
+          ],
+          [
+            "التكرار",
+            "مرتين في السنة"
+          ],
+          [
+            "بداية المعرض",
+            "1993"
+          ],
+          [
+            "مواعيد الزيارة",
+            "من 1 العصر لـ10 بالليل"
+          ],
+          [
+            "الدورة القادمة",
+            "29 سبتمبر – 3 أكتوبر 2027"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Edition",
+            "59th"
+          ],
+          [
+            "Frequency",
+            "Twice a year"
+          ],
+          [
+            "Running since",
+            "1993"
+          ],
+          [
+            "Opening hours",
+            "1 PM – 10 PM"
+          ],
+          [
+            "Next edition",
+            "29 September – 3 October 2027"
+          ]
+        ],
+        "desc": "معرض الساعات والمجوهرات الشرق الأوسط 2027 في مركز إكسبو الشارقة 28 أبريل – 2 مايو: الدورة 59، معرض نصف سنوي للمجوهرات والذهب والألماس من 1993.",
+        "desc_en": "Watch & Jewellery Middle East Show 2027 at Expo Centre Sharjah, 28 April - 2 May: the 59th edition of the bi-annual jewellery, gold and diamond show running since 1993.",
+        "org_url": "https://mideastjewellery.com/en/",
+        "sources": [
+          {
+            "label": "صفحة المعرض على مركز إكسبو الشارقة",
+            "url": "https://expo-centre.ae/event/59th-watch-jewellery-middle-east-show/",
+            "label_en": "Event page on Expo Centre Sharjah"
+          },
+          {
+            "label": "صفحة المعرض على دليل Jewelers of America",
+            "url": "https://www.jewelers.org/event/59th-watch-jewellery-middle-east-show-3/",
+            "label_en": "Listing on Jewelers of America"
+          }
+        ]
       }
     ]
   }
