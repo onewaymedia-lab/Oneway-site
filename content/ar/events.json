@@ -8,18 +8,18 @@
         "kind": "x",
         "group": "g-food",
         "type": "trade",
-        "dates": "7 – 10 ديسمبر 2026",
-        "date_status": "confirmed",
+        "dates": "انعقدت في موعدها 7 – 10 ديسمبر 2026 (الدورة القادمة: 15 – 18 ديسمبر 2027)",
+        "date_status": "tbd",
         "venue": "مركز مصر للمعارض الدولية (EIEC)، القاهرة الجديدة",
         "org": "IFP Group وKonzept وMesse Düsseldorf",
         "source_label": "الموقع الرسمي للمعرض ومصادر ثانوية",
         "source_url": "https://www.foodafrica-expo.com/faq",
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-24",
         "note": "",
-        "about": "معرض دولي متخصص في الأغذية والمشروبات لأفريقيا والشرق الأوسط. دورة 2026 هي الحادية عشرة، وبتتقام في نفس وقت معرض interpack MEA.",
+        "about": "معرض دولي للأغذية والمشروبات في أفريقيا والشرق الأوسط، وبيتقام في مركز مصر للمعارض الدولية (EIEC) بالقاهرة الجديدة. الدورة 11 اتعملت من 7 لـ10 ديسمبر 2026، والدورة 12 محددة من 15 لـ18 ديسمبر 2027 من 10 الصبح لـ6 المغرب. المعرض بيجمع المصنّعين والمصدّرين والمستوردين والموزعين والمشترين، وبيتعمل في نفس الوقت مع معرض interpack MEA.",
         "image": "/uploads/events-hero-food.jpg",
         "video": "",
-        "dates_en": "7 – 10 December 2026",
+        "dates_en": "Was held as scheduled 7 – 10 December 2026 (next edition: 15 – 18 December 2027)",
         "venue_en": "Egypt International Exhibition Center (EIEC), New Cairo",
         "org_en": "IFP Group, Konzept and Messe Düsseldorf",
         "source_label_en": "Official exhibition website and secondary sources",
@@ -29,7 +29,7 @@
         "tags_en": [
           "Trade Exhibition"
         ],
-        "about_en": "An international exhibition specialized in food and beverages for Africa and the Middle East. The 2026 edition is the 11th, and it runs at the same time as interpack MEA.",
+        "about_en": "An international food and beverage trade exhibition for Africa and the Middle East, held at the Egypt International Exhibition Center (EIEC) in New Cairo. The 11th edition ran from 7 to 10 December 2026, and the 12th is set for 15 to 18 December 2027, open daily from 10 am to 6 pm. It brings together manufacturers, exporters, importers, distributors and buyers, and runs alongside interpack MEA.",
         "extra_facts": [
           [
             "الدورة",
@@ -551,9 +551,9 @@
         "org": "إنفورما ماركتس (Informa Markets)",
         "source_label": "الموقع الرسمي للمعرض ومصادر ثانوية",
         "source_url": "https://www.egypt-energy.com/",
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-24",
         "note": "",
-        "about": "معرض الطاقة الرئيسي في شمال أفريقيا حسب موقعه، وعمره 35 سنة. بيعرض مولدات وتخزين طاقة وكابلات ونقل وتوزيع كهرباء وألواح شمسية.",
+        "about": "أكبر معرض للطاقة في شمال أفريقيا، بينظمه Informa Markets، من 15 لـ17 نوفمبر 2027 في مركز مصر للمعارض الدولية (EIEC) بالقاهرة الجديدة. المنظم بيقول إن المعرض ليه تاريخ 35 سنة في المنطقة، وإنه بيغطي سلسلة قيمة الطاقة كاملة: مولدات الكهرباء وتخزين الطاقة وأنظمة إدارتها والكابلات عالية ومنخفضة الجهد وشبكات النقل والتوزيع والألواح الشمسية والطاقة الخضراء، وبيستقبل أكتر من 13 ألف زائر ومهني، ومعاه مؤتمر بمتحدثين دوليين.",
         "image": "",
         "video": "",
         "dates_en": "15 – 17 November 2027",
@@ -566,42 +566,26 @@
         "tags_en": [
           "Trade Exhibition"
         ],
-        "about_en": "The main energy exhibition in North Africa, according to its website, now in its 35th year. It shows generators, energy storage, cables, power transmission and distribution, and solar panels.",
+        "about_en": "North Africa’s largest energy exhibition, organised by Informa Markets, runs from 15 to 17 November 2027 at the Egypt International Exhibition Center (EIEC) in New Cairo. The organiser cites a 35-year legacy in the region and a show that covers the whole energy value chain: power generators, energy storage and management systems, high and low voltage cables, transmission and distribution, solar panels and green energy, with 13,000+ visitors and professionals and a conference with international speakers.",
         "org_url": "https://www.informamarkets.com/",
         "extra_facts": [
           [
-            "العارضون",
-            "أكثر من 200 عارض"
+            "الزوار والمهنيون",
+            "أكتر من 13,000"
           ],
           [
-            "القطاعات",
-            "6 قطاعات منتجات"
-          ],
-          [
-            "مدة المعرض",
-            "3 أيام"
-          ],
-          [
-            "نسخة 2026",
-            "250 عارضًا من 25 دولة"
+            "سنوات في المنطقة",
+            "35"
           ]
         ],
         "extra_facts_en": [
           [
-            "Exhibitors",
-            "200+ exhibitors"
+            "Visitors and professionals",
+            "13,000+"
           ],
           [
-            "Sectors",
-            "6 product sectors"
-          ],
-          [
-            "Duration",
-            "3 days"
-          ],
-          [
-            "2026 edition",
-            "250 exhibitors from 25 countries"
+            "Years in the region",
+            "35"
           ]
         ],
         "sources": [
@@ -689,9 +673,9 @@
         "org": "Events Middle East",
         "source_label": "الموقع الرسمي للمعرض ومصادر ثانوية",
         "source_url": "https://cafex-me.com",
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-24",
         "note": "المنظم من مصدر تجميعي، يتراجع قبل النشر",
-        "about": "معرض للكافيهات والمطاعم والمخابز والضيافة. Caféx بدأ في 2014 وHotelier في 2019، ودلوقتي الاتنين مع بعض على مساحة 20 ألف متر.",
+        "about": "معرض متخصص في المقاهي والمطاعم والمخابز والضيافة، وبيتقام في مركز مصر للمعارض الدولية (EIEC) بالقاهرة الجديدة. الدورة 13 من 26 لـ28 أبريل 2027 في القاعتين 3 و4، على مساحة 20 ألف متر مربع. Caféx بدأ سنة 2014، وHotelier بدأ سنة 2019، والاتنين بقوا معرض واحد بيغطي احتياجات قطاع الضيافة كله من الموردين والمعدات والتجهيزات والمستهلكات.",
         "image": "",
         "video": "",
         "dates_en": "26 – 28 April 2027",
@@ -704,19 +688,19 @@
         "tags_en": [
           "Trade Exhibition"
         ],
-        "about_en": "An exhibition for cafés, restaurants, bakeries and hospitality. Caféx started in 2014 and Hotelier in 2019, and the two now run together over 20,000 square meters.",
+        "about_en": "A specialised exhibition for cafés, restaurants, bakeries and hospitality, held at the Egypt International Exhibition Center (EIEC) in New Cairo. The 13th edition runs from 26 to 28 April 2027 in Halls 3 and 4, across 20,000 square metres. Caféx launched in 2014 and Hotelier in 2019, and the two now run as one show covering the hospitality sector’s needs, from suppliers to equipment and consumables.",
         "extra_facts": [
           [
             "الدورة",
-            "الثالثة عشرة"
+            "13"
+          ],
+          [
+            "المساحة",
+            "20,000 م²"
           ],
           [
             "القاعات",
-            "قاعتا 3 و4 – مركز مصر للمعارض الدولية"
-          ],
-          [
-            "القطاعات",
-            "المقاهي والفنادق وتجهيزات الضيافة"
+            "3 و4"
           ]
         ],
         "extra_facts_en": [
@@ -725,12 +709,12 @@
             "13th"
           ],
           [
-            "Halls",
-            "Halls 3 and 4 – Egypt International Exhibition Center"
+            "Space",
+            "20,000 m²"
           ],
           [
-            "Sectors",
-            "Cafés, hotels and hospitality equipment"
+            "Halls",
+            "3 and 4"
           ]
         ],
         "sources": [
@@ -817,9 +801,9 @@
         "org": "إنفورما ماركتس (Informa Markets)",
         "source_label": "الموقع الرسمي للمعرض ومصادر ثانوية",
         "source_url": "https://autotechegypt.com",
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-24",
         "note": "",
-        "about": "حدث لقطاع السيارات وخدمات ما بعد البيع. الموقع الرسمي بيقول إنه للتعرف على المنتجات وبناء علاقات الموردين، ومعلوماتنا التفصيلية عنه محدودة حاليًا.",
+        "about": "معرض لقطاع ما بعد بيع السيارات، بينظمه Informa Markets، من 8 لـ10 أكتوبر 2027 في مركز مصر للمعارض الدولية (EIEC) بالقاهرة الجديدة. المنظم بيقول إن دورة 2026 استقبلت أكتر من 17,750 زائر وأكتر من 550 عارضًا وعلامة تجارية من أكتر من 40 دولة، واتعمل فيها أكتر من 400 اجتماع عمل و90 مشتريًا مستضافًا، وإن حجم الأعمال اللي اتولدت منها تعدّى 1.5 مليون. ومع المعرض مؤتمر فني وجلسات وورش عملية.",
         "image": "",
         "video": "",
         "dates_en": "8 – 10 October 2027",
@@ -832,34 +816,34 @@
         "tags_en": [
           "Trade Exhibition"
         ],
-        "about_en": "An event for the automotive sector and after-sales services. The official website says it is for discovering products and building supplier relationships. Our detailed information about it is limited for now.",
+        "about_en": "An automotive aftermarket exhibition, organised by Informa Markets, runs from 8 to 10 October 2027 at the Egypt International Exhibition Center (EIEC) in New Cairo. The organiser reports that the 2026 edition drew 17,750+ visitors, 550+ exhibitors and brands from 40+ countries, hosted 400+ business meetings and 90+ hosted buyers, and generated more than 1.5 million in business. A technical conference, sessions and practical workshops run alongside the show.",
         "org_url": "https://www.informamarkets.com/",
         "extra_facts": [
           [
-            "النسخة السابقة (30)",
-            "550 عارضًا من 40 دولة في أكتوبر 2026"
+            "زوار 2026",
+            "أكتر من 17,750"
           ],
           [
-            "القطاعات",
-            "خدمات وصناعة السيارات ومكوناتها"
+            "عارضون وعلامات 2026",
+            "أكتر من 550"
           ],
           [
-            "برامج مصاحبة",
-            "مؤتمر فني وتطبيق للزائر بجدول الجلسات والاجتماعات"
+            "دول 2026",
+            "أكتر من 40"
           ]
         ],
         "extra_facts_en": [
           [
-            "Previous edition (30th)",
-            "550 exhibitors from 40 countries in October 2026"
+            "2026 visitors",
+            "17,750+"
           ],
           [
-            "Sectors",
-            "Automotive services, manufacturing and components"
+            "2026 exhibitors and brands",
+            "550+"
           ],
           [
-            "Programmes",
-            "Technical conference and a visitor app for agendas and meetings"
+            "2026 countries",
+            "40+"
           ]
         ],
         "sources": [
@@ -953,9 +937,9 @@
         "org": "GreenLand",
         "source_label": "الموقع الرسمي للمنظم ومصادر ثانوية",
         "source_url": "https://greenlandexpo.net",
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-24",
         "note": "",
-        "about": "معرض بيع مباشر للسيراميك والبورسلين والأدوات الصحية. المنظم (GreenLand) بيقول إن آخر نسخة مع هوميكس زارها أكتر من 150 ألف زائر.",
+        "about": "معرض بيع مباشر للسيراميك والبورسلين والأدوات الصحية، بينظمه GreenLand، وبيتقام في مركز مصر للمعارض الدولية (EIEC) بالقاهرة الجديدة. الدورة 19 اتعملت من 19 لـ22 نوفمبر 2026، والمنظم بيقول إن آخر دورة لسيراميكا ماركت وهوميكس مع بعض استقبلت أكتر من 150 ألف زائر، وإن حجم التعاقدات فيها وصل لأكتر من مليار جنيه في 4 أيام، وإن 90% من العارضين بيعيدوا الحجز. مواعيد الدورة القادمة لسه ما اتعلنتش.",
         "image": "",
         "video": "",
         "dates_en": "Dates not announced yet (last edition, the 19th: 19 – 22 November 2026)",
@@ -968,42 +952,42 @@
         "tags_en": [
           "Trade Exhibition"
         ],
-        "about_en": "A direct-sales exhibition for ceramics, porcelain and sanitary ware. The organizer (GreenLand) says the last edition, held together with HOMEX, drew more than 150,000 visitors.",
+        "about_en": "A direct-sale exhibition for ceramics, porcelain and sanitary ware, organised by GreenLand, held at the Egypt International Exhibition Center (EIEC) in New Cairo. The 19th edition ran from 19 to 22 November 2026; the organiser reports that the last combined Ceramica Market and Homex edition drew more than 150,000 visitors, generated over EGP 1 billion in deals across four exhibition days, and that 90% of exhibitors rebook. The next edition’s dates have not been announced.",
         "org_url": "https://www.greenlandexpo.net/",
         "extra_facts": [
           [
-            "الزوار",
-            "أكتر من 150 ألف زائر في آخر نسخة (مع هومكس)"
+            "الدورة",
+            "19"
           ],
           [
-            "حجم التعاملات",
-            "أكتر من مليار جنيه في 4 أيام المعرض"
+            "زوار آخر دورة",
+            "أكتر من 150,000"
+          ],
+          [
+            "حجم التعاقدات",
+            "أكتر من مليار جنيه في 4 أيام"
           ],
           [
             "إعادة الحجز",
-            "90% من العارضين بيحجزوا الدورة اللي بعدها"
-          ],
-          [
-            "خبرة المنظم",
-            "بينظم معارض في مصر من 1997"
+            "90% من العارضين"
           ]
         ],
         "extra_facts_en": [
           [
-            "Visitors",
-            "150,000+ at the last edition (with Homex)"
+            "Edition",
+            "19th"
           ],
           [
-            "Transaction volume",
-            "EGP 1B+ over four exhibition days"
+            "Last edition visitors",
+            "150,000+"
           ],
           [
-            "Re-booking",
-            "90% of exhibitors re-book the next edition"
+            "Deals",
+            "EGP 1 billion+ in 4 days"
           ],
           [
-            "Organiser experience",
-            "Organising exhibitions in Egypt since 1997"
+            "Rebooking",
+            "90% of exhibitors"
           ]
         ]
       },
@@ -1237,9 +1221,9 @@
         "org": "Informa",
         "source_label": "الموقع الرسمي للمعرض ومصادر ثانوية",
         "source_url": "https://cityscape-events.com",
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-24",
         "note": "تاريخ غير مؤكد من المنظم",
-        "about": "معرض عقاري من سلسلة Cityscape، اللي بتتقام في السعودية ومصر وقطر وغيرها. معلوماتنا عن نسخة مصر 2027 محدودة، ولسه موعدها بيتأكد.",
+        "about": "معرض ومنتدى عقاري دولي، جزء من شبكة Cityscape اللي بتنظمها Informa Markets في مصر والسعودية وقطر والبحرين والكويت والهند وموناكو، وبيجمع المطورين والمستثمرين المؤسسيين والأفراد اللي بيدوّروا على فرص عبر الحدود. دورة مصر 2027 موقع المنظم بيقول إنها في سبتمبر 2027 من غير يوم محدد، وأدلة الفعاليات بتذكر 29 سبتمبر – 2 أكتوبر 2027، فالتواريخ دي مش مؤكدة رسميًا.",
         "image": "",
         "video": "",
         "dates_en": "29 September – 2 October 2027 (according to bayut.eg); the organizer's website only says September 2027",
@@ -1252,7 +1236,7 @@
         "tags_en": [
           "Trade Exhibition"
         ],
-        "about_en": "A real estate exhibition from the Cityscape series, which is held in Saudi Arabia, Egypt, Qatar and elsewhere. Our information about the 2027 Egypt edition is limited, and its date is still being confirmed.",
+        "about_en": "An international real estate exhibition and forum, part of the Cityscape network that Informa Markets runs in Egypt, Saudi Arabia, Qatar, Bahrain, Kuwait, India and Monaco, bringing together developers, institutional investors and private buyers looking for cross-border opportunities. The organiser’s site gives September 2027 for the Egypt edition without specific days, while event directories list 29 September to 2 October 2027, so those dates are not officially confirmed.",
         "org_url": "https://www.informamarkets.com/",
         "extra_facts": [
           [
@@ -1402,9 +1386,9 @@
         "org": "هيئة التسليح بوزارة الدفاع (Egyptian Armament Authority)",
         "source_label": "الموقع الرسمي للمعرض ومصادر ثانوية",
         "source_url": "https://egyptdefenceexpo.com",
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-24",
         "note": "",
-        "about": "معرض الدفاع الأول في مصر لقوات البر والبحر والجو، ودورة 2027 هي الخامسة. الموقع بيقول إنه يغطي أفريقيا والشرق الأوسط ويعرض أحدث التقنيات والمعدات.",
+        "about": "معرض الدفاع الوحيد ثلاثي الأفرع في أفريقيا والشرق الأوسط، وبيتقام في مركز مصر للمعارض الدولية (EIEC) بالقاهرة الجديدة تحت رعاية هيئة التسليح بوزارة الدفاع. الدورة الخامسة من 6 لـ9 ديسمبر 2027، وبتعرض أحدث التكنولوجيا والمعدات والأنظمة في البر والبحر والجو، وبتجمع الوفود العسكرية والشركات المصنّعة ومسؤولي المشتريات من المنطقة.",
         "image": "",
         "video": "",
         "dates_en": "6 – 9 December 2027",
@@ -1417,41 +1401,17 @@
         "tags_en": [
           "Trade Exhibition"
         ],
-        "about_en": "Egypt's leading defense exhibition for land, sea and air forces. The 2027 edition is the fifth. The website says it covers Africa and the Middle East and shows the latest technologies and equipment.",
+        "about_en": "The only tri-service defence exhibition covering Africa and the Middle East, held at the Egypt International Exhibition Center (EIEC) in New Cairo under the Egyptian Armament Authority. The fifth edition runs from 6 to 9 December 2027, showing the latest technology, equipment and systems across land, sea and air, and bringing together military delegations, manufacturers and procurement officials from the region.",
         "extra_facts": [
           [
             "الدورة",
-            "الخامسة"
-          ],
-          [
-            "العارضون",
-            "أكثر من 450 شركة دفاعية وأمنية"
-          ],
-          [
-            "الزوار",
-            "نحو 40,000 زائر عسكري وصناعي"
-          ],
-          [
-            "برنامج الوفود",
-            "برنامج وفود عسكرية دولية برعاية كاملة"
+            "5"
           ]
         ],
         "extra_facts_en": [
           [
             "Edition",
             "5th"
-          ],
-          [
-            "Exhibitors",
-            "450+ defence and security companies"
-          ],
-          [
-            "Attendance",
-            "About 40,000 military and industry visitors"
-          ],
-          [
-            "Delegations",
-            "Fully hosted international military VIP delegation programme"
           ]
         ],
         "sources": [
@@ -1690,18 +1650,18 @@
         "kind": "s",
         "group": "s-mind",
         "type": "champ",
-        "dates": "8 – 10 ديسمبر 2026",
-        "date_status": "confirmed",
+        "dates": "انعقدت في موعدها 8 – 10 ديسمبر 2026 (الدورة القادمة: لم يُعلن موعدها بعد)",
+        "date_status": "tbd",
         "venue": "نادي مدينتي للجولف، القاهرة",
         "org": "الاتحاد المصري للجولف وMENA Golf Tour",
         "source_label": "الموقع الرسمي ومصادر ثانوية",
         "source_url": "https://wp-mena.ocs-software.com/egyptian-open-to-crown-2026-egypt-golf-series-as-grand-final-with-200000-prize-fun/",
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-24",
         "note": "",
-        "about": "بطولة مصر المفتوحة للجولف، وبتختم سلسلة Egypt Golf Series 2026، وجايزتها 200 ألف دولار. رئيس الاتحاد بيقول إن عمرها أكتر من مية سنة.",
+        "about": "بطولة مصر المفتوحة للجولف، اتعملت من 8 لـ10 ديسمبر 2026 في نادي مدينتي للجولف بالقاهرة، وجوايزها 200 ألف دولار. البطولة كانت الختام الكبير لسلسلة مصر للجولف 2026 بعد 16 فعالية في الموسم، وثالث أول ثلاث بطولات في موسم 2026/27 لجولة الشرق الأوسط وشمال أفريقيا MENA Golf Tour.",
         "image": "",
         "video": "",
-        "dates_en": "8 – 10 December 2026",
+        "dates_en": "Was held as scheduled 8 – 10 December 2026 (next edition: not yet announced)",
         "venue_en": "Madinaty Golf Club, Cairo",
         "org_en": "Egyptian Golf Federation and MENA Golf Tour",
         "source_label_en": "Official website and secondary sources",
@@ -1711,33 +1671,25 @@
         "tags_en": [
           "Championship"
         ],
-        "about_en": "The Egyptian Open golf championship, which closes the Egypt Golf Series 2026, with a prize fund of 200,000 dollars. The federation president says it is more than a hundred years old.",
+        "about_en": "The Egyptian Open, held from 8 to 10 December 2026 at Madinaty Golf Club in Cairo with a $200,000 prize fund. It closed the 2026 Egypt Golf Series as its Grand Final after 16 events in the season, and was the third of the opening three tournaments of the MENA Golf Tour’s 2026/27 season.",
         "extra_facts": [
           [
-            "جوائز البطولة",
+            "الجوايز",
             "200,000 دولار"
           ],
           [
-            "اللاعبون",
-            "96 لاعبًا من 23 دولة"
-          ],
-          [
-            "الجولة",
-            "ضمن جولة الشرق الأوسط وأفريقيا (MENA Golf Tour)"
+            "الموقع",
+            "الختام الكبير لسلسلة مصر للجولف 2026"
           ]
         ],
         "extra_facts_en": [
           [
             "Prize fund",
-            "USD 200,000"
+            "$200,000"
           ],
           [
-            "Field",
-            "96 players from 23 countries"
-          ],
-          [
-            "Tour",
-            "Part of the MENA Golf Tour"
+            "Role",
+            "Grand Final of the 2026 Egypt Golf Series"
           ]
         ],
         "sources": [
@@ -1755,18 +1707,18 @@
         "kind": "s",
         "group": "s-mind",
         "type": "champ",
-        "dates": "1 – 5 ديسمبر 2026",
-        "date_status": "confirmed",
+        "dates": "انعقدت في موعدها 1 – 5 ديسمبر 2026 (الدورة القادمة: لم يُعلن موعدها بعد)",
+        "date_status": "tbd",
         "venue": "سوما باي، قرب الغردقة",
         "org": "الاتحاد المصري للفروسية",
         "source_label": "الموقع الرسمي ومصادر ثانوية",
         "source_url": "https://tenfurlongsmagazine.com/index.php/news/egypt-confirms-december-date-for-somabay-world-cup-leg",
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-24",
         "note": "مصدر واحد، يتأكد من FEI",
-        "about": "جولة قفز حواجز CSI2* تأهيلية لكأس العالم في سوما باي، من دوري كأس العالم العربي (FEI) 2026-2027. ينظمها الاتحاد المصري للفروسية.",
+        "about": "بطولة قفز على الحواجز من فئة CSI2* ومؤهلة لكأس العالم، اتعملت من 1 لـ5 ديسمبر 2026 في منتجع سوما باي على البحر الأحمر قرب الغردقة، ونظمها الاتحاد المصري للفروسية. البطولة جزء من دوري كأس العالم للقفز العربي لموسم 2026/27، اللي بيتقسم لمنطقتين: الشرق الأوسط وشمال أفريقيا. وقبلها استضاف نفس المكان كأس مصر للفروسية في مارس 2026.",
         "image": "",
         "video": "",
-        "dates_en": "1 – 5 December 2026",
+        "dates_en": "Was held as scheduled 1 – 5 December 2026 (next edition: not yet announced)",
         "venue_en": "Somabay, near Hurghada",
         "org_en": "Egyptian Equestrian Federation",
         "source_label_en": "Official website and secondary sources",
@@ -1776,7 +1728,7 @@
         "tags_en": [
           "Championship"
         ],
-        "about_en": "A CSI2* show jumping qualifier for the World Cup in Somabay, part of the 2026-2027 FEI Arab League. It is organized by the Egyptian Equestrian Federation.",
+        "about_en": "A CSI2* show jumping World Cup qualifier held from 1 to 5 December 2026 at the Somabay resort on the Red Sea near Hurghada, organised by the Egyptian Equestrian Federation. It is part of the FEI Jumping World Cup Arab League for the 2026/27 season, which splits into a Middle East sub-league and a North African sub-league. The same venue hosted the Egypt Equestrian Cup in March 2026.",
         "org_url": "https://eefegypt.org/",
         "extra_facts": [
           [
@@ -1830,24 +1782,24 @@
         "date_status": "tbd",
         "venue": "",
         "org": "الاتحاد المصري للكروكيه",
-        "source_label": "بطولة العالم 2026: موقع WCF",
-        "source_url": "https://worldcroquet.org/author/alisonadmin/",
-        "last_verified": "2026-11-30",
+        "source_label": "الموقع الرسمي للاتحاد الدولي للكروكيه",
+        "source_url": "https://worldcroquet.org/2026-golf-croquet-world-championship/",
+        "last_verified": "2026-12-24",
         "note": "لا توجد بطولة قادمة معلنة. بطولة العالم 2026 (القاهرة، 20 – 29 نوفمبر 2026، النهائي في نادي الزهور) تحت \"أحداث سابقة\"",
-        "about": "مصر استضافت بطولة العالم للجولف كروكيه 2026 (80 لاعبًا من 18 دولة). مفيش بطولة قادمة معلنة حاليًا، والصفحة دي هتتحدث أول ما يتعلن حدث جديد.",
+        "about": "الكروكيه رياضة على العشب بأربع كرات ومطرقتين وست حلقات، وخلطة بين السنوكر والشطرنج. مصر بقت من أسواق اللعبة المهمة: الاتحاد الدولي للكروكيه استضاف بطولة العالم للجولف كروكيه في القاهرة من 21 لـ29 نوفمبر 2026 (يوم الافتتاح والتمرين 20 نوفمبر) بسعة 80 لاعبًا، والتصفيات سبقتها في الإسكندرية من 14 لـ18 نوفمبر. والاتحاد المصري للكروكيه بينظم بطولة مصر الدولية للجولف كروكيه على ملاعب نادي الجزيرة ونادي هليوبوليس ونادي الرماية. مواعيد الدورة القادمة من بطولة العالم لسه ما اتعلنتش.",
         "image": "",
         "video": "",
         "dates_en": "Dates not announced yet",
         "venue_en": "",
         "org_en": "Egyptian Croquet Federation",
-        "source_label_en": "2026 World Championship: WCF website",
+        "source_label_en": "World Croquet Federation official website",
         "tags": [
           "بطولة"
         ],
         "tags_en": [
           "Championship"
         ],
-        "about_en": "Egypt hosted the 2026 Golf Croquet World Championship (80 players from 18 countries). No upcoming championship has been announced for now, and this page will be updated as soon as a new event is announced.",
+        "about_en": "Croquet is played on grass with four balls, two mallets and six hoops, a mix of snooker and chess. Egypt has become an important market for the game: the World Croquet Federation held the 2026 Golf Croquet World Championship in Cairo from 21 to 29 November 2026, with the opening ceremony and practice day on 20 November, for a field of 80 players, after a qualifier in Alexandria from 14 to 18 November. The Egyptian Croquet Federation runs the Egyptian International Golf Croquet Championship across the Gezira, Heliopolis and Egyptian Shooting Club grounds. The next world championship dates have not been announced.",
         "org_url": "https://egycf.com/"
       },
       {
@@ -1857,18 +1809,18 @@
         "kind": "s",
         "group": "s-racket",
         "type": "champ",
-        "dates": "8 – 12 ديسمبر 2026",
-        "date_status": "confirmed",
+        "dates": "انعقدت في موعدها 8 – 12 ديسمبر 2026 (الدورة القادمة: لم يُعلن موعدها بعد)",
+        "date_status": "tbd",
         "venue": "ذا كلوب – العاصمة الإدارية الجديدة، القاهرة",
         "org": "الاتحاد المصري للريشة الطائرة (سلسلة BWF)",
         "source_label": "الموقع الرسمي ومصادر ثانوية",
         "source_url": "https://bwfbadminton.com/tournament/5886/egypt-international-2026/info",
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-24",
         "note": "",
-        "about": "بطولة BWF من سلسلة International، جايزتها 10 آلاف دولار، وبتحسب في التصنيف العالمي. بتتقام في «ذا كلوب» بالعاصمة الإدارية الجديدة.",
+        "about": "بطولة مصر الدولية للريشة الطائرة (VICTOR Egypt International 2026) على تقويم الاتحاد الدولي للريشة الطائرة، اتعملت من 8 لـ12 ديسمبر 2026 في «ذا كلوب» بالعاصمة الإدارية الجديدة، وجوايزها 10 آلاف دولار. البطولة بتتقام في مصر سنويًا، ودورة 2025 كانت في أكتوبر، ودورة 2024 كمان في أكتوبر بالقاهرة.",
         "image": "",
         "video": "",
-        "dates_en": "8 – 12 December 2026",
+        "dates_en": "Was held as scheduled 8 – 12 December 2026 (next edition: not yet announced)",
         "venue_en": "The Club, New Administrative Capital, Cairo",
         "org_en": "Egyptian Badminton Federation (BWF series)",
         "source_label_en": "Official website and secondary sources",
@@ -1878,42 +1830,26 @@
         "tags_en": [
           "Championship"
         ],
-        "about_en": "A BWF International Series championship with a 10,000 dollar prize fund that counts toward the world rankings. It is held at The Club in the New Administrative Capital.",
+        "about_en": "The VICTOR Egypt International 2026, on the Badminton World Federation calendar, was held from 8 to 12 December 2026 at The Club in the New Administrative Capital, with a prize fund of $10,000. The tournament runs annually in Egypt: the 2025 edition was played in October and the 2024 edition in October in Cairo.",
         "org_url": "https://ebfbadminton.com/",
         "extra_facts": [
           [
-            "الدورة",
-            "الحادية عشرة"
-          ],
-          [
-            "المشاركون",
-            "120 لاعبًا ولاعبة من 29 دولة"
-          ],
-          [
-            "جوائز البطولة",
+            "الجوايز",
             "10,000 دولار"
           ],
           [
-            "التصنيف",
-            "International Series"
+            "الملعب",
+            "ذا كلوب – العاصمة الإدارية"
           ]
         ],
         "extra_facts_en": [
           [
-            "Edition",
-            "11th"
-          ],
-          [
-            "Players",
-            "120 players from 29 countries"
-          ],
-          [
             "Prize money",
-            "USD 10,000"
+            "$10,000"
           ],
           [
-            "Grade",
-            "International Series"
+            "Venue",
+            "The Club, New Administrative Capital"
           ]
         ],
         "sources": [
@@ -2275,18 +2211,18 @@
         "kind": "s",
         "group": "s-combat",
         "type": "champ",
-        "dates": "1 – 5 ديسمبر 2026",
-        "date_status": "confirmed",
+        "dates": "انعقدت في موعدها 1 – 5 ديسمبر 2026 (الدورة القادمة: لم يُعلن موعدها بعد)",
+        "date_status": "tbd",
         "venue": "صالة استاد القاهرة الدولي المغطاة",
         "org": "الاتحاد المصري للكاراتيه والاتحاد العربي",
         "source_label": "الإيجيبشن جازيت (2 نوفمبر 2026)",
         "source_url": "https://egyptian-gazette.com/sports/egypt-set-to-host-arab-karate-showdown/",
-        "last_verified": "2026-11-30",
+        "last_verified": "2026-12-24",
         "note": "قيد التأكد، مصدر واحد",
-        "about": "بطولة عربية للأندية والأكاديميات في الكاراتيه، بتنظمها الاتحادات المصرية والعربية في صالة استاد القاهرة المغطاة. مصدرنا خبر صحفي واحد.",
+        "about": "البطولة العربية المفتوحة لأندية الكاراتيه، اتعملت من 1 لـ5 ديسمبر 2026 في صالة استاد القاهرة الدولي المغطاة، تحت مظلة الاتحادين المصري والعربي للكاراتيه. البطولة بتجمع أندية وأكاديميات الكاراتيه في الوطن العربي، وأعلن الاتحاد المصري جاهزية القاهرة لاستضافتها قبل انطلاقها.",
         "image": "",
         "video": "",
-        "dates_en": "1 – 5 December 2026",
+        "dates_en": "Was held as scheduled 1 – 5 December 2026 (next edition: not yet announced)",
         "venue_en": "Cairo International Stadium Indoor Hall",
         "org_en": "Egyptian Karate Federation and the Arab federation",
         "source_label_en": "Egyptian Gazette (2 November 2026)",
@@ -2296,7 +2232,7 @@
         "tags_en": [
           "Championship"
         ],
-        "about_en": "An Arab championship for karate clubs and academies, organized by the Egyptian and Arab federations at the Cairo International Stadium Indoor Hall. Our source is a single news report."
+        "about_en": "The Arab Open Karate Club Championship was held from 1 to 5 December 2026 at the Cairo International Stadium indoor hall, under the Egyptian and Arab karate federations. It brings together karate clubs and academies from across the Arab world, and the Egyptian federation announced Cairo’s readiness to host it ahead of the event."
       },
       {
         "slug": "africa-triathlon-cup-el-galala",
@@ -4093,9 +4029,9 @@
         "org": "DXB Live",
         "source_label": "الموقع الرسمي للمعرض ومصادر ثانوية",
         "source_url": "https://dubai.worldofcoffee.org/",
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-24",
         "note": "",
-        "about": "معرض القهوة، وفيه قرية للمنتجين وقرية للمحامص ومنطقة بطولات وغرفة تذوق ومحاضرات وجايزة أفضل منتج جديد وجايزة تصميم القهوة، حسب الموقع الرسمي.",
+        "about": "معرض القهوة المتخصصة في دبي، من 26 لـ28 يناير 2027 في قاعات الزعابيل بمركز دبي التجاري العالمي. المعرض بيغطي سلسلة القهوة من المزرعة للكوب: منطقة المنتجين المستقلين، وقرى المحمّصين، وغرف التذوق (Cupping Rooms)، وبار التحضير اللي بيقدمه باريستا متطوعون، ومعاه بطولات القهوة المتخصصة على مستوى المنطقة.",
         "image": "",
         "video": "",
         "dates_en": "26 – 28 January 2027",
@@ -4110,42 +4046,18 @@
           "UAE",
           "Dubai"
         ],
-        "about_en": "A coffee show with a Producer Village, a Roaster Village, a Championship Area, a Cupping Room, lectures, the Best New Product Award and the Coffee Design Award, according to the official website.",
+        "about_en": "The speciality coffee exhibition in Dubai runs from 26 to 28 January 2027 in the Za’abeel Halls at Dubai World Trade Centre. It covers the chain from farm to cup: a Producer Village for independent farmers, Roaster Village for micro roasters, Cupping Rooms, a Brew Bar served by volunteer baristas, and the regional speciality coffee championships.",
         "org_url": "https://dxblive.com/",
         "extra_facts": [
           [
-            "الزيارات في نسخة 2026",
-            "أكتر من 20,000 زيارة"
-          ],
-          [
-            "الدول",
-            "أكتر من 80 دولة"
-          ],
-          [
-            "الشركات والعلامات",
-            "أكتر من 2,100 شركة وعلامة"
-          ],
-          [
-            "العارضون الدوليون",
-            "أكتر من 70% من العارضين"
+            "المناطق",
+            "قرية المنتجين · قرية المحمّصين · غرف التذوق · بار التحضير"
           ]
         ],
         "extra_facts_en": [
           [
-            "Visits, 2026 edition",
-            "20,000+"
-          ],
-          [
-            "Countries",
-            "80+"
-          ],
-          [
-            "Companies and brands",
-            "2,100+"
-          ],
-          [
-            "International exhibitors",
-            "70%+"
+            "Feature areas",
+            "Producer Village · Roaster Village · Cupping Rooms · Brew Bar"
           ]
         ],
         "sources": [
@@ -5084,9 +4996,9 @@
         "org": "Messe Frankfurt Middle East",
         "source_label": "الموقع الرسمي للمعرض ومصادر ثانوية",
         "source_url": "https://www.dubaiexhibitioncentre.com/en/whats-on/automechanika-dubai-2027",
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-24",
         "note": "",
-        "about": "معرض قطاع السيارات وما بعد البيع، وبينظمه Messe Frankfurt Middle East. الدورة السابقة كانت من 10 لـ 12 نوفمبر 2026 في مركز دبي للمعارض.",
+        "about": "معرض أوتوميكانيكا دبي لقطاع السيارات وخدمات ما بعد البيع، بينظمه Messe Frankfurt Middle East، من 9 لـ11 نوفمبر 2027 في مركز دبي للمعارض (إكسبو سيتي). المعرض بيشغل 14 قاعة (N21 وN23 وN25 وN27 وS19 وS17 وS15 وS13 وS11 وS9 وS7 وS5 وS3 وS1)، وبيغطي قطع الغيار والإكسسوارات والزيوت والخدمات وورش الإصلاح ومعدات الصيانة.",
         "image": "",
         "video": "",
         "dates_en": "9 – 11 November 2027",
@@ -5101,42 +5013,26 @@
           "UAE",
           "Dubai"
         ],
-        "about_en": "An automotive and aftermarket exhibition organised by Messe Frankfurt Middle East. The previous edition ran 10 – 12 November 2026 at Dubai Exhibition Centre.",
+        "about_en": "Automechanika Dubai covers the automotive and aftermarket sector, organised by Messe Frankfurt Middle East, from 9 to 11 November 2027 at Dubai Exhibition Centre (Expo City). The show uses 14 halls (N21, N23, N25, N27, S19, S17, S15, S13, S11, S9, S7, S5, S3 and S1) and covers parts, accessories, lubricants, services, workshops and maintenance equipment.",
         "org_url": "https://messefrankfurt.com/",
         "extra_facts": [
           [
-            "العارضون في نسخة 2026",
-            "أكتر من 1,300 عارض"
+            "القاعات",
+            "14 قاعة"
           ],
           [
-            "الدول",
-            "أكتر من 50 دولة"
-          ],
-          [
-            "المنصات",
-            "4 منصات"
-          ],
-          [
-            "الفعاليات والبرامج",
-            "أكتر من 12 فعالية وتدريب"
+            "المنظم",
+            "Messe Frankfurt Middle East"
           ]
         ],
         "extra_facts_en": [
           [
-            "Exhibitors, 2026 edition",
-            "1,300+"
+            "Halls",
+            "14"
           ],
           [
-            "Countries",
-            "50+"
-          ],
-          [
-            "Stages",
-            "Four"
-          ],
-          [
-            "Features and programmes",
-            "12+"
+            "Organiser",
+            "Messe Frankfurt Middle East"
           ]
         ],
         "sources": [
@@ -6131,9 +6027,9 @@
         "org": "Huan Qiao Event Management (HQMENA)",
         "source_label": "الموقع الرسمي للمعرض",
         "source_url": "https://theforexexpo.com/dubai",
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-24",
         "note": "",
-        "about": "الدورة العاشرة من معرض تداول العملات والوسطاء والتقنيات المالية. وبيستهدف: الوسطاء ومزوّدو السيولة والوسطاء المعرفون والمتداولون والمستثمرون.",
+        "about": "أكبر حدث للفوركس والتداول متعدد الأصول والتكنولوجيا المالية في الشرق الأوسط، من 12 لـ13 أكتوبر 2027 في مركز دبي التجاري العالمي، من 10 الصبح لـ6 المغرب على يومين. بيجمع المتداولين والوسطاء وشركاء التعريف ومقدمي السيولة وشركات التكنولوجيا المالية من أكتر من 100 دولة، والمنظم بيقول إن أكتر من 250 علامة عالمية بتشارك فيه.",
         "image": "",
         "video": "",
         "dates_en": "12 – 13 October 2027",
@@ -6148,20 +6044,20 @@
           "UAE",
           "Dubai"
         ],
-        "about_en": "10th edition of the forex trading, brokerage and fintech expo. Intended for: Brokers, liquidity providers, IBs, traders and investors.",
+        "about_en": "The largest forex, multi-asset trading and fintech event in the Middle East runs from 12 to 13 October 2027 at Dubai World Trade Centre, 10 am to 6 pm across two days. It brings together traders, brokers, introducing brokers, liquidity providers and fintech companies from 100+ countries, and the organiser reports more than 250 global brands taking part.",
         "org_url": "https://hqmena.com/",
         "extra_facts": [
           [
             "الدول",
-            "أكتر من 100 دولة"
+            "أكتر من 100"
           ],
           [
-            "العلامات المشاركة",
-            "أكتر من 250 علامة عالمية"
+            "العلامات",
+            "أكتر من 250"
           ],
           [
-            "مواعيد الزيارة",
-            "10 الصبح – 6 المغرب"
+            "المواعيد اليومية",
+            "10 صباحًا – 6 مساءً"
           ]
         ],
         "extra_facts_en": [
@@ -6171,11 +6067,11 @@
           ],
           [
             "Brands",
-            "250+ global brands"
+            "250+"
           ],
           [
-            "Opening hours",
-            "10 AM – 6 PM"
+            "Daily hours",
+            "10 am – 6 pm"
           ]
         ]
       },
@@ -8184,9 +8080,9 @@
         "org": "إيجيبشن ماراثون إيفنتس (Egyptian Marathon Events)",
         "source_label": "موقع Egyptian Marathon Events الرسمي",
         "source_url": "https://www.egyptianmarathon.com/events",
-        "last_verified": "2026-12-13",
+        "last_verified": "2026-12-24",
         "note": "",
-        "about": "سباق 5 كم حوالين الهرم الأحمر و10 كم حوالين الهرم الأسود في دهشور، بتنظيم Egyptian Marathon Events يوم الجمعة 15 أكتوبر 2027.",
+        "about": "سباق جري في دهشور بجوار أهرامات الملك سنفرو، بتنظيم Egyptian Marathon Events، والدورة الثانية يوم الجمعة 15 أكتوبر 2027. فيه مسافتان: 5 كم و10 كم، والمسار بيعدي على الهرم الأحمر (5 كم) والهرم الأسود (10 كم)، والحدث موجّه للعدّائين الجدد والمحترفين على السواء.",
         "image": "",
         "video": "",
         "dates_en": "Friday 15 October 2027",
@@ -8199,8 +8095,28 @@
         "tags_en": [
           "Championship"
         ],
-        "about_en": "A 5K around the Red Pyramid and a 10K around the Black Pyramid in Dahshur, organised by Egyptian Marathon Events on Friday 15 October 2027.",
-        "org_url": "https://www.egyptianmarathon.com/"
+        "about_en": "A running race at Dahshur beside King Sneferu’s pyramids, organised by Egyptian Marathon Events, with the second edition on Friday 15 October 2027. It offers two distances, 5K and 10K: the 5K route passes the Red Pyramid and the 10K the Black Pyramid, and the event suits new and experienced runners alike.",
+        "org_url": "https://www.egyptianmarathon.com/",
+        "extra_facts": [
+          [
+            "المسافات",
+            "5 كم · 10 كم"
+          ],
+          [
+            "المسار",
+            "الهرم الأحمر (5 كم) والهرم الأسود (10 كم)"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Distances",
+            "5K · 10K"
+          ],
+          [
+            "Course",
+            "Red Pyramid (5K) and Black Pyramid (10K)"
+          ]
+        ]
       },
       {
         "slug": "sharm-el-sheikh-half-marathon-2027",
@@ -8215,9 +8131,9 @@
         "org": "إيجيبشن ماراثون إيفنتس (Egyptian Marathon Events)",
         "source_label": "موقع Egyptian Marathon Events الرسمي",
         "source_url": "https://www.egyptianmarathon.com/events/SharmElSheikhHalfMarathon2027",
-        "last_verified": "2026-12-13",
+        "last_verified": "2026-12-24",
         "note": "",
-        "about": "نصف ماراثون على طرق شرم الشيخ الساحلية بمسافات 5 كم و10 كم ونصف ماراثون، ومعتمد من AIMS. الدورة 16 يوم السبت 13 نوفمبر 2027.",
+        "about": "نصف ماراثون شرم الشيخ في دورته الـ16، يوم السبت 13 نوفمبر 2027، بتنظيم Egyptian Marathon Events. فيه ثلاث مسافات: نصف ماراثون و10 كم و5 كم، ونصف الماراثون معتمد من AIMS. المسار بيمشي على الطرق الساحلية للبحر الأحمر وعلى خلفيته جبال سيناء، والطقس في نوفمبر معتدل.",
         "image": "",
         "video": "",
         "dates_en": "Saturday 13 November 2027",
@@ -8230,8 +8146,36 @@
         "tags_en": [
           "Championship"
         ],
-        "about_en": "A half marathon along Sharm El Sheikh's coastal roads with 5K, 10K and half marathon distances, AIMS certified. The 16th edition runs on Saturday 13 November 2027.",
-        "org_url": "https://www.egyptianmarathon.com/"
+        "about_en": "The 16th Sharm El Sheikh Half Marathon takes place on Saturday 13 November 2027, organised by Egyptian Marathon Events. It offers three distances, a half marathon, 10K and 5K, and the half marathon is AIMS certified. The course follows the Red Sea coastal roads with the Sinai mountains behind, in mild November weather.",
+        "org_url": "https://www.egyptianmarathon.com/",
+        "extra_facts": [
+          [
+            "الدورة",
+            "16"
+          ],
+          [
+            "المسافات",
+            "نصف ماراثون · 10 كم · 5 كم"
+          ],
+          [
+            "الاعتماد",
+            "AIMS"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Edition",
+            "16th"
+          ],
+          [
+            "Distances",
+            "Half marathon · 10K · 5K"
+          ],
+          [
+            "Certification",
+            "AIMS"
+          ]
+        ]
       },
       {
         "slug": "pyramids-half-marathon-2026",
@@ -8416,9 +8360,9 @@
         "org": "AIDA International (المنظم المسجل: Alice Cattaneo)",
         "source_label": "موقع AIDA الرسمي",
         "source_url": "https://www.aidainternational.org/Events/EventDetails-5350",
-        "last_verified": "2026-12-13",
+        "last_verified": "2026-12-24",
         "note": "",
-        "about": "مسابقة برك في الغوص الحر بتخصصات DYNB وDYN وDNF وSTA، مسجلة على تقويم AIDA ومكانها مركز شرم الشيخ الرياضي يوم 9–10 مايو 2027.",
+        "about": "كأس العالم للغوص الحر في البرك (Pool Competition) في شرم الشيخ من 9 لـ10 مايو 2027، في مركز شرم الشيخ الرياضي. المسابقة معتمدة من AIDA وبتتحسب فيها الأرقام القياسية العالمية، وحوضها 50 متر بعمق مترين، والتخصصات الأربعة: DYNB وDYN وDNF وSTA. الحكام برئاسة Denys Rylov، والمنظمة المسجلة Alice Cattaneo.",
         "image": "",
         "video": "",
         "dates_en": "9 – 10 May 2027",
@@ -8431,8 +8375,36 @@
         "tags_en": [
           "Championship"
         ],
-        "about_en": "A pool freediving competition in the DYNB, DYN, DNF and STA disciplines, listed on the AIDA calendar at Sharm El Sheikh Sports Center on 9–10 May 2027.",
-        "org_url": "https://www.aidainternational.org/"
+        "about_en": "The AIDA pool freediving World Cup in Sharm El Sheikh runs from 9 to 10 May 2027 at Sharm El Sheikh Sport Center. The competition carries world record status, uses a 50 m pool with a two-metre depth, and covers four disciplines: DYNB, DYN, DNF and STA. The jury is headed by Denys Rylov and the registered organiser is Alice Cattaneo.",
+        "org_url": "https://www.aidainternational.org/",
+        "extra_facts": [
+          [
+            "الحوض",
+            "50 متر بعمق 2 متر"
+          ],
+          [
+            "التخصصات",
+            "DYNB · DYN · DNF · STA"
+          ],
+          [
+            "الحكم الرئيسي",
+            "Denys Rylov"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Pool",
+            "50 m, 2 m deep"
+          ],
+          [
+            "Disciplines",
+            "DYNB · DYN · DNF · STA"
+          ],
+          [
+            "Main judge",
+            "Denys Rylov"
+          ]
+        ]
       },
       {
         "slug": "red-sea-open-cup-2026",
@@ -8648,18 +8620,18 @@
         "kind": "s",
         "group": "s-endure",
         "type": "champ",
-        "dates": "انعقدت في موعدها 21 نوفمبر 2026 (الدورة القادمة: لم يُعلن موعدها بعد)",
+        "dates": "انعقدت في موعدها 21 نوفمبر 2026 (الدورة القادمة: 18 – 20 نوفمبر 2027)",
         "date_status": "tbd",
         "venue": "أبو تيج مارينا، الجونة، البحر الأحمر",
         "org": "The TriFactory مع الجونة وأوراسكوم",
         "source_label": "موقع The TriFactory",
         "source_url": "https://www.thetrifactory.com/ElGounaHalfMarathon",
-        "last_verified": "2026-12-13",
+        "last_verified": "2026-12-24",
         "note": "",
-        "about": "نصف ماراثون على البحر الأحمر في الجونة بمسافات 21 كم و10 كم و5 كم و1 كم للناشئين، بتنظيم The TriFactory. الدورة الثامنة انعقدت 21 نوفمبر 2026.",
+        "about": "نصف ماراثون الجونة، أكبر حدث جري على البحر الأحمر، وبيتقام سنويًا في الجونة، وأول دورة فيه كانت سنة 2019. الدورة 8 اتعملت يوم 21 نوفمبر 2026، وفيه أربع مسافات: 5 كم و10 كم ونصف ماراثون 21 كم وسباق 1 كم للأطفال من 5 لـ10 سنين. مسافات الكبار بتبدأ من أبو تيج مارينا وبتعدي على وسط الجونة وملعب الجولف وأبيدوس مارينا والمارينا الجديدة. الدورة القادمة محددة من 18 لـ20 نوفمبر 2027 حسب صفحة المنظم.",
         "image": "",
         "video": "",
-        "dates_en": "Held on 21 November 2026 (next edition: date not yet announced)",
+        "dates_en": "Was held as scheduled 21 November 2026 (next edition: 18 – 20 November 2027)",
         "venue_en": "Abu Tig Marina, El Gouna, Red Sea",
         "org_en": "The TriFactory with El Gouna and Orascom",
         "source_label_en": "The TriFactory website",
@@ -8669,8 +8641,36 @@
         "tags_en": [
           "Championship"
         ],
-        "about_en": "A half marathon on the Red Sea in El Gouna with 21K, 10K, 5K and a 1K kids race, organised by The TriFactory. The eighth edition was held on 21 November 2026.",
-        "org_url": "https://www.thetrifactory.com/"
+        "about_en": "The El Gouna Half Marathon, the Red Sea’s biggest running event, is held annually in El Gouna and was first organised in 2019. The 8th edition took place on 21 November 2026 and features four distances: 5K, 10K, a 21K half marathon and a 1K kids race for ages 5 to 10. The adult races start at Abu Tig Marina and pass through Downtown El Gouna, the golf course, Abydos Marina and the New Marina. The organiser lists the next edition for 18 to 20 November 2027.",
+        "org_url": "https://www.thetrifactory.com/",
+        "extra_facts": [
+          [
+            "المسافات",
+            "5 كم · 10 كم · 21 كم · 1 كم أطفال"
+          ],
+          [
+            "نقطة الانطلاق",
+            "أبو تيج مارينا"
+          ],
+          [
+            "الدورة القادمة",
+            "18 – 20 نوفمبر 2027"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Distances",
+            "5K · 10K · 21K · 1K kids"
+          ],
+          [
+            "Start",
+            "Abu Tig Marina"
+          ],
+          [
+            "Next edition",
+            "18 – 20 November 2027"
+          ]
+        ]
       },
       {
         "slug": "madinaty-half-marathon-2026",
@@ -8685,9 +8685,9 @@
         "org": "The TriFactory",
         "source_label": "موقع The TriFactory",
         "source_url": "https://www.thetrifactory.com/MadinatyHalfMarathon2026",
-        "last_verified": "2026-12-13",
+        "last_verified": "2026-12-24",
         "note": "",
-        "about": "نصف ماراثون في مدينتي بمسافات 21 كم و10 كم و5 كم و2 كم ترفيهي، بتنظيم The TriFactory. الدورة السادسة انعقدت 5 يونيو 2026.",
+        "about": "نصف ماراثون مدينتي، والدورة السادسة اتعملت يوم الجمعة 5 يونيو 2026 في قلب مدينة مدينتي. الانطلاق والوصول كانا من مول مدينتي أوبن إير، وفيه ثلاث مسافات: 5 كم و10 كم و21 كم. السباق كان بتوقيت إلكتروني لكل عدّاء، وشوارع مقفولة بالكامل للعدّائين، وميداليات في خط النهاية.",
         "image": "",
         "video": "",
         "dates_en": "Held on 5 June 2026 (next edition: date not yet announced)",
@@ -8700,8 +8700,36 @@
         "tags_en": [
           "Championship"
         ],
-        "about_en": "A half marathon in Madinaty with 21K, 10K, 5K and a 2K fun run, organised by The TriFactory. The sixth edition was held on 5 June 2026.",
-        "org_url": "https://www.thetrifactory.com/"
+        "about_en": "The Madinaty Half Marathon held its sixth edition on Friday 5 June 2026 in the heart of Madinaty. The start and finish were at the Madinaty Open Air Mall, with three distances: 5K, 10K and 21K. Every runner was chip-timed, the roads were fully closed to traffic, and medals were handed out at the finish line.",
+        "org_url": "https://www.thetrifactory.com/",
+        "extra_facts": [
+          [
+            "الدورة",
+            "6"
+          ],
+          [
+            "المسافات",
+            "5 كم · 10 كم · 21 كم"
+          ],
+          [
+            "التوقيت",
+            "إلكتروني لكل عدّاء"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Edition",
+            "6th"
+          ],
+          [
+            "Distances",
+            "5K · 10K · 21K"
+          ],
+          [
+            "Timing",
+            "Chip timing for every runner"
+          ]
+        ]
       },
       {
         "slug": "dahab-half-marathon-2026",
@@ -9086,9 +9114,9 @@
         "org": "CCG لتنظيم المؤتمرات",
         "source_label": "صفحة المؤتمر على موقع المنظم CCG",
         "source_url": "https://ccg-eg.org/events/aspec27/",
-        "last_verified": "2026-12-16",
+        "last_verified": "2026-12-24",
         "note": "البرنامج العلمي قيد الإعداد",
-        "about": "مؤتمر أطفال عين شمس الدولي في دورته الـ27، بتنظيم CCG في فندق جيوان بالقاهرة يوم 5–6 مايو 2027. البرنامج العلمي لسه قيد الإعداد حسب صفحة المنظم.",
+        "about": "المؤتمر الدولي الـ27 لأطفال عين شمس (ASPEC 2027)، بيتنظم في فندق جيوان بالقاهرة يومي الأربعاء 5 والخميس 6 مايو 2027. المؤتمر بيجمع أطباء الأطفال والباحثين لعرض الأبحاث والجلسات العلمية في تخصصات طب الأطفال، وبيتنظم عن طريق CCG لتنظيم المؤتمرات، والبرنامج العلمي بيتحدث على صفحة المؤتمر.",
         "image": "",
         "video": "",
         "dates_en": "Wednesday 5 – Thursday 6 May 2027",
@@ -9101,8 +9129,28 @@
         "tags_en": [
           "Conference"
         ],
-        "about_en": "The 27th edition of the Ain Shams pediatric congress, organised by CCG at the Gewan Hotel in Cairo on 5–6 May 2027. The scientific programme is still in preparation according to the organiser's page.",
-        "org_url": "https://ccg-eg.org/"
+        "about_en": "The 27th ASPEC Ain Shams Pediatric Congress 2027 takes place at the Gewan Hotel in Cairo on Wednesday 5 and Thursday 6 May 2027. It brings together paediatricians and researchers for papers and scientific sessions across paediatric specialties, is organised through CCG conference management, and the scientific programme is being published on the congress page.",
+        "org_url": "https://ccg-eg.org/",
+        "extra_facts": [
+          [
+            "الدورة",
+            "27"
+          ],
+          [
+            "الأيام",
+            "الأربعاء 5 – الخميس 6 مايو 2027"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Edition",
+            "27th"
+          ],
+          [
+            "Days",
+            "Wednesday 5 – Thursday 6 May 2027"
+          ]
+        ]
       },
       {
         "slug": "dia-egypt-2026",
