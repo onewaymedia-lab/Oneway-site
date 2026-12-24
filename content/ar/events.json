@@ -1707,28 +1707,28 @@
         "kind": "s",
         "group": "s-mind",
         "type": "champ",
-        "dates": "انعقدت في موعدها 1 – 5 ديسمبر 2026 (الدورة القادمة: لم يُعلن موعدها بعد)",
+        "dates": "انعقدت في موعدها 1 – 6 ديسمبر 2026 (الدورة القادمة: لم يُعلن موعدها بعد)",
         "date_status": "tbd",
         "venue": "سوما باي، قرب الغردقة",
         "org": "الاتحاد المصري للفروسية",
-        "source_label": "الموقع الرسمي ومصادر ثانوية",
-        "source_url": "https://tenfurlongsmagazine.com/index.php/news/egypt-confirms-december-date-for-somabay-world-cup-leg",
+        "source_label": "سجل الاتحاد الدولي للفروسية (FEI)",
+        "source_url": "https://data.fei.org/Calendar/ShowDetail.aspx?p=598DF6363BE4EED4829C885E6FB27EB0",
         "last_verified": "2026-12-24",
-        "note": "مصدر واحد، يتأكد من FEI",
-        "about": "بطولة قفز على الحواجز من فئة CSI2* ومؤهلة لكأس العالم، اتعملت من 1 لـ5 ديسمبر 2026 في منتجع سوما باي على البحر الأحمر قرب الغردقة، ونظمها الاتحاد المصري للفروسية. البطولة جزء من دوري كأس العالم للقفز العربي لموسم 2026/27، اللي بيتقسم لمنطقتين: الشرق الأوسط وشمال أفريقيا. وقبلها استضاف نفس المكان كأس مصر للفروسية في مارس 2026.",
+        "note": "المواعيد الرسمية على سجل FEI من 1 لـ6 ديسمبر 2026 (كانت 1 – 5 على مصدر صحفي).",
+        "about": "بطولة قفز على الحواجز من فئة CSI2* ومؤهلة لكأس العالم، اتعملت من 1 لـ6 ديسمبر 2026 في منتجع سوما باي على البحر الأحمر قرب الغردقة، ونظمها الاتحاد المصري للفروسية. البطولة جزء من دوري كأس العالم للقفز العربي لموسم 2026/27، اللي بيتقسم لمنطقتين: الشرق الأوسط وشمال أفريقيا. وقبلها استضاف نفس المكان كأس مصر للفروسية في مارس 2026.",
         "image": "",
         "video": "",
-        "dates_en": "Was held as scheduled 1 – 5 December 2026 (next edition: not yet announced)",
+        "dates_en": "Was held as scheduled 1 – 6 December 2026 (next edition: not yet announced)",
         "venue_en": "Somabay, near Hurghada",
         "org_en": "Egyptian Equestrian Federation",
-        "source_label_en": "Official website and secondary sources",
+        "source_label_en": "FEI official show record",
         "tags": [
           "بطولة"
         ],
         "tags_en": [
           "Championship"
         ],
-        "about_en": "A CSI2* show jumping World Cup qualifier held from 1 to 5 December 2026 at the Somabay resort on the Red Sea near Hurghada, organised by the Egyptian Equestrian Federation. It is part of the FEI Jumping World Cup Arab League for the 2026/27 season, which splits into a Middle East sub-league and a North African sub-league. The same venue hosted the Egypt Equestrian Cup in March 2026.",
+        "about_en": "A CSI2* show jumping World Cup qualifier held from 1 to 6 December 2026 at the Somabay resort on the Red Sea near Hurghada, organised by the Egyptian Equestrian Federation. It is part of the FEI Jumping World Cup Arab League for the 2026/27 season, which splits into a Middle East sub-league and a North African sub-league. The same venue hosted the Egypt Equestrian Cup in March 2026.",
         "org_url": "https://eefegypt.org/",
         "extra_facts": [
           [
@@ -6549,7 +6549,7 @@
         "org": "EDUGATE-EG",
         "source_label": "صفحة الحدث الرسمية للتسجيل",
         "source_url": "https://www.eventbrite.com/e/edugate-cairo-20th-edition-international-universities-fair-tickets-2002891200497",
-        "last_verified": "2026-12-07",
+        "last_verified": "2026-12-24",
         "note": "",
         "about": "إديوجيت القاهرة معرض الجامعات الدولية، ودورته الـ20 بتتقام من 1 لـ3 فبراير 2027 في مركز المنارة للمؤتمرات الدولية بالقاهرة، من 10 صباحًا لـ8 مساءً على مدار ثلاثة أيام. المعرض بيجمع جامعات ومؤسسات تعليم عالي من دول مختلفة في مكان واحد، وبيتقابل فيها الطلاب المصريون وأولياء الأمور مع ممثلي الجامعات مباشرة لمناقشة شروط القبول والتخصصات والمنح والرسوم وطريقة التقديم. التنظيم من EDUGATE-EG، والتسجيل للزوار متاح أونلاين من خلال صفحة الفعالية على Eventbrite. الفعالية موجهة لطلاب الثانوية والبكالوريا وأولياء الأمور والمدارس والمرشدين الأكاديميين، ومعاها عادة ورش عن كتابة طلب التقديم والمنح واختبارات اللغة. لو أنت جامعة أو مؤسسة تعليمية عايزة تغطية بصرية للجناح أو فيديو تعريفي للطلاب، ده نوع الفعاليات اللي بنشتغل فيها.",
         "image": "",
@@ -6595,6 +6595,13 @@
             "Registration",
             "Online through the event's Eventbrite page"
           ]
+        ],
+        "sources": [
+          {
+            "label": "الموقع الرسمي لإديوغيت",
+            "url": "https://edugate-eg.com/",
+            "label_en": "EDUGATE official website"
+          }
         ]
       },
       {
@@ -14165,10 +14172,10 @@
         "org": "Arab Security Consultants (ASC)",
         "org_en": "Arab Security Consultants (ASC)",
         "org_url": "https://asc-egypt.com/",
-        "source_label": "تقرير صحفي – سي نيوز عرب",
-        "source_label_en": "Official website",
-        "source_url": "https://www.cnewsarab.com/%d8%ae%d8%aa%d8%a7%d9%85-%d8%a7%d9%84%d8%af%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d8%b9%d8%a7%d8%b4%d8%b1%d8%a9-%d9%84%d9%84%d9%85%d8%a4%d8%aa%d9%85%d8%b1-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8%d9%8a-%d9%84%d8%a3/",
-        "last_verified": "2026-12-20",
+        "source_label": "الموقع الرسمي للمؤتمر",
+        "source_label_en": "Official conference website",
+        "source_url": "https://www.arabsecurityconference.com/",
+        "last_verified": "2026-12-24",
         "note": "دورة 2027: لم يتم تحديد الميعاد",
         "about": "المؤتمر العربي العاشر لأمن المعلومات عُقد في القاهرة على مدى يومين وانتهى في 28 سبتمبر 2026، بتنظيم من Arab Security Consultants (ASC)، ويُعد من أقدم وأكبر التجمعات المتخصصة في الأمن السيبراني في المنطقة العربية.\n\nالبرنامج تناول الموضوعات التي تشغل مسؤولي الأمن السيبراني الآن: الحوكمة والامتثال، ومراكز العمليات الأمنية وإدارة الحوادث، وتمكين المرأة في هذا المجال، ودور صنّاع المحتوى المتخصصين في نشر الوعي. وخرج المؤتمر بتوصية بإنشاء قائمة عربية لمقدمي خدمات الثقة، وهي خطوة تهدف إلى توحيد مرجعية الجهات التي تصدر الشهادات والتوقيعات الرقمية في المنطقة.\n\nالجزء الأبرز في الدورة كان بطولة Arab Security Cyber Wargames Championship 2026، وهي منافسة بين فرق اختراق وتأمين، أُعلنت نتائجها في الحفل الختامي: المركز الأول لفريق Tamer El-Gayar من الأردن بجائزة 75 ألف جنيه، والثاني لفريق Pwnsec بـ40 ألفًا، والثالث لفريق Broken Shell بـ15 ألفًا، مع تكريم أسماء ضمن قائمة Wall of Fame.\n\nالمؤتمر يهم مسؤولي أمن المعلومات وفرق SOC والباحثين والطلاب، وتفاصيل دورته العاشرة موثقة في التغطية الصحفية، أما قاعة الانعقاد فلم تُذكر في المصدر.",
         "about_en": "The 10th Arab Information Security Conference was held in Cairo over two days, closing on 28 September 2026, organised by Arab Security Consultants (ASC). It is among the oldest and largest specialised cybersecurity gatherings in the Arab region.\n\nThe programme addressed the subjects occupying cybersecurity officers now: governance and compliance, security operations centres and incident management, women's empowerment in the field, and the role of specialised content creators in spreading awareness. The conference closed with a recommendation to create an Arab list of trust service providers, a step aimed at unifying the reference for bodies issuing certificates and digital signatures in the region.\n\nThe most prominent part of the edition was the Arab Security Cyber Wargames Championship 2026, a competition between offensive and defensive teams whose results were announced at the closing ceremony: first place went to the Tamer El-Gayar team from Jordan with a prize of 75,000 Egyptian pounds, second to Pwnsec with 40,000 and third to Broken Shell with 15,000, alongside recognition on a Wall of Fame.\n\nThe conference serves security officers, SOC teams, researchers and students. Its details are documented in press coverage, while the venue was not named in the source.",
