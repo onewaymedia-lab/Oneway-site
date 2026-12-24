@@ -21083,6 +21083,86 @@
         ],
         "about_en": "A para table tennis event on the ITTF Para series, listed on the official ITTF 2027 calendar in Giza from 8 to 12 November 2027 and flagged there as new for 2027. The event sits on the para pathway of the sport, and the Egyptian Table Tennis Federation is the local organiser.",
         "org_url": "https://www.ittf.com/"
+      },
+      {
+        "slug": "connecta-2026",
+        "name": "كونكتا 2026 (Connecta) – داخل كايرو آي سي تي",
+        "name_en": "Connecta 2026 (co-located with Cairo ICT)",
+        "kind": "x",
+        "group": "g-tech",
+        "type": "trade",
+        "dates": "انعقد في موعدها 8 – 10 نوفمبر 2026 (الدورة القادمة: لم يُعلن موعدها بعد)",
+        "dates_en": "Was held as scheduled 8 – 10 November 2026 (next edition: not yet announced)",
+        "date_status": "tbd",
+        "venue": "مركز مصر للمعارض الدولية (EIEC)، القاعة 4، القاهرة الجديدة",
+        "venue_en": "Egypt International Exhibition Center (EIEC), Hall 4, New Cairo",
+        "org": "Trade Fairs International (منظمو كايرو آي سي تي)",
+        "org_en": "Trade Fairs International (Cairo ICT organiser)",
+        "org_url": "https://cairoict.com/",
+        "source_label": "الموقع الرسمي لكونكتا",
+        "source_label_en": "Connecta official website",
+        "source_url": "https://connectaict.com/",
+        "last_verified": "2026-12-24",
+        "note": "",
+        "about": "كونكتا حدث جوه كايرو آي سي تي، اتعمل في القاعة 4 بمركز مصر للمعارض الدولية (EIEC) من 8 لـ10 نوفمبر 2026، من 10 الصبح لـ8 بالليل على ثلاث أيام. الحدث موجّه للشباب اللي بيلعبوا ويبنوا ويبدأوا مشروعات: إسبورتس وواقع افتراضي، وذكاء اصطناعي بالتطبيق العملي، وشركات ناشئة مع مرشدين، ومنطقة أمن سيبراني، ومسابقات زي بناء روبوت وسومو روبوت وتحدي CTF. وبيتقام في نفس وقت كايرو آي سي تي وفي نفس المكان.",
+        "about_en": "Connecta is an event inside Cairo ICT, held in Hall 4 at the Egypt International Exhibition Center (EIEC) from 8 to 10 November 2026, 10 am to 8 pm across three days. It targets young people who play, build and start things: esports and VR, hands-on AI, startups with mentors, a cyber zone, and competitions such as build-a-robot, robot sumo and a CTF challenge. It runs on the same dates and at the same venue as Cairo ICT.",
+        "image": "",
+        "video": "",
+        "tags": [
+          "مصر",
+          "القاهرة",
+          "تقنية",
+          "إسبورتس"
+        ],
+        "tags_en": [
+          "Egypt",
+          "Cairo",
+          "Technology",
+          "Esports"
+        ],
+        "extra_facts": [
+          [
+            "الأيام",
+            "8 – 10 نوفمبر 2026"
+          ],
+          [
+            "ساعات العمل",
+            "10 صباحًا – 8 مساءً"
+          ],
+          [
+            "القاعة",
+            "4"
+          ],
+          [
+            "مع",
+            "كايرو آي سي تي 2026"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Dates",
+            "8 – 10 November 2026"
+          ],
+          [
+            "Hours",
+            "10 am – 8 pm"
+          ],
+          [
+            "Hall",
+            "4"
+          ],
+          [
+            "Co-located with",
+            "Cairo ICT 2026"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "كايرو آي سي تي (الحدث الأم)",
+            "url": "https://cairoict.com/",
+            "label_en": "Cairo ICT (parent event)"
+          }
+        ]
       }
     ]
   }
