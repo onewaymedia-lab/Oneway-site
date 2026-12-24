@@ -17,6 +17,9 @@ const LOCK = '/home/sandbox/.oneway-deploy.lock';
 const ACCOUNT = 'e750b23000f991f42ef3718329469533';
 const SCRIPT = 'oneway-site';
 const SITE = 'https://onewayeg.com';
+const CARDS_KV = '946c9b857e414be39561229f4ac5248a'; // namespace oneway-cards
+const SETTLE_MS = Number((process.argv.find((a) => a.startsWith('--wait=')) || '').split('=')[1] || 90000);
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 const run = (cmd, args, opts = {}) =>
   execFileSync(cmd, args, { encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'], ...opts });
@@ -120,6 +123,48 @@ async function verify(changedFiles) {
   return res;
 }
 
+// New pages must have their two share cards in KV before the page goes live:
+// og:image points at /share/<lang>/<slug>.jpg and a 404 there breaks every share.
+async function ensureCards(newOnes) {
+  if (!newOnes.length) return null;
+  const has = async (lang, slug) => (await fetch(`${SITE}/share/${lang}/${slug}.jpg`, { method: 'HEAD' })).status === 200;
+  const missing = [];
+  for (const n of newOnes) for (const lang of ['ar', 'en']) if (!(await has(lang, n.slug))) missing.push(`${lang}/${n.slug}`);
+  if (!missing.length) return { checked: newOnes.map((n) => n.slug), missing: [], uploaded: [] };
+  const keys = [];
+  for (const n of newOnes) {
+    const dir = `/tmp/cards-auto-${n.slug}`;
+    fs.rmSync(dir, { recursive: true, force: true });
+    try { run('node', ['gen-cards.mjs', '--out', dir, '--from', String(n.idx), '--to', String(n.idx + 2)]); } catch (e) { /* reported below */ }
+    for (const lang of ['ar', 'en']) {
+      const p = `${dir}/${lang}/${n.slug}.jpg`;
+      if (fs.existsSync(p)) keys.push({ key: `${lang}/${n.slug}.jpg`, value: fs.readFileSync(p).toString('base64'), base64: true });
+    }
+  }
+  const uploaded = [];
+  if (keys.length) {
+    const f = '/tmp/cards-auto-bulk.json';
+    fs.writeFileSync(f, JSON.stringify(keys));
+    try {
+      run('npx', ['--yes', 'wrangler@3.114.0', 'kv', 'bulk', 'put', f, '--namespace-id', CARDS_KV], {
+        env: { ...process.env, CLOUDFLARE_ACCOUNT_ID: ACCOUNT, CI: '1' },
+      });
+      uploaded.push(...keys.map((k) => k.key));
+    } catch (e) {
+      return { checked: newOnes.map((n) => n.slug), missing, uploaded, error: String(e.stdout || e).slice(0, 200) };
+    }
+    for (let i = 0; i < 8; i++) {
+      await sleep(15000);
+      const bad = [];
+      for (const k of keys) if ((await fetch(`${SITE}/share/${k.key}`, { method: 'HEAD' })).status !== 200) bad.push(k.key);
+      if (!bad.length) break;
+    }
+  }
+  const stillMissing = [];
+  for (const n of newOnes) for (const lang of ['ar', 'en']) if (!(await has(lang, n.slug))) stillMissing.push(`${lang}/${n.slug}`);
+  return { checked: newOnes.map((n) => n.slug), missing, uploaded, stillMissing };
+}
+
 function pushRelease(token) {
   const b = Buffer.from(`x-access-token:${token}`).toString('base64');
   git('-c', `http.extraheader=Authorization: Basic ${b}`, 'push', 'origin', 'release');
@@ -159,18 +204,46 @@ async function deploy() {
     const localSha = git('rev-parse', 'HEAD');
     const known = before && tryGit('cat-file', '-e', before + '^{commit}') !== null;
     const changed = ((known ? tryGit('diff', '--name-only', before, localSha) : tryGit('diff', '--name-only', 'HEAD~1', 'HEAD')) || '').split('\n').filter(Boolean);
+
+    // new event pages in this range: their share cards must exist before the page is live
+    let newOnes = [];
+    if (changed.includes('content/ar/events.json')) {
+      try {
+        const read = (rev) => (JSON.parse(tryGit('show', `${rev}:content/ar/events.json`) || '{}').events?.items) || [];
+        const oldSlugs = new Set(known ? read(before).map((x) => x.slug) : []);
+        newOnes = read(localSha).map((x, i) => ({ slug: x.slug, idx: i * 2 })).filter((x) => !oldSlugs.has(x.slug));
+      } catch (e) { newOnes = []; }
+    }
+    const cards = await ensureCards(newOnes);
+
     fs.rmSync('dist', { recursive: true, force: true });
     run('node', ['build.mjs']);
     const deployOut = run('npx', ['--yes', 'wrangler@4', 'deploy', '--tag', localSha.slice(0, 7)], {
       env: { ...process.env, CLOUDFLARE_ACCOUNT_ID: ACCOUNT, CI: '1' },
     });
     const version = (/Current Version ID:\s*([0-9a-f-]+)/.exec(deployOut) || /Version ID:\s*([0-9a-f-]+)/.exec(deployOut) || [])[1] || null;
-    const ver = await verify(changed);
-    const k = ver.core;
-    const ok = k.home === 200 && k.events === 200 && k.en === 200 && k.admin === 200 && k.notFound === 404 && k.aboutRedirect === 301
-      && ver.page.ar === 200 && ver.page.en === 200 && ver.sitemap.live === ver.sitemap.local && (ver.schema.errors ?? 1) === 0;
-    if (ok) fs.writeFileSync(STATE, localSha + '\n');
-    return { action: ok ? 'deployed' : 'deployed-with-problems', version, commit: localSha, previous: before, steps, verified: ver, changed };
+    // the deploy is live from here on: record it before verifying, so a second run never re-publishes it
+    fs.writeFileSync(STATE, localSha + '\n');
+    const deployedAt = Date.now();
+    const okOf = (v) => {
+      const k = v.core;
+      return k.home === 200 && k.events === 200 && k.en === 200 && k.admin === 200 && k.notFound === 404 && k.aboutRedirect === 301
+        && v.page.ar === 200 && v.page.en === 200 && v.sitemap.live === v.sitemap.local && (v.schema.errors ?? 1) === 0;
+    };
+    // edge cache takes a while for a brand new page and the sitemap: keep re-checking for SETTLE_MS
+    let ver = await verify(changed);
+    let ok = okOf(ver);
+    let waited = Math.round((Date.now() - deployedAt) / 1000);
+    while (!ok && Date.now() - deployedAt < SETTLE_MS) {
+      await sleep(15000);
+      ver = await verify(changed);
+      ok = okOf(ver);
+      waited = Math.round((Date.now() - deployedAt) / 1000);
+    }
+    const out0 = { action: ok ? 'deployed' : 'deployed-with-problems', version, commit: localSha, previous: before, steps, verified: ver, changed };
+    if (ok) out0.note = `settled after ${waited}s`;
+    if (cards) out0.cards = cards;
+    return out0;
   } finally {
     try { fs.unlinkSync(LOCK); } catch (e) {}
   }
