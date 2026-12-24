@@ -5318,19 +5318,19 @@
         "kind": "g",
         "group": "g-gulf",
         "type": "trade",
-        "dates": "لم يتم تحديد الميعاد الرسمي حتى الآن — آخر دورة 12 – 14 أكتوبر 2026",
-        "date_status": "unconfirmed",
-        "venue": "لم يتم تحديد مكان دورة 2027 — آخر دورة في مركز دبي التجاري العالمي، دبي",
+        "dates": "11 – 13 مايو 2027",
+        "date_status": "confirmed",
+        "venue": "مركز دبي التجاري العالمي، دبي، الإمارات",
         "org": "RX",
         "source_label": "الموقع الرسمي للمعرض ومصادر ثانوية",
-        "source_url": "https://www.theairportshow.com/",
-        "last_verified": "2026-12-22",
-        "note": "الموعد والمكان الرسميان لدورة 2027 لم يُعلنا؛ الصفحة تعرض بيانات آخر دورة فقط.",
-        "about": "معرض متخصص في البنية التحتية للمطارات وتشغيلها وأمنها وتجربة المسافر، وبيتقام معه منتدى قادة المطارات العالمي ومؤتمر المرأة في الطيران الشرق الأوسط. الدورة 25 اتعملت في مركز دبي التجاري العالمي من 12 لـ14 أكتوبر 2026، والموقع الرسمي لسه بيعرض بيانات الدورة دي ومعلنش موعد دورة 2027 ولا مكانها لحد الآن. وبيستهدف: مشغلو المطارات، شركات الطيران، شركات الخدمات الأرضية، موردو معدات المطارات، هيئات الطيران المدني.",
+        "source_url": "https://www.theairportshow.com/en-gb.html",
+        "last_verified": "2026-12-24",
+        "note": "",
+        "about": "معرض المطارات الدولي من أكبر التجمعات المتخصصة في البنية التحتية للمطارات وتشغيلها وأمنها وتجربة المسافر، وبيتقام معه منتدى قادة المطارات العالمي ومؤتمر المرأة في الطيران الشرق الأوسط وجوائزه. دورة 2027 بتتعمل من 11 لـ13 مايو في مركز دبي التجاري العالمي تحت رعاية سمو الشيخ أحمد بن سعيد آل مكتوم، رئيس هيئة دبي للطيران المدني ورئيس مطارات دبي ورئيس مجلس إدارة طيران الإمارات والمجموعة، وبتستقبل أكتر من 150 عارضًا وأكتر من 6,000 صانع قرار من قطاع الطيران في الشرق الأوسط وأفريقيا وجنوب آسيا. وبيستهدف: مشغلو المطارات، شركات الطيران، شركات الخدمات الأرضية، موردو معدات المطارات، هيئات الطيران المدني.",
         "image": "",
         "video": "",
-        "dates_en": "Next edition not announced — last held 12 – 14 October 2026",
-        "venue_en": "2027 venue not announced — last held at Dubai World Trade Centre, Dubai",
+        "dates_en": "11 – 13 May 2027",
+        "venue_en": "Dubai World Trade Centre, Dubai, UAE",
         "org_en": "RX",
         "source_label_en": "Official exhibition website and secondary sources",
         "tags": [
@@ -5341,34 +5341,42 @@
           "UAE",
           "Dubai"
         ],
-        "about_en": "B2B exhibition for airport infrastructure, operations, security and passenger experience, co-located with the Global Airport Leaders' Forum and the Women in Aviation Middle East Conference. The 25th edition was held at Dubai World Trade Centre from 12 to 14 October 2026, and the official site still shows that edition's details with no 2027 date or venue announced so far. Intended for: airport operators, airlines, ground handlers, airport equipment suppliers and civil aviation authorities.",
+        "about_en": "The Airport Show is one of the largest gatherings dedicated to airport infrastructure, operations, security and passenger experience, co-located with the Global Airport Leaders' Forum and the Women in Aviation Middle East Conference and Awards. The 2027 edition runs from 11 to 13 May at Dubai World Trade Centre under the patronage of H.H. Sheikh Ahmed bin Saeed Al Maktoum, President of the Dubai Civil Aviation Authority, Chairman of Dubai Airports and Chairman and Chief Executive of Emirates Airline and Group, and brings together over 150 exhibitors and 6,000+ decision-makers from the Middle East, Africa and South Asia. Intended for: airport operators, airlines, ground handlers, airport equipment suppliers and civil aviation authorities.",
         "org_url": "https://rxglobal.com/",
         "extra_facts": [
           [
-            "العارضون في نسخة 2026",
+            "العارضون",
             "أكتر من 150 عارضًا"
           ],
           [
-            "الدول",
-            "أكتر من 30 دولة"
+            "صناع القرار",
+            "أكتر من 6,000 صانع قرار"
           ],
           [
-            "الزوار",
-            "أكتر من 3,000 زائر"
+            "ساعات الزيارة",
+            "10:00 – 17:00 يومي 11 و12 مايو، و10:00 – 16:00 يوم 13 مايو"
+          ],
+          [
+            "الرعاية",
+            "تحت رعاية سمو الشيخ أحمد بن سعيد آل مكتوم"
           ]
         ],
         "extra_facts_en": [
           [
-            "Exhibitors, 2026 edition",
+            "Exhibitors",
             "150+"
           ],
           [
-            "Countries",
-            "30+"
+            "Decision-makers",
+            "6,000+"
           ],
           [
-            "Visitors",
-            "3,000+"
+            "Opening hours",
+            "10:00 – 17:00 on 11 and 12 May, 10:00 – 16:00 on 13 May"
+          ],
+          [
+            "Patronage",
+            "Under the patronage of H.H. Sheikh Ahmed bin Saeed Al Maktoum"
           ]
         ],
         "sources": [
@@ -10055,23 +10063,23 @@
         "kind": "x",
         "group": "g-food",
         "type": "conf",
-        "dates": "لم يتم تحديد الميعاد الرسمي حتى الآن",
-        "dates_en": "Official dates not yet announced",
-        "date_status": "unconfirmed",
-        "venue": "لم يتم تحديد المكان الرسمي — الجامعة الحديثة للتكنولوجيا والمعلومات (MTI)، القاهرة",
-        "venue_en": "Venue not officially announced — Modern University for Technology and Information (MTI), Cairo",
+        "dates": "انعقدت في موعدها 22 – 23 ديسمبر 2026 (الدورة القادمة: لم يتم تحديد الميعاد حتى الآن)",
+        "dates_en": "Was held as scheduled 22 – 23 December 2026 (next edition: not yet announced)",
+        "date_status": "tbd",
+        "venue": "الجامعة الحديثة للتكنولوجيا والمعلومات (MTI)، القاهرة",
+        "venue_en": "Modern University for Technology and Information (MTI), Cairo",
         "org": "كلية الإعلام – الجامعة الحديثة للتكنولوجيا والمعلومات (MTI)",
         "org_en": "Faculty of Mass Communication, Modern University for Technology and Information (MTI)",
         "org_url": "https://ar.mti.edu.eg/",
         "source_label": "الموقع الرسمي للجامعة",
         "source_label_en": "University official website",
-        "source_url": "https://ar.mti.edu.eg/635289",
-        "last_verified": "2026-12-20",
-        "note": "التاريخ المتداول 22–23 ديسمبر 2026 على أدلة الفعاليات، لكنه غير معلن رسميًا على موقع الجامعة.",
-        "about": "المؤتمر العلمي العاشر لكلية الإعلام بالجامعة الحديثة للتكنولوجيا والمعلومات (MTI) بيتقام تحت رعاية رئيس الجامعة، وموضوع دورة 2026 «الإعلام وإدارة الحروب والأزمات في العصر الرقمي». المؤتمر منصة أكاديمية بتناقش دور المنظومات الإعلامية في توجيه الرأي العام وإدارة المشهد الاتصالي وقت النزاعات والأزمات، وأثر الأدوات الرقمية والذكاء الاصطناعي ومنصات التواصل في هندسة الرسائل الإعلامية. وبيفتح باب المشاركة للباحثين والأكاديميين والخبراء من مصر والدول العربية بأوراق بحثية وجلسات علمية. الموقع الرسمي للجامعة نشر جلسات المؤتمر وحلقاته النقاشية، لكنه معلنش الموعد الرسمي ولا جدول الجلسات النهائي لحد الآن، وأي تحديث هيظهر على الصفحة دي أول ما يتعلن.",
-        "about_en": "The 10th scientific conference of the Faculty of Mass Communication at the Modern University for Technology and Information (MTI) is held under the patronage of the university president, and the 2026 edition is themed 'Media and the management of wars and crises in the digital age'. It is an academic platform discussing how media systems shape public opinion and the communications scene during conflicts and crises, and the role of digital tools, AI and social platforms in engineering media messages. It opens participation to researchers, academics and experts from Egypt and Arab countries with papers and scientific sessions. The university's official website has published the conference's sessions and panel discussions, but has not announced the official dates or the final programme so far; any update will appear on that page once announced.",
-        "desc": "المؤتمر العلمي العاشر لكلية الإعلام بجامعة MTI 2026: «الإعلام وإدارة الحروب والأزمات في العصر الرقمي». الموعد الرسمي لسه ما اتعلنش.",
-        "desc_en": "MTI Faculty of Mass Communication 10th Scientific Conference 2026: 'Media and the management of wars and crises in the digital age'. Official dates not yet announced.",
+        "source_url": "https://mti.edu.eg/636148",
+        "last_verified": "2026-12-24",
+        "note": "صفحة الجامعة الرسمية (22 ديسمبر 2026) ذكرت إن الافتتاح كان الثلاثاء 22 ديسمبر وإن الجلسات استمرت على مدار يومين؛ الدورة القادمة لسه ما اتعلنتش.",
+        "about": "المؤتمر العلمي العاشر لكلية الإعلام بالجامعة الحديثة للتكنولوجيا والمعلومات (MTI)، وموضوع دورة 2026 «الإعلام وإدارة الحروب والأزمات في العصر الرقمي»، واتعقد برعاية وزير التعليم العالي والبحث العلمي ورئيس الجامعة. افتُتحت الجلسة الأولى يوم الثلاثاء 22 ديسمبر 2026 بالنشيد الوطني، وبعدها كلمة عميد الكلية ورئيس المؤتمر ثم كلمة نائب رئيس الجامعة للدراسات العليا والبحوث، وحضرها قيادات إعلامية من قطاع القنوات الإخبارية بالشركة المتحدة للخدمات الإعلامية، وقطاع الإعلام بوزارة الداخلية، والمجلس الأعلى لتنظيم الإعلام، ولجنة توثيق حرب أكتوبر. الجلسات العلمية والحلقات النقاشية استمرت على مدار يومين، 22 و23 ديسمبر 2026، بحضور أساتذة وخبراء إعلام من مصر والدول العربية.",
+        "about_en": "The 10th scientific conference of the Faculty of Mass Communication at the Modern University for Technology and Information (MTI), themed 'Media and the management of wars and crises in the digital age', held under the patronage of the Minister of Higher Education and Scientific Research and the university president. The opening session took place on Tuesday 22 December 2026, followed by speeches from the faculty dean and conference chairman and the vice president for postgraduate studies and research, with media leaders from the United Media Services news channels sector, the Ministry of Interior media sector, the Supreme Council for Media Regulation and the October War documentation committee attending. The scientific sessions and panel discussions ran over two days, 22 and 23 December 2026, with media academics and experts from Egypt and Arab countries taking part.",
+        "desc": "المؤتمر العلمي العاشر لكلية الإعلام بجامعة MTI 2026: «الإعلام وإدارة الحروب والأزمات في العصر الرقمي»، انعقد 22 – 23 ديسمبر 2026.",
+        "desc_en": "MTI Faculty of Mass Communication 10th Scientific Conference 2026: 'Media and the management of wars and crises in the digital age', held 22–23 December 2026.",
         "tags": [
           "مؤتمر"
         ],
