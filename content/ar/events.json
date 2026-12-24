@@ -2467,18 +2467,18 @@
         "kind": "s",
         "group": "s-power",
         "type": "champ",
-        "dates": "17 مارس 2027 (اليوم المعروض في الموقع)",
+        "dates": "17 – 21 مارس 2027",
         "date_status": "confirmed",
         "venue": "القاهرة",
         "org": "الاتحاد الدولي للخماسي الحديث UIPM",
         "source_label": "موقع UIPM",
         "source_url": "https://www.uipmworld.org/event/uipm-2027-pentathlon-world-cup",
-        "last_verified": "2026-11-30",
+        "last_verified": "2026-12-24",
         "note": "",
         "about": "كأس العالم للخماسي الحديث في القاهرة، ضمن بطولات الاتحاد الدولي UIPM. الموقع بيعرض يوم واحد بس حاليًا.",
         "image": "",
         "video": "",
-        "dates_en": "17 March 2027 (the day shown on the website)",
+        "dates_en": "17 – 21 March 2027",
         "venue_en": "Cairo",
         "org_en": "Union Internationale de Pentathlon Moderne (UIPM)",
         "source_label_en": "UIPM website",
@@ -2489,7 +2489,14 @@
           "Championship"
         ],
         "about_en": "A modern pentathlon World Cup in Cairo, part of the UIPM calendar. The website currently shows only one day.",
-        "org_url": "https://www.uipmworld.org/"
+        "org_url": "https://www.uipmworld.org/",
+        "sources": [
+          {
+            "label": "صفحة الدعوات الرسمية للاتحاد الدولي للخماسي الحديث",
+            "url": "https://www.uipmworld.org/uipm-events-invitations",
+            "label_en": "UIPM official events and invitations"
+          }
+        ]
       },
       {
         "slug": "uipm-obstacle-laser-run-cairo",
@@ -2498,18 +2505,18 @@
         "kind": "s",
         "group": "s-power",
         "type": "champ",
-        "dates": "14 مارس 2027",
+        "dates": "14 – 16 مارس 2027",
         "date_status": "confirmed",
         "venue": "القاهرة",
         "org": "الاتحاد الدولي للخماسي الحديث UIPM",
         "source_label": "موقع UIPM",
         "source_url": "https://www.uipmworld.org/event/tbd-uipm-2027-obstacle-laser-run-world-championships",
-        "last_verified": "2026-11-30",
+        "last_verified": "2026-12-24",
         "note": "عنوان الصفحة عند UIPM فيه TBD، يتأكد",
         "about": "بطولة العالم للعائق والليزر رن (Obstacle Laser Run) هي واحدة من مسابقات الخماسي الحديث اللي أضافها الاتحاد الدولي (UIPM) للتوسع في الرياضة، ونسخة 2027 بتتقام في القاهرة يوم 14 مارس 2027 حسب تقويم الاتحاد. المسابقة بتجمع الجري مع العوائق والرماية بالليزر في سباق واحد، وبتستهدف فئات سنية مختلفة من الناشئين للكبار، وبتدخل في نظام نقاط وتصنيف الاتحاد الدولي. الحدث مسجل على موقع الاتحاد الدولي كبطولة عالم، والمكان القاهرة، والتاريخ 14 مارس 2027. التفاصيل التنظيمية — الملعب المحدد ومواعيد الانطلاق وتذاكر الحضور — بتتحدد من اللجنة المنظمة المحلية والاتحاد المصري للخماسي الحديث قبل الموعد.",
         "image": "",
         "video": "",
-        "dates_en": "14 March 2027",
+        "dates_en": "14 – 16 March 2027",
         "venue_en": "Cairo",
         "org_en": "Union Internationale de Pentathlon Moderne (UIPM)",
         "source_label_en": "UIPM website",
@@ -2522,7 +2529,14 @@
         "about_en": "The Obstacle Laser Run World Championships is one of the formats the international federation (UIPM) added to grow the sport, and the 2027 edition takes place in Cairo on 14 March 2027 according to the federation calendar. The format combines running with obstacles and laser shooting in a single race, covering several age categories from youth to senior, and counts towards the international federation's points and ranking system. The event is listed on the UIPM website as a world championship, with Cairo as the venue and 14 March 2027 as the date. Operational details, including the exact venue, start times and spectator tickets, are set by the local organising committee and the Egyptian Modern Pentathlon Federation closer to the date.",
         "org_url": "https://www.uipmworld.org/",
         "desc": "بطولة العالم للعائق والليزر رن 2027 للخماسي الحديث في القاهرة يوم 14 مارس 2027، حسب تقويم الاتحاد الدولي UIPM.",
-        "desc_en": "The UIPM 2027 Obstacle Laser Run World Championships in Cairo on 14 March 2027, per the international federation calendar."
+        "desc_en": "The UIPM 2027 Obstacle Laser Run World Championships in Cairo on 14 March 2027, per the international federation calendar.",
+        "sources": [
+          {
+            "label": "صفحة الدعوات الرسمية للاتحاد الدولي للخماسي الحديث",
+            "url": "https://www.uipmworld.org/uipm-events-invitations",
+            "label_en": "UIPM official events and invitations"
+          }
+        ]
       },
       {
         "slug": "agri-expo",
@@ -7529,18 +7543,18 @@
         "kind": "x",
         "group": "g-tech",
         "type": "trade",
-        "dates": "1 – 2 يونيو 2027",
+        "dates": "8 – 9 يونيو 2027",
         "date_status": "confirmed",
         "venue": "مركز مصر للمعارض الدولية (EIEC)، القاهرة الجديدة",
         "org": "",
         "source_label": "الموقع الرسمي للمعرض",
         "source_url": "https://www.aieverythingegypt.com/",
-        "last_verified": "2026-12-12",
+        "last_verified": "2026-12-24",
         "note": "",
         "about": "أسبوع تقني متخصص في الذكاء الاصطناعي لمصر والشرق الأوسط وأفريقيا، بيتقام يومي 1 و2 يونيو 2027 في مركز مصر للمعارض الدولية بالقاهرة الجديدة. بيجمع الشركات والشركات الناشئة والمستثمرين والمتحدثين، وفيه قمة Sovereign AI Summit عن سيادة الذكاء الاصطناعي وأثره الاقتصادي، ورعاة الدورة من الشركات العالمية زي e& وMicrosoft وCisco، ومصر للطيران الناقل الرسمي.",
         "image": "",
         "video": "",
-        "dates_en": "1 – 2 June 2027",
+        "dates_en": "8 – 9 June 2027",
         "venue_en": "Egypt International Exhibition Center (EIEC), New Cairo",
         "org_en": "",
         "source_label_en": "Official exhibition website",
