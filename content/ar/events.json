@@ -409,9 +409,9 @@
         "org": "Informa",
         "source_label": "الموقع الرسمي",
         "source_url": "https://pharmaconex-exhibition.com",
-        "last_verified": "2026-11-30",
+        "last_verified": "2026-12-24",
         "note": "",
-        "about": "معرض أفريقيا لتصنيع الأدوية حسب المنظم (Informa). فيه تسع قطاعات منتجات، منها المواد الدوائية الفعالة، تحت سقف واحد.",
+        "about": "معرض تصنيع الأدوية في أفريقيا، بينظمه Informa، وبيتقام من 6 لـ8 سبتمبر 2027 في مركز مصر للمعارض الدولية (EIEC) بالقاهرة الجديدة. المعرض بيغطي تسع قطاعات منتجات تحت سقف واحد، منها المواد الدوائية الفعالة والأدوية الحيوية ومستلزمات المعامل والكيماويات الدقيقة والغرف النظيفة والماكينات وخطوط الإنتاج. المنظم بيقول إن الدورة بتجمع أكتر من 350 عارضًا وأكتر من 21 ألف زيارة وأكتر من 40 دولة، ومعاها مؤتمر بأكتر من 80 جلسة. وبيستهدف: مصنّعو الأدوية والمستحضرات، وموردو المواد الخام والمعدات، وشركات التغليف والتوزيع.",
         "image": "",
         "video": "",
         "dates_en": "6 – 8 September 2027",
@@ -424,8 +424,44 @@
         "tags_en": [
           "Trade Exhibition"
         ],
-        "about_en": "Africa's pharmaceutical manufacturing exhibition, according to the organizer (Informa). It covers nine product sectors, including active pharmaceutical ingredients, under one roof.",
-        "org_url": "https://www.informamarkets.com/"
+        "about_en": "Africa’s pharmaceutical manufacturing exhibition, organised by Informa, runs from 6 to 8 September 2027 at the Egypt International Exhibition Center (EIEC) in New Cairo. It covers nine product sectors under one roof, including active pharmaceutical ingredients, biopharmaceuticals, lab equipment, fine chemicals, cleanrooms and machinery and process equipment. The organiser reports more than 350 exhibitors, over 21,000 total visits, 40+ countries and a conference of 80+ sessions. Intended for: pharmaceutical and generics manufacturers, raw material and equipment suppliers, packaging and distribution companies.",
+        "org_url": "https://www.informamarkets.com/",
+        "extra_facts": [
+          [
+            "العارضون",
+            "أكتر من 350"
+          ],
+          [
+            "الزيارات",
+            "أكتر من 21,000"
+          ],
+          [
+            "الدول",
+            "أكتر من 40"
+          ],
+          [
+            "جلسات المؤتمر",
+            "أكتر من 80"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Exhibitors",
+            "350+"
+          ],
+          [
+            "Total visits",
+            "21,000+"
+          ],
+          [
+            "Countries",
+            "40+"
+          ],
+          [
+            "Conference sessions",
+            "80+"
+          ]
+        ]
       },
       {
         "slug": "cairo-ict",
@@ -594,9 +630,9 @@
         "org": "نايل تريد فيرز (Nile Trade Fairs)",
         "source_label": "الموقع الرسمي",
         "source_url": "https://print2packexpo.com",
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-24",
         "note": "",
-        "about": "معرض دولي للطباعة والتغليف والبلاستيك. المنظم بيقول إنه بيجمع الشركات وقادة القطاع في ثلاث قاعات في مركز مصر للمعارض.",
+        "about": "المعرض الدولي الـ19 للطباعة والتغليف والبلاستيك، بينظمه نايل تريد فيرز، من 11 لـ13 سبتمبر 2027 في قاعات 1 و2 و3 بمركز مصر للمعارض الدولية (EIEC) بالقاهرة الجديدة. المنظم بيقول إن المعرض بقى على مساحة 25 ألف متر مربع وبيجمع عارضين من أكتر من 30 دولة، وإنه منصة تجمع شركات القطاع وقادة الصناعة في مصر ومنطقة الشرق الأوسط وشمال أفريقيا. وبيستهدف: مصانع الطباعة والتغليف ومنتجي البلاستيك، وموردو الماكينات والخامات، ومسؤولو المشتريات في شركات الأغذية والأدوية والسلع الاستهلاكية.",
         "image": "",
         "video": "",
         "dates_en": "11 – 13 September 2027",
@@ -609,20 +645,20 @@
         "tags_en": [
           "Trade Exhibition"
         ],
-        "about_en": "An international exhibition for printing, packaging and plastics. The organizer says it brings companies and industry leaders together in three halls at the Egypt International Exhibition Center.",
+        "about_en": "The 19th international exhibition for printing, packaging and plastics, organised by Nile Trade Fairs, runs from 11 to 13 September 2027 in Halls 1, 2 and 3 of the Egypt International Exhibition Center (EIEC) in New Cairo. The organiser puts the show at 25,000 square metres with exhibitors from more than 30 countries, and describes it as a platform bringing together companies and industry leaders from Egypt and the wider MENA region. Intended for: printing, packaging and plastics manufacturers, machinery and materials suppliers, and buyers from food, pharmaceutical and consumer goods companies.",
         "org_url": "https://www.nilefairs.com/",
         "extra_facts": [
           [
             "الدورة",
-            "التاسعة عشرة"
+            "19"
           ],
           [
-            "القاعات",
-            "قاعات 1 و2 و3 – مركز مصر للمعارض الدولية"
+            "المساحة",
+            "25,000 م²"
           ],
           [
-            "القطاعات",
-            "الطباعة والتغليف وصناعات البلاستيك"
+            "الدول",
+            "أكتر من 30"
           ]
         ],
         "extra_facts_en": [
@@ -631,12 +667,12 @@
             "19th"
           ],
           [
-            "Halls",
-            "Halls 1, 2 and 3 – Egypt International Exhibition Center"
+            "Space",
+            "25,000 m²"
           ],
           [
-            "Sectors",
-            "Printing, packaging and plastics industries"
+            "Countries",
+            "30+"
           ]
         ]
       },
@@ -984,9 +1020,9 @@
         "org": "GreenLand",
         "source_label": "الموقع الرسمي للمنظم ومصادر ثانوية",
         "source_url": "https://greenlandexpo.net",
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-24",
         "note": "",
-        "about": "معرض لتجهيزات المنزل بيتقام مع سيراميكا ماركت عند نفس المنظم. معلوماتنا عنه محدودة، والنسخة القادمة لسه ماتحددتش.",
+        "about": "معرض متخصص في كل احتياجات البيت: الأثاث والأجهزة المنزلية والمطابخ والأبواب وحلول البيت الذكي، بينظمه GreenLand. الدورة السابعة اتعملت من 19 لـ22 نوفمبر 2026 في مركز مصر للمعارض الدولية (EIEC) بالقاهرة الجديدة، واتقامت في نفس المكان والمواعيد مع معرض سيراميكا ماركت، فكانت الزيارة الواحدة بتغطي معرضين. المنظم لسه معلنش مواعيد الدورة القادمة.",
         "image": "",
         "video": "",
         "dates_en": "Dates not announced yet (last edition: 19 – 22 November 2026)",
@@ -999,7 +1035,7 @@
         "tags_en": [
           "Trade Exhibition"
         ],
-        "about_en": "A home furnishing exhibition that runs together with Ceramica Market under the same organizer. Our information about it is limited, and the next edition has not been set yet.",
+        "about_en": "An exhibition for everything a home needs: furniture, appliances, kitchens, doors and smart-home solutions, organised by GreenLand. The seventh edition ran from 19 to 22 November 2026 at the Egypt International Exhibition Center (EIEC) in New Cairo, co-located and on the same dates as Ceramica Market, so one visit covered two exhibitions. The organiser has not yet announced the next edition’s dates.",
         "org_url": "https://www.greenlandexpo.net/",
         "extra_facts": [
           [
@@ -1007,16 +1043,12 @@
             "السابعة"
           ],
           [
-            "الزوار",
-            "أكتر من 150 ألف زائر في آخر نسخة (مع سيراميكا ماركت)"
+            "آخر دورة",
+            "19 – 22 نوفمبر 2026"
           ],
           [
-            "حجم التعاملات",
-            "أكتر من مليار جنيه في 4 أيام المعرض"
-          ],
-          [
-            "إعادة الحجز",
-            "90% من العارضين"
+            "مع سيراميكا ماركت",
+            "نفس المواعيد والمكان"
           ]
         ],
         "extra_facts_en": [
@@ -1025,16 +1057,12 @@
             "7th"
           ],
           [
-            "Visitors",
-            "150,000+ at the last edition (with Ceramica Market)"
+            "Last held",
+            "19 – 22 November 2026"
           ],
           [
-            "Transaction volume",
-            "EGP 1B+ over four exhibition days"
-          ],
-          [
-            "Re-booking",
-            "90% of exhibitors"
+            "Co-located with",
+            "Ceramica Market, same dates and venue"
           ]
         ]
       },
@@ -1305,9 +1333,9 @@
         "org": "هيئة الشراء الموحد (UPA) بالشراكة مع Informa",
         "source_label": "الموقع الرسمي للمعرض ومصادر ثانوية",
         "source_url": "https://www.africahealthexcon.com/",
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-24",
         "note": "موقع worldhealthexpo.com يذكر 22 – 27 يونيو، يتراجع قبل النشر",
-        "about": "معرض ومؤتمر للرعاية الصحية في أفريقيا. دورة 2027 هي السادسة، وبينظمها هيئة الشراء الموحد بالشراكة مع Informa.",
+        "about": "أكبر تجمع للرعاية الصحية في أفريقيا، بينظمه جهاز هيئة الشراء الموحد (UPA) بالشراكة مع Informa، وبيتقام في القاهرة. الدورة السادسة بتبدأ بحفل الافتتاح يوم 21 يونيو 2027، وبعدها المعرض والمؤتمرات من 22 لـ24 يونيو في مركز المنارة الدولي للمؤتمرات ومركز مصر للمعارض الدولية (EIEC)، من 9 الصبح لـ6 المغرب. المنظم بيقول إن المساحة 60 ألف متر مربع والعارضين أكتر من 500، والهدف إن مصر تبقى مركز أفريقيا في الابتكار والتجارة الصحية، ومعاه برنامج لتسريع شركات الصحة الرقمية الناشئة في أفريقيا.",
         "image": "",
         "video": "",
         "dates_en": "21 – 24 June 2027",
@@ -1322,7 +1350,7 @@
           "Trade Exhibition",
           "Conference"
         ],
-        "about_en": "A healthcare exhibition and conference in Africa. The 2027 edition is the sixth, organized by the Unified Procurement Authority in partnership with Informa.",
+        "about_en": "Africa’s largest health gathering, organised by the Unified Procurement Authority (UPA) in partnership with Informa, and held in Cairo. The sixth edition opens with a ceremony on 21 June 2027, followed by the exhibition and conferences from 22 to 24 June at the Al Manara International Conference Center and the Egypt International Exhibition Center (EIEC), open 9 am to 6 pm. The organiser reports 60,000 square metres and 500+ exhibitors, with the aim of positioning Africa as the continental hub for health innovation and trade, alongside a six-month accelerator for African health-tech startups.",
         "org_url": "https://upa.gov.eg/",
         "extra_facts": [
           [
@@ -1330,12 +1358,16 @@
             "السادسة"
           ],
           [
-            "نسخة 2023 (الثانية)",
-            "39,964 متخصصًا من 113 دولة"
+            "المساحة",
+            "60,000 م²"
           ],
           [
-            "الرعاية",
-            "تحت رعاية رئاسة الجمهورية"
+            "العارضون",
+            "أكتر من 500"
+          ],
+          [
+            "ساعات العمل",
+            "9 صباحًا – 6 مساءً"
           ]
         ],
         "extra_facts_en": [
@@ -1344,12 +1376,16 @@
             "6th"
           ],
           [
-            "2023 edition (2nd)",
-            "39,964 healthcare and trade professionals from 113 countries"
+            "Space",
+            "60,000 m²"
           ],
           [
-            "Patronage",
-            "Held under the patronage of the Egyptian presidency"
+            "Exhibitors",
+            "500+"
+          ],
+          [
+            "Opening hours",
+            "9 am – 6 pm"
           ]
         ]
       },
@@ -1439,9 +1475,9 @@
         "org": "Cairo Expo",
         "source_label": "الموقع الرسمي للمعرض ومصادر ثانوية",
         "source_url": "https://cairoexpo.net",
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-24",
         "note": "",
-        "about": "معرض للتكييف والتبريد ينظمه Cairo Expo، شركة تنظيم معارض مصرية. معلوماتنا عن محتواه محدودة حاليًا.",
+        "about": "المعرض والمؤتمر الدولي الـ11 للتكييف والتهوية والتبريد والعزل الحراري والطاقة، بينظمه Cairo Expo بالتعاون مع فرع ASHRAE القاهرة، من 24 لـ26 مايو 2027 في مركز مصر للمعارض الدولية (EIEC). المنظم بيوصفه إنه المنصة المصرية المتخصصة الوحيدة في قطاع التكييف والتبريد، وبيقول إنه بيربط أكتر من 350 مشغل ومورد محلي ودولي بالمهندسين والمقاولين والاستشاريين والمطورين العقاريين وفنيي التكييف. وبيستهدف: شركات المقاولات والمكاتب الاستشارية والمطورين ومصنّعي المعدات ومورديها.",
         "image": "",
         "video": "",
         "dates_en": "24 – 26 May 2027",
@@ -1454,20 +1490,16 @@
         "tags_en": [
           "Trade Exhibition"
         ],
-        "about_en": "An air conditioning and refrigeration exhibition organized by Cairo Expo, an Egyptian exhibition organizing company. Our information about its content is limited for now.",
+        "about_en": "The 11th international exhibition and conference for heating, ventilation, air conditioning, refrigeration, thermal insulation and energy, organised by Cairo Expo in partnership with ASHRAE Cairo, runs from 24 to 26 May 2027 at the Egypt International Exhibition Center (EIEC). The organiser calls it Egypt’s only dedicated HVAC-R platform, connecting more than 350 national and international operators and suppliers with architects, engineers, contractors, property developers and air conditioning fitters. Intended for: contractors, consultancies, developers, and equipment manufacturers and suppliers.",
         "org_url": "https://www.cairoexpo.net/",
         "extra_facts": [
           [
             "الدورة",
-            "الحادية عشرة"
+            "11"
           ],
           [
-            "الشراكة",
-            "بالتعاون مع فرع ASHRAE القاهرة"
-          ],
-          [
-            "النطاق",
-            "المعرض المتخصص الوحيد للتكييف والتبريد في مصر"
+            "المشغلون والعارضون",
+            "أكتر من 350"
           ]
         ],
         "extra_facts_en": [
@@ -1476,12 +1508,8 @@
             "11th"
           ],
           [
-            "Partnership",
-            "In cooperation with ASHRAE Cairo"
-          ],
-          [
-            "Scope",
-            "Egypt's only dedicated HVAC-R exhibition"
+            "Operators and exhibitors",
+            "350+"
           ]
         ],
         "sources": [
@@ -1573,24 +1601,24 @@
         "date_status": "confirmed",
         "venue": "مركز مصر للمعارض الدولية (EIEC)، القاهرة الجديدة",
         "org": "Universal Exhibitions",
-        "source_label": "تقويم eventschecker.com",
-        "source_url": "https://eventschecker.com",
-        "last_verified": "2026-11-30",
+        "source_label": "الموقع الرسمي للمعرض",
+        "source_url": "https://egybeautyafrica.com/",
+        "last_verified": "2026-12-24",
         "note": "مصدر تجميعي، يتراجع على موقع المنظم",
-        "about": "معرض للتجميل ينظمه Universal Exhibitions. معلوماتنا عنه من تقويم تجميعي فقط، فمحتاج مراجعة قبل النشر.",
+        "about": "أكبر معرض لمستحضرات التجميل وصناعات الجمال والعطور في مصر وأفريقيا، بينظمه Universal Exhibitions، من 24 لـ26 أبريل 2027 في مركز مصر للمعارض الدولية (EIEC) بالقاهرة الجديدة. المعرض بيغطي مستحضرات التجميل والعناية بالبشرة والشعر والعطور ومستلزمات التصنيع والتغليف، وبيستهدف المصنّعين والموزعين وتجار التجزئة ومسؤولي المشتريات في مصر وأفريقيا، والمنظم بيقول إنه بيبني جسر بين السوق المصري وأسواق القارة.",
         "image": "",
         "video": "",
         "dates_en": "24 – 26 April 2027",
         "venue_en": "Egypt International Exhibition Center (EIEC), New Cairo",
         "org_en": "Universal Exhibitions",
-        "source_label_en": "eventschecker.com calendar",
+        "source_label_en": "Official exhibition website",
         "tags": [
           "معرض تجاري"
         ],
         "tags_en": [
           "Trade Exhibition"
         ],
-        "about_en": "A beauty exhibition organized by Universal Exhibitions. Our information comes from an aggregator calendar only, so it needs review before publishing."
+        "about_en": "The largest exhibition for cosmetics, beauty industries, perfumes and fragrances in Egypt and Africa, organised by Universal Exhibitions, runs from 24 to 26 April 2027 at the Egypt International Exhibition Center (EIEC) in New Cairo. It covers cosmetics, skin and hair care, perfumes and fragrance, plus manufacturing and packaging supplies, and targets manufacturers, distributors, retailers and buyers across Egypt and Africa; the organiser positions it as a bridge between the Egyptian market and the continent."
       },
       {
         "slug": "chess-zone-4-1",
@@ -1604,10 +1632,10 @@
         "venue": "القاهرة",
         "org": "الاتحاد المصري للشطرنج والاتحاد الأفريقي للشطرنج",
         "source_label": "تقويم الاتحاد الأفريقي للشطرنج 2027",
-        "source_url": "https://africachessconfederation.org/pdfs/ACC_2027_Tournament_Calendar.pdf",
-        "last_verified": "2026-11-30",
+        "source_url": "https://africachessconfederation.org/",
+        "last_verified": "2026-12-24",
         "note": "",
-        "about": "بطولة المنطقة 4.1 في أفريقيا، وبتدي ألقاب فيدي وتأهل لكأس العالم للشطرنج. مصر فازت بحق تنظيمها، حسب الاتحاد المصري.",
+        "about": "بطولة المنطقة 4.1 في أفريقيا (FIDE Zonal Championship)، وبتدي ألقاب فيدي وتأهل لكأس العالم للشطرنج. الاتحاد الأفريقي للشطرنج حطها في القاهرة من 15 لـ22 مارس 2027 على صفحته الرسمية، ومصر فازت بحق تنظيمها حسب الاتحاد المصري للشطرنج. البطولة واحدة من بطولات المناطق الخمس اللي بينظمها الاتحاد الأفريقي، واللي بيضم 51 دولة عضو.",
         "image": "",
         "video": "",
         "dates_en": "15 – 22 March 2027",
@@ -1620,7 +1648,7 @@
         "tags_en": [
           "Championship"
         ],
-        "about_en": "The Zone 4.1 championship in Africa. It awards FIDE titles and qualification for the Chess World Cup. According to the Egyptian federation, Egypt won the right to host it."
+        "about_en": "The FIDE Zonal Championship for Zone 4.1, offering FIDE titles and qualification to the FIDE World Cup. The African Chess Confederation lists it in Cairo from 15 to 22 March 2027 on its official site, and the Egyptian Chess Federation says Egypt won the right to host it. It is one of the championships the Confederation runs across its five zones, which cover 51 member nations."
       },
       {
         "slug": "chess-africa-region-a",
@@ -1917,9 +1945,9 @@
         "org": "الاتحاد المصري لتنس الطاولة (حسب التقويم)",
         "source_label": "تقويم الاتحاد الدولي لتنس الطاولة 2027",
         "source_url": "https://www.ittf.com/2027-events-calendar/",
-        "last_verified": "2026-11-30",
+        "last_verified": "2026-12-24",
         "note": "قيد التأكد، المصدر الصريح تقويم تشيكي ثانوي",
-        "about": "بطولة شباب من سلسلة WTT في القاهرة. معلوماتنا عنها من تقويم ثانوي، ومحتاجة تأكيد من الاتحاد الدولي.",
+        "about": "بطولة شباب من سلسلة WTT Youth Contender، وبتتقام في القاهرة من 9 لـ12 أبريل 2027 حسب تقويم الاتحاد الدولي لتنس الطاولة (ITTF) الرسمي، اللي مصنّفها باسم «ITTF | WTT Youth Contender Cairo 2027» وتحت مصر. والاتحاد المصري لتنس الطاولة هو المنظم المحلي، والبطولة بتدخل في ترتيب لاعبي الشباب على مستوى العالم.",
         "image": "",
         "video": "",
         "dates_en": "9 – 12 April 2027",
@@ -1932,7 +1960,7 @@
         "tags_en": [
           "Championship"
         ],
-        "about_en": "A WTT youth event in Cairo. Our information comes from a secondary calendar and needs confirmation from the international federation."
+        "about_en": "A youth event on the WTT Youth Contender series, held in Cairo from 9 to 12 April 2027 according to the official International Table Tennis Federation (ITTF) calendar, which lists it as “ITTF | WTT Youth Contender Cairo 2027” under Egypt. The Egyptian Table Tennis Federation is the local organiser, and the event counts towards the world youth standings."
       },
       {
         "slug": "el-gouna-squash-open",
@@ -1945,25 +1973,45 @@
         "date_status": "confirmed",
         "venue": "الجونة",
         "org": "PSA World Tour",
-        "source_label": "PSA World Tour",
-        "source_url": "https://followsquash.com",
-        "last_verified": "2026-11-30",
+        "source_label": "الموقع الرسمي لجولة PSA",
+        "source_url": "https://www.psasquashtour.com/tournament/el-gouna-international-squash-open-2027/",
+        "last_verified": "2026-12-24",
         "note": "جولة محترفين، يتأكد تصريح التصوير",
-        "about": "بطولة محترفين ضمن جولة PSA للإسكواش في الجونة. معلوماتنا عنها محدودة، وتصريح التصوير محتاج تأكيد.",
+        "about": "بطولة محترفين في جولة PSA العالمية للإسكواش، وبتتقام في الجونة من 17 لـ23 أبريل 2027. البطولة من فئة Platinum في الجولة، وجوايزها 230 ألف دولار للرجال و230 ألف دولار للسيدات حسب صفحة البطولة على موقع PSA، وبتجمع أفضل اللاعبين واللاعبات في التصنيف العالمي. تصوير المباريات محتاج تصريح من المنظم.",
         "image": "",
         "video": "",
         "dates_en": "17 – 23 April 2027",
         "venue_en": "El Gouna",
         "org_en": "PSA World Tour",
-        "source_label_en": "PSA World Tour",
+        "source_label_en": "Official PSA Squash Tour website",
         "tags": [
           "بطولة"
         ],
         "tags_en": [
           "Championship"
         ],
-        "about_en": "A professional championship on the PSA squash tour in El Gouna. Our information is limited, and filming permission needs confirmation.",
-        "org_url": "https://www.psaworldtour.com/"
+        "about_en": "A professional tournament on the PSA Squash Tour, held in El Gouna from 17 to 23 April 2027. It sits at the Platinum level of the tour, with a $230,000 prize fund for the men’s draw and $230,000 for the women’s draw according to the tournament page on the PSA site, and it brings together the top-ranked players. Filming matches requires the organiser’s permission.",
+        "org_url": "https://www.psaworldtour.com/",
+        "extra_facts": [
+          [
+            "المستوى",
+            "Platinum"
+          ],
+          [
+            "الجوايز",
+            "230 ألف دولار رجال · 230 ألف دولار سيدات"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Level",
+            "Platinum"
+          ],
+          [
+            "Prize fund",
+            "$230,000 men · $230,000 women"
+          ]
+        ]
       },
       {
         "slug": "egyptian-junior-open-squash",
@@ -1980,7 +2028,7 @@
         "source_url": "https://europeansquash.com/event/egyptian-junior-open-2027/",
         "last_verified": "2026-12-24",
         "note": "التقويم الدولي (ESF) بيعلن المواعيد كمبدئية ومكتوب صريح: «لا تحجز سفر قبل صدور الدعوة».",
-        "about": "بطولة مصر المفتوحة للناشئين للإسكواش. الاتحاد الأوروبي للإسكواش بيعرض مواعيدها كمبدئية، ولسه ما اتأكدتش.",
+        "about": "بطولة مصر المفتوحة للناشئين للإسكواش، من فئة Gold في تقويم الاتحاد الأوروبي للإسكواش. الاتحاد بيعرض مواعيدها 4 – 8 أغسطس 2027 في القاهرة، لكنها مبدئية ومكتوب على صفحة البطولة بالحرف إن الموعد والمكان لسه ما اتحددوش نهائي وإن ممنوع حجز أي سفر قبل ما يصدر بيان البطولة. فالمواعيد دي مش نهائية لحد ما يتعلن البيان الرسمي.",
         "image": "",
         "video": "",
         "dates_en": "Provisional: 4 – 8 August 2027 (not final)",
@@ -1993,8 +2041,28 @@
         "tags_en": [
           "Championship"
         ],
-        "about_en": "The Egyptian Junior Open squash championship. Squash Europe lists its dates as provisional, and they are not confirmed yet.",
-        "org_url": "https://pharaohsquash.com/"
+        "about_en": "The Egyptian Junior Open, a Gold-category event on the European Squash Federation calendar. The federation lists provisional dates of 4–8 August 2027 in Cairo, but the event page states plainly that the date and location are yet to be finalised and warns against booking any travel before the invitation is published. The dates are therefore not final until that invitation is issued.",
+        "org_url": "https://pharaohsquash.com/",
+        "extra_facts": [
+          [
+            "الفئة",
+            "Gold"
+          ],
+          [
+            "الحالة",
+            "مواعيد مبدئية"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Category",
+            "Gold"
+          ],
+          [
+            "Status",
+            "Provisional dates"
+          ]
+        ]
       },
       {
         "slug": "fip-africa-padel-cup",
@@ -2009,9 +2077,9 @@
         "org": "الاتحاد الدولي للبادل FIP",
         "source_label": "موقع FIP (17 أبريل 2026)",
         "source_url": "https://www.padelfip.com/2026/04/fip-president-luigi-carraro-meets-egyptian-minister-for-sport-gohar-nabil-official-egypt-to-host-the-fip-africa-padel-cup-and-fip-junior-africa-padel-cup-in-2027/",
-        "last_verified": "2026-11-30",
+        "last_verified": "2026-12-24",
         "note": "الاستضافة معلنة والموعد غير محدد",
-        "about": "كأس أفريقيا للبادل 2027 أعلن الاتحاد الدولي استضافة مصر ليها بعد اجتماع رئيسه مع وزير الرياضة. الميعاد لسه ما اتحددش.",
+        "about": "كأس أفريقيا للبادل 2027، أعلن الاتحاد الدولي للبادل (FIP) إن مصر هتستضيفها، بعد اجتماع رئيس الاتحاد لويجي كرارو مع وزير الرياضة المصري في القاهرة في 17 أبريل 2026، على هامش بطولة Premier Padel P2 في نيو جيزة. البيان الرسمي أكد وقتها كمان استضافة مصر لكأس أفريقيا للناشئين 2026. الميعاد والملعب لسه ما اتحددوش رسميًا.",
         "image": "",
         "video": "",
         "dates_en": "Dates not announced yet",
@@ -2024,8 +2092,28 @@
         "tags_en": [
           "Championship"
         ],
-        "about_en": "The Africa Padel Cup 2027. The International Padel Federation announced that Egypt will host it after its president met the minister of sport. The date has not been set yet.",
-        "org_url": "https://www.padelfip.com/"
+        "about_en": "The FIP Africa Padel Cup 2027, which the International Padel Federation (FIP) announced Egypt will host after its president Luigi Carraro met the Egyptian sports minister in Cairo on 17 April 2026, on the sidelines of the Premier Padel P2 in New Giza. The same statement confirmed Egypt as host of the FIP Junior Africa Padel Cup in 2026. The dates and venue have not yet been announced.",
+        "org_url": "https://www.padelfip.com/",
+        "extra_facts": [
+          [
+            "أُعلن في",
+            "17 أبريل 2026"
+          ],
+          [
+            "المنظم",
+            "الاتحاد الدولي للبادل FIP"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Announced",
+            "17 April 2026"
+          ],
+          [
+            "Organiser",
+            "International Padel Federation (FIP)"
+          ]
+        ]
       },
       {
         "slug": "fie-cairo-world-cup-junior",
@@ -2220,10 +2308,10 @@
         "venue": "الجلالة",
         "org": "World Triathlon",
         "source_label": "موقع World Triathlon",
-        "source_url": "https://triathlon.org",
-        "last_verified": "2026-11-30",
+        "source_url": "https://triathlon.org/events/2027-africa-triathlon-cup-el-galala",
+        "last_verified": "2026-12-24",
         "note": "",
-        "about": "كأس أفريقيا للترايثلون في الجلالة، ويشمل بطولتي الناشئين والبارا حسب موقع World Triathlon.",
+        "about": "كأس أفريقيا للترايثلون في الجلالة، وبتتقام يومي 29 و30 يناير 2027 حسب صفحة الحدث على موقع World Triathlon. المشهد مش سباق واحد: معاه في نفس المواعيد كأس أفريقيا للناشئين، وكأس أفريقيا للبارا، وكأس أفريقيا للدواتلون، وكأس أفريقيا للأكواتلون. سباق الكبار فئة Sprint، والحدث بيجمع منتخبات أفريقيا على ساحل البحر الأحمر.",
         "image": "",
         "video": "",
         "dates_en": "29 – 30 January 2027",
@@ -2236,8 +2324,28 @@
         "tags_en": [
           "Championship"
         ],
-        "about_en": "The Africa Triathlon Cup in El Galala, including the junior and para championships, according to the World Triathlon website.",
-        "org_url": "https://triathlon.org/"
+        "about_en": "The Africa Triathlon Cup at El Galala runs on 29 and 30 January 2027 according to the event page on World Triathlon. It is not a single race: the same dates carry the Africa Triathlon Junior Cup, the Africa Triathlon Para Cup, the Africa Triathlon Duathlon Cup and the Africa Triathlon Aquathlon Cup. The senior race is a Sprint distance, and the event brings African national teams together on the Red Sea coast.",
+        "org_url": "https://triathlon.org/",
+        "extra_facts": [
+          [
+            "البطولات",
+            "5 بطولات في نفس المواعيد"
+          ],
+          [
+            "فئة سباق الكبار",
+            "Sprint"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Events",
+            "5 championships on the same dates"
+          ],
+          [
+            "Senior race",
+            "Sprint"
+          ]
+        ]
       },
       {
         "slug": "african-track-cycling-championships",
@@ -2382,9 +2490,9 @@
         "org": "AIDA (المنظم المسجل: Alice Cattaneo)",
         "source_label": "موقع AIDA",
         "source_url": "https://aidainternational.org/Events/EventDetails-5318",
-        "last_verified": "2026-11-30",
+        "last_verified": "2026-12-24",
         "note": "",
-        "about": "كأس العالم للغوص الحر بدون أجهزة (مسابقة عمق حتى 150 متر) بتتقام في شرم كلوب هوتيل، وفيها 4 تخصصات حسب موقع AIDA.",
+        "about": "كأس العالم للغوص الحر (Depth Competition) في شرم الشيخ من 20 لـ27 مايو 2027، على منصة مركز Freediving World في شرم كلوب هوتيل. المسابقة معتمدة من AIDA وبتتحسب فيها الأرقام القياسية العالمية، وأقصى عمق فيها 150 متر، والتخصصات الأربعة CWT وCWTB وCNF وFIM. الحكام برئاسة Catherine Crossland، والمنظمة المسجلة Alice Cattaneo.",
         "image": "",
         "video": "",
         "dates_en": "20 – 27 May 2027",
@@ -2397,8 +2505,36 @@
         "tags_en": [
           "Championship"
         ],
-        "about_en": "A freediving World Cup without equipment (a depth competition down to 150 meters) held at Sharm Club Hotel, with 4 disciplines according to the AIDA website.",
-        "org_url": "https://www.aidainternational.org/"
+        "about_en": "The AIDA depth freediving World Cup in Sharm El Sheikh runs from 20 to 27 May 2027 at the Freediving World centre at Sharm Club Hotel. The competition carries world record status, has a maximum depth of 150 metres, and covers four disciplines: CWT, CWTB, CNF and FIM. The jury is headed by Catherine Crossland, and the registered organiser is Alice Cattaneo.",
+        "org_url": "https://www.aidainternational.org/",
+        "extra_facts": [
+          [
+            "أقصى عمق",
+            "150 متر"
+          ],
+          [
+            "التخصصات",
+            "CWT · CWTB · CNF · FIM"
+          ],
+          [
+            "الحكم الرئيسي",
+            "Catherine Crossland"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Maximum depth",
+            "150 m"
+          ],
+          [
+            "Disciplines",
+            "CWT · CWTB · CNF · FIM"
+          ],
+          [
+            "Main judge",
+            "Catherine Crossland"
+          ]
+        ]
       },
       {
         "slug": "wpc-awpc-powerlifting",
@@ -2413,9 +2549,9 @@
         "org": "WPC Egypt",
         "source_label": "موقع WPC",
         "source_url": "https://worldpowerliftingcongress.com",
-        "last_verified": "2026-11-30",
+        "last_verified": "2026-12-24",
         "note": "",
-        "about": "بطولة لرفع القوة من WPC وAWPC في منتجع بيراميدز بارك بالجيزة. معلوماتنا عنها محدودة، ومحتاجة مراجعة مع المنظم.",
+        "about": "كأس العالم لرفع القوة من WPC وAWPC، وبيتقام في الجيزة من 30 يناير لـ3 فبراير 2027 حسب تقويم بطولات WPC الرسمي، ومدير البطولة حمادي إبراهيم. WPC اتأسس سنة 1986 وبيضم 46 دولة، وAWPC هو القسم الهاوي اللي بيتعمل فيه اختبار للمنشطات، والبطولة بتجمع الاتنين على نفس المنصة. المنافسات في الرفعات الثلاثة: القرفصاء والبنش برس والرفعة الميتة.",
         "image": "",
         "video": "",
         "dates_en": "30 January – 3 February 2027",
@@ -2428,7 +2564,27 @@
         "tags_en": [
           "Championship"
         ],
-        "about_en": "A powerlifting championship by WPC and AWPC at Pyramids Park Resort in Giza. Our information is limited and needs review with the organizer."
+        "about_en": "The WPC and AWPC World Cup powerlifting championship runs in Giza from 30 January to 3 February 2027 according to the official WPC meet calendar, with Hamdy Ebrahim as meet director. The WPC was founded in 1986 and covers 46 countries; the AWPC is its amateur, drug-tested division, and the championship puts both on the same platform. Competition covers the three lifts: squat, bench press and deadlift.",
+        "extra_facts": [
+          [
+            "الدول الأعضاء",
+            "46"
+          ],
+          [
+            "الرفعات",
+            "3"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Member countries",
+            "46"
+          ],
+          [
+            "Lifts",
+            "3"
+          ]
+        ]
       },
       {
         "slug": "world-junior-artistic-gymnastics",
@@ -2475,7 +2631,7 @@
         "source_url": "https://www.uipmworld.org/event/uipm-2027-pentathlon-world-cup",
         "last_verified": "2026-12-24",
         "note": "",
-        "about": "كأس العالم للخماسي الحديث في القاهرة، ضمن بطولات الاتحاد الدولي UIPM. الموقع بيعرض يوم واحد بس حاليًا.",
+        "about": "كأس العالم للخماسي الحديث في القاهرة، من بطولات الاتحاد الدولي UIPM. صفحة الفعالية على موقع الاتحاد بتحط 17 مارس 2027 كيوم واحد، لكن صفحة الدعوات الرسمية بتحدد البطولة من 17 لـ21 مارس 2027، فالمعتمد عندنا المدى الكامل. والاتحاد بيعرض كمان على نفس الصفحة بطولة العالم لأوبستاكل ليزر رن في القاهرة من 14 لـ16 مارس 2027.",
         "image": "",
         "video": "",
         "dates_en": "17 – 21 March 2027",
@@ -2488,7 +2644,7 @@
         "tags_en": [
           "Championship"
         ],
-        "about_en": "A modern pentathlon World Cup in Cairo, part of the UIPM calendar. The website currently shows only one day.",
+        "about_en": "The UIPM Pentathlon World Cup in Cairo, part of the international federation’s season. The event page on the UIPM site lists a single day, 17 March 2027, while the official invitations page sets the competition from 17 to 21 March 2027, so the full range is what we publish. The same invitations page lists the Obstacle Laser Run World Championships in Cairo from 14 to 16 March 2027.",
         "org_url": "https://www.uipmworld.org/",
         "sources": [
           {
@@ -6234,9 +6390,9 @@
         "org": "نايل تريد فيرز (Nile Trade Fairs)",
         "source_label": "الموقع الرسمي للمعرض",
         "source_url": "https://www.papermideast.com/",
-        "last_verified": "2026-12-06",
+        "last_verified": "2026-12-24",
         "note": "",
-        "about": "المعرض الدولي للورق والطباعة والتغليف. وبيستهدف: مصنّعو الورق والتغليف والطباعة والموردون والمشترون.",
+        "about": "المعرض الدولي للورق والطباعة والتغليف، بينظمه نايل تريد فيرز، من 11 لـ13 سبتمبر 2027 في قاعات 1 و2 و3 بمركز مصر للمعارض الدولية (EIEC) بالقاهرة الجديدة. المنظم بيوصفه إنه قلب صناعة الورق في أفريقيا، ومنصة أعمال لتوسيع الحضور في أفريقيا والشرق الأوسط وشمال أفريقيا. وبيستهدف: مصنّعو الورق والتغليف والطباعة، وموردو الماكينات والخامات، والمشترون من المصانع والموزعين.",
         "image": "",
         "video": "",
         "dates_en": "11 – 13 September 2027",
@@ -6249,7 +6405,7 @@
         "tags_en": [
           "Trade Exhibition"
         ],
-        "about_en": "International paper, printing and packaging exhibition. Intended for: Paper, packaging and printing manufacturers, suppliers and buyers.",
+        "about_en": "The international paper, printing and packaging exhibition, organised by Nile Trade Fairs, runs from 11 to 13 September 2027 in Halls 1, 2 and 3 of the Egypt International Exhibition Center (EIEC) in New Cairo. The organiser describes it as the heart of Africa’s paper industry and a business platform for growing reach across Africa and the MENA region. Intended for: paper, packaging and printing manufacturers, machinery and materials suppliers, and buyers from factories and distributors.",
         "org_url": "https://www.nilefairs.com/"
       },
       {
@@ -8288,10 +8444,10 @@
         "venue": "دهب، جنوب سيناء",
         "org": "CMAS (الاتحاد الدولي للأنشطة تحت المائية)",
         "source_label": "تقويم CMAS للغوص الحر",
-        "source_url": "https://www.cmas.org/freediving/calendar.html",
-        "last_verified": "2026-12-13",
+        "source_url": "https://www.cmas.org/freediving-events/2026-red-sea-open-cup-national-open-championship.html",
+        "last_verified": "2026-12-24",
         "note": "",
-        "about": "بطولة وطنية مفتوحة في الغوص الحر على البحر الأحمر في دهب، مسجلة على تقويم CMAS. انعقدت 26–30 أكتوبر 2026.",
+        "about": "بطولة وطنية مفتوحة في الغوص الحر، مسجلة على تقويم CMAS كمنافسة عمق فئة D، واتعملت في دهب من 26 لـ30 أكتوبر 2026. المشاركة كانت عن طريق بوابة CMAS وبنشرة رسمية للبطولة، ووزارة الشباب والرياضة عملت فحوصات طبية شاملة للمتسابقين قبل الانطلاق. الدورة القادمة لسه ما اتعلنش موعدها.",
         "image": "",
         "video": "",
         "dates_en": "Held on 26 – 30 October 2026 (next edition: date not yet announced)",
@@ -8304,8 +8460,35 @@
         "tags_en": [
           "Championship"
         ],
-        "about_en": "A national open freediving championship on the Red Sea in Dahab, listed on the CMAS calendar. Held on 26–30 October 2026.",
-        "org_url": "https://www.cmas.org/"
+        "about_en": "A national open freediving championship, registered on the CMAS calendar as a Category D depth competition, held in Dahab from 26 to 30 October 2026. Entry ran through the CMAS portal under the official competition bulletin, and Egypt’s Ministry of Youth and Sports ran full medical checks on competitors before the start. The next edition’s dates have not been announced.",
+        "org_url": "https://www.cmas.org/",
+        "extra_facts": [
+          [
+            "الفئة",
+            "CMAS Category D"
+          ],
+          [
+            "المكان",
+            "دهب، جنوب سيناء"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Category",
+            "CMAS Category D"
+          ],
+          [
+            "Venue",
+            "Dahab, South Sinai"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "وزارة الشباب والرياضة: فحوصات طبية للمتسابقين قبل الانطلاق",
+            "url": "https://www.montahanews.com/27477",
+            "label_en": "Ministry of Youth and Sports: medical checks before the start"
+          }
+        ]
       },
       {
         "slug": "zayed-charity-run-2026",
@@ -8531,9 +8714,9 @@
         "org": "Cairo Runners",
         "source_label": "موقع Cairo Runners",
         "source_url": "https://www.cairorunners.com/dahab-half-marathon-2026/",
-        "last_verified": "2026-12-13",
+        "last_verified": "2026-12-24",
         "note": "",
-        "about": "نصف ماراثون في دهب بمسافات 21 كم و10 كم و5 كم ترفيهي، بتنظيم Cairo Runners. الدورة الـ11 انعقدت 1 مايو 2026.",
+        "about": "نصف ماراثون في دهب بتنظيم Cairo Runners، والدورة الـ11 اتعملت يوم 1 مايو 2026. الدورة دي كانت أول مرة فيها نصف ماراثون 21 كم، ومعاه سباق 10 كم وسباق 5 كم ترفيهي، والسباقات بدأت 6 الصبح واليوم خلص 12 الضهر. المشاركون كانوا بيستلموا كيت فيه رقم بشرحة تتبع وتيشيرت وشنطة وميدالية وإفطار بدوي بعد السباق. الدورة القادمة لسه ما اتعلنش موعدها.",
         "image": "",
         "video": "",
         "dates_en": "Held on 1 May 2026 (next edition: date not yet announced)",
@@ -8546,8 +8729,36 @@
         "tags_en": [
           "Championship"
         ],
-        "about_en": "A half marathon in Dahab with 21K, 10K and 5K fun run distances, organised by Cairo Runners. The 11th edition was held on 1 May 2026.",
-        "org_url": "https://www.cairorunners.com/"
+        "about_en": "A half marathon in Dahab organised by Cairo Runners, whose 11th edition took place on 1 May 2026. That edition was the first to include a 21 km half marathon, alongside a 10 km race and a 5 km fun run; races started at 6 am and the day wrapped up at noon. Runners collected a kit with a chip-timed bib, T-shirt, bag and finisher medal, plus a Bedouin breakfast after the race. The next edition’s dates have not been announced.",
+        "org_url": "https://www.cairorunners.com/",
+        "extra_facts": [
+          [
+            "الدورة",
+            "11"
+          ],
+          [
+            "المسافات",
+            "21 كم · 10 كم · 5 كم ترفيهي"
+          ],
+          [
+            "بداية السباقات",
+            "6 صباحًا"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Edition",
+            "11th"
+          ],
+          [
+            "Distances",
+            "21 km · 10 km · 5 km fun run"
+          ],
+          [
+            "Race start",
+            "6 am"
+          ]
+        ]
       },
       {
         "slug": "grand-egyptian-museum-marathon",
