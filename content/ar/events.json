@@ -20240,6 +20240,69 @@
             "label_en": "Listing on Jewelers of America"
           }
         ]
+      },
+      {
+        "slug": "gtm-global-tourism-market-2027",
+        "name": "معرض GTM للسوق السياحي العالمي 2027",
+        "name_en": "GTM – Global Tourism Market 2027",
+        "kind": "x",
+        "group": "g-industry",
+        "type": "trade",
+        "dates": "8 – 9 يناير 2027",
+        "date_status": "confirmed",
+        "venue": "القاهرة",
+        "org": "",
+        "source_label": "الموقع الرسمي",
+        "source_url": "https://gtm.travel/en",
+        "last_verified": "2026-12-24",
+        "note": "الدخول للعاملين في السياحة والسفر بس، والتذكرة 40 دولار بعد مراجعة مهنية. المنظّم مش مذكور بالاسم على الموقع.",
+        "about": "النسخة الأولى من GTM – سوق السياحة العالمي في القاهرة، وميعادها المعلن على الموقع الرسمي 8–9 يناير 2027. المعرض بيجمع الفنادق والمنتجعات وشركات الطيران والرحلات البحرية وشركات السفر ومنظمي الرحلات والوجهات وشركات التكنولوجيا ومقدمي خدمات السياحة، بهدف بناء علاقات تجارية وفتح أسواق جديدة. الدخول مخصص لشركات السياحة والسفر: التسجيل بيتراجع مهنيًا، والتذكرة 40 دولار، واجتماعات B2B بتتحجز من تطبيق المعرض بداية من 1 ديسمبر 2026، وورش العمل من 20 ديسمبر 2026.",
+        "image": "",
+        "video": "",
+        "dates_en": "8 – 9 January 2027",
+        "venue_en": "Cairo",
+        "org_en": "",
+        "source_label_en": "Official website",
+        "tags": [
+          "معرض تجاري",
+          "سياحة وسفر"
+        ],
+        "tags_en": [
+          "Trade Exhibition",
+          "Travel and tourism"
+        ],
+        "about_en": "The first edition of GTM – Global Tourism Market in Cairo, with the dates published on the official site: 8–9 January 2027. The show brings together hotels, resorts, airlines, cruise operators, travel companies, tour operators, destinations, technology businesses and tourism service providers to build commercial relationships and open new markets. Entry is for travel and tourism businesses only: registration goes through a professional review, the ticket is US$40, B2B meetings can be booked through the GTM app from 1 December 2026, and workshops from 20 December 2026.",
+        "org_url": "https://gtm.travel",
+        "desc": "معرض GTM للسوق السياحي العالمي في القاهرة 8–9 يناير 2027، نسخته الأولى، للعاملين في السياحة والسفر.",
+        "desc_en": "GTM – Global Tourism Market in Cairo, 8–9 January 2027, first edition, for travel and tourism businesses.",
+        "extra_facts": [
+          [
+            "النسخة",
+            "الأولى"
+          ],
+          [
+            "الدخول",
+            "لشركات السياحة والسفر — بعد مراجعة مهنية"
+          ],
+          [
+            "التذكرة",
+            "40 دولار"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Edition",
+            "First"
+          ],
+          [
+            "Entry",
+            "Travel and tourism companies — after professional review"
+          ],
+          [
+            "Ticket",
+            "US$40"
+          ]
+        ]
       }
     ]
   }
