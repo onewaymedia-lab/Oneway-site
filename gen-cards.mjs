@@ -78,24 +78,33 @@ async function main() {
   };
   const slice = jobs.slice(FROM, TO);
   let n = 0;
+  let skipped = 0;
   const t0 = Date.now();
   for (const { lang, item } of slice) {
-    const title = lang === 'en' ? (item.name_en || item.name) : item.name;
-    const { own, bg: bgPath } = bgFor(lang, item);
-    const bgBytes = bg(own || bgPath);
-    const svg = cardSvg(lang, title, dataUri(bgBytes, 'image/jpeg'), dataUri(logo, 'image/png'));
-    const img = new Resvg(svg, {
-      font: { fontBuffers: fonts, loadSystemFonts: false, defaultFontFamily: 'Poppins' },
-      background: '#08080a',
-    }).render();
-    const out = jpeg.encode({ data: img.pixels, width: img.width, height: img.height }, 84);
-    const dir = path.join(OUT, lang);
-    fs.mkdirSync(dir, { recursive: true });
-    fs.writeFileSync(path.join(dir, item.slug + '.jpg'), out.data);
-    n++;
-    if (n % 25 === 0) console.log(`${n}/${slice.length} ${((Date.now() - t0) / n).toFixed(0)}ms/card`);
+    // A card with missing data is skipped, never fatal: the build must not fail over one event.
+    if (!item || !item.slug) { skipped++; console.warn('skip card', lang, item && item.slug, 'no slug'); continue; }
+    try {
+      const title = lang === 'en' ? (item.name_en || item.name) : item.name;
+      const { own, bg: bgPath } = bgFor(lang, item);
+      const bgBytes = bg(own || bgPath);
+      const svg = cardSvg(lang, title, dataUri(bgBytes, 'image/jpeg'), dataUri(logo, 'image/png'));
+      const img = new Resvg(svg, {
+        font: { fontBuffers: fonts, loadSystemFonts: false, defaultFontFamily: 'Poppins' },
+        background: '#08080a',
+      }).render();
+      const out = jpeg.encode({ data: img.pixels, width: img.width, height: img.height }, 84);
+      const dir = path.join(OUT, lang);
+      fs.mkdirSync(dir, { recursive: true });
+      fs.writeFileSync(path.join(dir, item.slug + '.jpg'), out.data);
+      n++;
+      if (n % 25 === 0) console.log(`${n}/${slice.length} ${((Date.now() - t0) / n).toFixed(0)}ms/card`);
+    } catch (e) {
+      skipped++;
+      console.warn('skip card', lang, item && item.slug, e.message);
+      continue;
+    }
   }
-  console.log(`done ${n} cards in ${((Date.now() - t0) / 1000).toFixed(1)}s`);
+  console.log(`cards: ${n} written, ${skipped} skipped in ${((Date.now() - t0) / 1000).toFixed(1)}s`);
 }
 
 main();

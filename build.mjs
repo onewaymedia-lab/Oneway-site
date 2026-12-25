@@ -4,6 +4,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
+import { execFileSync } from 'node:child_process';
 
 let SITE = 'https://oneway-site.onewaymediaegypt.workers.dev'; // replaced below by the dashboard setting (settings.siteUrl) when it is filled
 const LANGS = ['ar', 'en'];
@@ -1379,3 +1380,6 @@ const entry = (e) => {
 };
 fs.writeFileSync('dist/sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">${sitemapEntries.map(entry).join('')}</urlset>\n`);
 console.log(`built dist/ (ar at /, en at /en/). urls in sitemap: ${sitemapEntries.length}. placeholders still in content: ${placeholderCount}`);
+// Share cards (og:image) are generated into dist/share/<lang>/<slug>.jpg so the same path works
+// on Pages without a Worker reading KV. A card that cannot be drawn is skipped, never fatal.
+execFileSync(process.execPath, ['gen-cards.mjs', '--out', path.join('dist', 'share')], { stdio: 'inherit' });
