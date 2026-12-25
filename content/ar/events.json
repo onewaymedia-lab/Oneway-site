@@ -21163,6 +21163,234 @@
             "label_en": "Cairo ICT (parent event)"
           }
         ]
+      },
+      {
+        "slug": "glass-aluminium-2027",
+        "name": "معرض الزجاج والألومنيوم الشرق الأوسط 2027 (Glass & Aluminium)",
+        "name_en": "Glass & Aluminium Middle East 2027",
+        "kind": "x",
+        "group": "g-build",
+        "type": "trade",
+        "dates": "6 – 8 مايو 2027",
+        "dates_en": "6 – 8 May 2027",
+        "date_status": "confirmed",
+        "venue": "مركز مصر للمعارض الدولية (EIEC)، القاهرة الجديدة",
+        "venue_en": "Egypt International Exhibition Center (EIEC), New Cairo",
+        "org": "AGEX – الشركة العربية الألمانية للمعارض والنشر",
+        "org_en": "AGEX – Arabian German Exhibitions & Publishing",
+        "org_url": "https://www.agexme.com/",
+        "source_label": "الموقع الرسمي للمعرض (المنظّم AGEX)",
+        "source_label_en": "Official exhibition website (organiser AGEX)",
+        "source_url": "https://www.windoorex.com/",
+        "last_verified": "2026-12-25",
+        "note": "",
+        "about": "معرض الزجاج والألومنيوم الشرق الأوسط معرض متخصص في الزجاج والقطاعات والألومنيوم والواجهات، وبيتقام من 6 لـ8 مايو 2027 في مركز مصر للمعارض الدولية بالقاهرة الجديدة، في نفس الموعد ونفس المكان مع معرض ويندوركس مصر 2027 وبنفس المنظّم AGEX. الجمهور المستهدف مقاولين ومطورين ومهندسين معماريين ومستشارين وملاك مشروعات، والزائر بيلاقي معدات تصنيع الزجاج وماكينات الألومنيوم وأنظمة الواجهات والأبواب والشبابيك في مكان واحد. الدورة اللي فاتت من ويندوركس (2026) شارك فيها أكثر من 300 شركة وأكثر من 17,500 زائر و4 أجنحة دولية حسب الموقع الرسمي، والدورة الجديدة 2027 بتقام في مايو على نفس الأرض.",
+        "about_en": "Glass & Aluminium Middle East is a specialised show for glass, profiles, aluminium and facades, held from 6 to 8 May 2027 at the Egypt International Exhibition Center in New Cairo, on the same dates and at the same venue as Windoorex Egypt 2027 and by the same organiser, AGEX. The audience is contractors, developers, architects, consultants and project owners, and visitors find glass-making machinery, aluminium processing equipment, facade systems, doors and windows in one place. The previous Windoorex edition (2026) drew more than 300 companies, over 17,500 visitors and 4 country pavilions according to the official website, and the 2027 edition runs in May on the same grounds.",
+        "image": "",
+        "video": "",
+        "tags": [
+          "معرض تجاري",
+          "زجاج وألومنيوم"
+        ],
+        "tags_en": [
+          "Trade exhibition",
+          "Glass and aluminium"
+        ],
+        "extra_facts": [
+          [
+            "الأيام",
+            "6 – 8 مايو 2027"
+          ],
+          [
+            "المكان",
+            "مركز مصر للمعارض الدولية (EIEC)، القاهرة الجديدة"
+          ],
+          [
+            "مع",
+            "ويندوركس مصر 2027 – نفس الموعد ونفس المنظّم"
+          ],
+          [
+            "الجمهور",
+            "مقاولين ومطورين ومهندسين ومستشارين"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Days",
+            "6 – 8 May 2027"
+          ],
+          [
+            "Venue",
+            "Egypt International Exhibition Center (EIEC), New Cairo"
+          ],
+          [
+            "Alongside",
+            "Windoorex Egypt 2027, same dates and organiser"
+          ],
+          [
+            "Audience",
+            "Contractors, developers, architects, consultants"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "قاعدة بيانات المعارض AUMA (ويندوركس + الزجاج والألومنيوم)",
+            "url": "https://www.auma.de/en/exhibit/find-your-exhibitions/exhibition-dates?tfd=cairo_windoorex-glass-aluminium-middle-east_216573",
+            "label_en": "AUMA trade fair database (Windoorex + Glass & Aluminium)"
+          }
+        ]
+      },
+      {
+        "slug": "paper-me-2027",
+        "name": "معرض الشرق الأوسط للورق والكرتون والتغليف (PAPER-ME) 2027",
+        "name_en": "PAPER-ME Egypt 2027 (Paper, Board, Tissue and Packaging)",
+        "kind": "x",
+        "group": "g-industry",
+        "type": "trade",
+        "dates": "11 – 13 سبتمبر 2027",
+        "dates_en": "11 – 13 September 2027",
+        "date_status": "confirmed",
+        "venue": "مركز مصر للمعارض الدولية (EIEC)، القاعات 1 و2 و3، القاهرة الجديدة",
+        "venue_en": "Egypt International Exhibition Center (EIEC), Halls 1, 2 and 3, New Cairo",
+        "org": "نايل تريد فيرز (Nile Trade Fairs)",
+        "org_en": "Nile Trade Fairs",
+        "org_url": "https://www.nilefairs.com/",
+        "source_label": "الموقع الرسمي للمعرض",
+        "source_label_en": "Official exhibition website",
+        "source_url": "https://www.papermideast.com/",
+        "last_verified": "2026-12-25",
+        "note": "",
+        "about": "معرض الشرق الأوسط للورق والكرتون والمناديل والتغليف، وبيتقام من 11 لـ13 سبتمبر 2027 في القاعات 1 و2 و3 بمركز مصر للمعارض الدولية بالقاهرة الجديدة، وبتنظمه نايل تريد فيرز. المعرض بيغطي ورق الطباعة والكتابة والكرتون المموج والمناديل الصحية ومواد التغليف وماكينات التحويل، وبيستهدف مصنّعي الورق والمحوّلين والمطابع وشركات التغليف والمستوردين في مصر وأفريقيا والشرق الأوسط. وبيتقام في نفس الموعد ونفس المكان مع تيشو الشرق الأوسط 2027 وبرنت تو باك، فالزائر بيقدر يغطي سلسلة الورق والتغليف كلها في زيارة واحدة.",
+        "about_en": "PAPER-ME Egypt covers paper, board, tissue and packaging, and runs from 11 to 13 September 2027 in Halls 1, 2 and 3 of the Egypt International Exhibition Center in New Cairo, organised by Nile Trade Fairs. It spans printing and writing paper, corrugated board, hygiene tissue, packaging materials and converting machinery, and targets paper manufacturers, converters, printers, packaging companies and importers across Egypt, Africa and the Middle East. It runs on the same dates and at the same venue as Tissue Middle East 2027 and Print 2 Pack, so a visitor can cover the whole paper and packaging chain in one trip.",
+        "image": "",
+        "video": "",
+        "tags": [
+          "معرض تجاري",
+          "ورق وتغليف"
+        ],
+        "tags_en": [
+          "Trade exhibition",
+          "Paper and packaging"
+        ],
+        "extra_facts": [
+          [
+            "الأيام",
+            "11 – 13 سبتمبر 2027"
+          ],
+          [
+            "القاعات",
+            "1 و2 و3"
+          ],
+          [
+            "مع",
+            "تيشو الشرق الأوسط 2027 + برنت تو باك"
+          ],
+          [
+            "المنظّم",
+            "نايل تريد فيرز"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Days",
+            "11 – 13 September 2027"
+          ],
+          [
+            "Halls",
+            "1, 2 and 3"
+          ],
+          [
+            "Alongside",
+            "Tissue Middle East 2027 + Print 2 Pack"
+          ],
+          [
+            "Organiser",
+            "Nile Trade Fairs"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "تيشو الشرق الأوسط (نفس المنظّم والمجموعة)",
+            "url": "https://www.tissueme.com/",
+            "label_en": "Tissue Middle East (same organiser and group)"
+          }
+        ]
+      },
+      {
+        "slug": "plastex-2028",
+        "name": "معرض بلاستكس مصر 2028 (PLASTEX) للبلاستيك والمطاط",
+        "name_en": "PLASTEX Egypt 2028 (Plastics and Rubber)",
+        "kind": "x",
+        "group": "g-industry",
+        "type": "trade",
+        "dates": "9 – 12 يناير 2028",
+        "dates_en": "9 – 12 January 2028",
+        "date_status": "confirmed",
+        "venue": "مركز مصر للمعارض الدولية (EIEC)، القاهرة",
+        "venue_en": "Egypt International Exhibition Center (EIEC), Cairo",
+        "org": "ACG-ITF",
+        "org_en": "ACG-ITF",
+        "org_url": "https://www.acg-itf.com/",
+        "source_label": "الموقع الرسمي للمعرض",
+        "source_label_en": "Official exhibition website",
+        "source_url": "https://www.plastexegypt.com/",
+        "last_verified": "2026-12-25",
+        "note": "",
+        "about": "بلاستكس هو المعرض الدولي لماكينات ومعدات البلاستيك والمطاط والمواد الخام والإضافات في الشرق الأوسط وأفريقيا، ودورة 2028 بتقام من 9 لـ12 يناير 2028 في مركز مصر للمعارض الدولية بالقاهرة. الموقع الرسمي بيذكر أرقام النسخة الكاملة من المعرض: أكثر من 35,000 زائر و700 شركة عارضة وأكثر من 100 دولة و10 أجنحة دولية، وبيضم مؤتمرات متخصصة جنب المعرض عن الأداء والاقتصاد الدائري وتقنيات التصنيع. ساعات الزيارة من 11 صباحًا لـ8 مساءً، واليوم الأخير لـ6 مساءً. الدورة السابقة انعقدت في موعدها من 9 لـ12 يناير 2026 في نفس المكان — تفاصيلها على صفحة بلاستكس مصر 2026.",
+        "about_en": "PLASTEX is the international exhibition for plastics and rubber machinery, equipment, raw materials and additives in the Middle East and Africa, and the 2028 edition runs from 9 to 12 January 2028 at the Egypt International Exhibition Center in Cairo. The official website lists the show's headline figures: more than 35,000 attendees, 700+ exhibiting companies, over 100 participating countries and 10 country pavilions, with specialist conferences alongside the exhibition on performance, circularity and manufacturing technology. Show hours run 11:00 to 20:00, with the final day closing at 18:00. The previous edition was held as scheduled from 9 to 12 January 2026 at the same venue, with its details on the PLASTEX Egypt 2026 page.",
+        "image": "",
+        "video": "",
+        "tags": [
+          "معرض تجاري",
+          "بلاستيك ومطاط"
+        ],
+        "tags_en": [
+          "Trade exhibition",
+          "Plastics and rubber"
+        ],
+        "extra_facts": [
+          [
+            "الأيام",
+            "9 – 12 يناير 2028"
+          ],
+          [
+            "ساعات الزيارة",
+            "11 صباحًا – 8 مساءً (اليوم الأخير لـ6 مساءً)"
+          ],
+          [
+            "المكان",
+            "مركز مصر للمعارض الدولية (EIEC)"
+          ],
+          [
+            "الدورة السابقة",
+            "9 – 12 يناير 2026"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Days",
+            "9 – 12 January 2028"
+          ],
+          [
+            "Show hours",
+            "11:00 – 20:00 (final day until 18:00)"
+          ],
+          [
+            "Venue",
+            "Egypt International Exhibition Center (EIEC)"
+          ],
+          [
+            "Previous edition",
+            "9 – 12 January 2026"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "صفحة حجز الجناح الرسمية (المواعيد)",
+            "url": "https://www.plastexegypt.com/forms-plastex-2028/book-a-stand/",
+            "label_en": "Official book-a-stand page (dates)"
+          }
+        ]
       }
     ]
   }
