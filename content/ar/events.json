@@ -21391,6 +21391,130 @@
             "label_en": "Official book-a-stand page (dates)"
           }
         ]
+      },
+      {
+        "slug": "il-monte-galala-adventure-festival-2026",
+        "name": "مهرجان المغامرة في إل مونتي جالالا 2026",
+        "name_en": "IL Monte Galala Adventure Festival 2026",
+        "kind": "s",
+        "group": "s-multi",
+        "type": "festival",
+        "dates": "انعقد في موعده 4 – 5 ديسمبر 2026 (الدورة القادمة: لم يُعلن موعدها بعد)",
+        "dates_en": "Was held as scheduled 4 – 5 December 2026 (next edition: not yet announced)",
+        "date_status": "tbd",
+        "venue": "إل مونتي جالالا، العين السخنة، البحر الأحمر",
+        "venue_en": "Il Monte Galala, Ein Sokhna, Red Sea",
+        "org": "Ascent Climbing Egypt وThe TriFactory",
+        "org_en": "Ascent Climbing Egypt and The TriFactory",
+        "org_url": "https://www.thetrifactory.com/",
+        "source_label": "صفحة الفعالية على موقع المنظم",
+        "source_label_en": "Event page on the organiser’s website",
+        "source_url": "https://www.thetrifactory.com/ILMonteGalalaAdventureFestival",
+        "last_verified": "2026-12-25",
+        "note": "",
+        "about": "مهرجان مغامرة على البحر الأحمر في إل مونتي جالالا بالعين السخنة، اتعمل يومين 4 و5 ديسمبر 2026، والدورة دي كانت الثالثة. المهرجان تعاون بين Ascent Climbing Egypt وThe TriFactory، ومقام في إل مونتي جالالا التابعة لـTatweer Misr. يومين كاملين من التسلق والتحديات والحركة والمزيكا والأكل، وفيه خيارات إقامة ونقل للمشاركين. التسجيل كان مقفول قبل الفعالية.",
+        "about_en": "An adventure festival on the Red Sea at Il Monte Galala in Ein Sokhna, held across two days on 4 and 5 December 2026 in its third round. It is a collaboration between Ascent Climbing Egypt and The TriFactory, staged at Il Monte Galala by Tatweer Misr, with two full days of climbing, challenges, movement, music and food, plus accommodation and transport options for participants. Registration closed before the event.",
+        "image": "",
+        "video": "",
+        "tags": [
+          "مصر",
+          "البحر الأحمر",
+          "العين السخنة"
+        ],
+        "tags_en": [
+          "Egypt",
+          "Red Sea",
+          "Ein Sokhna"
+        ],
+        "extra_facts": [
+          [
+            "الدورة",
+            "الثالثة"
+          ],
+          [
+            "الأيام",
+            "4 – 5 ديسمبر 2026"
+          ],
+          [
+            "التنظيم",
+            "Ascent Climbing Egypt وThe TriFactory"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Edition",
+            "3rd"
+          ],
+          [
+            "Days",
+            "4 – 5 December 2026"
+          ],
+          [
+            "Organisers",
+            "Ascent Climbing Egypt and The TriFactory"
+          ]
+        ]
+      },
+      {
+        "slug": "national-service-career-fair-2027",
+        "name": "معرض الخدمة الوطنية للوظائف 2027 (دبي)",
+        "name_en": "National Service Career Fair 2027",
+        "kind": "g",
+        "group": "g-gulf",
+        "type": "trade",
+        "dates": "25 – 27 مايو 2027",
+        "date_status": "confirmed",
+        "venue": "مركز دبي للمعارض (إكسبو سيتي)، القاعة S19، دبي",
+        "venue_en": "Dubai Exhibition Centre (Expo City), Hall S19, Dubai",
+        "org": "معرض الخدمة الوطنية للوظائف — تحت رعاية هيئة الاحتياط بالخدمة الوطنية",
+        "org_en": "National Service Career Fair, under the patronage of the National Service Reserve Authority",
+        "source_label": "الموقع الرسمي لمركز دبي للمعارض ومصادر ثانوية",
+        "source_label_en": "Dubai Exhibition Centre official website and secondary sources",
+        "source_url": "https://www.dubaiexhibitioncentre.com/en/whats-on/national-service-career-fair-2027",
+        "last_verified": "2026-12-25",
+        "note": "",
+        "about": "معرض وظيفي لمجندي وخريجي برنامج الخدمة الوطنية في الإمارات، من 25 لـ27 مايو 2027 في القاعة S19 بمركز دبي للمعارض في إكسبو سيتي. المعرض بيجمعهم مع جهات حكومية وشبه حكومية وشركات قطاع خاص، وبيساعدهم على الانتقال لفرص تعليم وتدريب وتوظيف، وبيتحسب ضمن أهداف التوطين في الدولة. وبيتعمل تحت رعاية هيئة الاحتياط بالخدمة الوطنية.",
+        "about_en": "A career fair for cadets and graduates of the UAE National Service Programme, held from 25 to 27 May 2027 in Hall S19 at Dubai Exhibition Centre in Expo City. It connects them with government, semi-government and private-sector organisations, supports their transition into education, training and employment, and works towards the country’s Emiratisation goals. It is held under the patronage of the National Service Reserve Authority.",
+        "image": "",
+        "video": "",
+        "tags": [
+          "الإمارات",
+          "دبي",
+          "وظائف"
+        ],
+        "tags_en": [
+          "UAE",
+          "Dubai",
+          "Careers"
+        ],
+        "extra_facts": [
+          [
+            "القاعة",
+            "S19"
+          ],
+          [
+            "القطاع",
+            "التعليم والتدريب والوظائف"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Hall",
+            "S19"
+          ],
+          [
+            "Industry",
+            "Education, training and careers"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "صفحة المعرض على لينكدإن",
+            "url": "https://linkedin.com/company/nscf",
+            "label_en": "National Service Career Fair on LinkedIn"
+          }
+        ],
+        "dates_en": "25 – 27 May 2027"
       }
     ]
   }
