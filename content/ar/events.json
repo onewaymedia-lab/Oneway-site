@@ -21515,6 +21515,83 @@
           }
         ],
         "dates_en": "25 – 27 May 2027"
+      },
+      {
+        "slug": "cairo-international-optical-fair-2027",
+        "name": "معرض القاهرة الدولي للنظارات والبصريات 2027 (CIO)",
+        "name_en": "Cairo International Optical Exhibition (CIO) 2027",
+        "kind": "x",
+        "group": "g-health",
+        "type": "trade",
+        "dates": "30 أبريل – 2 مايو 2027",
+        "date_status": "confirmed",
+        "venue": "مركز القاهرة الدولي للمؤتمرات والمعارض (CICC)، القاعة 1",
+        "venue_en": "Cairo International Convention & Exhibition Centre (CICC), Hall 1",
+        "org": "شركة دلتا إيفنت لتنظيم المعارض والمؤتمرات الدولية",
+        "org_en": "Delta Event for exhibitions and conferences",
+        "source_label": "تقويم مركز القاهرة الدولي للمؤتمرات والمعارض 2027 (الموقع الرسمي)",
+        "source_label_en": "CICC official 2027 calendar",
+        "source_url": "http://www.eeca.gov.eg/arabic/calendar-a-027.html",
+        "last_verified": "2026-12-25",
+        "note": "التواريخ والقاعة من تقويم المركز الرسمي؛ موقع المعرض نفسه لسه ما نشرش مواعيد 2027.",
+        "about": "معرض متخصص في البصريات والنظارات ومستلزماتها في مصر والشرق الأوسط، وبيتقام في مركز القاهرة الدولي للمؤتمرات والمعارض (CICC). الدورة 2027 محددة من 30 أبريل لـ2 مايو في القاعة 1 حسب تقويم المركز الرسمي، والمنظم شركة دلتا إيفنت. المعرض بدأ سنة 2018 واستقبل وقتها حوالي 5000 زائر على ثلاث أيام، والدورة التانية وصلت لحوالي 7000 زائر، وبيجمع عارضين من كل أنحاء العالم بيعرضوا العلامات التجارية والمنتجات والتقنيات الجديدة، وبيتعمل فيه حفل جوائز VP AWARD في اليوم التاني.",
+        "about_en": "An exhibition dedicated to eyewear, optics and their supplies in Egypt and the Middle East, held at the Cairo International Convention & Exhibition Centre (CICC). The 2027 edition is set for 30 April to 2 May in Hall 1 according to the venue’s official calendar, organised by Delta Event. The show launched in 2018 with around 5,000 visitors over three days, its second edition drew around 7,000, and it brings together exhibitors from around the world showing brands, products and new technologies, with the VP AWARD ceremony held on the second day.",
+        "image": "",
+        "video": "",
+        "dates_en": "30 April – 2 May 2027",
+        "tags": [
+          "مصر",
+          "القاهرة",
+          "بصريات"
+        ],
+        "tags_en": [
+          "Egypt",
+          "Cairo",
+          "Optics"
+        ],
+        "extra_facts": [
+          [
+            "الدورة الأولى",
+            "2018"
+          ],
+          [
+            "زوار 2018",
+            "حوالي 5,000 على 3 أيام"
+          ],
+          [
+            "زوار الدورة الثانية",
+            "حوالي 7,000"
+          ],
+          [
+            "القاعة",
+            "1"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "First edition",
+            "2018"
+          ],
+          [
+            "2018 visitors",
+            "About 5,000 over 3 days"
+          ],
+          [
+            "Second edition visitors",
+            "About 7,000"
+          ],
+          [
+            "Hall",
+            "1"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "الموقع الرسمي للمعرض",
+            "url": "https://cio-egypt.com/",
+            "label_en": "CIO official website"
+          }
+        ]
       }
     ]
   }
