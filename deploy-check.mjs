@@ -22,7 +22,7 @@ const SETTLE_MS = Number((process.argv.find((a) => a.startsWith('--wait=')) || '
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 const run = (cmd, args, opts = {}) =>
-  execFileSync(cmd, args, { encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'], ...opts });
+  execFileSync(cmd, args, { encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'], maxBuffer: 128 * 1024 * 1024, ...opts });
 const tryRun = (cmd, args, opts) => {
   try { return run(cmd, args, opts).trim(); } catch (e) { return null; }
 };
