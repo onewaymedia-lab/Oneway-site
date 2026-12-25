@@ -906,7 +906,9 @@ ${menuJs}
   ];
   const evPlace = (i, lang, country) => {
     const v = String((lang === 'en' ? i.venue_en : i.venue) || '').trim();
-    if (!v) return null;
+    // a page whose venue field is empty still gets a Place with the country alone, the same shape the
+    // "venue not announced" pages use, so no Event ships without an address
+    if (!v) return country ? { '@type': 'Place', name: lang === 'en' ? 'Venue not announced' : 'لم يتم تحديد المكان', address: { '@type': 'PostalAddress', addressCountry: country } } : null;
     const vN = v.replace(/[\u2013\u2014-]/g, ' ').replace(/\s+/g, ' ').trim();
     const hit = VENUE_ADDR.find((row) => row[0] && vN.includes(row[0]));
     const place = { '@type': 'Place', name: v };
