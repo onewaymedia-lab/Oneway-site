@@ -47,6 +47,8 @@ const S = {
 const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const abs = (u) => (!u ? '' : /^https?:/.test(u) ? u : SITE + (u.startsWith('/') ? u : '/' + u));
 const ext = (u) => `href="${esc(u)}" target="_blank" rel="noopener noreferrer"`;
+// External links that stay dofollow (no rel="nofollow"): partner links Mohammed approved to sit inline in a sentence.
+const FOLLOW_HOSTS = new Set(['dawphotographia.com', 'www.dawphotographia.com']);
 const SVG = (inner, fill) => `<svg class="ow-si" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"${fill ? ' fill="currentColor"' : ' fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"'}>${inner}</svg>`;
 const SOCIAL_ICONS = {
   map: SVG('<path d="M12 21s-7-6.1-7-11.2A7 7 0 0 1 19 9.8C19 14.9 12 21 12 21z"/><circle cx="12" cy="10" r="2.6"/>'),
@@ -371,6 +373,10 @@ function buildLang(lang) {
     let host = ''; try { host = new URL(m[1]).host; } catch { return tag; }
     let own = ''; try { own = new URL(SITE).host; } catch {}
     if (host === own) return tag;
+    if (FOLLOW_HOSTS.has(host)) {
+      const t2 = tag.replace(/\s(target|rel)="[^"]*"/gi, '');
+      return t2.slice(0, -1) + ' target="_blank" rel="noopener noreferrer">';
+    }
     const nf = /\srel="[^"]*nofollow/i.test(tag);
     const t = tag.replace(/\s(target|rel)="[^"]*"/gi, '');
     return t.slice(0, -1) + ` target="_blank" rel="nofollow noopener noreferrer">`;
