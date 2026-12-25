@@ -21592,6 +21592,138 @@
             "label_en": "CIO official website"
           }
         ]
+      },
+      {
+        "slug": "adipec-2027",
+        "name": "معرض ومؤتمر أديبك 2027 (ADIPEC)",
+        "name_en": "ADIPEC 2027 Exhibition & Conference",
+        "kind": "g",
+        "group": "g-gulf",
+        "type": "trade",
+        "dates": "1 – 4 نوفمبر 2027",
+        "date_status": "confirmed",
+        "venue": "مركز أبوظبي الوطني للمعارض (ADNEC)، أبوظبي",
+        "venue_en": "Abu Dhabi National Exhibition Centre (ADNEC), Abu Dhabi",
+        "org": "ADIPEC — تحت رعاية صاحب السمو الشيخ محمد بن زايد آل نهيان وبدعم وزارة الطاقة والبنية التحتية",
+        "org_en": "ADIPEC, under the patronage of H.H. Sheikh Mohamed bin Zayed Al Nahyan and supported by the Ministry of Energy and Infrastructure",
+        "source_label": "الموقع الرسمي للمعرض",
+        "source_label_en": "Official ADIPEC website",
+        "source_url": "https://www.adipec.com/",
+        "last_verified": "2026-12-25",
+        "note": "",
+        "about": "أكبر تجمع لقطاع الطاقة في المنطقة، وبيتقام في مركز أبوظبي الوطني للمعارض (ADNEC) من 1 لـ4 نوفمبر 2027، تحت رعاية صاحب السمو الشيخ محمد بن زايد آل نهيان رئيس الدولة وبدعم وزارة الطاقة والبنية التحتية. المنظم بيقول إن المعرض بيضم 2,260 عارضًا بيعرضوا حلولهم في تحول الطاقة، ومعاه 13 برنامجًا مؤتمرًا وأكتر من 380 جلسة بيتكلم فيها خبراء من قطاعات الطاقة المختلفة، والهدف ربط منتجي الطاقة ومستهلكيها وممولي المشروعات والتقنيات الجديدة في مكان واحد.",
+        "about_en": "The region’s largest energy gathering, held at the Abu Dhabi National Exhibition Centre (ADNEC) from 1 to 4 November 2027 under the patronage of H.H. Sheikh Mohamed bin Zayed Al Nahyan, President of the UAE, and supported by the Ministry of Energy and Infrastructure. The organiser reports 2,260 exhibitors showing solutions advancing the energy transition, alongside 13 conference programmes and 380+ sessions where experts from across the energy sector speak, connecting producers, consumers, financiers and new technology providers in one place.",
+        "image": "",
+        "video": "",
+        "dates_en": "1 – 4 November 2027",
+        "tags": [
+          "الإمارات",
+          "أبوظبي",
+          "طاقة"
+        ],
+        "tags_en": [
+          "UAE",
+          "Abu Dhabi",
+          "Energy"
+        ],
+        "extra_facts": [
+          [
+            "العارضون",
+            "2,260"
+          ],
+          [
+            "برامج المؤتمر",
+            "13"
+          ],
+          [
+            "الجلسات",
+            "أكتر من 380"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Exhibitors",
+            "2,260"
+          ],
+          [
+            "Conference programmes",
+            "13"
+          ],
+          [
+            "Sessions",
+            "380+"
+          ]
+        ]
+      },
+      {
+        "slug": "arablab-live-2027",
+        "name": "معرض أرابلاب لايف 2027 (ARABLAB LIVE)",
+        "name_en": "ARABLAB LIVE 2027",
+        "kind": "g",
+        "group": "g-gulf",
+        "type": "trade",
+        "dates": "12 – 14 أكتوبر 2027",
+        "date_status": "confirmed",
+        "venue": "مركز دبي التجاري العالمي، دبي",
+        "venue_en": "Dubai World Trade Centre, Dubai",
+        "org": "Terrapinn",
+        "org_en": "Terrapinn",
+        "source_label": "الموقع الرسمي للمعرض",
+        "source_label_en": "Official ARABLAB LIVE website",
+        "source_url": "https://www.arablab.com/",
+        "last_verified": "2026-12-25",
+        "note": "الصفحة الرسمية بتعارض نفسها: العنوان بيقول 11 – 13 أكتوبر 2027 والنص بيقول 12 – 14 أكتوبر 2027. كتبنا 12 – 14 (اللي في نص الصفحة واللي متكرر في الوصف)، ولسه محتاجين تأكيد نهائي من المنظم.",
+        "about": "أكبر معرض للمعامل والتحليل في الشرق الأوسط وأفريقيا، وبيتقام في مركز دبي التجاري العالمي من 12 لـ14 أكتوبر 2027. المنظم بيقول إن دي السنة الـ45 للمعرض، وإنه بيجمع أكتر من 15 ألف زائر وأكتر من 1000 عارض و350 متحدث وأكتر من 100 شركة ناشئة على مساحة فيها مسرحان للمحتوى، وبيستهدف مديري المعامل ومسؤولي الجودة في الصناعات اللي بتحتاج معدات وأدوات تحليل.",
+        "about_en": "The largest laboratory and analytical show in the Middle East and Africa, held at Dubai World Trade Centre from 12 to 14 October 2027. The organiser says the show is in its 45th year and brings together 15,000+ attendees, 1,000+ exhibitors, 350+ speakers and 100+ start-ups across two content theatres, aimed at lab managers and quality control stakeholders in industries that rely on analytical equipment.",
+        "image": "",
+        "video": "",
+        "dates_en": "12 – 14 October 2027",
+        "tags": [
+          "الإمارات",
+          "دبي",
+          "معامل"
+        ],
+        "tags_en": [
+          "UAE",
+          "Dubai",
+          "Laboratory"
+        ],
+        "extra_facts": [
+          [
+            "السنة",
+            "45"
+          ],
+          [
+            "الزوار",
+            "أكتر من 15,000"
+          ],
+          [
+            "العارضون",
+            "أكتر من 1,000"
+          ],
+          [
+            "المتحدثون",
+            "350+"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Year",
+            "45th"
+          ],
+          [
+            "Attendees",
+            "15,000+"
+          ],
+          [
+            "Exhibitors",
+            "1,000+"
+          ],
+          [
+            "Speakers",
+            "350+"
+          ]
+        ]
       }
     ]
   }
