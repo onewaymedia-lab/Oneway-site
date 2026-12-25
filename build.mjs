@@ -818,17 +818,109 @@ ${menuJs}
   };
   // country comes from the site's own section taxonomy (Egypt sections vs the Gulf section); the city is only
   // filled when the venue text already names it
+  // Venue -> PostalAddress parts. Every entry is a published, verifiable place name; street numbers and
+  // postal codes are deliberately absent because none of these venues publishes one we can cite.
+  // Order matters: a specific hall comes before the city it sits in.
+  const VENUE_ADDR = [
+    ['مركز إكسبو الشارقة', 'الشارقة', 'Sharjah', 'إمارة الشارقة', 'Sharjah', 'AE'],
+    ['Expo Centre Sharjah', 'الشارقة', 'Sharjah', 'إمارة الشارقة', 'Sharjah', 'AE'],
+    ['مركز دبي التجاري العالمي', 'دبي', 'Dubai', 'إمارة دبي', 'Dubai', 'AE'],
+    ['Dubai World Trade Centre', 'دبي', 'Dubai', 'إمارة دبي', 'Dubai', 'AE'],
+    ['مركز دبي للمعارض', 'دبي', 'Dubai', 'إمارة دبي', 'Dubai', 'AE'],
+    ['Dubai Exhibition Centre', 'دبي', 'Dubai', 'إمارة دبي', 'Dubai', 'AE'],
+    ['مركز مصر للمعارض الدولية', 'القاهرة الجديدة', 'New Cairo', 'محافظة القاهرة', 'Cairo Governorate', 'EG'],
+    ['Egypt International Exhibition Center', 'القاهرة الجديدة', 'New Cairo', 'محافظة القاهرة', 'Cairo Governorate', 'EG'],
+    ['مركز القاهرة الدولي للمؤتمرات', 'مدينة نصر', 'Nasr City', 'محافظة القاهرة', 'Cairo Governorate', 'EG'],
+    ['Cairo International Convention', 'مدينة نصر', 'Nasr City', 'محافظة القاهرة', 'Cairo Governorate', 'EG'],
+    ['القاهرة الجديدة', 'القاهرة الجديدة', 'New Cairo', 'محافظة القاهرة', 'Cairo Governorate', 'EG'],
+    ['New Cairo', 'القاهرة الجديدة', 'New Cairo', 'محافظة القاهرة', 'Cairo Governorate', 'EG'],
+    ['مدينة نصر', 'مدينة نصر', 'Nasr City', 'محافظة القاهرة', 'Cairo Governorate', 'EG'],
+    ['Nasr City', 'مدينة نصر', 'Nasr City', 'محافظة القاهرة', 'Cairo Governorate', 'EG'],
+    ['السادس من أكتوبر', 'السادس من أكتوبر', '6th of October City', 'محافظة الجيزة', 'Giza Governorate', 'EG'],
+    ['6th of October', 'السادس من أكتوبر', '6th of October City', 'محافظة الجيزة', 'Giza Governorate', 'EG'],
+    ['العاصمة الإدارية', 'العاصمة الإدارية الجديدة', 'New Administrative Capital', 'محافظة القاهرة', 'Cairo Governorate', 'EG'],
+    ['قناة السويس', 'الإسماعيلية', 'Ismailia', 'محافظة الإسماعيلية', 'Ismailia', 'EG'],
+    ['شرم الشيخ', 'شرم الشيخ', 'Sharm El Sheikh', 'محافظة جنوب سيناء', 'South Sinai', 'EG'],
+    ['Sharm El Sheikh', 'شرم الشيخ', 'Sharm El Sheikh', 'محافظة جنوب سيناء', 'South Sinai', 'EG'],
+    ['دهب', 'دهب', 'Dahab', 'محافظة جنوب سيناء', 'South Sinai', 'EG'],
+    ['Dahab', 'دهب', 'Dahab', 'محافظة جنوب سيناء', 'South Sinai', 'EG'],
+    ['سوما باي', 'سوما باي', 'Somabay', 'محافظة البحر الأحمر', 'Red Sea', 'EG'],
+    ['Somabay', 'سوما باي', 'Somabay', 'محافظة البحر الأحمر', 'Red Sea', 'EG'],
+    ['الجونة', 'الجونة', 'El Gouna', 'محافظة البحر الأحمر', 'Red Sea', 'EG'],
+    ['El Gouna', 'الجونة', 'El Gouna', 'محافظة البحر الأحمر', 'Red Sea', 'EG'],
+    ['الغردقة', 'الغردقة', 'Hurghada', 'محافظة البحر الأحمر', 'Red Sea', 'EG'],
+    ['Hurghada', 'الغردقة', 'Hurghada', 'محافظة البحر الأحمر', 'Red Sea', 'EG'],
+    ['العين السخنة', 'العين السخنة', 'Ain Sokhna', 'محافظة السويس', 'Suez', 'EG'],
+    ['Ain Sokhna', 'العين السخنة', 'Ain Sokhna', 'محافظة السويس', 'Suez', 'EG'],
+    ['العلمين', 'العلمين', 'New Alamein', 'محافظة مطروح', 'Matrouh', 'EG'],
+    ['Alamein', 'العلمين', 'New Alamein', 'محافظة مطروح', 'Matrouh', 'EG'],
+    ['الجلالة', 'الجلالة', 'Galala', 'محافظة السويس', 'Suez', 'EG'],
+    ['رأس البر', 'رأس البر', 'Ras El Bar', 'محافظة دمياط', 'Damietta', 'EG'],
+    ['دمياط', 'دمياط', 'Damietta', 'محافظة دمياط', 'Damietta', 'EG'],
+    ['Damietta', 'دمياط', 'Damietta', 'محافظة دمياط', 'Damietta', 'EG'],
+    ['الإسماعيلية', 'الإسماعيلية', 'Ismailia', 'محافظة الإسماعيلية', 'Ismailia', 'EG'],
+    ['Ismailia', 'الإسماعيلية', 'Ismailia', 'محافظة الإسماعيلية', 'Ismailia', 'EG'],
+    ['بورسعيد', 'بورسعيد', 'Port Said', 'محافظة بورسعيد', 'Port Said', 'EG'],
+    ['Port Said', 'بورسعيد', 'Port Said', 'محافظة بورسعيد', 'Port Said', 'EG'],
+    ['المنصورة', 'المنصورة', 'Mansoura', 'محافظة الدقهلية', 'Dakahlia', 'EG'],
+    ['Mansoura', 'المنصورة', 'Mansoura', 'محافظة الدقهلية', 'Dakahlia', 'EG'],
+    ['طنطا', 'طنطا', 'Tanta', 'محافظة الغربية', 'Gharbia', 'EG'],
+    ['Tanta', 'طنطا', 'Tanta', 'محافظة الغربية', 'Gharbia', 'EG'],
+    ['المنيا', 'المنيا', 'Minya', 'محافظة المنيا', 'Minya', 'EG'],
+    ['Minya', 'المنيا', 'Minya', 'محافظة المنيا', 'Minya', 'EG'],
+    ['أسيوط', 'أسيوط', 'Asyut', 'محافظة أسيوط', 'Asyut', 'EG'],
+    ['Asyut', 'أسيوط', 'Asyut', 'محافظة أسيوط', 'Asyut', 'EG'],
+    ['قنا', 'قنا', 'Qena', 'محافظة قنا', 'Qena', 'EG'],
+    ['Qena', 'قنا', 'Qena', 'محافظة قنا', 'Qena', 'EG'],
+    ['الأقصر', 'الأقصر', 'Luxor', 'محافظة الأقصر', 'Luxor', 'EG'],
+    ['Luxor', 'الأقصر', 'Luxor', 'محافظة الأقصر', 'Luxor', 'EG'],
+    ['أسوان', 'أسوان', 'Aswan', 'محافظة أسوان', 'Aswan', 'EG'],
+    ['Aswan', 'أسوان', 'Aswan', 'محافظة أسوان', 'Aswan', 'EG'],
+    ['الإسكندرية', 'الإسكندرية', 'Alexandria', 'محافظة الإسكندرية', 'Alexandria', 'EG'],
+    ['Alexandria', 'الإسكندرية', 'Alexandria', 'محافظة الإسكندرية', 'Alexandria', 'EG'],
+    ['الجيزة', 'الجيزة', 'Giza', 'محافظة الجيزة', 'Giza Governorate', 'EG'],
+    ['Giza', 'الجيزة', 'Giza', 'محافظة الجيزة', 'Giza Governorate', 'EG'],
+    ['Assiut', 'أسيوط', 'Asyut', 'محافظة أسيوط', 'Asyut', 'EG'],
+    ['Ras El Bar', 'رأس البر', 'Ras El Bar', 'محافظة دمياط', 'Damietta', 'EG'],
+    ['New Administrative Capital', 'العاصمة الإدارية الجديدة', 'New Administrative Capital', 'محافظة القاهرة', 'Cairo Governorate', 'EG'],
+    ['Ein Sokhna', 'العين السخنة', 'Ain Sokhna', 'محافظة السويس', 'Suez', 'EG'],
+    ['El Galala', 'الجلالة', 'Galala', 'محافظة السويس', 'Suez', 'EG'],
+    ['Suez Canal', 'الإسماعيلية', 'Ismailia', 'محافظة الإسماعيلية', 'Ismailia', 'EG'],
+    ['Qanater', 'القناطر الخيرية', 'Qanater El Khairiya', 'محافظة القليوبية', 'Qalyubia', 'EG'],
+    ['القاهرة', 'القاهرة', 'Cairo', 'محافظة القاهرة', 'Cairo Governorate', 'EG'],
+    ['Cairo', 'القاهرة', 'Cairo', 'محافظة القاهرة', 'Cairo Governorate', 'EG'],
+    ['تونس العاصمة', 'تونس', 'Tunis', 'ولاية تونس', 'Tunis', 'TN'],
+    ['Tunis', 'تونس', 'Tunis', 'ولاية تونس', 'Tunis', 'TN'],
+    ['الرياض', 'الرياض', 'Riyadh', 'منطقة الرياض', 'Riyadh', 'SA'],
+    ['Riyadh', 'الرياض', 'Riyadh', 'منطقة الرياض', 'Riyadh', 'SA'],
+    ['جدة', 'جدة', 'Jeddah', 'منطقة مكة المكرمة', 'Makkah', 'SA'],
+    ['Jeddah', 'جدة', 'Jeddah', 'منطقة مكة المكرمة', 'Makkah', 'SA'],
+    ['أبوظبي', 'أبوظبي', 'Abu Dhabi', 'إمارة أبوظبي', 'Abu Dhabi', 'AE'],
+    ['Abu Dhabi', 'أبوظبي', 'Abu Dhabi', 'إمارة أبوظبي', 'Abu Dhabi', 'AE'],
+    ['دبي', 'دبي', 'Dubai', 'إمارة دبي', 'Dubai', 'AE'],
+    ['Dubai', 'دبي', 'Dubai', 'إمارة دبي', 'Dubai', 'AE'],
+    ['الشارقة', 'الشارقة', 'Sharjah', 'إمارة الشارقة', 'Sharjah', 'AE'],
+    ['Sharjah', 'الشارقة', 'Sharjah', 'إمارة الشارقة', 'Sharjah', 'AE'],
+    ['الدوحة', 'الدوحة', 'Doha', 'بلدية الدوحة', 'Doha', 'QA'],
+    ['Doha', 'الدوحة', 'Doha', 'بلدية الدوحة', 'Doha', 'QA'],
+  ];
   const evPlace = (i, lang, country) => {
     const v = String((lang === 'en' ? i.venue_en : i.venue) || '').trim();
     if (!v) return null;
-    const cities = lang === 'en' ? [['Sharm El Sheikh', 'EG'], ['New Alamein', 'EG'], ['Alamein', 'EG'], ['El Gouna', 'EG'], ['Hurghada', 'EG'], ['Aswan', 'EG'], ['Alexandria', 'EG'], ['Giza', 'EG'], ['Cairo', 'EG'], ['Dubai', 'AE'], ['Abu Dhabi', 'AE'], ['Riyadh', 'SA'], ['Jeddah', 'SA'], ['Doha', 'QA']] : [['شرم الشيخ', 'EG'], ['العلمين', 'EG'], ['الجونة', 'EG'], ['الغردقة', 'EG'], ['أسوان', 'EG'], ['الإسكندرية', 'EG'], ['الجيزة', 'EG'], ['القاهرة', 'EG'], ['دبي', 'AE'], ['أبوظبي', 'AE'], ['الرياض', 'SA'], ['جدة', 'SA'], ['الدوحة', 'QA']];
-    const hit = cities.find(([c]) => v.includes(c));
+    const vN = v.replace(/[\u2013\u2014-]/g, ' ').replace(/\s+/g, ' ').trim();
+    const hit = VENUE_ADDR.find((row) => row[0] && vN.includes(row[0]));
     const place = { '@type': 'Place', name: v };
     // real coordinates when the content carries them ("lat,lng"); never guessed from the city name
     const gc = String(i.geo || '').split(',').map((x) => parseFloat(String(x).trim()));
     if (gc.length === 2 && isFinite(gc[0]) && isFinite(gc[1]) && Math.abs(gc[0]) <= 90 && Math.abs(gc[1]) <= 180) place.geo = { '@type': 'GeoCoordinates', latitude: gc[0], longitude: gc[1] };
-    const cc = hit ? hit[1] : country;
-    if (cc) { place.address = { '@type': 'PostalAddress', addressCountry: cc }; if (hit) place.address.addressLocality = hit[0]; }
+    const cc = hit ? hit[5] : country;
+    if (cc) {
+      place.address = { '@type': 'PostalAddress', addressCountry: cc };
+      if (hit) {
+        place.address.addressLocality = lang === 'en' ? hit[2] : hit[1];
+        place.address.addressRegion = lang === 'en' ? hit[4] : hit[3];
+      }
+    }
     return place;
   };
   const evLd = (i, p, lang, about, heroSrc, country) => {
