@@ -21976,6 +21976,132 @@
             "206,000 visitors, 1,565 exhibitors from 65 countries"
           ]
         ]
+      },
+      {
+        "slug": "web-summit-qatar-2027",
+        "name": "قمة الويب قطر 2027 (Web Summit Qatar)",
+        "name_en": "Web Summit Qatar 2027",
+        "kind": "g",
+        "group": "g-gulf",
+        "type": "conf",
+        "dates": "31 يناير – 3 فبراير 2027",
+        "date_status": "confirmed",
+        "dates_en": "31 January – 3 February 2027",
+        "venue": "مركز الدوحة للمعارض والمؤتمرات (DECC)، الدوحة، قطر",
+        "venue_en": "Doha Exhibition and Convention Center (DECC), Doha, Qatar",
+        "org": "ويب سوميت (Web Summit)",
+        "org_en": "Web Summit",
+        "org_url": "https://websummit.com/",
+        "source_label": "الموقع الرسمي للقمة",
+        "source_label_en": "Official Web Summit Qatar website",
+        "source_url": "https://qatar.websummit.com/",
+        "last_verified": "2026-12-26",
+        "note": "",
+        "about": "قمة تقنية في الدوحة، من 31 يناير لـ3 فبراير 2027 في مركز الدوحة للمعارض والمؤتمرات (DECC). بتنظمها Web Summit ضمن شبكتها الدولية اللي بتشمل لشبونة وريو دي جانيرو وفانكوفر وRISE في هونج كونج، وبتستقبل أكتر من 30 ألف مشارك. القمة بتربط جيل جديد من المؤسسين والمستثمرين والصحفيين في الشرق الأوسط بشركاء عالميين، ومن رعاة نسخها السابقة مايكروسوفت وأمازون وميتا. وبتغطي موضوعات التقنية والذكاء الاصطناعي والشركات الناشئة والاستثمار.",
+        "about_en": "A technology summit in Doha, held from 31 January to 3 February 2027 at the Doha Exhibition and Convention Center (DECC). It is organised by Web Summit as part of its international network that includes Lisbon, Rio de Janeiro, Vancouver and RISE in Hong Kong, and draws more than 30,000 participants. The summit connects a new generation of founders in the Middle East with investors, journalists and global partners; past editions counted Microsoft, Amazon and Meta among their partners. Its programme covers technology, artificial intelligence, startups and investment.",
+        "image": "",
+        "video": "",
+        "tags": [
+          "قطر",
+          "الدوحة",
+          "تقنية"
+        ],
+        "tags_en": [
+          "Qatar",
+          "Doha",
+          "Technology"
+        ],
+        "extra_facts": [
+          [
+            "الحضور",
+            "أكتر من 30 ألف مشارك"
+          ],
+          [
+            "شبكة Web Summit",
+            "لشبونة وريو دي جانيرو وفانكوفر وRISE هونج كونج"
+          ],
+          [
+            "الشركاء السابقون",
+            "مايكروسوفت وأمازون وميتا"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Attendance",
+            "30,000+ participants"
+          ],
+          [
+            "Web Summit network",
+            "Lisbon, Rio de Janeiro, Vancouver and RISE Hong Kong"
+          ],
+          [
+            "Past partners",
+            "Microsoft, Amazon and Meta"
+          ]
+        ]
+      },
+      {
+        "slug": "project-qatar-2027",
+        "name": "بروجكت قطر 2027 (Project Qatar) – معرض البناء ومواد البناء",
+        "name_en": "Project Qatar 2027",
+        "kind": "g",
+        "group": "g-gulf",
+        "type": "trade",
+        "dates": "10 – 12 مايو 2027",
+        "date_status": "confirmed",
+        "dates_en": "10 – 12 May 2027",
+        "venue": "مركز الدوحة للمعارض والمؤتمرات (DECC)، الدوحة، قطر",
+        "venue_en": "Doha Exhibition and Convention Center (DECC), Doha, Qatar",
+        "org": "مجموعة IFP (IFP Group)",
+        "org_en": "IFP Group",
+        "org_url": "https://www.ifpgroup.com/",
+        "source_label": "الموقع الرسمي للمعرض",
+        "source_label_en": "Official Project Qatar website",
+        "source_url": "https://www.projectqatar.com/",
+        "last_verified": "2026-12-26",
+        "note": "",
+        "about": "معرض البناء ومواد البناء في قطر، وبتتقام دورته الـ23 من 10 لـ12 مايو 2027 في مركز الدوحة للمعارض والمؤتمرات (DECC)، تحت رعاية رئيس الوزراء ووزير الخارجية القطري الشيخ محمد بن عبد الرحمن بن جاسم آل ثاني. المعرض بيجمع العارضين والمهندسين والمقاولين والموردين في قطاعات البناء ومواد البناء والتقنيات المرتبطة، وبيعرض منتجات وحلول مستدامة بتخدم خطط التطوير العمراني والصناعي والبنية التحتية في قطر وضمن رؤية قطر الوطنية 2030. وبيتنظم بواسطة مجموعة IFP بدعم جهات حكومية منها وزارة التجارة والصناعة ووزارة المواصلات وهيئة الأشغال العامة.",
+        "about_en": "Qatar’s construction and building materials exhibition, whose 23rd edition runs from 10 to 12 May 2027 at the Doha Exhibition and Convention Center (DECC), under the patronage of Qatar’s Prime Minister and Minister of Foreign Affairs, H.E. Sheikh Mohammed bin Abdulrahman bin Jassim Al Thani. It brings together exhibitors, engineers, contractors and suppliers across construction, building materials and related technology, showing products and sustainable solutions that serve Qatar’s urban, industrial and infrastructure development and Qatar National Vision 2030. It is organised by IFP Group with support from government bodies including the Ministry of Commerce and Industry, the Ministry of Transport and Ashghal.",
+        "image": "",
+        "video": "",
+        "tags": [
+          "قطر",
+          "الدوحة",
+          "بناء"
+        ],
+        "tags_en": [
+          "Qatar",
+          "Doha",
+          "Construction"
+        ],
+        "extra_facts": [
+          [
+            "الدورة",
+            "الثالثة والعشرون"
+          ],
+          [
+            "الرعاية",
+            "رئيس الوزراء ووزير الخارجية القطري"
+          ],
+          [
+            "القطاعات",
+            "البناء ومواد البناء والتقنيات المرتبطة"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Edition",
+            "23rd"
+          ],
+          [
+            "Patronage",
+            "Qatar’s Prime Minister and Minister of Foreign Affairs"
+          ],
+          [
+            "Sectors",
+            "Construction, building materials and related technology"
+          ]
+        ]
       }
     ]
   }
