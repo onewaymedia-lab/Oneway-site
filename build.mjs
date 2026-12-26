@@ -4,6 +4,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
+import { execFileSync } from 'node:child_process';
 
 let SITE = 'https://oneway-site.onewaymediaegypt.workers.dev'; // replaced below by the dashboard setting (settings.siteUrl) when it is filled
 const LANGS = ['ar', 'en'];
@@ -1479,3 +1480,20 @@ const entry = (e) => {
 };
 fs.writeFileSync('dist/sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">${sitemapEntries.map(entry).join('')}</urlset>\n`);
 console.log(`built dist/ (ar at /, en at /en/). urls in sitemap: ${sitemapEntries.length}. placeholders still in content: ${placeholderCount}`);
+// Share cards (og:image -> /share/<lang>/<slug>.jpg). The live domain is served by the Cloudflare Pages
+// project, so these are shipped as static files in the deployment instead of coming from the Worker's KV.
+// The card set lives outside dist so a rebuild does not have to re-render 770 images; when the folder is
+// missing (a fresh clone), gen-cards.mjs renders it once.
+{
+  const cardsDir = process.env.CARDS_DIR || '/home/sandbox/oneway-share-cards';
+  const distCards = path.join('dist', 'share');
+  const count = (d) => (fs.existsSync(d) ? fs.readdirSync(d, { withFileTypes: true }).reduce((n, x) => n + (x.isDirectory() ? count(path.join(d, x.name)) : x.name.endsWith('.jpg') ? 1 : 0), 0) : 0);
+  if (count(cardsDir) === 0) {
+    fs.mkdirSync(cardsDir, { recursive: true });
+    console.log('share cards: none on disk, rendering them with gen-cards.mjs (this takes a few minutes)');
+    try { execFileSync('node', ['gen-cards.mjs', '--out', cardsDir], { stdio: 'inherit' }); } catch (e) { console.log('share cards: gen-cards failed —', String(e).slice(0, 160)); }
+  }
+  fs.rmSync(distCards, { recursive: true, force: true });
+  if (fs.existsSync(cardsDir)) fs.cpSync(cardsDir, distCards, { recursive: true });
+  console.log(`share cards in dist/share: ${count(distCards)}`);
+}
