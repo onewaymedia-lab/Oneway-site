@@ -1057,29 +1057,36 @@
         "kind": "x",
         "group": "g-build",
         "type": "trade",
-        "dates": "لم يتم تحديد الميعاد حتى الآن (آخر نسخة: 12 – 15 نوفمبر 2026)",
-        "date_status": "tbd",
-        "venue": "مركز القاهرة الدولي للمؤتمرات (CICC)، القاهرة",
+        "dates": "11 – 14 نوفمبر 2027",
+        "date_status": "confirmed",
+        "venue": "مركز القاهرة الدولي للمؤتمرات والمعارض (CICC)، القاعات 1–4، مدينة نصر، القاهرة",
         "org": "فيجن فيرز (Vision Fairs)",
-        "source_label": "الموقع الرسمي للمنظم",
-        "source_url": "https://visionfairs.com/stone-africa/",
-        "last_verified": "2026-12-10",
-        "note": "الموقع الرسمي للمنظم بيحدد النسخة الأولى في 12 – 15 نوفمبر 2026 بمركز القاهرة الدولي للمؤتمرات؛ مواعيد دورة 2027 لسه ما اتعلنتش",
-        "about": "معرض الرخام والجرانيت والحجر الطبيعي في شمال أفريقيا، بتنظمه فيجن فيرز. النسخة الأولى انعقدت في مركز القاهرة الدولي للمؤتمرات من 12 لـ 15 نوفمبر 2026، والمنظم بيستهدف يوسّع المساحة لـ 18 ألف متر مربع في دورة 2027 اللي مواعيدها لسه ما اتعلنتش.",
+        "source_label": "أجندة هيئة المعارض والمؤتمرات المصرية الرسمية",
+        "source_url": "http://www.eeca.gov.eg/arabic/calendar-a-027.html",
+        "last_verified": "2026-12-26",
+        "note": "مواعيد دورة 2027 (11 – 14 نوفمبر، القاعات 1–4) من أجندة هيئة المعارض والمؤتمرات الرسمية؛ موقع المنظم لسه بيعرض مواعيد النسخة الأولى 2026 من غير تحديث لدورة 2027.",
+        "about": "معرض الرخام والجرانيت والحجر الطبيعي في شمال أفريقيا، بتنظمه فيجن فيرز. النسخة الأولى انعقدت في مركز القاهرة الدولي للمؤتمرات من 12 لـ 15 نوفمبر 2026، ودورة 2027 بتتقام من 11 لـ 14 نوفمبر في القاعات 1–4 بنفس المركز حسب أجندة هيئة المعارض والمؤتمرات المصرية، والمنظم بيستهدف يوسّع المساحة لـ 18 ألف متر مربع.",
         "image": "",
         "video": "",
-        "dates_en": "Dates not announced yet (last edition: 12 – 15 November 2026)",
-        "venue_en": "Cairo International Convention Center (CICC), Cairo",
+        "dates_en": "11 – 14 November 2027",
+        "venue_en": "Cairo International Convention Center (CICC), Halls 1–4, Nasr City, Cairo",
         "org_en": "Vision Fairs",
-        "source_label_en": "Official organizer website",
+        "source_label_en": "Official EECA exhibitions calendar",
         "tags": [
           "معرض تجاري"
         ],
         "tags_en": [
           "Trade Exhibition"
         ],
-        "about_en": "An exhibition for marble, granite and natural stone in North Africa, organized by Vision Fairs. The first edition ran at the Cairo International Convention Center from 12 to 15 November 2026, and the organizer is targeting 18,000 square metres for the 2027 edition, whose dates have not been announced yet.",
-        "org_url": "https://visionfairs.com/"
+        "about_en": "An exhibition for marble, granite and natural stone in North Africa, organised by Vision Fairs. The first edition ran at the Cairo International Convention Center from 12 to 15 November 2026, and the 2027 edition runs from 11 to 14 November in Halls 1–4 of the same centre according to the Egyptian Expo and Convention Authority calendar; the organiser is targeting 18,000 square metres.",
+        "org_url": "https://visionfairs.com/",
+        "sources": [
+          {
+            "label": "الموقع الرسمي للمنظم",
+            "url": "https://visionfairs.com/stone-africa/",
+            "label_en": "Official organiser website"
+          }
+        ]
       },
       {
         "slug": "egypt-projects",
