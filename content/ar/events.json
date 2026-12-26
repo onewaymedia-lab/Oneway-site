@@ -21724,6 +21724,132 @@
             "350+"
           ]
         ]
+      },
+      {
+        "slug": "gitex-global-2027",
+        "name": "جيتكس جلوبال 2027 (GITEX GLOBAL)",
+        "name_en": "GITEX GLOBAL 2027",
+        "kind": "g",
+        "group": "g-gulf",
+        "type": "trade",
+        "dates": "6 – 9 ديسمبر 2027",
+        "date_status": "confirmed",
+        "venue": "دبي، الإمارات",
+        "venue_en": "Dubai, UAE",
+        "org": "مركز دبي التجاري العالمي (DWTC)",
+        "org_en": "Dubai World Trade Centre (DWTC)",
+        "org_url": "https://www.dwtc.com/",
+        "source_label": "الموقع الرسمي للمعرض",
+        "source_label_en": "Official GITEX GLOBAL website",
+        "source_url": "https://gitex.com/",
+        "last_verified": "2026-12-26",
+        "note": "الموقع الرسمي بيحدد التواريخ والمدينة، لكنه مش بيذكر القاعة أو المكان بالتفصيل لحد الآن.",
+        "about": "أكبر تجمع للتقنية في العالم، وبيتقام في دبي من 6 لـ9 ديسمبر 2027 تحت شعار «The Global Reset 2027 — Through a New Lens». المنظم بيوصفه إنه أكبر منظومة تقنية بتجمع الأطراف كلها من ست قارات: شركات عارضة وحكومات ومستثمرون وشركات ناشئة ومتحدثون، وبيتعمل فيه مؤتمرات ومعارض متخصصة في الذكاء الاصطناعي والأمن السيبراني والبنية الرقمية والمدن الذكية. وبيستهدف صناع القرار التقنيين والشركات اللي بتدوّر على أسواق جديدة في الشرق الأوسط وأفريقيا وآسيا.",
+        "about_en": "The world’s largest technology gathering, held in Dubai from 6 to 9 December 2027 under the theme “The Global Reset 2027 — Through a New Lens”. The organiser describes it as the largest ecosystem of technology stakeholders from six continents, bringing together exhibitors, governments, investors, startups and speakers across conferences and shows covering AI, cybersecurity, digital infrastructure and smart cities. It targets technology decision-makers and companies looking for new markets across the Middle East, Africa and Asia.",
+        "image": "",
+        "video": "",
+        "dates_en": "6 – 9 December 2027",
+        "tags": [
+          "الإمارات",
+          "دبي",
+          "تقنية"
+        ],
+        "tags_en": [
+          "UAE",
+          "Dubai",
+          "Technology"
+        ],
+        "extra_facts": [
+          [
+            "الشعار",
+            "The Global Reset 2027"
+          ],
+          [
+            "الأيام",
+            "6 – 9 ديسمبر 2027"
+          ],
+          [
+            "المنظم",
+            "مركز دبي التجاري العالمي"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Theme",
+            "The Global Reset 2027"
+          ],
+          [
+            "Dates",
+            "6 – 9 December 2027"
+          ],
+          [
+            "Organiser",
+            "Dubai World Trade Centre"
+          ]
+        ]
+      },
+      {
+        "slug": "dubai-fintech-summit-2027",
+        "name": "قمة دبي للتكنولوجيا المالية 2027 (Dubai FinTech Summit)",
+        "name_en": "Dubai FinTech Summit 2027",
+        "kind": "g",
+        "group": "g-gulf",
+        "type": "conf",
+        "dates": "مايو 2027 (اليوم لسه ما اتعلنش)",
+        "date_status": "tbd",
+        "venue": "دبي، الإمارات",
+        "venue_en": "Dubai, UAE",
+        "org": "مركز دبي المالي العالمي (DIFC)",
+        "org_en": "Dubai International Financial Centre (DIFC)",
+        "org_url": "https://www.difc.ae/",
+        "source_label": "الموقع الرسمي للقمة",
+        "source_label_en": "Official summit website",
+        "source_url": "https://www.dubaifintechsummit.com/",
+        "last_verified": "2026-12-26",
+        "note": "الموقع الرسمي بيقول «مايو 2027» من غير أيام محددة؛ هيتحدث أول ما يتعلن الجدول.",
+        "about": "قمة للتكنولوجيا المالية في دبي، بتنظمها DIFC، والدورة 2027 هي الخامسة، وجزء من أسبوع دبي للمستقبل المالي (Dubai Future Finance Week)، وبتتعمل تحت رعاية سمو الشيخ مكتوم بن محمد بن راشد آل مكتوم نائب حاكم دبي ونائب رئيس الوزراء. القمة بتجمع قيادات تنفيذية وصناع قرار وجهات تنظيمية ومبتكرين من قطاعات المال والسياسات والتقنية لمناقشة بناء نظام مالي مترابط بلا حدود، والمواعيد المعلنة لحد الآن هي مايو 2027 في دبي من غير أيام محددة.",
+        "about_en": "A fintech summit in Dubai organised by DIFC. The 2027 edition is the fifth, part of Dubai Future Finance Week, and held under the patronage of H.H. Sheikh Maktoum bin Mohammed bin Rashid Al Maktoum, Deputy Ruler of Dubai and Deputy Prime Minister. It convenes C-suite leaders, decision-makers, regulators and innovators from finance, policy and technology to discuss building a connected, borderless financial world. The dates announced so far are May 2027 in Dubai, without specific days.",
+        "image": "",
+        "video": "",
+        "dates_en": "May 2027 (exact days not yet announced)",
+        "tags": [
+          "الإمارات",
+          "دبي",
+          "تكنولوجيا مالية"
+        ],
+        "tags_en": [
+          "UAE",
+          "Dubai",
+          "Fintech"
+        ],
+        "extra_facts": [
+          [
+            "الدورة",
+            "الخامسة"
+          ],
+          [
+            "جزء من",
+            "Dubai Future Finance Week"
+          ],
+          [
+            "المنظم",
+            "DIFC"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Edition",
+            "5th"
+          ],
+          [
+            "Part of",
+            "Dubai Future Finance Week"
+          ],
+          [
+            "Organiser",
+            "DIFC"
+          ]
+        ]
       }
     ]
   }
