@@ -22249,6 +22249,146 @@
             "label_en": "Official EECA exhibitions calendar"
           }
         ]
+      },
+      {
+        "slug": "benha-fever-hospital-conference-2027",
+        "name": "المؤتمر السادس والعشرون لمستشفى بنها للحميات 2027",
+        "name_en": "26th Benha Fever Hospital Conference 2027",
+        "kind": "x",
+        "group": "g-health",
+        "type": "conf",
+        "dates": "الأربعاء 27 يناير 2027",
+        "dates_en": "Wednesday 27 January 2027",
+        "date_status": "confirmed",
+        "venue": "قاعة الماسة، بنها، القليوبية",
+        "venue_en": "El-Masa Hall, Benha, Qalyubia",
+        "org": "مستشفى بنها للحميات – التنظيم: CCG",
+        "org_en": "Benha Fever Hospital – organised by CCG",
+        "org_url": "https://ccg-eg.org/",
+        "source_label": "الصفحة الرسمية للمؤتمر",
+        "source_label_en": "Official conference page",
+        "source_url": "https://ccg-eg.org/events/benha26/",
+        "last_verified": "2026-12-27",
+        "note": "",
+        "about": "المؤتمر السنوي السادس والعشرون لمستشفى بنها للحميات، بيتقام يوم الأربعاء 27 يناير 2027 في قاعة الماسة ببنها، وبيتنظم بالتعاون مع شركة CCG لتنظيم المؤتمرات. المؤتمر بيجمع أطباء الحميات والأمراض المعدية والباطنة من مستشفيات وزارة الصحة والجامعات لمناقشة حالات الحميات المستوطنة والوافدة، وبروتوكولات التشخيص والعلاج والمتابعة، والتحديات العملية في أقسام الحميات. البرنامج العلمي بيتعلن على صفحة المؤتمر قبل الموعد، والتواصل والتنظيم من خلال فريق CCG.",
+        "about_en": "The 26th annual conference of Benha Fever Hospital, held on Wednesday 27 January 2027 at El-Masa Hall in Benha, organised with CCG for conferences. It brings together fever, infectious disease and internal medicine physicians from Ministry of Health hospitals and universities to discuss endemic and imported fevers, diagnosis, treatment and follow-up protocols, and the practical challenges of fever departments. The scientific programme is published on the conference page ahead of the event, with organisation and contact handled by the CCG team.",
+        "image": "",
+        "video": "",
+        "tags": [
+          "مؤتمر طبي",
+          "الحميات",
+          "القليوبية"
+        ],
+        "tags_en": [
+          "Medical conference",
+          "Fevers",
+          "Qalyubia"
+        ],
+        "extra_facts": [
+          [
+            "الدورة",
+            "السادسة والعشرون"
+          ],
+          [
+            "المدينة",
+            "بنها، القليوبية"
+          ],
+          [
+            "البرنامج العلمي",
+            "يُعلن على صفحة المؤتمر"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Edition",
+            "26th"
+          ],
+          [
+            "City",
+            "Benha, Qalyubia"
+          ],
+          [
+            "Scientific programme",
+            "Published on the conference page"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "أجندة مؤتمرات CCG",
+            "url": "https://ccg-eg.org/events/",
+            "label_en": "CCG events calendar"
+          }
+        ]
+      },
+      {
+        "slug": "dup-pediatrics-conference-2027",
+        "name": "مؤتمر اتحاد الدلتا لطب الأطفال (DUP) 2027",
+        "name_en": "25th Delta Union of Pediatrics Conference (DUP) 2027",
+        "kind": "x",
+        "group": "g-health",
+        "type": "conf",
+        "dates": "الخميس 24 – السبت 26 يونيو 2027",
+        "dates_en": "Thursday 24 – Saturday 26 June 2027",
+        "date_status": "confirmed",
+        "venue": "فندق جولدن جويل، الإسكندرية",
+        "venue_en": "Golden Jewel Hotel, Alexandria",
+        "org": "اتحاد الدلتا لطب الأطفال – التنظيم: CCG",
+        "org_en": "Delta Union of Pediatrics – organised by CCG",
+        "org_url": "https://ccg-eg.org/",
+        "source_label": "الصفحة الرسمية للمؤتمر",
+        "source_label_en": "Official conference page",
+        "source_url": "https://ccg-eg.org/events/dup25/",
+        "last_verified": "2026-12-27",
+        "note": "",
+        "about": "المؤتمر السنوي الخامس والعشرون لاتحاد الدلتا لطب الأطفال، وبيتقام من الخميس 24 لـالسبت 26 يونيو 2027 في فندق جولدن جويل بالإسكندرية، بتنظيم CCG. المؤتمر بيجمع أطباء الأطفال من جامعات ومستشفيات محافظات الدلتا والإسكندرية لمناقشة أحدث التوصيات في طب الأطفال: الأمراض الشائعة، والتغذية والنمو، والحالات الحرجة في حديثي الولادة والأطفال، مع جلسات حالات وحلقات نقاش. البرنامج العلمي بيتعلن على صفحة المؤتمر قبل الموعد.",
+        "about_en": "The 25th annual conference of the Delta Union of Pediatrics, held from Thursday 24 to Saturday 26 June 2027 at the Golden Jewel Hotel in Alexandria, organised by CCG. It brings together paediatricians from universities and hospitals across the Delta governorates and Alexandria to discuss current recommendations in paediatrics: common conditions, nutrition and growth, and critical cases in newborns and children, with case sessions and discussion panels. The scientific programme is published on the conference page ahead of the event.",
+        "image": "",
+        "video": "",
+        "tags": [
+          "مؤتمر طبي",
+          "طب الأطفال",
+          "الإسكندرية"
+        ],
+        "tags_en": [
+          "Medical conference",
+          "Pediatrics",
+          "Alexandria"
+        ],
+        "extra_facts": [
+          [
+            "الدورة",
+            "الخامسة والعشرون"
+          ],
+          [
+            "المدينة",
+            "الإسكندرية"
+          ],
+          [
+            "البرنامج العلمي",
+            "يُعلن على صفحة المؤتمر"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Edition",
+            "25th"
+          ],
+          [
+            "City",
+            "Alexandria"
+          ],
+          [
+            "Scientific programme",
+            "Published on the conference page"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "أجندة مؤتمرات CCG",
+            "url": "https://ccg-eg.org/events/",
+            "label_en": "CCG events calendar"
+          }
+        ]
       }
     ]
   }
