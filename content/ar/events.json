@@ -22109,6 +22109,146 @@
             "Construction, building materials and related technology"
           ]
         ]
+      },
+      {
+        "slug": "alphax-2027",
+        "name": "ألفا إكس 2027 (M squared AlphaX) – سباق لياقة هجين",
+        "name_en": "M squared AlphaX 2027",
+        "kind": "s",
+        "group": "s-endure",
+        "type": "champ",
+        "dates": "الجمعة 8 يناير 2027",
+        "dates_en": "Friday 8 January 2027",
+        "date_status": "confirmed",
+        "venue": "مركز القاهرة الدولي للمؤتمرات (CICC)، مدينة نصر، القاهرة",
+        "venue_en": "Cairo International Convention Center (CICC), Nasr City, Cairo",
+        "org": "إم سكويرد ألفا إكس (Msquared | AlphaX)",
+        "org_en": "Msquared | AlphaX",
+        "org_url": "",
+        "source_label": "صفحة التسجيل الرسمية للسباق",
+        "source_label_en": "Official race registration page",
+        "source_url": "https://competitioncorner.net/events/23058",
+        "last_verified": "2026-12-27",
+        "note": "أجندة هيئة المعارض بتحدد القاعات 3–4–5 في مركز القاهرة الدولي، وصفحة التسجيل بتوضح إن المحطات داخلية والجري خارجي. الاتحاد المصري لرياضات الشارع واللياقة البدنية هو الجهة المنظمة المذكورة في الأجندة الرسمية.",
+        "about": "سباق لياقة هجين في القاهرة، ونسخته الخامسة بتتقام يوم الجمعة 8 يناير 2027 في مركز القاهرة الدولي للمؤتمرات بمدينة نصر. السباق بيجمع الجري مع محطات لياقة وظيفية داخل الصالة (دفع، سحب، حمل، رفع، قفز)، وفيه فئات فردية وثنائية وفئة Next Gen للناشئين: الفردي المفتوح 8 كم بـ10 محطات، والفردي المبسط 4 كم بـ10 محطات بأوزان أخف، والثنائي بنفس المسافات، وNext Gen لوالد وطفل بمسافة 1.2 كم لأقل من 11 و13 سنة و2 كم لأقل من 15 سنة. المشاركة في الفئات الكبيرة من 16 سنة وطالع، والتسجيل كان مفتوح من 23 نوفمبر لـ31 ديسمبر 2026. الفعالية بتنظمها إم سكويرد ألفا إكس، والاتحاد المصري لرياضات الشارع واللياقة البدنية جهة التنظيم المذكورة في الأجندة الرسمية للمركز.",
+        "about_en": "A hybrid fitness race in Cairo. Its fifth edition runs on Friday 8 January 2027 at the Cairo International Convention Center in Nasr City, combining running with indoor functional fitness stations (pushing, pulling, carrying, lifting, jumping). Formats include solo, pairs and Next Gen divisions: Solo Open covers 8 km with 10 stations, Solo Base 4 km with 10 lighter stations, pairs follow the same distances, and Next Gen parent-child divisions run 1.2 km for under-11s and under-13s and 2 km for under-15s. Adult divisions are open to athletes aged 16 and over, and registration ran from 23 November to 31 December 2026. The race is organised by Msquared | AlphaX, with the Egyptian Federation for Street Sports and Fitness named as the organising body in the venue’s official calendar.",
+        "image": "",
+        "video": "",
+        "tags": [
+          "رياضة",
+          "لياقة",
+          "القاهرة"
+        ],
+        "tags_en": [
+          "Sport",
+          "Fitness",
+          "Cairo"
+        ],
+        "extra_facts": [
+          [
+            "الدورة",
+            "الخامسة"
+          ],
+          [
+            "الفئات",
+            "فردي 8 كم/10 محطات · فردي 4 كم · ثنائي · Next Gen للناشئين"
+          ],
+          [
+            "التسجيل",
+            "23 نوفمبر – 31 ديسمبر 2026"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Edition",
+            "5th"
+          ],
+          [
+            "Formats",
+            "Solo 8 km/10 stations · Solo Base 4 km · Pairs · Next Gen"
+          ],
+          [
+            "Registration",
+            "23 November – 31 December 2026"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "أجندة هيئة المعارض والمؤتمرات المصرية",
+            "url": "http://www.eeca.gov.eg/arabic/calendar-a-027.html",
+            "label_en": "Official EECA exhibitions calendar"
+          }
+        ]
+      },
+      {
+        "slug": "egyptian-saudi-investment-forum-2027",
+        "name": "ملتقى الاستثمار المصري السعودي 2027",
+        "name_en": "Egyptian-Saudi Investment Forum 2027",
+        "kind": "x",
+        "group": "g-industry",
+        "type": "conf",
+        "dates": "السبت 30 يناير 2027",
+        "dates_en": "Saturday 30 January 2027",
+        "date_status": "confirmed",
+        "venue": "مركز القاهرة الدولي للمؤتمرات (CICC)، قاعة نفرتيتي، مدينة نصر، القاهرة",
+        "venue_en": "Cairo International Convention Center (CICC), Nefertiti Hall, Nasr City, Cairo",
+        "org": "شركة اللواء للخدمات القانونية – مبادرة أسس",
+        "org_en": "Ellwaa Legal Services – Assis Initiative",
+        "org_url": "https://ellwaa.com/",
+        "source_label": "الموقع الرسمي للمنظم",
+        "source_label_en": "Official organiser website",
+        "source_url": "https://ellwaa.com/ar/events/egyptian-saudi-investment-forum",
+        "last_verified": "2026-12-27",
+        "note": "صفحة المنظم بتحط 30 يناير 2027 في العنوان مع توقيت 10 ص – 7 م، وفي نفس الوقت سطر في تفاصيل الفعالية بيقول «سيتم تحديده لاحقًا». اعتمدنا 30 يناير لأنه متطابق مع أجندة هيئة المعارض والمؤتمرات الرسمية (قاعة نفرتيتي).",
+        "about": "ملتقى استثماري متخصص في القاهرة، بيتقام يوم السبت 30 يناير 2027 في قاعة نفرتيتي بمركز القاهرة الدولي للمؤتمرات بمدينة نصر، من 10 الصبح لـ7 بالليل، وبيتنظمه شركة اللواء للخدمات القانونية من خلال مبادرة «أسس». الملتقى بيجمع أصحاب المشروعات المصرية والمستثمرين ورجال الأعمال والخبراء لمناقشة تأسيس وتوسيع المشروعات في السعودية: مسارات التأسيس، احتياجات التمويل، والفرص الاستثمارية، مع لقاءات أعمال مباشرة. وكان استقبال طلبات المشروعات مفتوح من 15 ديسمبر لـ15 يناير، والفئة المستهدفة المستثمرون وأصحاب الشركات والمصانع ورواد الأعمال.",
+        "about_en": "A specialised investment forum in Cairo, held on Saturday 30 January 2027 in the Nefertiti Hall at the Cairo International Convention Center in Nasr City, from 10 am to 7 pm, organised by Ellwaa Legal Services through the “Assis” initiative. It brings together Egyptian project owners, investors, business leaders and experts to discuss establishing and expanding businesses in Saudi Arabia: incorporation routes, financing needs and investment opportunities, with direct business meetings. Project submissions were open from 15 December to 15 January, and the audience is investors, company and factory owners, and entrepreneurs.",
+        "image": "",
+        "video": "",
+        "tags": [
+          "استثمار",
+          "السعودية",
+          "القاهرة"
+        ],
+        "tags_en": [
+          "Investment",
+          "Saudi Arabia",
+          "Cairo"
+        ],
+        "extra_facts": [
+          [
+            "المبادرة",
+            "أسس"
+          ],
+          [
+            "توقيت الفعالية",
+            "10 ص – 7 م"
+          ],
+          [
+            "تقديم المشروعات",
+            "15 ديسمبر – 15 يناير"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Initiative",
+            "Assis"
+          ],
+          [
+            "Time",
+            "10 am – 7 pm"
+          ],
+          [
+            "Project submissions",
+            "15 December – 15 January"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "أجندة هيئة المعارض والمؤتمرات المصرية",
+            "url": "http://www.eeca.gov.eg/arabic/calendar-a-027.html",
+            "label_en": "Official EECA exhibitions calendar"
+          }
+        ]
       }
     ]
   }
