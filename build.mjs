@@ -1466,6 +1466,14 @@ const REDIRECTS = [
   ['/en/events/middle-east-lighting-expo-2026/', '/en/events/middle-east-lighting-expo-2027/'],
   ['/events/paper-me-2027/', '/events/paper-me-egypt-2027/'],
   ['/en/events/paper-me-2027/', '/en/events/paper-me-egypt-2027/'],
+  ['/events/cairo-junior-epee-world-cup-2027/', '/events/fie-cairo-world-cup-junior/'],
+  ['/en/events/cairo-junior-epee-world-cup-2027/', '/en/events/fie-cairo-world-cup-junior/'],
+  ['/events/handling-expo-2026/', '/events/handling-expo/'],
+  ['/en/events/handling-expo-2026/', '/en/events/handling-expo/'],
+  ['/events/metals-steel-egypt-2027/', '/events/metal-steel-egypt-2027/'],
+  ['/en/events/metals-steel-egypt-2027/', '/en/events/metal-steel-egypt-2027/'],
+  ['/events/aea-2026/', '/events/aea-arab-eye-academy-2026/'],
+  ['/en/events/aea-2026/', '/en/events/aea-arab-eye-academy-2026/'],
 ];
 const walkDir = (dir) => fs.readdirSync(dir, { withFileTypes: true }).flatMap((e) => e.isDirectory() ? walkDir(path.join(dir, e.name)) : [path.join(dir, e.name)]);
 const pagePaths = walkDir('dist').filter((f) => f.endsWith(path.sep + 'index.html'))
