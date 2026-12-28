@@ -6284,34 +6284,84 @@
       },
       {
         "slug": "paper-me-egypt-2027",
-        "name": "الشرق الأوسط الورقي 2027 (PAPER-ME Egypt)",
-        "name_en": "PAPER-ME Egypt 2027 (Paper Middle East)",
+        "name": "معرض الشرق الأوسط للورق والكرتون والتغليف (PAPER-ME) 2027",
+        "name_en": "PAPER-ME Egypt 2027 (Paper, Board, Tissue and Packaging)",
         "kind": "x",
         "group": "g-industry",
         "type": "trade",
         "dates": "11 – 13 سبتمبر 2027",
+        "dates_en": "11 – 13 September 2027",
         "date_status": "confirmed",
-        "venue": "مركز مصر للمعارض الدولية (EIEC)، قاعات 1 و2 و3، القاهرة الجديدة",
+        "venue": "مركز مصر للمعارض الدولية (EIEC)، القاعات 1 و2 و3، القاهرة الجديدة",
+        "venue_en": "Egypt International Exhibition Center (EIEC), Halls 1, 2 and 3, New Cairo",
         "org": "نايل تريد فيرز (Nile Trade Fairs)",
+        "org_en": "Nile Trade Fairs",
+        "org_url": "https://www.nilefairs.com/",
         "source_label": "الموقع الرسمي للمعرض",
+        "source_label_en": "Official exhibition website",
         "source_url": "https://www.papermideast.com/",
-        "last_verified": "2026-12-24",
+        "last_verified": "2026-12-28",
         "note": "",
-        "about": "المعرض الدولي للورق والطباعة والتغليف، بينظمه نايل تريد فيرز، من 11 لـ13 سبتمبر 2027 في قاعات 1 و2 و3 بمركز مصر للمعارض الدولية (EIEC) بالقاهرة الجديدة. المنظم بيوصفه إنه قلب صناعة الورق في أفريقيا، ومنصة أعمال لتوسيع الحضور في أفريقيا والشرق الأوسط وشمال أفريقيا. وبيستهدف: مصنّعو الورق والتغليف والطباعة، وموردو الماكينات والخامات، والمشترون من المصانع والموزعين.",
+        "about": "معرض الشرق الأوسط للورق والكرتون والمناديل والتغليف، وبيتقام من 11 لـ13 سبتمبر 2027 في القاعات 1 و2 و3 بمركز مصر للمعارض الدولية (EIEC) بالقاهرة الجديدة، وبتنظمه نايل تريد فيرز. المعرض بيغطي ورق الطباعة والكتابة والكرتون المموج والمناديل الصحية ومواد التغليف وماكينات التحويل، وبيستهدف مصنّعي الورق والمحوّلين والمطابع وشركات التغليف والمستوردين في مصر وأفريقيا والشرق الأوسط. المنظم بيوصفه إنه قلب صناعة الورق في أفريقيا ومنصة أعمال لتوسيع الحضور في أفريقيا والشرق الأوسط وشمال أفريقيا. وبيتقام في نفس الموعد ونفس المكان مع تيشو الشرق الأوسط 2027 وبرنت تو باك، فالزائر بيقدر يغطي سلسلة الورق والتغليف كلها في زيارة واحدة.",
+        "about_en": "PAPER-ME Egypt covers paper, board, tissue and packaging, and runs from 11 to 13 September 2027 in Halls 1, 2 and 3 of the Egypt International Exhibition Center (EIEC) in New Cairo, organised by Nile Trade Fairs. It spans printing and writing paper, corrugated board, hygiene tissue, packaging materials and converting machinery, and targets paper manufacturers, converters, printers, packaging companies and importers across Egypt, Africa and the Middle East. The organiser describes it as the heart of Africa’s paper industry and a business platform for growing reach across Africa and the MENA region. It runs on the same dates and at the same venue as Tissue Middle East 2027 and Print 2 Pack, so a visitor can cover the whole paper and packaging chain in one trip.",
         "image": "",
         "video": "",
-        "dates_en": "11 – 13 September 2027",
-        "venue_en": "Egypt International Exhibition Center (EIEC), Halls 1–3, New Cairo",
-        "org_en": "Nile Trade Fairs",
-        "source_label_en": "Official exhibition website",
         "tags": [
-          "معرض تجاري"
+          "معرض تجاري",
+          "ورق وتغليف"
         ],
         "tags_en": [
-          "Trade Exhibition"
+          "Trade exhibition",
+          "Paper and packaging"
         ],
-        "about_en": "The international paper, printing and packaging exhibition, organised by Nile Trade Fairs, runs from 11 to 13 September 2027 in Halls 1, 2 and 3 of the Egypt International Exhibition Center (EIEC) in New Cairo. The organiser describes it as the heart of Africa’s paper industry and a business platform for growing reach across Africa and the MENA region. Intended for: paper, packaging and printing manufacturers, machinery and materials suppliers, and buyers from factories and distributors.",
-        "org_url": "https://www.nilefairs.com/"
+        "extra_facts": [
+          [
+            "الأيام",
+            "11 – 13 سبتمبر 2027"
+          ],
+          [
+            "القاعات",
+            "1 و2 و3"
+          ],
+          [
+            "مع",
+            "تيشو الشرق الأوسط 2027 + برنت تو باك"
+          ],
+          [
+            "المنظّم",
+            "نايل تريد فيرز"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Days",
+            "11 – 13 September 2027"
+          ],
+          [
+            "Halls",
+            "1, 2 and 3"
+          ],
+          [
+            "Alongside",
+            "Tissue Middle East 2027 + Print 2 Pack"
+          ],
+          [
+            "Organiser",
+            "Nile Trade Fairs"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "الموقع الرسمي للمعرض",
+            "url": "https://www.papermideast.com/",
+            "label_en": "Official exhibition website"
+          },
+          {
+            "label": "تيشو الشرق الأوسط (نفس المنظّم والمجموعة)",
+            "url": "https://www.tissueme.com/",
+            "label_en": "Tissue Middle East (same organiser and group)"
+          }
+        ]
       },
       {
         "slug": "denimsandjeans-egypt",
@@ -21244,82 +21294,6 @@
             "label": "قاعدة بيانات المعارض AUMA (ويندوركس + الزجاج والألومنيوم)",
             "url": "https://www.auma.de/en/exhibit/find-your-exhibitions/exhibition-dates?tfd=cairo_windoorex-glass-aluminium-middle-east_216573",
             "label_en": "AUMA trade fair database (Windoorex + Glass & Aluminium)"
-          }
-        ]
-      },
-      {
-        "slug": "paper-me-2027",
-        "name": "معرض الشرق الأوسط للورق والكرتون والتغليف (PAPER-ME) 2027",
-        "name_en": "PAPER-ME Egypt 2027 (Paper, Board, Tissue and Packaging)",
-        "kind": "x",
-        "group": "g-industry",
-        "type": "trade",
-        "dates": "11 – 13 سبتمبر 2027",
-        "dates_en": "11 – 13 September 2027",
-        "date_status": "confirmed",
-        "venue": "مركز مصر للمعارض الدولية (EIEC)، القاعات 1 و2 و3، القاهرة الجديدة",
-        "venue_en": "Egypt International Exhibition Center (EIEC), Halls 1, 2 and 3, New Cairo",
-        "org": "نايل تريد فيرز (Nile Trade Fairs)",
-        "org_en": "Nile Trade Fairs",
-        "org_url": "https://www.nilefairs.com/",
-        "source_label": "الموقع الرسمي للمعرض",
-        "source_label_en": "Official exhibition website",
-        "source_url": "https://www.papermideast.com/",
-        "last_verified": "2026-12-25",
-        "note": "",
-        "about": "معرض الشرق الأوسط للورق والكرتون والمناديل والتغليف، وبيتقام من 11 لـ13 سبتمبر 2027 في القاعات 1 و2 و3 بمركز مصر للمعارض الدولية بالقاهرة الجديدة، وبتنظمه نايل تريد فيرز. المعرض بيغطي ورق الطباعة والكتابة والكرتون المموج والمناديل الصحية ومواد التغليف وماكينات التحويل، وبيستهدف مصنّعي الورق والمحوّلين والمطابع وشركات التغليف والمستوردين في مصر وأفريقيا والشرق الأوسط. وبيتقام في نفس الموعد ونفس المكان مع تيشو الشرق الأوسط 2027 وبرنت تو باك، فالزائر بيقدر يغطي سلسلة الورق والتغليف كلها في زيارة واحدة.",
-        "about_en": "PAPER-ME Egypt covers paper, board, tissue and packaging, and runs from 11 to 13 September 2027 in Halls 1, 2 and 3 of the Egypt International Exhibition Center in New Cairo, organised by Nile Trade Fairs. It spans printing and writing paper, corrugated board, hygiene tissue, packaging materials and converting machinery, and targets paper manufacturers, converters, printers, packaging companies and importers across Egypt, Africa and the Middle East. It runs on the same dates and at the same venue as Tissue Middle East 2027 and Print 2 Pack, so a visitor can cover the whole paper and packaging chain in one trip.",
-        "image": "",
-        "video": "",
-        "tags": [
-          "معرض تجاري",
-          "ورق وتغليف"
-        ],
-        "tags_en": [
-          "Trade exhibition",
-          "Paper and packaging"
-        ],
-        "extra_facts": [
-          [
-            "الأيام",
-            "11 – 13 سبتمبر 2027"
-          ],
-          [
-            "القاعات",
-            "1 و2 و3"
-          ],
-          [
-            "مع",
-            "تيشو الشرق الأوسط 2027 + برنت تو باك"
-          ],
-          [
-            "المنظّم",
-            "نايل تريد فيرز"
-          ]
-        ],
-        "extra_facts_en": [
-          [
-            "Days",
-            "11 – 13 September 2027"
-          ],
-          [
-            "Halls",
-            "1, 2 and 3"
-          ],
-          [
-            "Alongside",
-            "Tissue Middle East 2027 + Print 2 Pack"
-          ],
-          [
-            "Organiser",
-            "Nile Trade Fairs"
-          ]
-        ],
-        "sources": [
-          {
-            "label": "تيشو الشرق الأوسط (نفس المنظّم والمجموعة)",
-            "url": "https://www.tissueme.com/",
-            "label_en": "Tissue Middle East (same organiser and group)"
           }
         ]
       },
