@@ -22603,6 +22603,146 @@
             "label_en": "CCG events calendar"
           }
         ]
+      },
+      {
+        "slug": "cairo-mother-la-pyjama-2027",
+        "name": "معرض كايرو ماذر ولابيجاما 2027 (الدورة 79)",
+        "name_en": "79th Cairo Mother & La Pyjama 2027",
+        "kind": "x",
+        "group": "g-food",
+        "type": "trade",
+        "dates": "18 – 20 مارس 2027",
+        "dates_en": "18 – 20 March 2027",
+        "date_status": "confirmed",
+        "venue": "مركز القاهرة الدولي للمؤتمرات والمعارض (CICC)، مدينة نصر، القاهرة",
+        "venue_en": "Cairo International Convention Center (CICC), Nasr City, Cairo",
+        "org": "بيراميدز جروب (Pyramids Group)",
+        "org_en": "Pyramids Group",
+        "org_url": "https://pyramidsfair.com/",
+        "source_label": "الموقع الرسمي للمنظم",
+        "source_label_en": "Official organiser website",
+        "source_url": "https://pyramidsfair.com/fair/79th-cairo-motherla-pyjama-4248",
+        "last_verified": "2026-12-28",
+        "note": "التواريخ من صفحة المنظم للدورة 79. المنظم عنده كمان دورة 80 في 1–3 أكتوبر 2027، وأجندة هيئة المعارض بتذكر نسخة تانية في 24–26 سبتمبر — التعارض مسجّل وهنراجعه قبل نشر نسخة أكتوبر.",
+        "about": "معرض متخصص في ملابس المنزل واللانجيري والملابس الداخلية والأزياء المحتشمة، وبيتقام في دورته الـ79 من 18 لـ20 مارس 2027 في مركز القاهرة الدولي للمؤتمرات بمدينة نصر، بتنظيم بيراميدز جروب. المعرض بيجمع العلامات التجارية للملابس المنزلية والمصممين وشركات الشراء والتوزيع والجملة والمتاجر الكبيرة، وبيتعرض فيه كوليكشنات الملابس المنزلية وملابس الأمومة وملابس الأطفال المرتبطة بها، وده بيخليه نقطة تجمع تجارية لقطاع الملابس الداخلية والمنزلية في مصر والمنطقة.",
+        "about_en": "An exhibition dedicated to homewear, lingerie, underwear and modest fashion, holding its 79th edition from 18 to 20 March 2027 at the Cairo International Convention Center in Nasr City, organised by Pyramids Group. It brings together homewear brands, designers, buying offices, distributors, wholesalers and department stores, showing homewear, maternity wear and related childrenswear collections, which makes it a commercial meeting point for the lingerie and homewear sector in Egypt and the region.",
+        "image": "",
+        "video": "",
+        "tags": [
+          "معرض تجاري",
+          "ملابس",
+          "القاهرة"
+        ],
+        "tags_en": [
+          "Trade exhibition",
+          "Apparel",
+          "Cairo"
+        ],
+        "extra_facts": [
+          [
+            "الدورة",
+            "التاسعة والسبعون"
+          ],
+          [
+            "القطاع",
+            "ملابس منزلية ولانجيري وأزياء محتشمة"
+          ],
+          [
+            "الجمهور",
+            "تجار وجملة وشركات شراء ومتاجر كبيرة"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Edition",
+            "79th"
+          ],
+          [
+            "Sector",
+            "Homewear, lingerie and modest fashion"
+          ],
+          [
+            "Audience",
+            "Trade, wholesale, buying offices and department stores"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "أجندة هيئة المعارض والمؤتمرات المصرية",
+            "url": "http://www.eeca.gov.eg/arabic/calendar-a-027.html",
+            "label_en": "Official EECA exhibitions calendar"
+          }
+        ]
+      },
+      {
+        "slug": "electrotech-egypt-2027",
+        "name": "معرض إلكتروتك للأجهزة الكهربائية 2027 (ElectroTech)",
+        "name_en": "ElectroTech Expo 2027",
+        "kind": "x",
+        "group": "g-industry",
+        "type": "trade",
+        "dates": "لم يتم تحديد الميعاد الرسمي حتى الآن (آخر نسخة: 8 – 11 أكتوبر 2026)",
+        "dates_en": "Official dates not announced yet (last edition: 8 – 11 October 2026)",
+        "date_status": "tbd",
+        "venue": "مركز القاهرة الدولي للمؤتمرات والمعارض (CICC)، مدينة نصر، القاهرة",
+        "venue_en": "Cairo International Convention Center (CICC), Nasr City, Cairo",
+        "org": "إيبك – المجموعة العربية الأفريقية",
+        "org_en": "EIPC – Arab African Group",
+        "org_url": "https://electrotech-expo.com/",
+        "source_label": "الموقع الرسمي للمعرض",
+        "source_label_en": "Official exhibition website",
+        "source_url": "https://electrotech-expo.com/HomeAr.aspx",
+        "last_verified": "2026-12-28",
+        "note": "موقع المعرض الرسمي لسه بيعرض نسخة 2026 (8–11 أكتوبر 2026) ومفيش أي إعلان رسمي عن مواعيد 2027، فالصفحة من غير ميعاد لحد ما المنظم يعلن.",
+        "about": "معرض الأجهزة الكهربائية والتكنولوجيا المنزلية في مصر، وبيتقام في مركز القاهرة الدولي للمؤتمرات بمدينة نصر، وآخر نسخة منه كانت من 8 لـ11 أكتوبر 2026. المعرض بيجمع مصنعي ووكلاء الأجهزة المنزلية والأجهزة الصغيرة والإلكترونيات الاستهلاكية ومزودي المكونات، وبيستهدف التجار والموزعين وسلاسل التجزئة، وبيعرض فيه كل سنة الجديد في الأجهزة الموفرة للطاقة والمنتجات المتصلة بالإنترنت. مواعيد نسخة 2027 لسه ما اتعلنتش رسميًا.",
+        "about_en": "Egypt’s exhibition for home appliances and home technology, held at the Cairo International Convention Center in Nasr City, with its last edition running from 8 to 11 October 2026. It brings together manufacturers and agents of major and small appliances, consumer electronics and component suppliers, and targets retailers, distributors and retail chains, showing each year’s new energy-efficient and connected products. Dates for the 2027 edition have not been officially announced yet.",
+        "image": "",
+        "video": "",
+        "tags": [
+          "معرض تجاري",
+          "أجهزة كهربائية",
+          "القاهرة"
+        ],
+        "tags_en": [
+          "Trade exhibition",
+          "Home appliances",
+          "Cairo"
+        ],
+        "extra_facts": [
+          [
+            "آخر نسخة",
+            "8 – 11 أكتوبر 2026"
+          ],
+          [
+            "القطاع",
+            "أجهزة كهربائية وتكنولوجيا منزلية"
+          ],
+          [
+            "الجمهور",
+            "تجار وموزعون وسلاسل تجزئة"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Last edition",
+            "8 – 11 October 2026"
+          ],
+          [
+            "Sector",
+            "Home appliances and home technology"
+          ],
+          [
+            "Audience",
+            "Retailers, distributors and retail chains"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "أجندة هيئة المعارض والمؤتمرات المصرية",
+            "url": "http://www.eeca.gov.eg/arabic/calendar-a-027.html",
+            "label_en": "Official EECA exhibitions calendar"
+          }
+        ]
       }
     ]
   }
