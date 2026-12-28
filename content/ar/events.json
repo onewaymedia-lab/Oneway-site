@@ -22463,6 +22463,146 @@
             "label_en": "Official post confirming the 2027 dates"
           }
         ]
+      },
+      {
+        "slug": "efncc-conference-2027",
+        "name": "مؤتمر التغذية ورعاية الطفل (EFNCC) 2027",
+        "name_en": "EFNCC Conference 2027 – Egyptian Foundation of Nutrition & Child Care",
+        "kind": "x",
+        "group": "g-health",
+        "type": "conf",
+        "dates": "الخميس 24 – الجمعة 25 يونيو 2027",
+        "dates_en": "Thursday 24 – Friday 25 June 2027",
+        "date_status": "confirmed",
+        "venue": "فندق جيوان، القاهرة",
+        "venue_en": "Gewan Hotel, Cairo",
+        "org": "المؤسسة المصرية للتغذية ورعاية الطفل – التنظيم: CCG",
+        "org_en": "Egyptian Foundation of Nutrition & Child Care – organised by CCG",
+        "org_url": "https://ccg-eg.org/",
+        "source_label": "الصفحة الرسمية للمؤتمر",
+        "source_label_en": "Official conference page",
+        "source_url": "https://ccg-eg.org/events/efncc7/",
+        "last_verified": "2026-12-28",
+        "note": "",
+        "about": "مؤتمر المؤسسة المصرية للتغذية ورعاية الطفل، وبيتقام يومي الخميس والجمعة 24 و25 يونيو 2027 في فندق جيوان بالقاهرة، بتنظيم CCG. المؤتمر بيهتم بتغذية الطفل ورعايته في أول سنوات العمر: الرضاعة والتغذية التكميلية، ونقص العناصر الغذائية، والنمو والتطور، والتعامل مع حالات سوء التغذية والحساسية الغذائية عند الأطفال، ومعاه جلسات عملية لأطباء الأطفال وأخصائيي التغذية. البرنامج العلمي بيتعلن على صفحة المؤتمر قبل الموعد.",
+        "about_en": "The conference of the Egyptian Foundation of Nutrition & Child Care, held on Thursday and Friday 24–25 June 2027 at the Gewan Hotel in Cairo, organised by CCG. It focuses on child nutrition and care in the early years: breastfeeding and complementary feeding, micronutrient deficiencies, growth and development, and managing malnutrition and food allergy in children, with practical sessions for paediatricians and nutrition specialists. The scientific programme is published on the conference page ahead of the event.",
+        "image": "",
+        "video": "",
+        "tags": [
+          "مؤتمر طبي",
+          "تغذية",
+          "القاهرة"
+        ],
+        "tags_en": [
+          "Medical conference",
+          "Nutrition",
+          "Cairo"
+        ],
+        "extra_facts": [
+          [
+            "التخصص",
+            "تغذية ورعاية الطفل"
+          ],
+          [
+            "المدينة",
+            "القاهرة"
+          ],
+          [
+            "البرنامج العلمي",
+            "يُعلن على صفحة المؤتمر"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Field",
+            "Child nutrition and care"
+          ],
+          [
+            "City",
+            "Cairo"
+          ],
+          [
+            "Scientific programme",
+            "Published on the conference page"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "أجندة مؤتمرات CCG",
+            "url": "https://ccg-eg.org/events/",
+            "label_en": "CCG events calendar"
+          }
+        ]
+      },
+      {
+        "slug": "spa-pipghan-2027",
+        "name": "المؤتمر الخامس لـSPA والثالث لـPiPGHAN 2027",
+        "name_en": "5th SPA & 3rd PiPGHAN 2027",
+        "kind": "x",
+        "group": "g-health",
+        "type": "conf",
+        "dates": "الخميس 1 – الجمعة 2 يوليو 2027",
+        "dates_en": "Thursday 1 – Friday 2 July 2027",
+        "date_status": "confirmed",
+        "venue": "فندق توليب جاردنز، القاهرة",
+        "venue_en": "Tolip Gardens Hotel, Cairo",
+        "org": "جمعية الشرقية لطب الأطفال (SPA) – التنظيم: CCG",
+        "org_en": "Sharkia Pediatric Association (SPA) – organised by CCG",
+        "org_url": "https://ccg-eg.org/",
+        "source_label": "الصفحة الرسمية للمؤتمر",
+        "source_label_en": "Official conference page",
+        "source_url": "https://ccg-eg.org/events/spa5/",
+        "last_verified": "2026-12-28",
+        "note": "",
+        "about": "مؤتمر مشترك بين جمعية الشرقية لطب الأطفال (SPA) والجمعية المصرية لأمراض الجهاز الهضمي والكبد والتغذية عند الأطفال (PiPGHAN)، وبيتقام يومي الخميس والجمعة 1 و2 يوليو 2027 في فندق توليب جاردنز بالقاهرة، بتنظيم CCG. المؤتمر بيغطي أمراض الجهاز الهضمي والكبد والتغذية عند الأطفال: التشخيص والمناظير، وأمراض الكبد المناعية، واضطرابات النمو والنقص الغذائي، مع مناقشة توصيات حديثة وحالات إكلينيكية. البرنامج العلمي بيتعلن على صفحة المؤتمر قبل الموعد.",
+        "about_en": "A joint conference of the Sharkia Pediatric Association (SPA) and the Egyptian paediatric gastroenterology, hepatology and nutrition group (PiPGHAN), held on Thursday and Friday 1–2 July 2027 at the Tolip Gardens Hotel in Cairo, organised by CCG. It covers paediatric gastroenterology, hepatology and nutrition: diagnosis and endoscopy, autoimmune liver disease, growth and nutritional deficiencies, with discussion of current recommendations and clinical cases. The scientific programme is published on the conference page ahead of the event.",
+        "image": "",
+        "video": "",
+        "tags": [
+          "مؤتمر طبي",
+          "طب الأطفال",
+          "القاهرة"
+        ],
+        "tags_en": [
+          "Medical conference",
+          "Pediatrics",
+          "Cairo"
+        ],
+        "extra_facts": [
+          [
+            "التخصص",
+            "جهاز هضمي وكبد وتغذية أطفال"
+          ],
+          [
+            "المدينة",
+            "القاهرة"
+          ],
+          [
+            "البرنامج العلمي",
+            "يُعلن على صفحة المؤتمر"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Field",
+            "Paediatric GI, hepatology and nutrition"
+          ],
+          [
+            "City",
+            "Cairo"
+          ],
+          [
+            "Scientific programme",
+            "Published on the conference page"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "أجندة مؤتمرات CCG",
+            "url": "https://ccg-eg.org/events/",
+            "label_en": "CCG events calendar"
+          }
+        ]
       }
     ]
   }
