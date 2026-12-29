@@ -1086,6 +1086,18 @@
             "url": "https://visionfairs.com/stone-africa/",
             "label_en": "Official organiser website"
           }
+        ],
+        "extra_facts": [
+          [
+            "ملاحظة",
+            "مواعيد دورة 2027 (11 – 14 نوفمبر، القاعات 1–4) من أجندة هيئة المعارض والمؤتمرات الرسمية؛ موقع المنظم لسه بيعرض مواعيد النسخة الأولى 2026 من غير تحديث لدورة 2027."
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Note",
+            "مواعيد دورة 2027 (11 – 14 نوفمبر، القاعات 1–4) من أجندة هيئة المعارض والمؤتمرات الرسمية؛ موقع المنظم لسه بيعرض مواعيد النسخة الأولى 2026 من غير تحديث لدورة 2027."
+          ]
         ]
       },
       {
@@ -6050,6 +6062,10 @@
           [
             "الأسواق",
             "الشرق الأوسط وأفريقيا وجنوب آسيا"
+          ],
+          [
+            "ملاحظة",
+            "المنظم أعلن تواريخ جديدة لدورة 2027: 29 يونيو – 1 يوليو، وده المذكور في صفحة الأسئلة الشائعة والأجندة وحساب المعرض الرسمي على لينكدإن. بانر الصفحة الرئيسية على cabsat.com لسه بيعرض التواريخ القديمة 4–6 مايو 2027، فاعتمدنا التواريخ الجديدة المتفقة في أكتر من صفحة رسمية."
           ]
         ],
         "extra_facts_en": [
@@ -6064,6 +6080,10 @@
           [
             "Markets",
             "Middle East, Africa and South Asia"
+          ],
+          [
+            "Note",
+            "المنظم أعلن تواريخ جديدة لدورة 2027: 29 يونيو – 1 يوليو، وده المذكور في صفحة الأسئلة الشائعة والأجندة وحساب المعرض الرسمي على لينكدإن. بانر الصفحة الرئيسية على cabsat.com لسه بيعرض التواريخ القديمة 4–6 مايو 2027، فاعتمدنا التواريخ الجديدة المتفقة في أكتر من صفحة رسمية."
           ]
         ]
       },
@@ -22066,6 +22086,10 @@
           [
             "تقديم المشروعات",
             "15 ديسمبر – 15 يناير"
+          ],
+          [
+            "ملاحظة",
+            "صفحة المنظم بتحط 30 يناير 2027 في العنوان مع توقيت 10 ص – 7 م، وفي نفس الوقت سطر في تفاصيل الفعالية بيقول «سيتم تحديده لاحقًا». اعتمدنا 30 يناير لأنه متطابق مع أجندة هيئة المعارض والمؤتمرات الرسمية (قاعة نفرتيتي)."
           ]
         ],
         "extra_facts_en": [
@@ -22080,6 +22104,10 @@
           [
             "Project submissions",
             "15 December – 15 January"
+          ],
+          [
+            "Note",
+            "صفحة المنظم بتحط 30 يناير 2027 في العنوان مع توقيت 10 ص – 7 م، وفي نفس الوقت سطر في تفاصيل الفعالية بيقول «سيتم تحديده لاحقًا». اعتمدنا 30 يناير لأنه متطابق مع أجندة هيئة المعارض والمؤتمرات الرسمية (قاعة نفرتيتي)."
           ]
         ],
         "sources": [
@@ -22650,6 +22678,10 @@
           [
             "الجمهور",
             "تجار وجملة وشركات شراء ومتاجر كبيرة"
+          ],
+          [
+            "ملاحظة",
+            "التواريخ من صفحة المنظم للدورة 79. المنظم عنده كمان دورة 80 في 1–3 أكتوبر 2027، وأجندة هيئة المعارض بتذكر نسخة تانية في 24–26 سبتمبر — التعارض مسجّل وهنراجعه قبل نشر نسخة أكتوبر."
           ]
         ],
         "extra_facts_en": [
@@ -22664,6 +22696,10 @@
           [
             "Audience",
             "Trade, wholesale, buying offices and department stores"
+          ],
+          [
+            "Note",
+            "التواريخ من صفحة المنظم للدورة 79. المنظم عنده كمان دورة 80 في 1–3 أكتوبر 2027، وأجندة هيئة المعارض بتذكر نسخة تانية في 24–26 سبتمبر — التعارض مسجّل وهنراجعه قبل نشر نسخة أكتوبر."
           ]
         ],
         "sources": [
@@ -22921,8 +22957,8 @@
         "source_url": "http://www.eeca.gov.eg/arabic/calendar-a-027.html",
         "last_verified": "2026-12-29",
         "note": "المواعيد من أجندة هيئة المعارض والمؤتمرات المصرية الرسمية — الموقع الرسمي للمنظم غير منشور أو غير محدَّث.",
-        "about": "معرض متخصص في أزياء الأطفال ومستلزماتهم، وبيتقام من 9 لـ11 أبريل 2027 في القاعات 1–2–3 بمركز القاهرة الدولي للمؤتمرات بمدينة نصر. المعرض بيجمع علامات ملابس الأطفال والمصممين والمصنعين وتجار الجملة وأصحاب المتاجر وشركات الشراء، وبيعرض كوليكشنات الأطفال من الرضّع لحد سن المدرسة، ومعاها الأحذية والإكسسوارات ومستلزمات الأمومة المرتبطة بها. الفعالية بتستهدف التجار والموزعين في السوق المصري والأسواق الأفريقية والعربية.",
-        "about_en": "A specialist exhibition for childrenswear and children’s products, held from 9 to 11 April 2027 in Halls 1–2–3 at the Cairo International Convention Center in Nasr City. It brings together childrenswear brands, designers, manufacturers, wholesalers, shop owners and buying offices, showing collections from baby to school age along with shoes, accessories and related maternity products. The event targets traders and distributors in the Egyptian market and in African and Arab markets.",
+        "about": "معرض متخصص في أزياء الأطفال ومستلزماتهم، وبيتقام من 9 لـ11 أبريل 2027 في القاعات 1–2–3 بمركز القاهرة الدولي للمؤتمرات بمدينة نصر. المعرض بيجمع علامات ملابس الأطفال والمصممين والمصنعين وتجار الجملة وأصحاب المتاجر وشركات الشراء، وبيعرض كوليكشنات الأطفال من الرضّع لحد سن المدرسة، ومعاها الأحذية والإكسسوارات ومستلزمات الأمومة المرتبطة بها. الفعالية بتستهدف التجار والموزعين في السوق المصري والأسواق الأفريقية والعربية. المواعيد دي جاية من أجندة هيئة المعارض والمؤتمرات المصرية الرسمية، والموقع الرسمي للمنظم لسه غير منشور أو غير محدَّث.",
+        "about_en": "A specialist exhibition for childrenswear and children’s products, held from 9 to 11 April 2027 in Halls 1–2–3 at the Cairo International Convention Center in Nasr City. It brings together childrenswear brands, designers, manufacturers, wholesalers, shop owners and buying offices, showing collections from baby to school age along with shoes, accessories and related maternity products. The event targets traders and distributors in the Egyptian market and in African and Arab markets. These dates come from the official Egyptian Expo and Convention Authority calendar; the organiser’s own website is not published or not yet updated.",
         "image": "",
         "video": "",
         "tags": [
@@ -22947,6 +22983,10 @@
           [
             "القاعات",
             "1–2–3"
+          ],
+          [
+            "مصدر المواعيد",
+            "أجندة هيئة المعارض والمؤتمرات المصرية الرسمية (الموقع الرسمي للمنظم غير منشور أو غير محدَّث)"
           ]
         ],
         "extra_facts_en": [
@@ -22961,6 +23001,10 @@
           [
             "Halls",
             "1–2–3"
+          ],
+          [
+            "Date source",
+            "Official Egyptian Expo and Convention Authority calendar (organiser website not published or not updated)"
           ]
         ],
         "sources": [
@@ -22991,8 +23035,8 @@
         "source_url": "http://www.eeca.gov.eg/arabic/calendar-a-027.html",
         "last_verified": "2026-12-29",
         "note": "المواعيد من أجندة هيئة المعارض والمؤتمرات المصرية الرسمية — الموقع الرسمي للمنظم غير منشور أو غير محدَّث.",
-        "about": "معرض متخصص في الدعاية والإعلان والطباعة الرقمية وتجهيزاتها، وبيتقام من 22 لـ24 أبريل 2027 في القاعات 1–2–3 بمركز القاهرة الدولي للمؤتمرات بمدينة نصر. المعرض بيجمع شركات ماكينات الطباعة الرقمية والحبر والمواد الخام، ومعدات الحفر والتقطيع والليزر، وحلول الدعاية الخارجية ولافتات الإعلان، وشركات التصميم والتنفيذ، وبيستهدف مطابع ووكالات الدعاية وورش التشغيل والمعلنين.",
-        "about_en": "A specialist exhibition for advertising, digital printing and production equipment, held from 22 to 24 April 2027 in Halls 1–2–3 at the Cairo International Convention Center in Nasr City. It brings together digital printing machinery, inks and substrates, cutting, engraving and laser equipment, outdoor advertising and signage solutions, and design and production companies, and targets printers, advertising agencies, production workshops and advertisers.",
+        "about": "معرض متخصص في الدعاية والإعلان والطباعة الرقمية وتجهيزاتها، وبيتقام من 22 لـ24 أبريل 2027 في القاعات 1–2–3 بمركز القاهرة الدولي للمؤتمرات بمدينة نصر. المعرض بيجمع شركات ماكينات الطباعة الرقمية والحبر والمواد الخام، ومعدات الحفر والتقطيع والليزر، وحلول الدعاية الخارجية ولافتات الإعلان، وشركات التصميم والتنفيذ، وبيستهدف مطابع ووكالات الدعاية وورش التشغيل والمعلنين. المواعيد دي جاية من أجندة هيئة المعارض والمؤتمرات المصرية الرسمية، والموقع الرسمي للمنظم لسه غير منشور أو غير محدَّث.",
+        "about_en": "A specialist exhibition for advertising, digital printing and production equipment, held from 22 to 24 April 2027 in Halls 1–2–3 at the Cairo International Convention Center in Nasr City. It brings together digital printing machinery, inks and substrates, cutting, engraving and laser equipment, outdoor advertising and signage solutions, and design and production companies, and targets printers, advertising agencies, production workshops and advertisers. These dates come from the official Egyptian Expo and Convention Authority calendar; the organiser’s own website is not published or not yet updated.",
         "image": "",
         "video": "",
         "tags": [
@@ -23017,6 +23061,10 @@
           [
             "القاعات",
             "1–2–3"
+          ],
+          [
+            "مصدر المواعيد",
+            "أجندة هيئة المعارض والمؤتمرات المصرية الرسمية (الموقع الرسمي للمنظم غير منشور أو غير محدَّث)"
           ]
         ],
         "extra_facts_en": [
@@ -23031,6 +23079,10 @@
           [
             "Halls",
             "1–2–3"
+          ],
+          [
+            "Date source",
+            "Official Egyptian Expo and Convention Authority calendar (organiser website not published or not updated)"
           ]
         ],
         "sources": [
