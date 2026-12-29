@@ -1087,18 +1087,8 @@
             "label_en": "Official organiser website"
           }
         ],
-        "extra_facts": [
-          [
-            "ملاحظة",
-            "مواعيد دورة 2027 (11 – 14 نوفمبر، القاعات 1–4) من أجندة هيئة المعارض والمؤتمرات الرسمية؛ موقع المنظم لسه بيعرض مواعيد النسخة الأولى 2026 من غير تحديث لدورة 2027."
-          ]
-        ],
-        "extra_facts_en": [
-          [
-            "Note",
-            "مواعيد دورة 2027 (11 – 14 نوفمبر، القاعات 1–4) من أجندة هيئة المعارض والمؤتمرات الرسمية؛ موقع المنظم لسه بيعرض مواعيد النسخة الأولى 2026 من غير تحديث لدورة 2027."
-          ]
-        ]
+        "note_public": "مواعيد دورة 2027 (11 – 14 نوفمبر، القاعات 1–4) من أجندة هيئة المعارض والمؤتمرات الرسمية؛ موقع المنظم لسه بيعرض مواعيد النسخة الأولى 2026 من غير تحديث لدورة 2027.",
+        "note_public_en": "The 2027 edition dates (11–14 November, Halls 1–4) come from the official exhibitions and conferences authority calendar; the organiser's website still shows the first edition's 2026 dates and has not been updated for 2027."
       },
       {
         "slug": "egypt-projects",
@@ -6062,10 +6052,6 @@
           [
             "الأسواق",
             "الشرق الأوسط وأفريقيا وجنوب آسيا"
-          ],
-          [
-            "ملاحظة",
-            "المنظم أعلن تواريخ جديدة لدورة 2027: 29 يونيو – 1 يوليو، وده المذكور في صفحة الأسئلة الشائعة والأجندة وحساب المعرض الرسمي على لينكدإن. بانر الصفحة الرئيسية على cabsat.com لسه بيعرض التواريخ القديمة 4–6 مايو 2027، فاعتمدنا التواريخ الجديدة المتفقة في أكتر من صفحة رسمية."
           ]
         ],
         "extra_facts_en": [
@@ -6080,12 +6066,10 @@
           [
             "Markets",
             "Middle East, Africa and South Asia"
-          ],
-          [
-            "Note",
-            "المنظم أعلن تواريخ جديدة لدورة 2027: 29 يونيو – 1 يوليو، وده المذكور في صفحة الأسئلة الشائعة والأجندة وحساب المعرض الرسمي على لينكدإن. بانر الصفحة الرئيسية على cabsat.com لسه بيعرض التواريخ القديمة 4–6 مايو 2027، فاعتمدنا التواريخ الجديدة المتفقة في أكتر من صفحة رسمية."
           ]
-        ]
+        ],
+        "note_public": "المنظم أعلن تواريخ جديدة لدورة 2027: 29 يونيو – 1 يوليو، وده المذكور في صفحة الأسئلة الشائعة والأجندة وحساب المعرض الرسمي على لينكدإن. بانر الصفحة الرئيسية على cabsat.com لسه بيعرض التواريخ القديمة 4–6 مايو 2027، فاعتمدنا التواريخ الجديدة المتفقة في أكتر من صفحة رسمية.",
+        "note_public_en": "The organiser announced new dates for the 2027 edition: 29 June – 1 July, as stated on the FAQ page, the agenda and the show's official LinkedIn account. The homepage banner on cabsat.com still shows the old dates, 4–6 May 2027, so we used the newer dates, which agree across several official pages."
       },
       {
         "slug": "forex-expo-dubai-2027",
@@ -11969,7 +11953,7 @@
         "venue": "مركز الأزهر للمؤتمرات، القاهرة",
         "venue_en": "Al Azhar Conference Center, Cairo",
         "org": "قطاع طب الأطفال بجامعة الأزهر",
-        "org_en": "قطاع طب الأطفال بجامعة الأزهر",
+        "org_en": "Al-Azhar University Paediatrics Department",
         "org_url": "https://ccg-eg.org/",
         "source_label": "صفحة الحدث على موقع منظم المؤتمر",
         "source_label_en": "Official website",
@@ -14773,7 +14757,7 @@
         "venue": "لم يتم تحديد المكان",
         "venue_en": "Venue not yet announced",
         "org": "النقابة العامة للعاملين بالعلوم الصحية",
-        "org_en": "النقابة العامة للعاملين بالعلوم الصحية",
+        "org_en": "General Syndicate of Health Sciences Professions",
         "org_url": "https://www.gomhuriaonline.com/5032128",
         "source_label": "تقرير صحفي – الجمهورية أونلاين",
         "source_label_en": "Official website",
@@ -15803,7 +15787,7 @@
         "venue": "مطار العلمين الدولي، العلمين، محافظة مطروح",
         "venue_en": "El Alamein International Airport, El Alamein, Matrouh",
         "org": "الشركة المنظمة لمعرض العلمين الدولي للطيران",
-        "org_en": "الشركة المنظمة لمعرض العلمين الدولي للطيران",
+        "org_en": "The company organising the El Alamein International Airshow",
         "org_url": "https://www.egypt-air-show.com/",
         "source_label": "الموقع الرسمي لمعرض العلمين الدولي للطيران",
         "source_label_en": "Official website",
@@ -17327,7 +17311,7 @@
         "venue": "قاعة أدم حنين، مركز الهناجر للفنون، دار الأوبرا المصرية، القاهرة",
         "venue_en": "Adam Henein Hall, Hanager Arts Centre, Cairo Opera House, Cairo",
         "org": "الإدارة المركزية للشؤون الأدبية والمسابقات، بالتعاون مع قطاعي الفنون التشكيلية والإنتاج الثقافي",
-        "org_en": "الإدارة المركزية للشؤون الأدبية والمسابقات، بالتعاون مع قطاعي الفنون التشكيلية والإنتاج الثقافي",
+        "org_en": "Central Administration for Literary Affairs and Competitions, with the Fine Arts and Cultural Production sectors",
         "org_url": "https://www.cairoopera.org/",
         "source_label": "الهيئة الوطنية للإعلام",
         "source_label_en": "Official website",
@@ -17927,7 +17911,7 @@
         "venue": "مركز القاهرة الدولي للمؤتمرات (CICC)، مدينة نصر، القاهرة",
         "venue_en": "Cairo International Convention Centre (CICC), Nasr City, Cairo",
         "org": "شركة خبراء تكنولوجيا المياه",
-        "org_en": "شركة خبراء تكنولوجيا المياه",
+        "org_en": "Water Technology Experts Company",
         "org_url": "https://aquaenergyexpomea.com/",
         "source_label": "الموقع الرسمي للمعرض + أجندة هيئة المعارض (EECA)",
         "source_label_en": "Official website",
@@ -22086,10 +22070,6 @@
           [
             "تقديم المشروعات",
             "15 ديسمبر – 15 يناير"
-          ],
-          [
-            "ملاحظة",
-            "صفحة المنظم بتحط 30 يناير 2027 في العنوان مع توقيت 10 ص – 7 م، وفي نفس الوقت سطر في تفاصيل الفعالية بيقول «سيتم تحديده لاحقًا». اعتمدنا 30 يناير لأنه متطابق مع أجندة هيئة المعارض والمؤتمرات الرسمية (قاعة نفرتيتي)."
           ]
         ],
         "extra_facts_en": [
@@ -22104,10 +22084,6 @@
           [
             "Project submissions",
             "15 December – 15 January"
-          ],
-          [
-            "Note",
-            "صفحة المنظم بتحط 30 يناير 2027 في العنوان مع توقيت 10 ص – 7 م، وفي نفس الوقت سطر في تفاصيل الفعالية بيقول «سيتم تحديده لاحقًا». اعتمدنا 30 يناير لأنه متطابق مع أجندة هيئة المعارض والمؤتمرات الرسمية (قاعة نفرتيتي)."
           ]
         ],
         "sources": [
@@ -22116,7 +22092,9 @@
             "url": "http://www.eeca.gov.eg/arabic/calendar-a-027.html",
             "label_en": "Official EECA exhibitions calendar"
           }
-        ]
+        ],
+        "note_public": "صفحة المنظم بتحط 30 يناير 2027 في العنوان مع توقيت 10 ص – 7 م، وفي نفس الوقت سطر في تفاصيل الفعالية بيقول «سيتم تحديده لاحقًا». اعتمدنا 30 يناير لأنه متطابق مع أجندة هيئة المعارض والمؤتمرات الرسمية (قاعة نفرتيتي).",
+        "note_public_en": "The organiser's page gives 30 January 2027 in the headline with 10am–7pm timing, while one line in the event details says 'to be determined later'. We used 30 January because it matches the official exhibitions and conferences authority calendar (Nefertiti Hall)."
       },
       {
         "slug": "benha-fever-hospital-conference-2027",
@@ -22678,10 +22656,6 @@
           [
             "الجمهور",
             "تجار وجملة وشركات شراء ومتاجر كبيرة"
-          ],
-          [
-            "ملاحظة",
-            "التواريخ من صفحة المنظم للدورة 79. المنظم عنده كمان دورة 80 في 1–3 أكتوبر 2027، وأجندة هيئة المعارض بتذكر نسخة تانية في 24–26 سبتمبر — التعارض مسجّل وهنراجعه قبل نشر نسخة أكتوبر."
           ]
         ],
         "extra_facts_en": [
@@ -22696,10 +22670,6 @@
           [
             "Audience",
             "Trade, wholesale, buying offices and department stores"
-          ],
-          [
-            "Note",
-            "التواريخ من صفحة المنظم للدورة 79. المنظم عنده كمان دورة 80 في 1–3 أكتوبر 2027، وأجندة هيئة المعارض بتذكر نسخة تانية في 24–26 سبتمبر — التعارض مسجّل وهنراجعه قبل نشر نسخة أكتوبر."
           ]
         ],
         "sources": [
@@ -22708,7 +22678,9 @@
             "url": "http://www.eeca.gov.eg/arabic/calendar-a-027.html",
             "label_en": "Official EECA exhibitions calendar"
           }
-        ]
+        ],
+        "note_public": "التواريخ من صفحة المنظم للدورة 79. المنظم عنده كمان دورة 80 في 1–3 أكتوبر 2027، وأجندة هيئة المعارض بتذكر نسخة تانية في 24–26 سبتمبر — التعارض مسجّل وهنراجعه قبل نشر نسخة أكتوبر.",
+        "note_public_en": "Dates are from the organiser's page for the 79th edition. The organiser also lists an 80th edition on 1–3 October 2027, and the exhibitions authority calendar mentions another edition on 24–26 September; the conflict is recorded and we will review it before publishing the October edition."
       },
       {
         "slug": "electrotech-egypt-2027",
@@ -23013,7 +22985,9 @@
             "url": "https://www.iconikmagazine.com/ar/event-details/defile-kids-expo-cairo-2027",
             "label_en": "Event listing on icönik (secondary)"
           }
-        ]
+        ],
+        "note_public": "المواعيد من أجندة هيئة المعارض والمؤتمرات المصرية الرسمية — الموقع الرسمي للمنظم غير منشور أو غير محدَّث.",
+        "note_public_en": "Dates are from the official Egyptian exhibitions and conferences authority calendar; the organiser's official website is unpublished or out of date."
       },
       {
         "slug": "digisign-tex-2027",
@@ -23091,7 +23065,9 @@
             "url": "https://tradeshowintel.com/events/digi-sign-tex",
             "label_en": "TradeShowIntel (secondary)"
           }
-        ]
+        ],
+        "note_public": "المواعيد من أجندة هيئة المعارض والمؤتمرات المصرية الرسمية — الموقع الرسمي للمنظم غير منشور أو غير محدَّث.",
+        "note_public_en": "Dates are from the official Egyptian exhibitions and conferences authority calendar; the organiser's official website is unpublished or out of date."
       },
       {
         "slug": "icpc-canal-pediatric-2027",
