@@ -22743,6 +22743,163 @@
             "label_en": "Official EECA exhibitions calendar"
           }
         ]
+      },
+      {
+        "slug": "iaapa-expo-middle-east-2027",
+        "name": "معرض آيابا الشرق الأوسط 2027 (IAAPA Expo Middle East)",
+        "name_en": "IAAPA Expo Middle East 2027",
+        "kind": "g",
+        "group": "g-gulf",
+        "type": "trade",
+        "dates": "12 – 15 أبريل 2027 (أرض المعرض 13 – 15 أبريل)",
+        "dates_en": "12 – 15 April 2027 (show floor 13 – 15 April)",
+        "date_status": "confirmed",
+        "venue": "مركز أبوظبي الوطني للمعارض (ADNEC)، أبوظبي",
+        "venue_en": "Abu Dhabi National Exhibition Centre (ADNEC), Abu Dhabi",
+        "org": "IAAPA – الجمعية الدولية لصناعة الترفيه والجذب السياحي",
+        "org_en": "IAAPA – International Association of Amusement Parks and Attractions",
+        "org_url": "https://www.iaapa.org/",
+        "source_label": "الصفحة الرسمية للمعرض",
+        "source_label_en": "Official exhibition page",
+        "source_url": "https://www.iaapa.org/expos/iaapa-expo-middle-east",
+        "last_verified": "2026-12-29",
+        "note": "",
+        "about": "النسخة الأولى من معرض آيابا في الشرق الأوسط، وبيتقام من 12 لـ15 أبريل 2027 في مركز أبوظبي الوطني للمعارض (ADNEC). الأيام الأربعة مقسمة بين التعليم والتواصل المهني وأرض المعرض: أرض المعرض مفتوحة من 13 لـ15 أبريل، ومعاها أكتر من 50 جلسة تعليمية وأكتر من 350 عارض. المعرض موجّه لصناعة الترفيه والجذب السياحي: المتنزهات والملاهي والحدائق المائية والمعارض والفعاليات والمراكز العائلية، والتسجيل مفتوح على الصفحة الرسمية.",
+        "about_en": "The first IAAPA Expo in the Middle East, held from 12 to 15 April 2027 at the Abu Dhabi National Exhibition Centre (ADNEC). The four days combine education, networking and the show floor: the show floor is open from 13 to 15 April, with more than 50 education events and more than 350 exhibitors. It is aimed at the attractions industry: theme parks, amusement parks, water parks, fairs, events and family entertainment centres. Registration is open on the official page.",
+        "image": "",
+        "video": "",
+        "tags": [
+          "معرض تجاري",
+          "ترفيه ومنتزهات",
+          "أبوظبي"
+        ],
+        "tags_en": [
+          "Trade exhibition",
+          "Attractions industry",
+          "Abu Dhabi"
+        ],
+        "extra_facts": [
+          [
+            "النسخة",
+            "الأولى في الشرق الأوسط"
+          ],
+          [
+            "أرض المعرض",
+            "13 – 15 أبريل 2027"
+          ],
+          [
+            "جلسات تعليمية",
+            "أكتر من 50"
+          ],
+          [
+            "العارضون",
+            "أكتر من 350"
+          ],
+          [
+            "التسجيل",
+            "مفتوح على الصفحة الرسمية"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Edition",
+            "First in the Middle East"
+          ],
+          [
+            "Show floor",
+            "13 – 15 April 2027"
+          ],
+          [
+            "Education events",
+            "50+"
+          ],
+          [
+            "Exhibitors",
+            "350+"
+          ],
+          [
+            "Registration",
+            "Open on the official page"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "بيان وكالة أنباء الإمارات عن إطلاق المعرض",
+            "url": "https://www.wam.ae/en/article/17ll3n6-iaapa-expo-middle-east-debuts-abu-dhabi-2027",
+            "label_en": "Emirates News Agency (WAM) report on the launch"
+          }
+        ]
+      },
+      {
+        "slug": "global-campus-connect-egypt-2027",
+        "name": "معرض جلوبال كامبس كونكت للتعليم – مصر 2027",
+        "name_en": "Global Campus Connect – Education Expo Egypt 2027",
+        "kind": "x",
+        "group": "g-food",
+        "type": "trade",
+        "dates": "15 – 16 مارس 2027",
+        "dates_en": "15 – 16 March 2027",
+        "date_status": "confirmed",
+        "venue": "القاهرة (المكان لم يُعلن بعد – الموقع الرسمي بيقول «يُعلن قريبًا»)",
+        "venue_en": "Cairo (venue not announced yet – the official site says “to be announced soon”)",
+        "org": "Midpoint Events",
+        "org_en": "Midpoint Events",
+        "org_url": "https://midpoint.ae/",
+        "source_label": "الصفحة الرسمية للمعرض",
+        "source_label_en": "Official exhibition page",
+        "source_url": "https://gccexhibition.com/egypt/",
+        "last_verified": "2026-12-29",
+        "note": "المكان لسه ما اتعلنش على الموقع الرسمي.",
+        "about": "معرض تعليمي دولي بيعمل يومين في القاهرة، 15 و16 مارس 2027، وبيربط الجامعات والكليات والمعاهد الفنية ومكاتب الدراسة بالخارج بالطلاب في مصر والشرق الأوسط وشمال أفريقيا. المعرض فرصة للطالب إنه يقابل ممثلين عن جامعات ومؤسسات تعليمية بشكل مباشر بدل ما يدور على النت، وللمؤسسات إنها توصل لجمهور الطلاب في مصر. المنظّم Midpoint Events، والمكان لسه ما اتعلنش على الصفحة الرسمية.",
+        "about_en": "An international education exhibition running two days in Cairo on 15 and 16 March 2027, connecting universities, colleges, vocational institutions and study-abroad providers with students in Egypt and the wider MENA region. It gives students direct face-to-face access to university and institution representatives instead of searching online, and gives institutions a route to Egypt’s student audience. It is organised by Midpoint Events; the venue has not been announced yet on the official page.",
+        "image": "",
+        "video": "",
+        "tags": [
+          "معرض تعليمي",
+          "دراسة بالخارج",
+          "القاهرة"
+        ],
+        "tags_en": [
+          "Education exhibition",
+          "Study abroad",
+          "Cairo"
+        ],
+        "extra_facts": [
+          [
+            "المدة",
+            "يومان"
+          ],
+          [
+            "المكان",
+            "لم يُعلن بعد"
+          ],
+          [
+            "الجمهور",
+            "طلاب ومؤسسات تعليمية"
+          ],
+          [
+            "المنظّم",
+            "Midpoint Events"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Duration",
+            "Two days"
+          ],
+          [
+            "Venue",
+            "Not announced yet"
+          ],
+          [
+            "Audience",
+            "Students and education institutions"
+          ],
+          [
+            "Organiser",
+            "Midpoint Events"
+          ]
+        ]
       }
     ]
   }
