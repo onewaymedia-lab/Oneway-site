@@ -23347,6 +23347,280 @@
             "label_en": "Official 2027 event page"
           }
         ]
+      },
+      {
+        "slug": "automation-technology-expo-2027",
+        "name": "معرض تكنولوجيا الأتمتة 2027",
+        "name_en": "Automation Technology Expo 2027",
+        "kind": "x",
+        "group": "g-industry",
+        "type": "trade",
+        "dates": "1 – 3 يونيو 2027",
+        "dates_en": "1 – 3 June 2027",
+        "date_status": "confirmed",
+        "venue": "مركز القاهرة الدولي للمؤتمرات والمعارض (CICC)، القاعة 1، مدينة نصر، القاهرة",
+        "venue_en": "Cairo International Convention Center (CICC), Hall 1, Nasr City, Cairo",
+        "org": "شركة سما للتسويق وتنظيم المعارض",
+        "org_en": "Sama for Exhibitions Marketing & Organizing",
+        "org_url": "https://www.samameo.com/AutomationExpo/index.html",
+        "source_label": "الموقع الرسمي للمعرض",
+        "source_label_en": "Official exhibition website",
+        "source_url": "https://www.samameo.com/AutomationExpo/index.html",
+        "last_verified": "2026-12-30",
+        "note": "المواعيد والقاعة متطابقة بين الموقع الرسمي وأجندة الهيئة (1–3 يونيو 2027، مدينة نصر).",
+        "about": "معرض دولي لأنظمة الأتمتة الصناعية والتحكم والتصنيع الذكي، وبيتقام من 1 لـ3 يونيو 2027 في القاعة 1 بمركز القاهرة الدولي للمؤتمرات والمعارض بمدينة نصر. المنظم شركة سما للتسويق وتنظيم المعارض، والموقع الرسمي بيقول إن المعرض مستهدف 120+ عارض من أكتر من 15 دولة و5,000+ زائر من قطاع الصناعة. قطاعات العرض أربعة: الأتمتة الصناعية بأنظمتها زي PLC وSCADA والتحكم في الحركة، والأتمتة المنزلية وإنترنت الأشياء، والروبوتات والذكاء الاصطناعي، وحلول المصانع الذكية والتحول الرقمي في الإنتاج. الجمهور المستهدف مصنّعون ومهندسو أتمتة ومتكاملو أنظمة والقائمون على قرارات الشراء في المصانع. المعرض بيتزامن مع «معرض إكس فاكتوري 2027» لنفس المنظم في نفس القاعة ونفس الأيام.",
+        "about_en": "An international exhibition for industrial automation, control and smart manufacturing, held from 1 to 3 June 2027 in Hall 1 at the Cairo International Convention Center in Nasr City. The organiser is Sama for Exhibitions Marketing & Organizing, and its official site says the show targets 120+ exhibitors from more than 15 countries and 5,000+ trade visitors. The exhibition covers four areas: industrial automation systems such as PLC, SCADA and motion control; home automation and IoT; robotics and artificial intelligence; and smart factory and digital-transformation solutions for production. The audience is manufacturers, automation engineers, system integrators and plant purchasing decision-makers. The show runs alongside X Factory Expo 2027, from the same organiser, in the same hall and on the same days.",
+        "image": "",
+        "video": "",
+        "tags": [
+          "معرض تجاري",
+          "أتمتة صناعية",
+          "القاهرة"
+        ],
+        "tags_en": [
+          "Trade exhibition",
+          "Industrial automation",
+          "Cairo"
+        ],
+        "extra_facts": [
+          [
+            "القطاع",
+            "أتمتة صناعية وتحكم وروبوتات"
+          ],
+          [
+            "الجمهور",
+            "مصنّعون ومهندسو أتمتة ومتكاملو أنظمة وقرارات شراء"
+          ],
+          [
+            "حجم المعرض",
+            "120+ عارض · 15+ دولة · 5,000+ زائر (أرقام الموقع الرسمي)"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Sector",
+            "Industrial automation, control and robotics"
+          ],
+          [
+            "Audience",
+            "Manufacturers, automation engineers, system integrators and buyers"
+          ],
+          [
+            "Show size",
+            "120+ exhibitors · 15+ countries · 5,000+ trade visitors (organiser figures)"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "أجندة هيئة المعارض والمؤتمرات المصرية الرسمية",
+            "url": "http://www.eeca.gov.eg/arabic/calendar-a-027.html",
+            "label_en": "Official Egyptian exhibitions and conferences authority calendar"
+          }
+        ]
+      },
+      {
+        "slug": "x-factory-expo-2027",
+        "name": "معرض إكس فاكتوري 2027",
+        "name_en": "X Factory Expo 2027",
+        "kind": "x",
+        "group": "g-industry",
+        "type": "trade",
+        "dates": "1 – 3 يونيو 2027",
+        "dates_en": "1 – 3 June 2027",
+        "date_status": "confirmed",
+        "venue": "مركز القاهرة الدولي للمؤتمرات والمعارض (CICC)، القاعة 1، مدينة نصر، القاهرة",
+        "venue_en": "Cairo International Convention Center (CICC), Hall 1, Nasr City, Cairo",
+        "org": "شركة سما للتسويق وتنظيم المعارض",
+        "org_en": "Sama for Exhibitions Marketing & Organizing",
+        "org_url": "https://www.samameo.com/XFactoryExpo/index.html",
+        "source_label": "الموقع الرسمي للمعرض",
+        "source_label_en": "Official exhibition website",
+        "source_url": "https://www.samameo.com/XFactoryExpo/index.html",
+        "last_verified": "2026-12-30",
+        "note": "المواعيد والقاعة متطابقة بين الموقع الرسمي وأجندة الهيئة (1–3 يونيو 2027، مدينة نصر).",
+        "about": "معرض دولي لمعدات المصانع والآلات الصناعية وتقنيات التصنيع، وبيتقام من 1 لـ3 يونيو 2027 في القاعة 1 بمركز القاهرة الدولي للمؤتمرات والمعارض بمدينة نصر، بنفس المنظم (شركة سما للتسويق وتنظيم المعارض) وفي نفس الأيام مع «معرض تكنولوجيا الأتمتة 2027». المعروضات بتغطي ماكينات CNC وأنظمة الحفر والتفريز والقطع، وخطوط الإنتاج والمعدات الصناعية والمكونات وقطع الغيار والأنظمة الهندسية، وأنظمة أتمتة المصانع والروبوتات وحلول التصنيع الذكي. الجمهور المستهدف أصحاب المصانع والمستثمرون الصناعيون والمهندسون الميكانيكيون والصناعيون ومهندسو الأتمتة ومديرو المشتريات والباحثون عن موردين.",
+        "about_en": "An international exhibition for factory machinery, industrial equipment and manufacturing technologies, held from 1 to 3 June 2027 in Hall 1 at the Cairo International Convention Center in Nasr City, by the same organiser as Automation Technology Expo 2027 and on the same days. The exhibits cover CNC machines, drilling, milling and cutting systems, production lines, industrial equipment, components, spare parts and engineering systems, plus factory automation, robotics and smart manufacturing solutions. The target audience is factory owners, industrial investors, mechanical and industrial engineers, automation engineers, procurement managers and buyers looking for suppliers.",
+        "image": "",
+        "video": "",
+        "tags": [
+          "معرض تجاري",
+          "معدات مصانع",
+          "القاهرة"
+        ],
+        "tags_en": [
+          "Trade exhibition",
+          "Factory equipment",
+          "Cairo"
+        ],
+        "extra_facts": [
+          [
+            "القطاع",
+            "معدات مصانع وآلات صناعية"
+          ],
+          [
+            "المعروضات",
+            "ماكينات CNC وخطوط إنتاج ومكونات وقطع غيار"
+          ],
+          [
+            "الجمهور",
+            "أصحاب مصانع ومهندسون ومديرو مشتريات"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Sector",
+            "Factory machinery and industrial equipment"
+          ],
+          [
+            "Exhibits",
+            "CNC machines, production lines, components and spare parts"
+          ],
+          [
+            "Audience",
+            "Factory owners, engineers and procurement managers"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "أجندة هيئة المعارض والمؤتمرات المصرية الرسمية",
+            "url": "http://www.eeca.gov.eg/arabic/calendar-a-027.html",
+            "label_en": "Official Egyptian exhibitions and conferences authority calendar"
+          }
+        ]
+      },
+      {
+        "slug": "ordix-investment-summit-2027",
+        "name": "قمة أورديكس للاستثمار 2027",
+        "name_en": "Ordix Investment Summit 2027",
+        "kind": "x",
+        "group": "g-build",
+        "type": "conf",
+        "dates": "25 – 26 يوليو 2027",
+        "dates_en": "25 – 26 July 2027",
+        "date_status": "confirmed",
+        "venue": "مركز القاهرة الدولي للمؤتمرات والمعارض (CICC)، صالة العرض 1 وقاعة نفرتيتي، مدينة نصر، القاهرة",
+        "venue_en": "Cairo International Convention Center (CICC), Hall 1 and Nefertiti Hall, Nasr City, Cairo",
+        "org": "شركة هاندي هيومن لتنظيم الفعاليات",
+        "org_en": "Handy Human Events Organization",
+        "org_url": "",
+        "source_label": "أجندة هيئة المعارض والمؤتمرات المصرية الرسمية",
+        "source_label_en": "Official Egyptian exhibitions and conferences authority calendar",
+        "source_url": "http://www.eeca.gov.eg/arabic/calendar-a-027.html",
+        "last_verified": "2026-12-30",
+        "note": "المنظم لسه ما نشرش صفحة رسمية للقمة، فالتفاصيل كلها من أجندة الهيئة. الاسم في الأجندة اتقصّر في ديسمبر 2026 من «قمة أورديكس للإستثمار تحت شعار معرض ومؤتمر التطوير الحضري والعقاري» لـ«قمة أورديكس للإستثمار».",
+        "about": "قمة استثمارية بتنظمها شركة هاندي هيومن لتنظيم الفعاليات، ومدرجة في أجندة هيئة المعارض والمؤتمرات المصرية الرسمية يومي 25 و26 يوليو 2027 في صالة العرض 1 وقاعة نفرتيتي بمركز القاهرة الدولي للمؤتمرات والمعارض بمدينة نصر. الأجندة كانت بتسميها «قمة أورديكس للإستثمار تحت شعار معرض ومؤتمر التطوير الحضري والعقاري» ومعاها فعالية مصاحبة باسم «المهرجان المصري الخليجي للسياحة والثقافة»، والاسم في الأجندة دلوقتي اتقصّر لـ«قمة أورديكس للإستثمار». المنظم لسه ما نشرش صفحة رسمية للقمة، فاللي متأكد منه هو المواعيد والقاعات والمنظم من الأجندة الرسمية، وأي تفاصيل عن البرنامج أو التسجيل هتتضاف لما تعلن رسميًا.",
+        "about_en": "An investment summit organised by Handy Human Events Organization and listed in the official Egyptian exhibitions and conferences authority calendar for 25 and 26 July 2027 in Hall 1 and the Nefertiti Hall at the Cairo International Convention Center in Nasr City. The calendar previously titled it the Ordix Investment Summit under the banner of an urban development and real estate exhibition and conference, with an accompanying Egyptian-Gulf tourism and culture festival; the current listing carries the shorter name. The organiser has not published an event page yet, so the confirmed details are the dates, halls and organiser from the official calendar, and programme or registration details will be added once announced.",
+        "image": "",
+        "video": "",
+        "tags": [
+          "مؤتمر",
+          "استثمار",
+          "تطوير عقاري",
+          "القاهرة"
+        ],
+        "tags_en": [
+          "Conference",
+          "Investment",
+          "Real estate",
+          "Cairo"
+        ],
+        "extra_facts": [
+          [
+            "القطاع",
+            "استثمار وتطوير حضري وعقاري"
+          ],
+          [
+            "القاعات",
+            "صالة العرض 1 + قاعة نفرتيتي"
+          ],
+          [
+            "المصدر",
+            "أجندة هيئة المعارض والمؤتمرات المصرية الرسمية (مفيش صفحة للمنظم)"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Sector",
+            "Investment, urban development and real estate"
+          ],
+          [
+            "Halls",
+            "Hall 1 + Nefertiti Hall"
+          ],
+          [
+            "Source",
+            "Official Egyptian exhibitions and conferences authority calendar (no organiser page)"
+          ]
+        ],
+        "sources": [],
+        "note_public": "المواعيد من أجندة هيئة المعارض والمؤتمرات المصرية الرسمية — الموقع الرسمي للمنظم غير منشور أو غير محدَّث.",
+        "note_public_en": "Dates are from the official Egyptian exhibitions and conferences authority calendar; the organiser's official website is unpublished or out of date."
+      },
+      {
+        "slug": "mansoura-genetics-metabolic-2027",
+        "name": "مؤتمر الوراثة والأيض الثاني — المنصورة 2027",
+        "name_en": "2nd Mansoura Genetics & Metabolic Conference 2027",
+        "kind": "x",
+        "group": "g-health",
+        "type": "conf",
+        "dates": "2 – 3 أغسطس 2027",
+        "dates_en": "2 – 3 August 2027",
+        "date_status": "confirmed",
+        "venue": "مستشفى المنصورة الجامعي للأطفال، المنصورة",
+        "venue_en": "Mansoura University Children Hospital, Mansoura",
+        "org": "وحدة الوراثة والأيض — مستشفى المنصورة الجامعي للأطفال",
+        "org_en": "Genetics and Metabolic Unit, Mansoura University Children Hospital",
+        "org_url": "https://ccg-eg.org/events/mgmuc2/",
+        "source_label": "الصفحة الرسمية للمؤتمر",
+        "source_label_en": "Official conference page",
+        "source_url": "https://ccg-eg.org/events/mgmuc2/",
+        "last_verified": "2026-12-30",
+        "note": "",
+        "about": "المؤتمر الثاني لوحدة الوراثة والأيض بمستشفى المنصورة الجامعي للأطفال، وبيتقام يومي 2 و3 أغسطس 2027 في مستشفى المنصورة الجامعي للأطفال بمدينة المنصورة. الدورة الأولى كانت في 2026، والدورة التانية دي بتنظمها الوحدة، وصفحتها الرسمية منشورة على موقع CCG لتنظيم المؤتمرات. المؤتمر بيجمع أطباء الأطفال والباحثين في أمراض الوراثة والأيض، والصفحة الرسمية بتقول إن التسجيل أونلاين لسه ما اتفتحش والبرنامج العلمي لسه بيتجهز، فالتفاصيل دي هتتحدث أول ما تعلن.",
+        "about_en": "The second conference of the Genetics and Metabolic Unit at Mansoura University Children Hospital, held on 2 and 3 August 2027 at the hospital in Mansoura. The first edition ran in 2026; this second edition is organised by the unit, and its official page is published on the CCG conferences site. The conference brings together paediatricians and researchers in genetics and metabolic disorders. The official page notes that online registration is not open yet and the scientific programme is still being prepared, so those details will be updated once announced.",
+        "image": "",
+        "video": "",
+        "tags": [
+          "مؤتمر طبي",
+          "وراثة وأيض",
+          "طب الأطفال",
+          "المنصورة"
+        ],
+        "tags_en": [
+          "Medical conference",
+          "Genetics and metabolism",
+          "Paediatrics",
+          "Mansoura"
+        ],
+        "extra_facts": [
+          [
+            "التخصص",
+            "الوراثة والأيض في طب الأطفال"
+          ],
+          [
+            "الدورة",
+            "الثانية — الأولى كانت 2026"
+          ],
+          [
+            "التسجيل",
+            "لسه ما اتفتحش حسب الصفحة الرسمية"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Specialty",
+            "Paediatric genetics and metabolic disorders"
+          ],
+          [
+            "Edition",
+            "2nd — the first ran in 2026"
+          ],
+          [
+            "Registration",
+            "Not open yet according to the official page"
+          ]
+        ],
+        "sources": []
       }
     ]
   }
