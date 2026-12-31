@@ -23621,6 +23621,78 @@
           ]
         ],
         "sources": []
+      },
+      {
+        "slug": "egy-stitch-tex-garments-2027",
+        "name": "إيجي ستيتش آند تكس 2027 – إصدار ماكينات الملابس وتقنيات الطباعة",
+        "name_en": "Egypt Stitch & Tex Expo 2027 – Garment Technologies Edition",
+        "kind": "x",
+        "group": "g-industry",
+        "type": "trade",
+        "dates": "2 – 5 ديسمبر 2027",
+        "date_status": "confirmed",
+        "venue": "مركز القاهرة الدولي للمؤتمرات (CICC)، مدينة نصر، القاهرة",
+        "org": "Vision Fairs",
+        "source_label": "الموقع الرسمي للمعرض",
+        "source_url": "https://egystitchandtex.com/garments/",
+        "last_verified": "2026-12-31",
+        "note": "الموقع الرسمي بيذكر «الدورة 27» وصفحة المنظم Vision Fairs بتذكر «الدورة 23» — رقم الدورة مش مستخدم في الصفحة لحد ما يتأكد.",
+        "about": "معرض متخصص في ماكينات الملابس وتقنيات الطباعة الرقمية والإكسسوارات، وبيقام في مركز القاهرة الدولي للمؤتمرات (CICC) بمدينة نصر. إصدار 2027 من 2 لـ5 ديسمبر، وهو الإصدار المخصص للملابس بعد ما المعرض اتقسم لإصدارين سنويين: واحد لماكينات الغزل والنسيج وواحد للملابس. سلسلة المعارض بدأت سنة 2007.",
+        "image": "",
+        "video": "",
+        "dates_en": "2 – 5 December 2027",
+        "venue_en": "Cairo International Conference Center (CICC), Nasr City, Cairo",
+        "org_en": "Vision Fairs",
+        "source_label_en": "Official exhibition website",
+        "tags": [
+          "معرض تجاري",
+          "نسيج وملابس"
+        ],
+        "tags_en": [
+          "Trade Exhibition",
+          "Textile & Garments"
+        ],
+        "about_en": "A specialised exhibition for garment machinery, digital printing technologies and accessories, held at the Cairo International Conference Center (CICC) in Nasr City. The 2027 edition runs from 2 to 5 December and is the garments edition, after the show split into two annual editions: one for textile machinery and one for garments. The series began in 2007.",
+        "extra_facts": [
+          [
+            "التخصص",
+            "ماكينات الملابس وتقنيات الطباعة"
+          ],
+          [
+            "المكان",
+            "CICC – مدينة نصر"
+          ],
+          [
+            "المنظم",
+            "Vision Fairs"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Sector",
+            "Garment machinery and printing technologies"
+          ],
+          [
+            "Venue",
+            "CICC – Nasr City"
+          ],
+          [
+            "Organiser",
+            "Vision Fairs"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "صفحة إصدار الملابس 2027",
+            "url": "https://egystitchandtex.com/garments/",
+            "label_en": "Official garments edition page"
+          },
+          {
+            "label": "صفحة المنظم Vision Fairs",
+            "url": "https://visionfairs.com/estg-2/",
+            "label_en": "Organiser page (Vision Fairs)"
+          }
+        ]
       }
     ]
   }
