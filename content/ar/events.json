@@ -6244,27 +6244,34 @@
         "group": "g-industry",
         "type": "trade",
         "dates": "18 – 20 أبريل 2027",
-        "date_status": "secondary",
+        "date_status": "confirmed",
         "venue": "مركز مصر للمعارض الدولية (EIEC)، القاهرة الجديدة",
         "org": "",
-        "source_label": "دليل معارض TradeFairDates",
-        "source_url": "https://www.tradefairdates.com/WATREX-Expo-M675/Cairo.html",
-        "last_verified": "2026-12-06",
-        "note": "",
+        "source_label": "الموقع الرسمي للمعرض",
+        "source_url": "https://watrexexpo.com.eg/",
+        "last_verified": "2026-12-31",
+        "note": "الموقع الرسمي بيكتب «From 18 to 20 of APRIL 2027» — التواريخ كانت قبل كده من مصدر تجميعي واتأكدت من المنظم.",
         "about": "المعرض والمؤتمر الدولي لتقنيات معالجة المياه والصرف الصحي: تحلية، تنقية، معالجة الحمأة والطاقة من المخلفات. التواريخ دي من دليل معارض (TradeFairDates) مش من الموقع الرسمي، لأن الموقع الرسمي لسه بيعرض دورة يونيو 2026 اللي فاتت. وبيستهدف: المهندسون والمستثمرون وشركات المرافق والمحليات ومتخذو القرار.",
         "image": "",
         "video": "",
         "dates_en": "18 – 20 April 2027",
         "venue_en": "Egypt International Exhibition Center (EIEC), New Cairo",
         "org_en": "",
-        "source_label_en": "TradeFairDates directory",
+        "source_label_en": "Official exhibition website",
         "tags": [
           "معرض تجاري"
         ],
         "tags_en": [
           "Trade Exhibition"
         ],
-        "about_en": "International exhibition and conference for water and wastewater technologies: desalination, purification, sludge treatment and energy from waste. These dates come from the TradeFairDates directory, not the official site, which still shows the June 2026 edition that has already taken place. Intended for: Engineers, investors, utilities, municipalities and policy makers."
+        "about_en": "International exhibition and conference for water and wastewater technologies: desalination, purification, sludge treatment and energy from waste. These dates come from the TradeFairDates directory, not the official site, which still shows the June 2026 edition that has already taken place. Intended for: Engineers, investors, utilities, municipalities and policy makers.",
+        "sources": [
+          {
+            "label": "الموقع الرسمي WATREX Expo",
+            "url": "https://watrexexpo.com.eg/",
+            "label_en": "Official WATREX Expo website"
+          }
+        ]
       },
       {
         "slug": "seamless-north-africa-2027",
@@ -23917,7 +23924,7 @@
         "type": "trade",
         "dates": "31 أغسطس – 2 سبتمبر 2027",
         "dates_en": "31 August – 2 September 2027",
-        "date_status": "secondary",
+        "date_status": "confirmed",
         "venue": "مركز القاهرة الدولي للمؤتمرات والمعارض (CICC)، القاعات 1–2–3، مدينة نصر، القاهرة",
         "venue_en": "Cairo International Convention Center (CICC), Halls 1–2–3, Nasr City, Cairo",
         "org": "شركة خبراء تكنولوجيا المياه لتنظيم المعارض والمؤتمرات",
@@ -23927,7 +23934,7 @@
         "source_label_en": "Official exhibition website",
         "source_url": "https://aquaenergyexpomea.com/",
         "last_verified": "2026-12-31",
-        "note": "الموقع الرسمي بيأكد المكان (CICC) والأرقام، لكن التواريخ عليه صورة مش نص، والأدلة الخارجية بتقول «سبتمبر 2027 — التواريخ لسه مش مؤكدة». التواريخ المكتوبة هنا من أجندة الهيئة.",
+        "note": "الموقع الرسمي بيأكد التواريخ في بانر الصفحة الرئيسية (صورة): 31 AUGUST – 2 SEPTEMBER 2027، والمكان CICC.",
         "about": "معرض ومؤتمر دولي لتقنيات معالجة المياه والطاقة المتجددة في الشرق الأوسط وأفريقيا، وبيتقام من 31 أغسطس لـ2 سبتمبر 2027 في القاعات 1–2–3 بمركز القاهرة الدولي للمؤتمرات والمعارض بمدينة نصر. المنظم شركة خبراء تكنولوجيا المياه لتنظيم المعارض والمؤتمرات، والموقع الرسمي بيقول إن المعرض مستهدف 200+ عارض و10,000+ زائر و50+ جلسة فنية و85 متحدث. قطاعات العرض بتغطي محطات المعالجة والتحلية وشبكات المياه ومعدات الري وكفاءة الطاقة والطاقة الشمسية وطاقة الرياح وحلول المياه الذكية، والجمهور مستوردون وشركات مقاولات ومهندسون ومسؤولو مرافق مياه وطاقة. المعرض مرتبط باستراتيجية مصر للموارد المائية 2017–2037 اللي بتستهدف استثمارات ضخمة في البنية التحتية للمياه.",
         "about_en": "An international exhibition and conference for water treatment and renewable energy technologies in the Middle East and Africa, held from 31 August to 2 September 2027 in Halls 1–2–3 at the Cairo International Convention Center in Nasr City. The organiser is Water Technology Experts for Exhibitions & Conferences, and the official site says the show targets 200+ exhibitors, 10,000+ visitors, 50+ technical sessions and 85 speakers. The exhibition covers treatment and desalination plants, water networks, irrigation equipment, energy efficiency, solar and wind power and smart water solutions, with an audience of importers, contractors, engineers and water and energy utility officials. The show is tied to Egypt's National Water Resources Strategy 2017-2037, which targets large investment in water infrastructure.",
         "image": "",
@@ -23972,9 +23979,9 @@
         ],
         "sources": [
           {
-            "label": "أجندة هيئة المعارض والمؤتمرات المصرية الرسمية",
-            "url": "http://www.eeca.gov.eg/arabic/calendar-a-027.html",
-            "label_en": "Official Egyptian exhibitions and conferences authority calendar"
+            "label": "الموقع الرسمي Aqua Energy Expo",
+            "url": "https://aquaenergyexpomea.com/",
+            "label_en": "Official Aqua Energy Expo website"
           }
         ],
         "note_public": "المكان والأرقام من الموقع الرسمي للمعرض، والتواريخ من أجندة هيئة المعارض والمؤتمرات المصرية الرسمية — الموقع الرسمي بيعرض التواريخ في صورة، والأدلة الخارجية بتقول «سبتمبر 2027» من غير يوم محدد.",
