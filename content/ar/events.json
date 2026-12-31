@@ -21451,7 +21451,7 @@
         "kind": "x",
         "group": "g-health",
         "type": "trade",
-        "dates": "30 أبريل – 2 مايو 2027",
+        "dates": "7 – 9 مايو 2027",
         "date_status": "confirmed",
         "venue": "مركز القاهرة الدولي للمؤتمرات والمعارض (CICC)، القاعة 1",
         "venue_en": "Cairo International Convention & Exhibition Centre (CICC), Hall 1",
@@ -21460,13 +21460,13 @@
         "source_label": "تقويم مركز القاهرة الدولي للمؤتمرات والمعارض 2027 (الموقع الرسمي)",
         "source_label_en": "CICC official 2027 calendar",
         "source_url": "http://www.eeca.gov.eg/arabic/calendar-a-027.html",
-        "last_verified": "2026-12-25",
-        "note": "التواريخ والقاعة من تقويم المركز الرسمي؛ موقع المعرض نفسه لسه ما نشرش مواعيد 2027.",
+        "last_verified": "2026-12-31",
+        "note": "أجندة الهيئة غيّرت الموعد من 30 أبريل – 2 مايو إلى 7–9 مايو 2027 (القاعة 1). موقع المعرض الرسمي لسه ما نشرش مواعيد 2027، والأدلة الخارجية لسه على الموعد القديم.",
         "about": "معرض متخصص في البصريات والنظارات ومستلزماتها في مصر والشرق الأوسط، وبيتقام في مركز القاهرة الدولي للمؤتمرات والمعارض (CICC). الدورة 2027 محددة من 30 أبريل لـ2 مايو في القاعة 1 حسب تقويم المركز الرسمي، والمنظم شركة دلتا إيفنت. المعرض بدأ سنة 2018 واستقبل وقتها حوالي 5000 زائر على ثلاث أيام، والدورة التانية وصلت لحوالي 7000 زائر، وبيجمع عارضين من كل أنحاء العالم بيعرضوا العلامات التجارية والمنتجات والتقنيات الجديدة، وبيتعمل فيه حفل جوائز VP AWARD في اليوم التاني.",
         "about_en": "An exhibition dedicated to eyewear, optics and their supplies in Egypt and the Middle East, held at the Cairo International Convention & Exhibition Centre (CICC). The 2027 edition is set for 30 April to 2 May in Hall 1 according to the venue’s official calendar, organised by Delta Event. The show launched in 2018 with around 5,000 visitors over three days, its second edition drew around 7,000, and it brings together exhibitors from around the world showing brands, products and new technologies, with the VP AWARD ceremony held on the second day.",
         "image": "",
         "video": "",
-        "dates_en": "30 April – 2 May 2027",
+        "dates_en": "7 – 9 May 2027",
         "tags": [
           "مصر",
           "القاهرة",
@@ -21519,7 +21519,9 @@
             "url": "https://cio-egypt.com/",
             "label_en": "CIO official website"
           }
-        ]
+        ],
+        "note_public": "المواعيد من أجندة هيئة المعارض والمؤتمرات المصرية الرسمية: 7–9 مايو 2027 في القاعة 1. الأجندة كانت مذكورة 30 أبريل – 2 مايو واتعدّلت، والموقع الرسمي للمعرض لسه ما نشرش مواعيد نسخة 2027.",
+        "note_public_en": "Dates come from the official Egyptian exhibitions and conferences authority calendar: 7-9 May 2027 in Hall 1. The calendar previously listed 30 April - 2 May and has been changed, and the exhibition’s own website has not yet published 2027 dates."
       },
       {
         "slug": "adipec-2027",
