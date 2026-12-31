@@ -23693,6 +23693,292 @@
             "label_en": "Organiser page (Vision Fairs)"
           }
         ]
+      },
+      {
+        "slug": "egypt-vape-expo-2027",
+        "name": "معرض فيب مصر 2027",
+        "name_en": "Egypt Vape Exhibition (EVE) 2027",
+        "kind": "x",
+        "group": "g-food",
+        "type": "trade",
+        "dates": "9 – 11 يونيو 2027",
+        "dates_en": "9 – 11 June 2027",
+        "date_status": "confirmed",
+        "venue": "أهرامات الجيزة يوم 9 يونيو، ومركز القاهرة الدولي للمؤتمرات والمعارض (CICC)، القاهرة يومي 10 و11 يونيو",
+        "venue_en": "Great Pyramids of Giza on 9 June, then the Cairo International Convention Center (CICC), Cairo, on 10 and 11 June",
+        "org": "شركة سماش للمعارض والمؤتمرات",
+        "org_en": "Smash Exhibitions & Conferences",
+        "org_url": "https://egyptvexpo.com/",
+        "source_label": "الموقع الرسمي للمعرض",
+        "source_label_en": "Official exhibition website",
+        "source_url": "https://egyptvexpo.com/",
+        "last_verified": "2026-12-31",
+        "note": "الموقع الرسمي بيقول 9–11 يونيو 2027 (جالا 9 يونيو في أهرامات الجيزة + معرض 10–11 في CICC). أجندة الهيئة بتقول 10–11 يونيو صالة 4 لأنها أيام المعرض بس.",
+        "about": "معرض تجاري لأجهزة ومستلزمات التدخين الإلكتروني، وبيتقام في نسخة 2027 على ثلاثة أيام من 9 لـ11 يونيو: يوم 9 حفل وجوائز ولقاء مع المشترين في أهرامات الجيزة (بدعوة، 18+)، ويوم 10 معرض B2B في مركز القاهرة الدولي للمؤتمرات والمعارض بالقاهرة، ويوم 11 معرض مفتوح للزوار B2C في نفس المكان (18+). المعرض بيجمع مستوردي وموزعي وتجار تجزئة أجهزة التدخين الإلكتروني في مصر، والموقع الرسمي بيقول إنه بيستهدف مشترين من 13 سوق. الدخول مقصور على 18 سنة أو أكتر في الأيام التلاتة. أجندة هيئة المعارض والمؤتمرات المصرية الرسمية بتذكر أيام المعرض بس (10–11 يونيو) في صالة العرض 4، من غير يوم الجالا.",
+        "about_en": "A trade exhibition for vaping devices and supplies, running over three days in 2027 from 9 to 11 June: 9 June is a gala, awards and buyer meeting at the Great Pyramids of Giza (invitation only, 18+), 10 June is the B2B exhibition at the Cairo International Convention Center in Cairo, and 11 June opens the floor to visitors as a B2C day at the same venue (18+). The show brings together Egyptian importers, distributors and retail buyers of vaping products, and the official site says it targets buyers from 13 markets. Admission is restricted to adults aged 18 or older on all three days. The official Egyptian exhibitions and conferences authority calendar lists only the exhibition days (10-11 June) in Hall 4, without the gala day.",
+        "image": "",
+        "video": "",
+        "tags": [
+          "معرض تجاري",
+          "تدخين إلكتروني",
+          "القاهرة"
+        ],
+        "tags_en": [
+          "Trade exhibition",
+          "Vaping",
+          "Cairo"
+        ],
+        "extra_facts": [
+          [
+            "القطاع",
+            "أجهزة ومستلزمات التدخين الإلكتروني"
+          ],
+          [
+            "الجمهور",
+            "مستوردون وموزعون وتجار تجزئة"
+          ],
+          [
+            "الدخول",
+            "18+ فقط (حسب الموقع الرسمي)"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Sector",
+            "Vaping devices and supplies"
+          ],
+          [
+            "Audience",
+            "Importers, distributors and retailers"
+          ],
+          [
+            "Admission",
+            "18+ only (per the official site)"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "أجندة هيئة المعارض والمؤتمرات المصرية الرسمية",
+            "url": "http://www.eeca.gov.eg/arabic/calendar-a-027.html",
+            "label_en": "Official Egyptian exhibitions and conferences authority calendar"
+          }
+        ],
+        "note_public": "التواريخ من الموقع الرسمي للمعرض: 9 يونيو حفل وجوائز في أهرامات الجيزة، و10 و11 يونيو المعرض في مركز القاهرة الدولي للمؤتمرات والمعارض. أجندة هيئة المعارض والمؤتمرات المصرية الرسمية بتذكر 10–11 يونيو لأنها أيام المعرض بس.",
+        "note_public_en": "Dates come from the official exhibition website: the gala and awards are on 9 June at the Great Pyramids of Giza, and the exhibition runs on 10 and 11 June at the Cairo International Convention Center. The official Egyptian exhibitions and conferences authority calendar lists 10-11 June because those are the exhibition days only."
+      },
+      {
+        "slug": "cairo-fashiontex-84-2027",
+        "name": "معرض كايرو فاشون آند تكس 2027 — الدورة 84",
+        "name_en": "Cairo Fashion & Tex 2027 (84th edition)",
+        "kind": "x",
+        "group": "g-food",
+        "type": "trade",
+        "dates": "7 – 9 أكتوبر 2027",
+        "dates_en": "7 – 9 October 2027",
+        "date_status": "confirmed",
+        "venue": "مركز القاهرة الدولي للمؤتمرات والمعارض (CICC)، القاعات 1–2–3–4–5، مدينة نصر، القاهرة",
+        "venue_en": "Cairo International Convention Center (CICC), Halls 1–2–3–4–5, Nasr City, Cairo",
+        "org": "شركة بيراميدز إنترناشيونال جروب",
+        "org_en": "Pyramids International Group",
+        "org_url": "https://pyramidsfair.com/fair-calendar",
+        "source_label": "تقويم المعارض الرسمي للمنظم",
+        "source_label_en": "Organiser's official fair calendar",
+        "source_url": "https://pyramidsfair.com/fair-calendar",
+        "last_verified": "2026-12-31",
+        "note": "المنظم بيقول 7–9 أكتوبر 2027 في تقويمه الرسمي، وأجندة الهيئة بتقول نفس التاريخ (صالات 1-2-3-4-5).",
+        "about": "الدورة 84 من معرض القاهرة الدولي للأزياء والمنسوجات، وبتتقام من 7 لـ9 أكتوبر 2027 في القاعات 1–2–3–4–5 بمركز القاهرة الدولي للمؤتمرات والمعارض بمدينة نصر. المعرض بيجمع مصنعي المنسوجات والأقمشة ومصانع الملابس وموردي ماكينات التصنيع وملحقاته، ومصممين وعلامات تجارية ومشترين من مصر وأسواق التصدير، وبيعرض الأقمشة والخيوط والملابس الجاهزة ومستلزمات الإنتاج. دورة المعرض التانية في نفس السنة هي دورة مارس (25–27 مارس 2027) وليها صفحة منفصلة عندنا، والدورة دي هي دورة الخريف.",
+        "about_en": "The 84th edition of the Cairo International Fashion and Textile Exhibition, held from 7 to 9 October 2027 in Halls 1–2–3–4–5 at the Cairo International Convention Center in Nasr City. It brings together textile and fabric makers, garment factories, machinery and accessories suppliers, designers, brands and buyers from Egypt and export markets, showing fabrics, yarns, ready-made garments and production supplies. The year's other edition is the March show (25–27 March 2027), which has its own page here; this one is the autumn edition.",
+        "image": "",
+        "video": "",
+        "tags": [
+          "معرض تجاري",
+          "أزياء ومنسوجات",
+          "القاهرة"
+        ],
+        "tags_en": [
+          "Trade exhibition",
+          "Fashion and textiles",
+          "Cairo"
+        ],
+        "extra_facts": [
+          [
+            "القطاع",
+            "منسوجات وملابس جاهزة ومستلزمات إنتاج"
+          ],
+          [
+            "الجمهور",
+            "مصانع وعلامات تجارية ومشترين ومصدرين"
+          ],
+          [
+            "الدورة",
+            "الـ84 (دورة الخريف)"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Sector",
+            "Textiles, garments and production supplies"
+          ],
+          [
+            "Audience",
+            "Factories, brands, buyers and exporters"
+          ],
+          [
+            "Edition",
+            "84th (autumn edition)"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "أجندة هيئة المعارض والمؤتمرات المصرية الرسمية",
+            "url": "http://www.eeca.gov.eg/arabic/calendar-a-027.html",
+            "label_en": "Official Egyptian exhibitions and conferences authority calendar"
+          }
+        ]
+      },
+      {
+        "slug": "cairo-mother-la-pyjama-80-2027",
+        "name": "معرض كايرو ماذر ولابيجاما 2027 — الدورة 80",
+        "name_en": "Cairo Mother & La Pyjama 2027 (80th edition)",
+        "kind": "x",
+        "group": "g-food",
+        "type": "trade",
+        "dates": "1 – 3 أكتوبر 2027",
+        "dates_en": "1 – 3 October 2027",
+        "date_status": "confirmed",
+        "venue": "مركز القاهرة الدولي للمؤتمرات والمعارض (CICC)، مدينة نصر، القاهرة",
+        "venue_en": "Cairo International Convention Center (CICC), Nasr City, Cairo",
+        "org": "شركة بيراميدز إنترناشيونال جروب",
+        "org_en": "Pyramids International Group",
+        "org_url": "https://pyramidsfair.com/fair/80th-cairo-motherla-pyjama-5256",
+        "source_label": "صفحة الدورة على موقع المنظم",
+        "source_label_en": "Organiser's page for this edition",
+        "source_url": "https://pyramidsfair.com/fair/80th-cairo-motherla-pyjama-5256",
+        "last_verified": "2026-12-31",
+        "note": "المنظم بيقول 1–3 أكتوبر 2027 في مركز القاهرة الدولي للمؤتمرات. أجندة الهيئة لسه بتذكر 24–26 سبتمبر 2027 لنفس الدورة — اعتمدنا تواريخ المنظم.",
+        "about": "الدورة 80 من معرض كايرو ماذر ولابيجاما الدولي لأزياء الأمومة والمنتجات المرتبطة بها، وبتتقام من 1 لـ3 أكتوبر 2027 في مركز القاهرة الدولي للمؤتمرات والمعارض بمدينة نصر. المعرض بيجمع علامات أزياء الحوامل والأمومة وملابس النوم والملابس المنزلية ومستلزمات المولود، ومعاها المصنعين والموزعين وأصحاب المتاجر والمشترين في السوق المصري والأسواق العربية والأفريقية. دورة المعرض التانية في 2027 هي الدورة 79 اللي بتتقام في مارس (18–20 مارس 2027) وليها صفحة منفصلة عندنا. تواريخ الدورة دي من صفحة المنظم الرسمية.",
+        "about_en": "The 80th edition of the Cairo Mother & La Pyjama international exhibition for maternity fashion and related products, held from 1 to 3 October 2027 at the Cairo International Convention Center in Nasr City. It brings together maternity wear, nightwear and homewear brands, baby and mother products, manufacturers, distributors, shop owners and buyers in the Egyptian market and in Arab and African markets. The year's other edition is the 79th, held in March (18–20 March 2027), which has its own page here. These dates come from the organiser's official page.",
+        "image": "",
+        "video": "",
+        "tags": [
+          "معرض تجاري",
+          "أزياء أمومة",
+          "القاهرة"
+        ],
+        "tags_en": [
+          "Trade exhibition",
+          "Maternity fashion",
+          "Cairo"
+        ],
+        "extra_facts": [
+          [
+            "القطاع",
+            "أزياء الأمومة وملابس النوم ومستلزمات المولود"
+          ],
+          [
+            "الجمهور",
+            "مصنعون وموزعون ومتاجر ومشترين"
+          ],
+          [
+            "الدورة",
+            "الـ80 (دورة أكتوبر)"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Sector",
+            "Maternity wear, nightwear and baby products"
+          ],
+          [
+            "Audience",
+            "Manufacturers, distributors, retailers and buyers"
+          ],
+          [
+            "Edition",
+            "80th (October edition)"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "أجندة هيئة المعارض والمؤتمرات المصرية الرسمية",
+            "url": "http://www.eeca.gov.eg/arabic/calendar-a-027.html",
+            "label_en": "Official Egyptian exhibitions and conferences authority calendar"
+          }
+        ],
+        "note_public": "التواريخ من صفحة المنظم الرسمية (1–3 أكتوبر 2027). أجندة هيئة المعارض والمؤتمرات المصرية الرسمية لسه بتذكر 24–26 سبتمبر لنفس الدورة.",
+        "note_public_en": "Dates come from the organiser's official page (1-3 October 2027). The official Egyptian exhibitions and conferences authority calendar still lists 24-26 September for the same edition."
+      },
+      {
+        "slug": "aqua-energy-expo-2027",
+        "name": "معرض ومؤتمر أكوا إنيرجي 2027",
+        "name_en": "Aqua Energy Expo Middle East & Africa 2027",
+        "kind": "x",
+        "group": "g-industry",
+        "type": "trade",
+        "dates": "31 أغسطس – 2 سبتمبر 2027",
+        "dates_en": "31 August – 2 September 2027",
+        "date_status": "confirmed",
+        "venue": "مركز القاهرة الدولي للمؤتمرات والمعارض (CICC)، القاعات 1–2–3، مدينة نصر، القاهرة",
+        "venue_en": "Cairo International Convention Center (CICC), Halls 1–2–3, Nasr City, Cairo",
+        "org": "شركة خبراء تكنولوجيا المياه لتنظيم المعارض والمؤتمرات",
+        "org_en": "Water Technology Experts for Exhibitions & Conferences",
+        "org_url": "https://aquaenergyexpomea.com/",
+        "source_label": "الموقع الرسمي للمعرض",
+        "source_label_en": "Official exhibition website",
+        "source_url": "https://aquaenergyexpomea.com/",
+        "last_verified": "2026-12-31",
+        "note": "الموقع الرسمي بيأكد المكان (CICC) والأرقام، لكن التواريخ عليه صورة مش نص، والأدلة الخارجية بتقول «سبتمبر 2027 — التواريخ لسه مش مؤكدة». التواريخ المكتوبة هنا من أجندة الهيئة.",
+        "about": "معرض ومؤتمر دولي لتقنيات معالجة المياه والطاقة المتجددة في الشرق الأوسط وأفريقيا، وبيتقام من 31 أغسطس لـ2 سبتمبر 2027 في القاعات 1–2–3 بمركز القاهرة الدولي للمؤتمرات والمعارض بمدينة نصر. المنظم شركة خبراء تكنولوجيا المياه لتنظيم المعارض والمؤتمرات، والموقع الرسمي بيقول إن المعرض مستهدف 200+ عارض و10,000+ زائر و50+ جلسة فنية و85 متحدث. قطاعات العرض بتغطي محطات المعالجة والتحلية وشبكات المياه ومعدات الري وكفاءة الطاقة والطاقة الشمسية وطاقة الرياح وحلول المياه الذكية، والجمهور مستوردون وشركات مقاولات ومهندسون ومسؤولو مرافق مياه وطاقة. المعرض مرتبط باستراتيجية مصر للموارد المائية 2017–2037 اللي بتستهدف استثمارات ضخمة في البنية التحتية للمياه.",
+        "about_en": "An international exhibition and conference for water treatment and renewable energy technologies in the Middle East and Africa, held from 31 August to 2 September 2027 in Halls 1–2–3 at the Cairo International Convention Center in Nasr City. The organiser is Water Technology Experts for Exhibitions & Conferences, and the official site says the show targets 200+ exhibitors, 10,000+ visitors, 50+ technical sessions and 85 speakers. The exhibition covers treatment and desalination plants, water networks, irrigation equipment, energy efficiency, solar and wind power and smart water solutions, with an audience of importers, contractors, engineers and water and energy utility officials. The show is tied to Egypt's National Water Resources Strategy 2017-2037, which targets large investment in water infrastructure.",
+        "image": "",
+        "video": "",
+        "tags": [
+          "معرض تجاري",
+          "مياه وطاقة",
+          "القاهرة"
+        ],
+        "tags_en": [
+          "Trade exhibition",
+          "Water and energy",
+          "Cairo"
+        ],
+        "extra_facts": [
+          [
+            "القطاع",
+            "معالجة المياه والطاقة المتجددة"
+          ],
+          [
+            "الجمهور",
+            "مقاولات ومرافق مياه وطاقة ومهندسون ومستوردون"
+          ],
+          [
+            "حجم المعرض",
+            "200+ عارض · 10,000+ زائر · 50+ جلسة فنية (أرقام الموقع الرسمي)"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Sector",
+            "Water treatment and renewable energy"
+          ],
+          [
+            "Audience",
+            "Contractors, water and energy utilities, engineers and importers"
+          ],
+          [
+            "Show size",
+            "200+ exhibitors · 10,000+ visitors · 50+ technical sessions (organiser figures)"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "أجندة هيئة المعارض والمؤتمرات المصرية الرسمية",
+            "url": "http://www.eeca.gov.eg/arabic/calendar-a-027.html",
+            "label_en": "Official Egyptian exhibitions and conferences authority calendar"
+          }
+        ],
+        "note_public": "المكان والأرقام من الموقع الرسمي للمعرض، والتواريخ من أجندة هيئة المعارض والمؤتمرات المصرية الرسمية — الموقع الرسمي بيعرض التواريخ في صورة، والأدلة الخارجية بتقول «سبتمبر 2027» من غير يوم محدد.",
+        "note_public_en": "The venue and figures come from the official exhibition website, and the dates come from the official Egyptian exhibitions and conferences authority calendar; the official site shows its dates as an image, and third-party listings say 'September 2027' without a fixed day."
       }
     ]
   }
