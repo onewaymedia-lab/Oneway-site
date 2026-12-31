@@ -64,6 +64,18 @@
           "badge_en": "Sports Event",
           "description": "",
           "date": "2026-12-17"
+        },
+        {
+          "youtube": "https://youtu.be/ZarUJrFd_lo",
+          "facebook": "",
+          "drive": "",
+          "title": "برومو فيديو معرض العطور",
+          "title_en": "Perfume exhibition video promo",
+          "badge": "فيديو معرض",
+          "badge_en": "Exhibition video",
+          "description": "",
+          "date": "2026-12-31",
+          "url": ""
         }
       ]
     }
