@@ -24978,6 +24978,206 @@
             "label_en": "The show's official LinkedIn page"
           }
         ]
+      },
+      {
+        "slug": "cairo-vision-2027",
+        "name": "معرض كايرو فيجن للنظارات 2027",
+        "name_en": "Cairo Vision Optical Exhibition 2027",
+        "kind": "x",
+        "group": "g-health",
+        "type": "trade",
+        "dates": "5 – 7 نوفمبر 2027",
+        "dates_en": "5 – 7 November 2027",
+        "date_status": "confirmed",
+        "venue": "مركز القاهرة الدولي للمؤتمرات والمعارض (CICC)، القاعة 5، مدينة نصر، القاهرة",
+        "venue_en": "Cairo International Convention Center (CICC), Hall 5, Nasr City, Cairo",
+        "org": "شركة دلتا إيفنت لتنظيم المعارض",
+        "org_en": "Delta Event",
+        "org_url": "",
+        "source_label": "أجندة هيئة المعارض والمؤتمرات المصرية الرسمية",
+        "source_label_en": "Official Egyptian exhibitions and conferences authority calendar",
+        "source_url": "http://www.eeca.gov.eg/arabic/calendar-a-027.html",
+        "last_verified": "2026-12-31",
+        "note": "المنظم لسه ما نشرش صفحة للمعرض، فالتواريخ والقاعة من أجندة الهيئة. ده معرض النظارات في نوفمبر، وغير معرض القاهرة الدولي للنظارات (CIO) اللي بيتقام في مايو — الاتنين لنفس المنظم.",
+        "about": "معرض تجاري للنظارات والأجهزة البصرية والعدسات والإطارات، وبيتقام من 5 لـ7 نوفمبر 2027 في القاعة 5 بمركز القاهرة الدولي للمؤتمرات والمعارض بمدينة نصر. المنظم شركة دلتا إيفنت لتنظيم المعارض، وبيجمع مصنعي ومستوردي الإطارات والعدسات وأجهزة الفحص البصري وتجار التجزئة وأصحاب محلات النظارات والبصريات في السوق المصري. المعرض ده غير معرض القاهرة الدولي للنظارات (CIO) اللي بيتقام في مايو من نفس المنظم، والاتنين مدرجين في أجندة هيئة المعارض والمؤتمرات المصرية الرسمية كفعاليتين منفصلتين. المنظم لسه ما نشرش صفحة رسمية للمعرض، فالتواريخ والقاعة من الأجندة الرسمية.",
+        "about_en": "A trade exhibition for eyewear, optical devices, lenses and frames, held from 5 to 7 November 2027 in Hall 5 at the Cairo International Convention Center in Nasr City. The organiser is Delta Event, and the show brings together frame and lens manufacturers and importers, optical equipment suppliers, retailers and optical shop owners in the Egyptian market. This is a separate event from the Cairo International Optical Exhibition (CIO), which the same organiser runs in May; both are listed as separate events in the official Egyptian exhibitions and conferences authority calendar. The organiser has not published an official page for this show yet, so the dates and hall come from the official calendar.",
+        "image": "",
+        "video": "",
+        "tags": [
+          "معرض تجاري",
+          "نظارات وبصريات",
+          "القاهرة"
+        ],
+        "tags_en": [
+          "Trade exhibition",
+          "Eyewear and optics",
+          "Cairo"
+        ],
+        "extra_facts": [
+          [
+            "القطاع",
+            "نظارات وعدسات وأجهزة بصرية"
+          ],
+          [
+            "الجمهور",
+            "مستوردون وتجار تجزئة ومحلات بصريات"
+          ],
+          [
+            "القاعة",
+            "5"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Sector",
+            "Eyewear, lenses and optical devices"
+          ],
+          [
+            "Audience",
+            "Importers, retailers and optical shops"
+          ],
+          [
+            "Hall",
+            "5"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "صفحة المعرض على icönik (مصدر ثانوي)",
+            "url": "https://www.iconikmagazine.com/event-details/cairo-vision-optical-exhibition-november-2027",
+            "label_en": "Event listing on icönik (secondary)"
+          }
+        ],
+        "note_public": "المواعيد من أجندة هيئة المعارض والمؤتمرات المصرية الرسمية — الموقع الرسمي للمنظم غير منشور أو غير محدَّث.",
+        "note_public_en": "Dates are from the official Egyptian exhibitions and conferences authority calendar; the organiser's official website is unpublished or out of date."
+      },
+      {
+        "slug": "beni-suef-neonatology-2027",
+        "name": "مؤتمر حديثي الولادة السادس — بني سويف 2027",
+        "name_en": "6th Annual Conference of Neonatology — Beni-Suef 2027",
+        "kind": "x",
+        "group": "g-health",
+        "type": "conf",
+        "dates": "الأربعاء 20 أكتوبر 2027",
+        "dates_en": "Wednesday 20 October 2027",
+        "date_status": "confirmed",
+        "venue": "فندق جويل إن بني سويف، بني سويف",
+        "venue_en": "Jewel Inn Beni Suef, Beni Suef",
+        "org": "قسم حديثي الولادة — كلية الطب، جامعة بني سويف",
+        "org_en": "Neonatology Department, Faculty of Medicine, Beni-Suef University",
+        "org_url": "https://ccg-eg.org/events/nbsu6/",
+        "source_label": "الصفحة الرسمية للمؤتمر",
+        "source_label_en": "Official conference page",
+        "source_url": "https://ccg-eg.org/events/nbsu6/",
+        "last_verified": "2026-12-31",
+        "note": "المكان اتأكد من الصفحة الرسمية: فندق جويل إن بني سويف. البرنامج العلمي لسه بيتجهز حسب نفس الصفحة.",
+        "about": "المؤتمر السنوي السادس لحديثي الولادة اللي بتنظمه جامعة بني سويف، وبيتقام يوم الأربعاء 20 أكتوبر 2027 في فندق جويل إن بمدينة بني سويف. المؤتمر بيجمع أطباء حديثي الولادة والأطفال والتمريض والفريق الطبي المعاون من جامعات ومستشفيات مصر، وبيتناول رعاية المولود الجديد والحالات الحرجة عند حديثي الولادة. الصفحة الرسمية بتقول إن البرنامج العلمي لسه بيتجهز، والتسجيل وبيانات التواصل مع منظم المؤتمر متاحة عليها.",
+        "about_en": "The sixth annual neonatology conference organised by Beni-Suef University, held on Wednesday 20 October 2027 at the Jewel Inn hotel in Beni Suef. It brings together neonatologists, paediatricians, nurses and allied medical teams from Egyptian universities and hospitals, covering newborn care and critical neonatal cases. The official page notes that the scientific programme is still being prepared, and carries the registration and organiser contact details.",
+        "image": "",
+        "video": "",
+        "tags": [
+          "مؤتمر طبي",
+          "حديثي الولادة",
+          "بني سويف"
+        ],
+        "tags_en": [
+          "Medical conference",
+          "Neonatology",
+          "Beni Suef"
+        ],
+        "extra_facts": [
+          [
+            "التخصص",
+            "حديثي الولادة ورعاية المولود"
+          ],
+          [
+            "الجمهور",
+            "أطباء وتمريض وفريق طبي معاون"
+          ],
+          [
+            "البرنامج",
+            "لسه بيتجهز حسب الصفحة الرسمية"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Specialty",
+            "Neonatology and newborn care"
+          ],
+          [
+            "Audience",
+            "Doctors, nurses and allied teams"
+          ],
+          [
+            "Programme",
+            "Still being prepared per the official page"
+          ]
+        ],
+        "sources": []
+      },
+      {
+        "slug": "run-for-upper-egypt-2027",
+        "name": "سباق الجري من أجل الصعيد 2027",
+        "name_en": "The Run for Upper Egypt 2027",
+        "kind": "s",
+        "group": "s-endure",
+        "type": "champ",
+        "dates": "الجمعة 15 يناير 2027",
+        "dates_en": "Friday 15 January 2027",
+        "date_status": "confirmed",
+        "venue": "نيو جيزة، الجيزة",
+        "venue_en": "New Giza, Giza",
+        "org": "The TriFactory",
+        "org_en": "The TriFactory",
+        "org_url": "https://www.thetrifactory.com/",
+        "source_label": "موقع المنظم The TriFactory",
+        "source_label_en": "Organiser website, The TriFactory",
+        "source_url": "https://www.thetrifactory.com/TheRunForUpperEgypt2027",
+        "last_verified": "2026-12-31",
+        "note": "",
+        "about": "سباق جري على الطريق بتنظمه The TriFactory، وبيتقام يوم الجمعة 15 يناير 2027 في نيو جيزة. السباق فيه مسافتين: 5 كم من سن 8 سنين وطالع، و10 كم من سن 12 سنة وطالع، والمشاركين بيجروا لفة واحدة للـ5 كم أو لفتين للـ10 كم. السباق جزء من سلسلة سباقات الجري اللي The TriFactory بتنظمها في مصر، والتسجيل وتفاصيل اليوم متاحة على موقع المنظم.",
+        "about_en": "A road race organised by The TriFactory, held on Friday 15 January 2027 at New Giza. It has two distances: 5 km from age 8 and up, and 10 km from age 12 and up, with runners covering one lap for 5 km or two laps for 10 km. The race is part of the running series The TriFactory organises in Egypt, and registration and race-day details are on the organiser's site.",
+        "image": "",
+        "video": "",
+        "tags": [
+          "بطولة",
+          "جري",
+          "الجيزة"
+        ],
+        "tags_en": [
+          "Championship",
+          "Running",
+          "Giza"
+        ],
+        "extra_facts": [
+          [
+            "المسافات",
+            "5 كم (من 8 سنين) · 10 كم (من 12 سنة)"
+          ],
+          [
+            "المكان",
+            "نيو جيزة، الجيزة"
+          ],
+          [
+            "التنظيم",
+            "The TriFactory"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Distances",
+            "5 km (ages 8+) · 10 km (ages 12+)"
+          ],
+          [
+            "Location",
+            "New Giza, Giza"
+          ],
+          [
+            "Organiser",
+            "The TriFactory"
+          ]
+        ],
+        "sources": []
       }
     ]
   }
