@@ -25179,6 +25179,215 @@
           ]
         ],
         "sources": []
+      },
+      {
+        "slug": "egyptian-dental-show-2027",
+        "name": "المعرض المصري لطب الأسنان EDS 2027",
+        "name_en": "Egyptian Dental Show (EDS) 2027",
+        "kind": "x",
+        "group": "g-health",
+        "type": "trade",
+        "dates": "لم يتم تحديد الميعاد الرسمي حتى الآن (آخر نسخة: 29 – 31 يناير 2025)",
+        "dates_en": "Official dates not announced yet (last edition: 29 – 31 January 2025)",
+        "date_status": "tbd",
+        "venue": "مركز القاهرة الدولي للمؤتمرات والمعارض (CICC)، مدينة نصر، القاهرة",
+        "venue_en": "Cairo International Convention Center (CICC), Nasr City, Cairo",
+        "org": "الجمعية المصرية لتجارة مستلزمات طب الأسنان (Egyptian Dental Trade Association)",
+        "org_en": "Egyptian Dental Trade Association",
+        "org_url": "",
+        "source_label": "أجندة هيئة المعارض والمؤتمرات (نسخة 2025) وإعلانات العارضين",
+        "source_label_en": "EECA exhibitions calendar (2025 edition) and exhibitor announcements",
+        "source_url": "http://eeca.gov.eg/arabic/calendar-a-025.html",
+        "last_verified": "2027-01-01",
+        "note": "مفيش صفحة رسمية للمعرض منشورة ولا إعلان لنسخة 2027. آخر نسخة موثقة: الرابعة عشرة، 29–31 يناير 2025 في CICC مدينة نصر — من أجندة الهيئة 2025 وإعلانات العارضين. جدول Expo Guide بيقول 7–9 أبريل 2027 ومفيش تأكيد رسمي.",
+        "about": "المعرض المصري لطب الأسنان EDS هو أقدم وأكبر معرض متخصص في مستلزمات وأجهزة طب الأسنان في مصر، وبيتنظم بالتعاون مع الجمعية المصرية لتجارة مستلزمات طب الأسنان، وبيتقام في مركز القاهرة الدولي للمؤتمرات بمدينة نصر. آخر نسخة موثقة هي الرابعة عشرة واتعملت من 29 لـ31 يناير 2025 في نفس المركز، وبتجمع مصنعي ومستوردي أجهزة وكراسي الأسنان والمواد والمستلزمات مع أطباء الأسنان وأصحاب العيادات والموزعين. مواعيد نسخة 2027 لسه ما اتعلنتش على أي مصدر رسمي، والصفحة هتتحدث أول ما تتعلن.",
+        "about_en": "The Egyptian Dental Show (EDS) is Egypt's oldest and largest exhibition for dental equipment and supplies, organised with the Egyptian Dental Trade Association and held at the Cairo International Convention Center in Nasr City. The last documented edition was the 14th, held from 29 to 31 January 2025 at the same venue, bringing together manufacturers and importers of dental chairs, equipment and materials with dentists, clinic owners and distributors. Dates for the 2027 edition have not been announced on any official source, and this page will be updated once they are.",
+        "image": "",
+        "video": "",
+        "tags": [
+          "معرض تجاري",
+          "طب الأسنان",
+          "القاهرة"
+        ],
+        "tags_en": [
+          "Trade exhibition",
+          "Dentistry",
+          "Cairo"
+        ],
+        "extra_facts": [
+          [
+            "القطاع",
+            "أجهزة ومواد ومستلزمات طب الأسنان"
+          ],
+          [
+            "الجمهور",
+            "أطباء أسنان وعيادات وموزعون ومستوردون"
+          ],
+          [
+            "آخر نسخة",
+            "الرابعة عشرة — 29–31 يناير 2025 في CICC"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Sector",
+            "Dental equipment, materials and supplies"
+          ],
+          [
+            "Audience",
+            "Dentists, clinics, distributors and importers"
+          ],
+          [
+            "Last edition",
+            "14th — 29–31 January 2025 at CICC"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "أجندة هيئة المعارض والمؤتمرات 2025",
+            "url": "http://eeca.gov.eg/arabic/calendar-a-025.html",
+            "label_en": "EECA exhibitions calendar 2025"
+          },
+          {
+            "label": "إعلان عارض عن نسخة 2025 (لينكدإن)",
+            "url": "https://www.linkedin.com/posts/scientific-gate-company_staytuned-smile-digitaldental-activity-7289293463706095616-BwXG",
+            "label_en": "Exhibitor announcement for the 2025 edition (LinkedIn)"
+          }
+        ]
+      },
+      {
+        "slug": "egy-seafood-2027",
+        "name": "المعرض المصري للثروة السمكية 2027",
+        "name_en": "Egy Seafood 2027",
+        "kind": "x",
+        "group": "g-agri",
+        "type": "trade",
+        "dates": "لم يتم تحديد الميعاد الرسمي حتى الآن (آخر نسخة: 5 – 7 نوفمبر 2025)",
+        "dates_en": "Official dates not announced yet (last edition: 5 – 7 November 2025)",
+        "date_status": "tbd",
+        "venue": "مركز القاهرة الدولي للمؤتمرات والمعارض (CICC)، مدينة نصر، القاهرة",
+        "venue_en": "Cairo International Convention Center (CICC), Nasr City, Cairo",
+        "org": "إكسبو لاين (Expo Line)",
+        "org_en": "Expo Line",
+        "org_url": "https://egyseafood.com/",
+        "source_label": "دليل المعارض atndr والموقع الرسمي للمعرض",
+        "source_label_en": "The atndr exhibition directory and the show's official site",
+        "source_url": "https://atndr.com/e/egy-seafood-2025-809",
+        "last_verified": "2027-01-01",
+        "note": "مفيش إعلان رسمي لنسخة 2027. آخر نسخة موثقة: 5–7 نوفمبر 2025 في CICC مدينة نصر، من دليل المعارض atndr والموقع الرسمي. جدول Expo Guide بيقول 20–22 أبريل 2027 ومفيش تأكيد رسمي.",
+        "about": "معرض B2B متخصص في صناعة الثروة السمكية والمأكولات البحرية في مصر، وبتنظمه شركة إكسبو لاين، وبيتقام في مركز القاهرة الدولي للمؤتمرات بمدينة نصر. آخر نسخة موثقة اتعملت من 5 لـ7 نوفمبر 2025، وبيغطي المعرض مفرخات الأسماك والأعلاف والتغليف والنقل ومعدات التصنيع والقوارب ومراكب الصيد، وبيعقد معاه مؤتمر الصناعة السمكية المستدامة العالمي (GSASIC). الجمهور المستهدف مستوردون ومصنعون وتجار جملة وسلاسل تجزئة ومشترو قطاع الفنادق والمطاعم، والدخول للزوار المهنيين مجاني. مواعيد نسخة 2027 لسه ما اتعلنتش رسميًا.",
+        "about_en": "A B2B exhibition dedicated to Egypt's seafood and fisheries industry, organised by Expo Line at the Cairo International Convention Center in Nasr City. The last documented edition ran from 5 to 7 November 2025 and covers fish hatcheries, feed, packaging, transport, processing machinery, boats and fishing vessels, alongside the Global Sustainable Seafood Industry Conference (GSASIC). The target audience is importers, processors, wholesalers, retail chains and hotel and restaurant buyers, with free entry for trade visitors. Dates for the 2027 edition have not been announced officially yet.",
+        "image": "",
+        "video": "",
+        "tags": [
+          "معرض تجاري",
+          "ثروة سمكية",
+          "القاهرة"
+        ],
+        "tags_en": [
+          "Trade exhibition",
+          "Seafood and fisheries",
+          "Cairo"
+        ],
+        "extra_facts": [
+          [
+            "القطاع",
+            "ثروة سمكية ومفرخات وأعلاف ومعدات تصنيع"
+          ],
+          [
+            "الجمهور",
+            "مستوردون ومصنعون وتجار جملة وفنادق ومطاعم"
+          ],
+          [
+            "آخر نسخة",
+            "5 – 7 نوفمبر 2025 في CICC"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Sector",
+            "Fisheries, hatcheries, feed and processing equipment"
+          ],
+          [
+            "Audience",
+            "Importers, processors, wholesalers, hotels and restaurants"
+          ],
+          [
+            "Last edition",
+            "5 – 7 November 2025 at CICC"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "صفحة نسخة 2025 على دليل atndr",
+            "url": "https://atndr.com/e/egy-seafood-2025-809",
+            "label_en": "The 2025 edition on the atndr directory"
+          }
+        ]
+      },
+      {
+        "slug": "casamia-expo-2027",
+        "name": "معرض كازاميا للأثاث والانتيكات 2027",
+        "name_en": "Casamia Expo 2027",
+        "kind": "x",
+        "group": "g-build",
+        "type": "trade",
+        "dates": "لم يتم تحديد الميعاد الرسمي حتى الآن — ومفيش أي تاريخ موثّق لآخر نسخة في أي مصدر",
+        "dates_en": "Official dates not announced yet — no documented date for a previous edition in any source",
+        "date_status": "tbd",
+        "venue": "مركز مصر للمعارض الدولية (EIEC)، التجمع الخامس، القاهرة",
+        "venue_en": "Egypt International Exhibitions Center (EIEC), Fifth Settlement, Cairo",
+        "org": "Konzept",
+        "org_en": "Konzept",
+        "org_url": "",
+        "source_label": "جدول المعارض (Expo Guide) — مفيش صفحة منظم أو تغطية صحفية متاحة",
+        "source_label_en": "Exhibition calendar (Expo Guide) — no organiser page or press coverage available",
+        "source_url": "",
+        "last_verified": "2027-01-01",
+        "note": "مفيش صفحة رسمية للمنظم ولا تغطية صحفية ولا أي دليل معارض بيثبت تاريخ نسخة سابقة. المصدر الوحيد هو جدول Expo Guide اللي بيقول 28–30 يوليو 2027 في EIEC — وده غير مؤكد، فالصفحة نزلت من غير تاريخ.",
+        "about": "معرض متخصص في الأثاث والانتيكات، ومدرج في جدول معارض النصف الأول من 2027 في مركز مصر للمعارض الدولية بالتجمع الخامس، والمنظم المسجل عليه Konzept. المعارض من النوع ده بتجمع تجار الأثاث والانتيكات والمصممين ومحلات الديكور والمشترين، وبتعرض قطع أثاث كلاسيكية وحديثة وتحف وانتيكات ومستلزمات تأثيث. مفيش أي مصدر متاح بيعلن مواعيد النسخة الجاية ولا بيوثق تاريخ نسخة سابقة، والصفحة هتتحدث أول ما المنظم يعلن مواعيد رسمية.",
+        "about_en": "A specialist furniture and antiques exhibition listed in the first-half 2027 exhibition calendar at the Egypt International Exhibitions Center in the Fifth Settlement, with Konzept listed as organiser. Shows of this kind bring furniture and antiques dealers, designers, décor shops and buyers together, showing classic and modern furniture, antiques and furnishing pieces. No available source announces the next edition's dates or documents a previous edition, and this page will be updated once the organiser announces official dates.",
+        "image": "",
+        "video": "",
+        "tags": [
+          "معرض تجاري",
+          "أثاث وانتيكات",
+          "القاهرة"
+        ],
+        "tags_en": [
+          "Trade exhibition",
+          "Furniture and antiques",
+          "Cairo"
+        ],
+        "extra_facts": [
+          [
+            "القطاع",
+            "أثاث وانتيكات وتحف"
+          ],
+          [
+            "الجمهور",
+            "تجار أثاث ومصممون ومحلات ديكور ومشترون"
+          ],
+          [
+            "المواعيد",
+            "مفيش أي تاريخ موثّق — لا للنسخة الجاية ولا لنسخة سابقة"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Sector",
+            "Furniture, antiques and collectibles"
+          ],
+          [
+            "Audience",
+            "Furniture dealers, designers, décor shops and buyers"
+          ],
+          [
+            "Dates",
+            "No documented date — neither for the next edition nor a previous one"
+          ]
+        ],
+        "sources": []
       }
     ]
   }
