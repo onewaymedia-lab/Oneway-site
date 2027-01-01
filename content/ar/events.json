@@ -25388,6 +25388,78 @@
           ]
         ],
         "sources": []
+      },
+      {
+        "slug": "launch-pad-expo-2027",
+        "name": "لانش باد إكسبو 2027",
+        "name_en": "LaunchPad Expo 2027",
+        "kind": "x",
+        "group": "g-food",
+        "type": "trade",
+        "dates": "9 – 11 سبتمبر 2027",
+        "dates_en": "9 – 11 September 2027",
+        "date_status": "confirmed",
+        "venue": "مركز القاهرة الدولي للمؤتمرات والمعارض (CICC)، القاعة 4، مدينة نصر، القاهرة",
+        "venue_en": "Cairo International Convention Center (CICC), Hall 4, Nasr City, Cairo",
+        "org": "شركة الإستراتيجية لتنظيم المعارض والمؤتمرات",
+        "org_en": "The Strategic Co. for Exhibitions & Conferences",
+        "org_url": "https://launchpad-expo.com/",
+        "source_label": "أجندة هيئة المعارض والمؤتمرات المصرية الرسمية",
+        "source_label_en": "Official Egyptian exhibitions and conferences authority calendar",
+        "source_url": "http://www.eeca.gov.eg/arabic/calendar-a-027.html",
+        "last_verified": "2027-01-01",
+        "note": "المواعيد والقاعة من أجندة الهيئة (9–11 سبتمبر 2027، صالة العرض 4). موقع المنظم لسه بيعرض نسخة 15–16 مايو 2026 في The Greek Campus.",
+        "about": "معرض خدمات وأعمال بيجمع الشركات الصغيرة والمتوسطة ورواد الأعمال مع مزودي الخدمات اللي بتحتاجها الشركات في مكان واحد: خدمات قانونية وامتثال، وتمويل وبنوك ومحاسبة، وتسويق وعلامات تجارية، ولوجستيات وسلاسل إمداد، وموارد بشرية وتوظيف، وتقنية ومقرات عمل. النسخة المعروفة قبل كده اتعملت يومي 15 و16 مايو 2026 في The Greek Campus بالقاهرة، والمنظم بيقول إنها استهدفت 3,000 زائر و50+ مزود خدمة على يومين. نسخة 2027 مدرجة في أجندة هيئة المعارض والمؤتمرات الرسمية من 9 لـ11 سبتمبر في القاعة 4 بمركز القاهرة الدولي للمؤتمرات بمدينة نصر.",
+        "about_en": "A business and services expo bringing small and medium businesses and founders together with the service providers a company needs under one roof: legal and compliance, finance, banking and accounting, marketing and branding, logistics and supply chain, HR and recruitment, and technology and workspace. The known edition ran on 15 and 16 May 2026 at The Greek Campus in Cairo, with the organiser citing 3,000 attendees and 50+ service providers over two days. The 2027 edition is listed in the official Egyptian exhibitions and conferences authority calendar for 9 to 11 September in Hall 4 at the Cairo International Convention Center in Nasr City.",
+        "image": "",
+        "video": "",
+        "tags": [
+          "معرض تجاري",
+          "خدمات أعمال وشركات",
+          "القاهرة"
+        ],
+        "tags_en": [
+          "Trade exhibition",
+          "Business services",
+          "Cairo"
+        ],
+        "extra_facts": [
+          [
+            "القطاع",
+            "خدمات أعمال وشركات صغيرة ومتوسطة"
+          ],
+          [
+            "الجمهور",
+            "شركات ورواد أعمال ومزودو خدمات"
+          ],
+          [
+            "آخر نسخة",
+            "15 – 16 مايو 2026 في The Greek Campus"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Sector",
+            "Business services for SMEs"
+          ],
+          [
+            "Audience",
+            "Companies, founders and service providers"
+          ],
+          [
+            "Last edition",
+            "15 – 16 May 2026 at The Greek Campus"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "الموقع الرسمي للمعرض",
+            "url": "https://launchpad-expo.com/",
+            "label_en": "Official exhibition website"
+          }
+        ],
+        "note_public": "المواعيد والقاعة من أجندة هيئة المعارض والمؤتمرات المصرية الرسمية. الموقع الرسمي للمعرض لسه بيعرض نسخة مايو 2026.",
+        "note_public_en": "Dates and hall come from the official Egyptian exhibitions and conferences authority calendar. The exhibition's own website still shows the May 2026 edition."
       }
     ]
   }
