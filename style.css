@@ -599,6 +599,8 @@ html[data-theme="light"] .ev-facts { border-color: #e4e4e7; }
 .ev-f b { display: block; color: var(--ow-gold); font-size: 14px; }
 .ev-ver { font-size: 14px; color: var(--ow-mute); margin-top: 8px; }
 .ev-ver a { direction: ltr; display: inline-block; }
+.ev-next { margin-top: 12px; padding: 10px 14px; border: 1px solid var(--ow-line, #2a2a2a); border-radius: 10px; background: var(--ow-alt); font-size: 15px; }
+html[data-theme="light"] .ev-next { border-color: #e4e4e7; }
 .ev-flag { color: var(--ow-gold); }
 .ev-cov, .ev-list { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 12px; }
 .ev-list { grid-template-columns: repeat(2, minmax(0,1fr)); }
