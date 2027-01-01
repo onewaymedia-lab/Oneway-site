@@ -24256,6 +24256,390 @@
             "label_en": "NCIEC announcement of a previous edition at EIEC"
           }
         ]
+      },
+      {
+        "slug": "egy-perfumes-africa-2027",
+        "name": "معرض إيجي بيرفيومز أفريكا 2027",
+        "name_en": "Egy Perfumes Africa 2027",
+        "kind": "x",
+        "group": "g-food",
+        "type": "trade",
+        "dates": "24 – 26 أبريل 2027",
+        "dates_en": "24 – 26 April 2027",
+        "date_status": "confirmed",
+        "venue": "مركز مصر للمعارض الدولية (EIEC)، التجمع الخامس، القاهرة",
+        "venue_en": "Egypt International Exhibitions Center (EIEC), Fifth Settlement, Cairo",
+        "org": "UTFA — يونيفرسال تريد فير",
+        "org_en": "UTFA — Universal Trade Fair",
+        "org_url": "https://egyperfumesafrica.com/",
+        "source_label": "الموقع الرسمي للمعرض",
+        "source_label_en": "Official exhibition website",
+        "source_url": "https://egyperfumesafrica.com/",
+        "last_verified": "2027-01-01",
+        "note": "",
+        "about": "معرض B2B متخصص في العطور الفاخرة والزيوت العطرية والمواد الخام ومستحضرات التجميل العطرية، وبيتقام من 24 لـ26 أبريل 2027 في مركز مصر للمعارض الدولية بالتجمع الخامس، وبيعقد أبوابه من 12 الظهر. النسخة دي هي الثامنة، وبتتعمل بعد نسخة سابعة جمعت علامات عطور ومستحضرات تجميل مع مستوردين وموزعين ووكلاء. المعرض جزء من سلسلة معارض بتنظمها UTFA في نفس الأسبوع ونفس المكان: إيجي بيوتي أفريكا وإيجي ديت كيم أفريكا، فبيخلوا القاهرة نقطة تجمع لمشتري قطاع التجميل الأفريقي في أبريل.",
+        "about_en": "A B2B exhibition for fine fragrances, essential oils, raw materials and fragrance-based cosmetics, held from 24 to 26 April 2027 at the Egypt International Exhibitions Center in the Fifth Settlement, opening at 12:00. This is the 8th edition, following a 7th edition that connected fragrance and cosmetics brands with importers, distributors and agents. It runs in the same week and venue as UTFA's Egy Beauty Africa and Egy Det-Chem Africa, together making Cairo a meeting point for African beauty buyers in April.",
+        "image": "",
+        "video": "",
+        "tags": [
+          "معرض تجاري",
+          "عطور وزيوت عطرية",
+          "القاهرة"
+        ],
+        "tags_en": [
+          "Trade exhibition",
+          "Fragrance and essential oils",
+          "Cairo"
+        ],
+        "extra_facts": [
+          [
+            "القطاع",
+            "عطور وزيوت عطرية ومواد خام"
+          ],
+          [
+            "الجمهور",
+            "مستوردون وموزعون ووكلاء وتجار تجزئة"
+          ],
+          [
+            "الدورة",
+            "الثامنة"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Sector",
+            "Fragrances, essential oils and raw materials"
+          ],
+          [
+            "Audience",
+            "Importers, distributors, agents and retailers"
+          ],
+          [
+            "Edition",
+            "8th"
+          ]
+        ],
+        "sources": []
+      },
+      {
+        "slug": "wedding-expo-egypt-2027",
+        "name": "معرض المستلزمات الزفاف مصر 2027",
+        "name_en": "Wedding Expo Egypt 2027",
+        "kind": "x",
+        "group": "g-food",
+        "type": "public",
+        "dates": "30 أبريل – 1 مايو 2027",
+        "dates_en": "30 April – 1 May 2027",
+        "date_status": "confirmed",
+        "venue": "مركز مصر للمعارض الدولية (EIEC)، التجمع الخامس، القاهرة",
+        "venue_en": "Egypt International Exhibitions Center (EIEC), Fifth Settlement, Cairo",
+        "org": "Infinity Corp",
+        "org_en": "Infinity Corp",
+        "org_url": "https://weddingexpoegypt.com/?lang=en",
+        "source_label": "الموقع الرسمي للمعرض",
+        "source_label_en": "Official exhibition website",
+        "source_url": "https://weddingexpoegypt.com/?lang=en",
+        "last_verified": "2027-01-01",
+        "note": "",
+        "about": "معرض دولي لتجهيزات البيت والزفاف، وبيتقام يومي 30 أبريل و1 مايو 2027 في مركز مصر للمعارض الدولية بالتجمع الخامس، ومواعيد الزيارة من 11 الصبح لـ11 بالليل. النسخة دي هي الخامسة، وبتجمع علامات ومقدمي خدمات في تجهيزات المنزل والأثاث والمطبخ والزفاف والتصوير والضيافة وتنظيم الأفراح، وبتستهدف المقبلين على الجواز والأسر اللي بتجهز بيتها وأصحاب العلامات اللي بيدوروا على عملاء جادين. المعرض فرصة للعارضين للقاء الجمهور مباشرة في يومين كاملين.",
+        "about_en": "An international exhibition for home and wedding preparations, held on 30 April and 1 May 2027 at the Egypt International Exhibitions Center in the Fifth Settlement, with visiting hours from 11:00 to 23:00. This is the 5th edition, bringing together brands and service providers in home furnishing, furniture, kitchens, wedding services, photography, hospitality and wedding planning, aimed at couples and families preparing a home and at brands looking for serious buyers. The show gives exhibitors two full days of direct contact with the public.",
+        "image": "",
+        "video": "",
+        "tags": [
+          "معرض جماهيري",
+          "تجهيزات الزفاف والمنزل",
+          "القاهرة"
+        ],
+        "tags_en": [
+          "Public exhibition",
+          "Wedding and home",
+          "Cairo"
+        ],
+        "extra_facts": [
+          [
+            "الدورة",
+            "الخامسة"
+          ],
+          [
+            "الجمهور",
+            "مقبلون على الزواج وأسر بتجهز بيوتها"
+          ],
+          [
+            "مواعيد الزيارة",
+            "11 صباحًا – 11 مساءً"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Edition",
+            "5th"
+          ],
+          [
+            "Audience",
+            "Couples and families preparing a home"
+          ],
+          [
+            "Opening hours",
+            "11:00 – 23:00"
+          ]
+        ],
+        "sources": []
+      },
+      {
+        "slug": "healthy-organic-show-2027",
+        "name": "المعرض الدولي للأغذية الصحية والعضوية 2027",
+        "name_en": "Healthy & Organic Show 2027",
+        "kind": "x",
+        "group": "g-food",
+        "type": "trade",
+        "dates": "25 – 27 مايو 2027",
+        "dates_en": "25 – 27 May 2027",
+        "date_status": "confirmed",
+        "venue": "مركز مصر للمعارض الدولية (EIEC)، القاعة 3، التجمع الخامس، القاهرة",
+        "venue_en": "Egypt International Exhibitions Center (EIEC), Hall 3, Fifth Settlement, Cairo",
+        "org": "Zain Exhibitions",
+        "org_en": "Zain Exhibitions",
+        "org_url": "https://healthyorganicshow.com/",
+        "source_label": "الموقع الرسمي للمعرض",
+        "source_label_en": "Official exhibition website",
+        "source_url": "https://healthyorganicshow.com/",
+        "last_verified": "2027-01-01",
+        "note": "",
+        "about": "معرض تجاري متخصص في الأغذية الصحية والطبيعية والعضوية في مصر، وبيتقام على 3 أيام من 25 لـ27 مايو 2027 في القاعة 3 بمركز مصر للمعارض الدولية بالتجمع الخامس. المعرض بيغطي 12 قطاع من الأغذية الصحية من باب المزرعة للرف، وبيجمع المزارعين والمنتجين والعلامات مع المشترين اللي بيوفروا الرفوف في مصر: سلاسل التجزئة والجملة والموزعين والفنادق والمطاعم. المنظم بيقول إن المعرض مستهدف 150+ عارض و10,000+ زائر من قطاع التجارة، وده بيخليه نقطة لقاء سنوية لقطاع الأغذية الصحية في السوق المصري.",
+        "about_en": "A trade exhibition dedicated to healthy, natural and organic food in Egypt, running over three days from 25 to 27 May 2027 in Hall 3 at the Egypt International Exhibitions Center in the Fifth Settlement. The show covers 12 healthy food sectors from farm gate to shelf, bringing growers, producers and brands together with the buyers who stock Egypt's shelves: retail and wholesale chains, distributors, hotels and restaurants. The organiser says the show targets 150+ exhibitors and 10,000+ trade visitors, making it an annual meeting point for the healthy food sector in Egypt.",
+        "image": "",
+        "video": "",
+        "tags": [
+          "معرض تجاري",
+          "أغذية صحية وعضوية",
+          "القاهرة"
+        ],
+        "tags_en": [
+          "Trade exhibition",
+          "Healthy and organic food",
+          "Cairo"
+        ],
+        "extra_facts": [
+          [
+            "القطاع",
+            "أغذية صحية وطبيعية وعضوية"
+          ],
+          [
+            "الجمهور",
+            "سلاسل تجزئة وجملة وموزعون وفنادق ومطاعم"
+          ],
+          [
+            "حجم المعرض",
+            "150+ عارض · 10,000+ زائر متوقع (أرقام المنظم)"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Sector",
+            "Healthy, natural and organic food"
+          ],
+          [
+            "Audience",
+            "Retail and wholesale chains, distributors, hotels and restaurants"
+          ],
+          [
+            "Show size",
+            "150+ exhibitors · 10,000+ trade visitors expected (organiser figures)"
+          ]
+        ],
+        "sources": []
+      },
+      {
+        "slug": "ceramix-expo-2027",
+        "name": "معرض سيراميكس 2027 للتشطيبات",
+        "name_en": "Ceramix Expo 2027",
+        "kind": "x",
+        "group": "g-build",
+        "type": "trade",
+        "dates": "لم يتم تحديد الميعاد الرسمي حتى الآن (آخر نسخة: 8 – 11 أكتوبر 2026)",
+        "dates_en": "Official dates not announced yet (last edition: 8 – 11 October 2026)",
+        "date_status": "tbd",
+        "venue": "مركز القاهرة الدولي للمؤتمرات والمعارض (CICC)، مدينة نصر، القاهرة",
+        "venue_en": "Cairo International Convention Center (CICC), Nasr City, Cairo",
+        "org": "APPIC",
+        "org_en": "APPIC",
+        "org_url": "https://www.ceramix-expo.com/HomeAr.aspx",
+        "source_label": "الموقع الرسمي للمعرض",
+        "source_label_en": "Official exhibition website",
+        "source_url": "https://www.ceramix-expo.com/HomeAr.aspx",
+        "last_verified": "2027-01-01",
+        "note": "الموقع الرسمي لسه بيعرض نسخة 8–11 أكتوبر 2026 ومحدّثش لـ2027. جدول Expo Guide بيقول 15–18 أبريل 2027، ومفيش تأكيد رسمي، فالصفحة نزلت بلا ميعاد + آخر نسخة.",
+        "about": "معرض متخصص في تشطيبات البناء والسيراميك والبورسلين والأدوات الصحية، وبتنظمه APPIC في مركز القاهرة الدولي للمؤتمرات بمدينة نصر. آخر نسخة معروفة اتعملت من 8 لـ11 أكتوبر 2026 في نفس المكان، وبيشارك فيها مصنعو السيراميك والبورسلين والأدوات الصحية ومواد التشطيب وموزعين ومقاولين ومهندسين ديكور. مواعيد نسخة 2027 لسه ما اتعلنتش على الموقع الرسمي، والصفحة هتتحدث أول ما تعلن.",
+        "about_en": "A specialist exhibition for construction finishes, ceramics, porcelain and sanitary ware, organised by APPIC at the Cairo International Convention Center in Nasr City. The last known edition ran from 8 to 11 October 2026 at the same venue, with ceramics, porcelain, sanitary ware and finishing materials manufacturers alongside distributors, contractors and interior designers. Dates for the 2027 edition have not been published on the official site yet, and this page will be updated once they are.",
+        "image": "",
+        "video": "",
+        "tags": [
+          "معرض تجاري",
+          "سيراميك وتشطيبات",
+          "القاهرة"
+        ],
+        "tags_en": [
+          "Trade exhibition",
+          "Ceramics and finishes",
+          "Cairo"
+        ],
+        "extra_facts": [
+          [
+            "القطاع",
+            "سيراميك وبورسلين وأدوات صحية ومواد تشطيب"
+          ],
+          [
+            "الجمهور",
+            "مصنعون وموزعون ومقاولون ومهندسو ديكور"
+          ],
+          [
+            "آخر نسخة",
+            "8 – 11 أكتوبر 2026 في CICC"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Sector",
+            "Ceramics, porcelain, sanitary ware and finishing materials"
+          ],
+          [
+            "Audience",
+            "Manufacturers, distributors, contractors and interior designers"
+          ],
+          [
+            "Last edition",
+            "8 – 11 October 2026 at CICC"
+          ]
+        ],
+        "sources": []
+      },
+      {
+        "slug": "private-label-egypt-2027",
+        "name": "معرض Private Label Egypt 2027",
+        "name_en": "Private Label Egypt 2027",
+        "kind": "x",
+        "group": "g-industry",
+        "type": "trade",
+        "dates": "لم يتم تحديد الميعاد الرسمي حتى الآن (آخر نسخة: 19 – 21 نوفمبر 2026)",
+        "dates_en": "Official dates not announced yet (last edition: 19 – 21 November 2026)",
+        "date_status": "tbd",
+        "venue": "مركز القاهرة الدولي للمؤتمرات والمعارض (CICC)، مدينة نصر، القاهرة",
+        "venue_en": "Cairo International Convention Center (CICC), Nasr City, Cairo",
+        "org": "Private Label Egypt",
+        "org_en": "Private Label Egypt",
+        "org_url": "https://privatelabelegypt.com/",
+        "source_label": "الموقع الرسمي للمعرض",
+        "source_label_en": "Official exhibition website",
+        "source_url": "https://privatelabelegypt.com/",
+        "last_verified": "2027-01-01",
+        "note": "الموقع الرسمي لسه بيعرض النسخة التانية 19–21 نوفمبر 2026 في CICC قاعة 4. جدول Expo Guide بيقول 14–16 مايو 2027، ومفيش تأكيد رسمي، فالصفحة نزلت بلا ميعاد + آخر نسخة.",
+        "about": "معرض B2B للتصنيع بالعلامة الخاصة (Private Label)، وبيجمع العلامات التجارية اللي بتدور على مصانع تنتج لها مع المصانع المصرية في خمس صناعات: الأغذية والمشروبات، ومستحضرات التجميل، والأزياء والمنسوجات، والكيماويات ومنتجات العناية المنزلية، والتغليف. آخر نسخة معروفة هي التانية واتعملت من 19 لـ21 نوفمبر 2026 في القاعة 4 بمركز القاهرة الدولي للمؤتمرات بمدينة نصر. المعرض بيستهدف أصحاب العلامات ومديري التطوير والمشتريات اللي بيدوروا على مصنع شريك، والمصانع اللي بتعرض قدراتها وطاقتها الإنتاجية. مواعيد نسخة 2027 لسه ما اتعلنتش رسميًا.",
+        "about_en": "A B2B exhibition for private-label manufacturing, bringing brands that need factories to produce for them together with Egyptian factories across five industries: food and beverages, beauty and cosmetics, fashion and textiles, chemicals and home care, and packaging. The last known edition was the second, held from 19 to 21 November 2026 in Hall 4 at the Cairo International Convention Center in Nasr City. The show targets brand owners and product development and sourcing managers looking for a manufacturing partner, and factories presenting their capacity. Dates for the 2027 edition have not been announced officially yet.",
+        "image": "",
+        "video": "",
+        "tags": [
+          "معرض تجاري",
+          "تصنيع بالعلامة الخاصة",
+          "القاهرة"
+        ],
+        "tags_en": [
+          "Trade exhibition",
+          "Private label manufacturing",
+          "Cairo"
+        ],
+        "extra_facts": [
+          [
+            "القطاع",
+            "تصنيع بالعلامة الخاصة في 5 صناعات"
+          ],
+          [
+            "الجمهور",
+            "أصحاب علامات ومصانع ومشتريات وتطوير منتجات"
+          ],
+          [
+            "آخر نسخة",
+            "19 – 21 نوفمبر 2026 في CICC قاعة 4"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Sector",
+            "Private-label manufacturing across 5 industries"
+          ],
+          [
+            "Audience",
+            "Brand owners, factories, sourcing and product development"
+          ],
+          [
+            "Last edition",
+            "19 – 21 November 2026 at CICC Hall 4"
+          ]
+        ],
+        "sources": []
+      },
+      {
+        "slug": "auto-x-2027",
+        "name": "معرض أوتو إكس 2027",
+        "name_en": "Auto X 2027",
+        "kind": "x",
+        "group": "g-tech",
+        "type": "trade",
+        "dates": "لم يتم تحديد الميعاد الرسمي حتى الآن (آخر نسخة: 19 – 22 نوفمبر 2026)",
+        "dates_en": "Official dates not announced yet (last edition: 19 – 22 November 2026)",
+        "date_status": "tbd",
+        "venue": "مركز القاهرة الدولي للمؤتمرات والمعارض (CICC)، مدينة نصر، القاهرة",
+        "venue_en": "Cairo International Convention Center (CICC), Nasr City, Cairo",
+        "org": "1983 للفعاليات",
+        "org_en": "1983 Events",
+        "org_url": "https://autoxshow.com/",
+        "source_label": "الموقع الرسمي للمعرض",
+        "source_label_en": "Official exhibition website",
+        "source_url": "https://autoxshow.com/",
+        "last_verified": "2027-01-01",
+        "note": "الموقع الرسمي لسه بيعرض نسخة 19–22 نوفمبر 2026 في CICC. جدول Expo Guide بيقول 27–30 مايو 2027، ومفيش تأكيد رسمي، فالصفحة نزلت بلا ميعاد + آخر نسخة.",
+        "about": "معرض لموزعي السيارات المعتمدين في مصر، وبيجمع وكلاء وموزعين وعلامات سيارات مع مشترين في مكان واحد على 4 أيام في مركز القاهرة الدولي للمؤتمرات بمدينة نصر. آخر نسخة معروفة اتعملت من 19 لـ22 نوفمبر 2026، وبيغطي 6 قطاعات: سيارات الركوب والمركبات الكهربائية والإكسسوارات والخدمات وحلول التمويل والتقسيط وخدمات ما بعد البيع، وبيعرض خطط تقسيط مع ڤاليو. المنظم 1983 للفعاليات، ومواعيد نسخة 2027 لسه ما اتعلنتش رسميًا.",
+        "about_en": "An exhibition for Egypt's authorised car distributors, bringing dealers, distributors and car brands together with buyers over four days at the Cairo International Convention Center in Nasr City. The last known edition ran from 19 to 22 November 2026 and covers six sectors: passenger cars, electric vehicles, accessories, services, finance and instalment plans, and after-sales; instalment plans are offered with ValU. The organiser is 1983 Events, and dates for the 2027 edition have not been announced officially yet.",
+        "image": "",
+        "video": "",
+        "tags": [
+          "معرض تجاري",
+          "سيارات",
+          "القاهرة"
+        ],
+        "tags_en": [
+          "Trade exhibition",
+          "Automotive",
+          "Cairo"
+        ],
+        "extra_facts": [
+          [
+            "القطاع",
+            "سيارات ومركبات كهربائية وخدمات"
+          ],
+          [
+            "الجمهور",
+            "موزعون معتمدون ومشترون وشركات تمويل"
+          ],
+          [
+            "آخر نسخة",
+            "19 – 22 نوفمبر 2026 في CICC"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Sector",
+            "Cars, electric vehicles and services"
+          ],
+          [
+            "Audience",
+            "Authorised distributors, buyers and finance companies"
+          ],
+          [
+            "Last edition",
+            "19 – 22 November 2026 at CICC"
+          ]
+        ],
+        "sources": []
       }
     ]
   }
