@@ -23988,6 +23988,274 @@
         ],
         "note_public": "المكان والأرقام من الموقع الرسمي للمعرض، والتواريخ من أجندة هيئة المعارض والمؤتمرات المصرية الرسمية — الموقع الرسمي بيعرض التواريخ في صورة، والأدلة الخارجية بتقول «سبتمبر 2027» من غير يوم محدد.",
         "note_public_en": "The venue and figures come from the official exhibition website, and the dates come from the official Egyptian exhibitions and conferences authority calendar; the official site shows its dates as an image, and third-party listings say 'September 2027' without a fixed day."
+      },
+      {
+        "slug": "innovest-arab-forum-2027",
+        "name": "منتدى الابتكار والاستثمار العربي 2027",
+        "name_en": "Arab Innovation & Investment Forum 2027",
+        "kind": "x",
+        "group": "g-industry",
+        "type": "conf",
+        "dates": "11 – 13 يناير 2027",
+        "dates_en": "11 – 13 January 2027",
+        "date_status": "confirmed",
+        "venue": "مقر جامعة الدول العربية يوم 11 يناير، ومركز القاهرة الدولي للمعارض والمؤتمرات يومي 12 و13 يناير، القاهرة",
+        "venue_en": "League of Arab States headquarters on 11 January, then the Cairo International Exhibition & Convention Centre on 12 and 13 January, Cairo",
+        "org": "INNOVEST القابضة",
+        "org_en": "INNOVEST Holding",
+        "org_url": "https://www.innovest-holding.com/forum",
+        "source_label": "الموقع الرسمي للمنتدى",
+        "source_label_en": "Official forum website",
+        "source_url": "https://www.innovest-holding.com/forum",
+        "last_verified": "2027-01-01",
+        "note": "الافتتاح 11 يناير في مقر جامعة الدول العربية، والجلسات 12–13 يناير في مركز القاهرة الدولي للمعارض والمؤتمرات — حسب الموقع الرسمي.",
+        "about": "النسخة الخامسة من منتدى الابتكار والاستثمار العربي، وبينعقد في القاهرة من 11 لـ13 يناير 2027: يوم 11 يناير افتتاح رسمي في مقر جامعة الدول العربية، ويومي 12 و13 الجلسات والفعاليات في مركز القاهرة الدولي للمعارض والمؤتمرات. المنتدى منصة إقليمية بتتعمل بالتعاون مع قطاع الشؤون الاقتصادية بجامعة الدول العربية، وبتجمع رواد الأعمال والمستثمرين والقيادات التنفيذية والجهات الحكومية والخبراء، وشعار النسخة دي «من القرار إلى الصفقة» وفيها إطلاق شبكة الملائكة العرب للاستثمار. النسخة الرابعة في يناير 2026 شهدت حضور وزاري رفيع بمشاركة وزارات التخطيط والتنمية الاقتصادية والشباب والرياضة والبيئة والبنك المركزي المصري.",
+        "about_en": "The fifth edition of the Arab Innovation & Investment Forum, held in Cairo from 11 to 13 January 2027: an official opening on 11 January at the League of Arab States headquarters, then sessions and activities on 12 and 13 January at the Cairo International Exhibition & Convention Centre. The forum is a regional platform run in cooperation with the Arab League's economic affairs sector, bringing together entrepreneurs, investors, executives, government bodies and experts; this edition runs under the theme 'from decision to deal' and launches the Arab Angel Investors Network. The fourth edition in January 2026 drew senior ministerial attendance, including the ministries of planning and economic development, youth and sports, and environment, and the Central Bank of Egypt.",
+        "image": "",
+        "video": "",
+        "tags": [
+          "مؤتمر",
+          "استثمار وابتكار",
+          "القاهرة"
+        ],
+        "tags_en": [
+          "Conference",
+          "Investment and innovation",
+          "Cairo"
+        ],
+        "extra_facts": [
+          [
+            "الدورة",
+            "الخامسة (الرابعة كانت يناير 2026)"
+          ],
+          [
+            "الجمهور",
+            "مستثمرون ورواد أعمال وقيادات تنفيذية وجهات حكومية"
+          ],
+          [
+            "الجديد في النسخة",
+            "إطلاق شبكة الملائكة العرب للاستثمار"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Edition",
+            "5th (the 4th ran in January 2026)"
+          ],
+          [
+            "Audience",
+            "Investors, entrepreneurs, executives and government bodies"
+          ],
+          [
+            "New this edition",
+            "Launch of the Arab Angel Investors Network"
+          ]
+        ],
+        "sources": []
+      },
+      {
+        "slug": "ahla-ramadan-expo-2027",
+        "name": "معرض أهلاً رمضان 2027",
+        "name_en": "Ahla Ramadan Expo 2027",
+        "kind": "x",
+        "group": "g-food",
+        "type": "public",
+        "dates": "لم يتم تحديد الميعاد الرسمي حتى الآن (آخر نسخة: انطلقت 10 فبراير 2026)",
+        "dates_en": "Official dates not announced yet (last edition opened on 10 February 2026)",
+        "date_status": "tbd",
+        "venue": "أرض المعارض، صلاح سالم، مدينة نصر، القاهرة",
+        "venue_en": "Nasr City fairgrounds, Salah Salem Road, Cairo",
+        "org": "غرفة القاهرة التجارية",
+        "org_en": "Cairo Chamber of Commerce",
+        "org_url": "http://www.fedcoc.org.eg/",
+        "source_label": "غرفة القاهرة التجارية ومحافظة القاهرة",
+        "source_label_en": "Cairo Chamber of Commerce and Cairo Governorate",
+        "source_url": "https://www.cairo.gov.eg/ar/news/2026/e5a02abc1ec4483f9fb6f7c46f5ea676",
+        "last_verified": "2027-01-01",
+        "note": "مواعيد نسخة 2027 لسه ما اتعلنتش رسميًا. آخر نسخة (2026) افتتحت 10 فبراير 2026 في أرض المعارض بمدينة نصر بمشاركة نحو 120 عارضًا. جدول Expo Guide بيقول 29 يناير – 7 فبراير 2027، ومفيش مصدر رسمي بيأكده.",
+        "about": "المعرض الرئيسي لسلع رمضان في القاهرة، وبتنظمه غرفة القاهرة التجارية في أرض المعارض بصلاح سالم في مدينة نصر، وبيعرض سلعًا غذائية واستهلاكية بأسعار مخفضة قبل شهر رمضان. النسخة الأخيرة انطلقت في 10 فبراير 2026 بحضور محافظ القاهرة ووزير التموين والتجارة الداخلية، وشارك فيها نحو 120 عارضًا من كبرى الشركات والمنتجين بتخفيضات وصلت لـ25% في بعض السلع. المعرض جزء من شبكة معارض «أهلاً رمضان» اللي بتتقام في القاهرة والمحافظات بتنظيم الغرف التجارية والأجهزة التنفيذية. مواعيد نسخة 2027 لسه ما اتعلنتش رسميًا، والصفحة هتتحدث أول ما الغرفة أو المحافظة تعلنها.",
+        "about_en": "Cairo's main Ramadan goods fair, organised by the Cairo Chamber of Commerce at the Nasr City fairgrounds on Salah Salem Road, selling discounted food and consumer goods ahead of the holy month. The last edition opened on 10 February 2026 in the presence of the Cairo governor and the minister of supply and internal trade, with around 120 exhibitors from major companies and producers and discounts of up to 25% on some goods. The fair is part of the nationwide Ahla Ramadan network of fairs run by the chambers of commerce and governorates. Dates for the 2027 edition have not been announced officially yet, and this page will be updated once the chamber or the governorate announces them.",
+        "image": "",
+        "video": "",
+        "tags": [
+          "معرض جماهيري",
+          "سلع رمضانية",
+          "القاهرة"
+        ],
+        "tags_en": [
+          "Public fair",
+          "Ramadan goods",
+          "Cairo"
+        ],
+        "extra_facts": [
+          [
+            "النوع",
+            "معرض جماهيري لسلع رمضان بأسعار مخفضة"
+          ],
+          [
+            "آخر نسخة",
+            "افتتحت 10 فبراير 2026 بنحو 120 عارضًا"
+          ],
+          [
+            "مواعيد 2027",
+            "لسه ما اتعلنتش رسميًا"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Type",
+            "Public fair for discounted Ramadan goods"
+          ],
+          [
+            "Last edition",
+            "Opened 10 February 2026 with around 120 exhibitors"
+          ],
+          [
+            "2027 dates",
+            "Not announced officially yet"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "بوابة محافظة القاهرة — تغطية معارض أهلاً رمضان",
+            "url": "https://www.cairo.gov.eg/ar/news/2026/e5a02abc1ec4483f9fb6f7c46f5ea676",
+            "label_en": "Cairo Governorate portal — Ahla Ramadan fairs coverage"
+          }
+        ]
+      },
+      {
+        "slug": "nelly-kids-fashion-2027",
+        "name": "معرض نيلي كيدز فاشون 2027",
+        "name_en": "Nelly Kids Fashion 2027",
+        "kind": "x",
+        "group": "g-food",
+        "type": "trade",
+        "dates": "19 – 21 مارس 2027",
+        "dates_en": "19 – 21 March 2027",
+        "date_status": "confirmed",
+        "venue": "مركز مصر للمعارض الدولية (EIEC)، محور المشير طنطاوي، التجمع الخامس، القاهرة",
+        "venue_en": "Egypt International Exhibitions Center (EIEC), Al-Moshir Axis, Fifth Settlement, Cairo",
+        "org": "Nelly Kids Fashion",
+        "org_en": "Nelly Kids Fashion",
+        "org_url": "https://nellykidsfashion.com/",
+        "source_label": "الموقع الرسمي للمعرض",
+        "source_label_en": "Official exhibition website",
+        "source_url": "https://nellykidsfashion.com/",
+        "last_verified": "2027-01-01",
+        "note": "التاريخ والمكان من بانر المواعيد على الموقع الرسمي للمعرض (19–21 مارس 2027، مركز مصر للمعارض الدولية).",
+        "about": "معرض متخصص في أزياء ومستلزمات الأطفال، وبيتقام من 19 لـ21 مارس 2027 في مركز مصر للمعارض الدولية بمحور المشير طنطاوي في التجمع الخامس. المعرض بيجمع علامات أزياء الأطفال ومستلزماتهم والمصنعين والموزعين وأصحاب المتاجر والمشترين، وبيعرض كوليكشنات الأطفال والرضّع والأحذية والإكسسوارات ومستلزمات الأمومة. المنظم بيقول إن المعرض فرصة للعارضين لإطلاق منتجات جديدة وبناء شبكة عملاء من المشترين المتخصصين، وإنه بيعقد لقاءات مع المشاركين في اتحاد الصناعات المصرية.",
+        "about_en": "A specialist exhibition for childrenswear and children's products, held from 19 to 21 March 2027 at the Egypt International Exhibitions Center on Al-Moshir Axis in the Fifth Settlement. It brings together childrenswear brands, children's products, manufacturers, distributors, shop owners and buyers, showing collections for children and babies along with shoes, accessories and maternity products. The organiser presents the fair as a place for exhibitors to launch new products and build a network of qualified buyers, with participant meetings held at the Federation of Egyptian Industries.",
+        "image": "",
+        "video": "",
+        "tags": [
+          "معرض تجاري",
+          "أزياء أطفال",
+          "القاهرة"
+        ],
+        "tags_en": [
+          "Trade exhibition",
+          "Childrenswear",
+          "Cairo"
+        ],
+        "extra_facts": [
+          [
+            "القطاع",
+            "أزياء ومستلزمات الأطفال"
+          ],
+          [
+            "الجمهور",
+            "موزعون ومتاجر ومشترون متخصصون"
+          ],
+          [
+            "المعروضات",
+            "كوليكشنات أطفال ورضّع وأحذية وإكسسوارات ومستلزمات أمومة"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Sector",
+            "Childrenswear and children's products"
+          ],
+          [
+            "Audience",
+            "Distributors, retailers and specialist buyers"
+          ],
+          [
+            "Exhibits",
+            "Children's and baby collections, shoes, accessories and maternity products"
+          ]
+        ],
+        "sources": []
+      },
+      {
+        "slug": "la-market-2027",
+        "name": "معرض إل إيه ماركت 2027",
+        "name_en": "LA Market 2027",
+        "kind": "x",
+        "group": "g-food",
+        "type": "public",
+        "dates": "لم يتم تحديد الميعاد الرسمي حتى الآن (آخر نسخة: 20 – 21 نوفمبر 2026)",
+        "dates_en": "Official dates not announced yet (last edition: 20 – 21 November 2026)",
+        "date_status": "tbd",
+        "venue": "مركز مصر للمعارض الدولية (EIEC)، التجمع الخامس، القاهرة",
+        "venue_en": "Egypt International Exhibitions Center (EIEC), Fifth Settlement, Cairo",
+        "org": "LA Events",
+        "org_en": "LA Events",
+        "org_url": "",
+        "source_label": "الشركة الوطنية للمعارض والمؤتمرات (مشغل مركز مصر للمعارض) وموقع المعرض",
+        "source_label_en": "National Company for International Exhibition and Conference (EIEC operator) and the market's listings",
+        "source_url": "https://www.linkedin.com/posts/national-company-for-international-exhibition-and-conference_lamarket-eiec-egyptinternationalexhibitioncenter-activity-7478784479210188801-hRjJ",
+        "last_verified": "2027-01-01",
+        "note": "مفيش صفحة رسمية للمنظم بتعلن مواعيد 2027. جدول Expo Guide بيقول 3 دورات (5–6 مارس، 30 أبريل–1 مايو، 2–3 يوليو) ومفيش مصدر رسمي بيأكدها، فالصفحة نزلت بـ«لم يتم تحديد الميعاد» + آخر نسخة معروفة (20–21 نوفمبر 2026).",
+        "about": "معرض تسوق للعلامات المحلية في الموضة والإكسسوارات والمنتجات، وبيتقام في مركز مصر للمعارض الدولية بالتجمع الخامس، وبيجمع أكتر من 250 علامة محلية تحت سقف واحد في نسخه اللي بتنظمها LA Events. المعرض بيتكرر أكتر من مرة في السنة، وآخر نسخة معروفة كانت 20 و21 نوفمبر 2026. مواعيد نسخ 2027 لسه ما اتعلنتش رسميًا على مصدر تابع للمنظم، والصفحة هتتحدث أول ما تتعلن.",
+        "about_en": "A shopping market for local fashion, accessories and lifestyle brands, held at the Egypt International Exhibitions Center in the Fifth Settlement and bringing more than 250 local brands under one roof in the editions run by LA Events. The market runs several times a year, and the last known edition was on 20 and 21 November 2026. Dates for the 2027 editions have not been announced on an organiser-run source yet, and this page will be updated once they are.",
+        "image": "",
+        "video": "",
+        "tags": [
+          "معرض جماهيري",
+          "موضة وعلامات محلية",
+          "القاهرة"
+        ],
+        "tags_en": [
+          "Public market",
+          "Fashion and local brands",
+          "Cairo"
+        ],
+        "extra_facts": [
+          [
+            "النوع",
+            "معرض تسوق للعلامات المحلية"
+          ],
+          [
+            "عدد العلامات",
+            "أكتر من 250 علامة محلية"
+          ],
+          [
+            "التكرار",
+            "أكتر من نسخة في السنة — مواعيد 2027 لسه ما اتعلنتش"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Type",
+            "Shopping market for local brands"
+          ],
+          [
+            "Brands",
+            "More than 250 local brands"
+          ],
+          [
+            "Frequency",
+            "Several editions a year — 2027 dates not announced yet"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "إعلان الشركة الوطنية للمعارض عن نسخة سابقة في EIEC",
+            "url": "https://www.linkedin.com/posts/national-company-for-international-exhibition-and-conference_lamarket-eiec-egyptinternationalexhibitioncenter-activity-7478784479210188801-hRjJ",
+            "label_en": "NCIEC announcement of a previous edition at EIEC"
+          }
+        ]
       }
     ]
   }
