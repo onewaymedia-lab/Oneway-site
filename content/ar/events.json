@@ -24704,6 +24704,280 @@
           ]
         ],
         "sources": []
+      },
+      {
+        "slug": "le-marche-2027",
+        "name": "معرض لومارشيه 2027 للأثاث والديكور",
+        "name_en": "Le Marché 2027",
+        "kind": "x",
+        "group": "g-build",
+        "type": "trade",
+        "dates": "لم يتم تحديد الميعاد الرسمي حتى الآن (آخر نسخة: 29 أكتوبر – 1 نوفمبر 2026)",
+        "dates_en": "Official dates not announced yet (last edition: 29 October – 1 November 2026)",
+        "date_status": "tbd",
+        "venue": "مركز مصر للمعارض الدولية (EIEC)، التجمع الخامس، القاهرة",
+        "venue_en": "Egypt International Exhibitions Center (EIEC), Fifth Settlement, Cairo",
+        "org": "Le Marché",
+        "org_en": "Le Marché",
+        "org_url": "https://lemarcheexpo.com/",
+        "source_label": "الشركة الوطنية للمعارض والمؤتمرات (مشغل EIEC) وموقع المعرض",
+        "source_label_en": "National Company for International Exhibition and Conference (EIEC operator) and the show's site",
+        "source_url": "https://www.linkedin.com/posts/national-company-for-international-exhibition-and-conference_lemarch%C3%A9-egyptinternationalexhibitioncenter-activity-7521808473207103488-n_Qm",
+        "last_verified": "2027-01-01",
+        "note": "الموقع الرسمي للمعرض بيعمل تحميل بـJavaScript من غير نص، فمفيش إعلان مقروء لمواعيد 2027. آخر نسخة اتأكدت من إعلان مشغل المركز الرسمي (NCIEC): 29 أكتوبر – 1 نوفمبر 2026 في EIEC.",
+        "about": "معرض الأثاث والديكور ومستلزمات البيت، وبيتقام في مركز مصر للمعارض الدولية بالتجمع الخامس، وبيعرض علامات أثاث ومفروشات وإضاءة وديكور وتشطيبات ومستلزمات مطابخ وحلول تصميم داخلي، وبيستهدف المقبلين على تجهيز بيوتهم والمصممين والمهندسين وتجار الأثاث. آخر نسخة معروفة اتعملت من 29 أكتوبر لـ1 نوفمبر 2026 في EIEC. مواعيد نسخة 2027 لسه ما اتعلنتش على مصدر مقروء تابع للمنظم، والصفحة هتتحدث أول ما تعلن.",
+        "about_en": "A furniture, décor and home exhibition held at the Egypt International Exhibitions Center in the Fifth Settlement, showing furniture, furnishings, lighting, décor, finishes, kitchen equipment and interior design solutions, aimed at people furnishing a home as well as designers, engineers and furniture retailers. The last known edition ran from 29 October to 1 November 2026 at EIEC. Dates for the 2027 edition have not been announced on a readable organiser source yet, and this page will be updated once they are.",
+        "image": "",
+        "video": "",
+        "tags": [
+          "معرض تجاري",
+          "أثاث وديكور",
+          "القاهرة"
+        ],
+        "tags_en": [
+          "Trade exhibition",
+          "Furniture and décor",
+          "Cairo"
+        ],
+        "extra_facts": [
+          [
+            "القطاع",
+            "أثاث ومفروشات وإضاءة وديكور"
+          ],
+          [
+            "الجمهور",
+            "مصممون ومهندسون وتجار أثاث وأسر بتجهز"
+          ],
+          [
+            "آخر نسخة",
+            "29 أكتوبر – 1 نوفمبر 2026 في EIEC"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Sector",
+            "Furniture, furnishings, lighting and décor"
+          ],
+          [
+            "Audience",
+            "Designers, engineers, furniture retailers and families furnishing"
+          ],
+          [
+            "Last edition",
+            "29 October – 1 November 2026 at EIEC"
+          ]
+        ],
+        "sources": []
+      },
+      {
+        "slug": "grain-tech-egypt-2027",
+        "name": "معرض تكنولوجيا الحبوب مصر 2027",
+        "name_en": "Grain Tech Egypt 2027",
+        "kind": "x",
+        "group": "g-agri",
+        "type": "trade",
+        "dates": "لم يتم تحديد الميعاد الرسمي حتى الآن (آخر نسخة: 19 – 21 يناير 2026)",
+        "dates_en": "Official dates not announced yet (last edition: 19 – 21 January 2026)",
+        "date_status": "tbd",
+        "venue": "مركز مصر للمعارض الدولية (EIEC)، التجمع الخامس، القاهرة",
+        "venue_en": "Egypt International Exhibitions Center (EIEC), Fifth Settlement, Cairo",
+        "org": "المجموعة الدولية لتنظيم المعارض (IGM)",
+        "org_en": "International Group for Organizing Exhibitions (IGM)",
+        "org_url": "https://www.graintecheg.com/",
+        "source_label": "الموقع الرسمي للمعرض ووزارة التموين والتجارة الداخلية",
+        "source_label_en": "Official exhibition website and the Ministry of Supply and Internal Trade",
+        "source_url": "https://msit.gov.eg/?p=7106",
+        "last_verified": "2027-01-01",
+        "note": "الموقع الرسمي بيقول «APRIL 2027» من غير أيام محددة، فالصفحة نزلت بلا ميعاد. آخر نسخة (19–21 يناير 2026) اتأكدت من خبر افتتاح وزير التموين على موقع الوزارة، والمكان أرض المعارض الدولية بالقاهرة الجديدة (EIEC).",
+        "about": "المعرض الدولي لتكنولوجيا صناعة الحبوب والمطاحن والصوامع والأعلاف ومعدات المكرونة والأرز والبسكويت، وبتنظمه المجموعة الدولية لتنظيم المعارض (IGM) في مصر. آخر نسخة معروفة اتعملت من 19 لـ21 يناير 2026 في أرض المعارض الدولية بالقاهرة الجديدة، وافتتحها وزير التموين والتجارة الداخلية بمشاركة عارضين من عشرات الدول. المعرض بيجمع مصنعي وموردي معدات المطاحن والصوامع وخطوط إنتاج المكرونة والأعلاف مع مطاحن القطاعين العام والخاص والمستثمرين في صناعة الحبوب. مواعيد نسخة 2027 لسه ما اتحددتش رسميًا، والموقع الرسمي بيقول إنها في أبريل 2027.",
+        "about_en": "The international exhibition for grain industry technology, mills, silos, fodder, pasta equipment, rice and biscuits, organised in Egypt by the International Group for Organizing Exhibitions (IGM). The last known edition ran from 19 to 21 January 2026 at the international fairground in New Cairo, opened by the minister of supply and internal trade with exhibitors from dozens of countries. The show brings mill, silo, pasta and fodder production line manufacturers and suppliers together with public and private sector mills and grain industry investors. Dates for the 2027 edition are not fixed officially yet; the official site says April 2027.",
+        "image": "",
+        "video": "",
+        "tags": [
+          "معرض تجاري",
+          "تكنولوجيا الحبوب والمطاحن",
+          "القاهرة"
+        ],
+        "tags_en": [
+          "Trade exhibition",
+          "Grain and milling technology",
+          "Cairo"
+        ],
+        "extra_facts": [
+          [
+            "القطاع",
+            "مطاحن وصوامع وأعلاف ومعدات تصنيع الحبوب"
+          ],
+          [
+            "الجمهور",
+            "مطاحن ومستثمرون وموردو معدات"
+          ],
+          [
+            "آخر نسخة",
+            "19 – 21 يناير 2026 في EIEC"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Sector",
+            "Mills, silos, fodder and grain processing equipment"
+          ],
+          [
+            "Audience",
+            "Mills, investors and equipment suppliers"
+          ],
+          [
+            "Last edition",
+            "19 – 21 January 2026 at EIEC"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "خبر افتتاح الوزير لنسخة 2026 على موقع وزارة التموين",
+            "url": "https://msit.gov.eg/?p=7106",
+            "label_en": "Ministry of Supply news on the 2026 opening"
+          }
+        ]
+      },
+      {
+        "slug": "be-expo-2027",
+        "name": "معرض بي إكسبو 2027 للصحة والجمال",
+        "name_en": "BE Expo 2027",
+        "kind": "x",
+        "group": "g-health",
+        "type": "public",
+        "dates": "لم يتم تحديد الميعاد الرسمي حتى الآن (آخر نسخة: 30 أبريل – 2 مايو 2026)",
+        "dates_en": "Official dates not announced yet (last edition: 30 April – 2 May 2026)",
+        "date_status": "tbd",
+        "venue": "مركز مصر للمعارض الدولية (EIEC)، التجمع الخامس، القاهرة",
+        "venue_en": "Egypt International Exhibitions Center (EIEC), Fifth Settlement, Cairo",
+        "org": "BE Expo",
+        "org_en": "BE Expo",
+        "org_url": "https://be-expo.com/",
+        "source_label": "الموقع الرسمي للمعرض وتغطية صحفية لنسخة 2026",
+        "source_label_en": "Official exhibition website and press coverage of the 2026 edition",
+        "source_url": "https://www.alnaharegypt.com/1174403",
+        "last_verified": "2027-01-01",
+        "note": "موقع المعرض مفيهوش تواريخ مقروءة. آخر نسخة اتأكدت من تغطية صحفية (21 أبريل 2026): 30 أبريل – 2 مايو 2026 في مركز مصر الدولي للمعارض. جدول Expo Guide بيقول 27–29 مايو 2027 ومفيش تأكيد رسمي.",
+        "about": "معرض بيجمع الصحة والجمال والعناية الشخصية في مكان واحد، وبيعرض علامات ومنتجات العناية بالبشرة والشعر والتغذية واللياقة والتجميل والموضة، وبيعمل جلسات ومحاضرات مع خبراء تغذية وأطباء وتجميل. آخر نسخة معروفة اتعملت من 30 أبريل لـ2 مايو 2026 في مركز مصر للمعارض الدولية بالقاهرة الجديدة، بمشاركة علامات تجارية وخبراء في التغذية والتجميل وتصميم الأزياء وفنون الطهي. مواعيد نسخة 2027 لسه ما اتعلنتش رسميًا.",
+        "about_en": "An exhibition bringing health, beauty and personal care together, showing skincare, haircare, nutrition, fitness, cosmetics and fashion brands and running sessions with nutrition, medical and beauty experts. The last known edition ran from 30 April to 2 May 2026 at the Egypt International Exhibitions Center in New Cairo, with brands and experts in nutrition, beauty, fashion design and cooking. Dates for the 2027 edition have not been announced officially yet.",
+        "image": "",
+        "video": "",
+        "tags": [
+          "معرض جماهيري",
+          "صحة وجمال",
+          "القاهرة"
+        ],
+        "tags_en": [
+          "Public exhibition",
+          "Health and beauty",
+          "Cairo"
+        ],
+        "extra_facts": [
+          [
+            "القطاع",
+            "تجميل وعناية شخصية وتغذية ولياقة"
+          ],
+          [
+            "الجمهور",
+            "جمهور عام وعلامات ومتخصصون"
+          ],
+          [
+            "آخر نسخة",
+            "30 أبريل – 2 مايو 2026 في EIEC"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Sector",
+            "Beauty, personal care, nutrition and fitness"
+          ],
+          [
+            "Audience",
+            "Public visitors, brands and specialists"
+          ],
+          [
+            "Last edition",
+            "30 April – 2 May 2026 at EIEC"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "تغطية النهار لنسخة 2026",
+            "url": "https://www.alnaharegypt.com/1174403",
+            "label_en": "Al-Nahar coverage of the 2026 edition"
+          }
+        ]
+      },
+      {
+        "slug": "mms-motorbike-show-2027",
+        "name": "معرض الشرق الأوسط للدراجات النارية 2027",
+        "name_en": "Middle East Motorbike Show 2027",
+        "kind": "x",
+        "group": "g-tech",
+        "type": "trade",
+        "dates": "15 – 17 يوليو 2027",
+        "dates_en": "15 – 17 July 2027",
+        "date_status": "confirmed",
+        "venue": "مركز مصر للمعارض الدولية (EIEC)، التجمع الخامس، القاهرة",
+        "venue_en": "Egypt International Exhibitions Center (EIEC), Fifth Settlement, Cairo",
+        "org": "ACT — أدڤانسد كرييشنز",
+        "org_en": "ACT — Advanced Creations",
+        "org_url": "https://www.linkedin.com/company/mms-middle-east-motorbike-show",
+        "source_label": "إعلان المنظم في الصحافة المتخصصة",
+        "source_label_en": "Organiser announcement in the trade press",
+        "source_url": "https://exhibitionnews.uk/egypts-motorcycle-market-revving-and-ready-to-ride-out-on-the-exhibition-highway-in-july/",
+        "last_verified": "2027-01-01",
+        "note": "النسخة الأولى من المعرض. التواريخ والمكان من إعلان المنظم ACT في Exhibition News (30 ديسمبر 2026): 15–17 يوليو 2027 في EIEC.",
+        "about": "النسخة الأولى من معرض الشرق الأوسط للدراجات النارية، وبيتقام من 15 لـ17 يوليو 2027 في مركز مصر للمعارض الدولية بالتجمع الخامس، وبتنظمه ACT. المعرض بيجمع مصنعي ومستوردي وموزعي الدراجات النارية والدراجات الرباعية (ATV) ومركبات النقل الكهربائي الخفيف وقطع الغيار والإكسسوارات ومعدات السلامة والخدمات المرتبطة، وبيستهدف تجار التجزئة والموزعين والمهنيين في القطاع. السوق المصري سجل 225,327 دراجة جديدة في العشرة شهور الأولى من 2026 بزيادة 5.5% عن نفس الفترة من 2025، وده اللي المعرض بيبني عليه.",
+        "about_en": "The inaugural Middle East Motorbike Show, held from 15 to 17 July 2027 at the Egypt International Exhibitions Center in the Fifth Settlement and organised by ACT. The show brings together manufacturers, importers and distributors of motorcycles, ATVs, light electric vehicles, spare parts, accessories, safety gear and related services, targeting retailers, distributors and industry professionals. Egypt's market recorded 225,327 new motorcycle sales in the first ten months of 2026, up 5.5% on the same period in 2025, which the show is built around.",
+        "image": "",
+        "video": "",
+        "tags": [
+          "معرض تجاري",
+          "دراجات نارية",
+          "القاهرة"
+        ],
+        "tags_en": [
+          "Trade exhibition",
+          "Motorcycles",
+          "Cairo"
+        ],
+        "extra_facts": [
+          [
+            "القطاع",
+            "دراجات نارية وATV ومركبات كهربائية خفيفة"
+          ],
+          [
+            "الجمهور",
+            "مستوردون وموزعون وتجار تجزئة ومهنيون"
+          ],
+          [
+            "النسخة",
+            "الأولى"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Sector",
+            "Motorcycles, ATVs and light electric vehicles"
+          ],
+          [
+            "Audience",
+            "Importers, distributors, retailers and professionals"
+          ],
+          [
+            "Edition",
+            "Inaugural"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "صفحة المعرض الرسمية على لينكدإن",
+            "url": "https://www.linkedin.com/company/mms-middle-east-motorbike-show",
+            "label_en": "The show's official LinkedIn page"
+          }
+        ]
       }
     ]
   }
