@@ -24911,6 +24911,7 @@
       },
       {
         "slug": "mms-motorbike-show-2027",
+        "hidden": true,
         "name": "معرض الشرق الأوسط للدراجات النارية 2027",
         "name_en": "Middle East Motorbike Show 2027",
         "kind": "x",
