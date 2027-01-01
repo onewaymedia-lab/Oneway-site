@@ -25187,9 +25187,9 @@
         "kind": "x",
         "group": "g-health",
         "type": "trade",
-        "dates": "لم يتم تحديد الميعاد الرسمي حتى الآن (آخر نسخة: 29 – 31 يناير 2025)",
-        "dates_en": "Official dates not announced yet (last edition: 29 – 31 January 2025)",
-        "date_status": "tbd",
+        "dates": "7 – 9 أبريل 2027",
+        "dates_en": "7 – 9 April 2027",
+        "date_status": "confirmed",
         "venue": "مركز القاهرة الدولي للمؤتمرات والمعارض (CICC)، مدينة نصر، القاهرة",
         "venue_en": "Cairo International Convention Center (CICC), Nasr City, Cairo",
         "org": "الجمعية المصرية لتجارة مستلزمات طب الأسنان (Egyptian Dental Trade Association)",
@@ -25199,9 +25199,9 @@
         "source_label_en": "EECA exhibitions calendar (2025 edition) and exhibitor announcements",
         "source_url": "http://eeca.gov.eg/arabic/calendar-a-025.html",
         "last_verified": "2027-01-01",
-        "note": "مفيش صفحة رسمية للمعرض منشورة ولا إعلان لنسخة 2027. آخر نسخة موثقة: الرابعة عشرة، 29–31 يناير 2025 في CICC مدينة نصر — من أجندة الهيئة 2025 وإعلانات العارضين. جدول Expo Guide بيقول 7–9 أبريل 2027 ومفيش تأكيد رسمي.",
-        "about": "المعرض المصري لطب الأسنان EDS هو أقدم وأكبر معرض متخصص في مستلزمات وأجهزة طب الأسنان في مصر، وبيتنظم بالتعاون مع الجمعية المصرية لتجارة مستلزمات طب الأسنان، وبيتقام في مركز القاهرة الدولي للمؤتمرات بمدينة نصر. آخر نسخة موثقة هي الرابعة عشرة واتعملت من 29 لـ31 يناير 2025 في نفس المركز، وبتجمع مصنعي ومستوردي أجهزة وكراسي الأسنان والمواد والمستلزمات مع أطباء الأسنان وأصحاب العيادات والموزعين. مواعيد نسخة 2027 لسه ما اتعلنتش على أي مصدر رسمي، والصفحة هتتحدث أول ما تتعلن.",
-        "about_en": "The Egyptian Dental Show (EDS) is Egypt's oldest and largest exhibition for dental equipment and supplies, organised with the Egyptian Dental Trade Association and held at the Cairo International Convention Center in Nasr City. The last documented edition was the 14th, held from 29 to 31 January 2025 at the same venue, bringing together manufacturers and importers of dental chairs, equipment and materials with dentists, clinic owners and distributors. Dates for the 2027 edition have not been announced on any official source, and this page will be updated once they are.",
+        "note": "التواريخ من أجندة هيئة المعارض والمؤتمرات المصرية الرسمية (7–9 أبريل 2027). مفيش صفحة رسمية للمعرض ولا إعلان من الجمعية لنسخة 2027، والأجندة نفسها بتقول إن خطتها قابلة للتعديل. آخر نسخة موثقة: الرابعة عشرة، 29–31 يناير 2025 في CICC.",
+        "about": "المعرض المصري لطب الأسنان EDS هو أقدم وأكبر معرض متخصص في مستلزمات وأجهزة طب الأسنان في مصر، وبيتنظم بالتعاون مع الجمعية المصرية لتجارة مستلزمات طب الأسنان، وبيتقام في مركز القاهرة الدولي للمؤتمرات بمدينة نصر. آخر نسخة موثقة هي الرابعة عشرة واتعملت من 29 لـ31 يناير 2025 في نفس المركز، وبتجمع مصنعي ومستوردي أجهزة وكراسي الأسنان والمواد والمستلزمات مع أطباء الأسنان وأصحاب العيادات والموزعين. نسخة 2027 مدرجة في أجندة هيئة المعارض والمؤتمرات المصرية الرسمية من 7 لـ9 أبريل 2027 في نفس المركز، والأجندة بتحتفظ بحق تعديل المواعيد. الصفحة هتتحدث أول ما الجمعية تعلن رسميًا.",
+        "about_en": "The Egyptian Dental Show (EDS) is Egypt's oldest and largest exhibition for dental equipment and supplies, organised with the Egyptian Dental Trade Association and held at the Cairo International Convention Center in Nasr City. The last documented edition was the 14th, held from 29 to 31 January 2025 at the same venue, bringing together manufacturers and importers of dental chairs, equipment and materials with dentists, clinic owners and distributors. The 2027 edition is listed in the official Egyptian exhibitions and conferences authority calendar for 7 to 9 April 2027 at the same venue, with the calendar reserving the right to change dates. This page will be updated once the association announces officially.",
         "image": "",
         "video": "",
         "tags": [
@@ -25253,7 +25253,9 @@
             "url": "https://www.linkedin.com/posts/scientific-gate-company_staytuned-smile-digitaldental-activity-7289293463706095616-BwXG",
             "label_en": "Exhibitor announcement for the 2025 edition (LinkedIn)"
           }
-        ]
+        ],
+        "note_public": "المواعيد من أجندة هيئة المعارض والمؤتمرات المصرية الرسمية — الموقع الرسمي للمعرض غير منشور، والأجندة قابلة للتعديل.",
+        "note_public_en": "Dates are from the official Egyptian exhibitions and conferences authority calendar; the exhibition's own website is unpublished and the calendar is subject to change."
       },
       {
         "slug": "egy-seafood-2027",
