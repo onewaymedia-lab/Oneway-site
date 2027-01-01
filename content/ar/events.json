@@ -24640,6 +24640,70 @@
           ]
         ],
         "sources": []
+      },
+      {
+        "slug": "umrah-ziyarah-forum-2027",
+        "name": "منتدى العمرة والزيارة 2027",
+        "name_en": "Umrah & Ziyarah Forum 2027",
+        "kind": "g",
+        "group": "g-gulf",
+        "type": "conf",
+        "dates": "21 – 23 مارس 2027",
+        "dates_en": "21 – 23 March 2027",
+        "date_status": "confirmed",
+        "venue": "مركز الملك سلمان الدولي للمؤتمرات، المدينة المنورة، السعودية",
+        "venue_en": "King Salman International Convention Center, Madinah, Saudi Arabia",
+        "org": "Informa Markets ME",
+        "org_en": "Informa Markets ME",
+        "org_url": "https://umrah-ziyarah.com/",
+        "source_label": "الموقع الرسمي للمنتدى",
+        "source_label_en": "Official forum website",
+        "source_url": "https://umrah-ziyarah.com/",
+        "last_verified": "2027-01-01",
+        "note": "المنتدى في المدينة المنورة (السعودية) مش في مصر — جدول Expo Guide كان حاطه في جدول مصر بتاريخ 9–11 يوليو، والموقع الرسمي بيقول 21–23 مارس 2027 في المدينة المنورة. اتحط في قسم الخليج.",
+        "about": "النسخة الرابعة من منتدى العمرة والزيارة، وبتتعمل من 21 لـ23 مارس 2027 في مركز الملك سلمان الدولي للمؤتمرات بالمدينة المنورة في السعودية. المنتدى بيجمع مشغلي العمرة وشركات السياحة الدينية والمستثمرين والمطورين وقطاع الضيافة والفنادق وشركات التقنية، وبيعرض حلول التشغيل والنقل والإقامة والخدمات الرقمية اللي بتخدم رحلة المعتمر والزائر. المنظم بيقول إن المنتدى مستهدف 200 عارض و55,000 زائر و160+ متحدث، وده بيخليه أكبر تجمع لقطاع العمرة والزيارة في المنطقة.",
+        "about_en": "The fourth edition of the Umrah & Ziyarah Forum, held from 21 to 23 March 2027 at the King Salman International Convention Center in Madinah, Saudi Arabia. The forum brings together Umrah operators, religious travel companies, investors, developers, hospitality and hotel operators and technology firms, presenting operations, transport, accommodation and digital services for the pilgrim journey. The organiser says the forum targets 200 exhibitors, 55,000 visitors and 160+ speakers, making it the region's largest gathering for the Umrah and Ziyarah sector.",
+        "image": "",
+        "video": "",
+        "tags": [
+          "مؤتمر",
+          "عمرة وزيارة",
+          "المدينة المنورة"
+        ],
+        "tags_en": [
+          "Conference",
+          "Umrah and Ziyarah",
+          "Madinah"
+        ],
+        "extra_facts": [
+          [
+            "الدورة",
+            "الرابعة"
+          ],
+          [
+            "الجمهور",
+            "مشغلو عمرة وشركات سياحة دينية وضيافة وتقنية"
+          ],
+          [
+            "حجم المنتدى",
+            "200 عارض · 55,000 زائر · 160+ متحدث (أرقام المنظم)"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Edition",
+            "4th"
+          ],
+          [
+            "Audience",
+            "Umrah operators, religious travel, hospitality and technology"
+          ],
+          [
+            "Forum size",
+            "200 exhibitors · 55,000 visitors · 160+ speakers (organiser figures)"
+          ]
+        ],
+        "sources": []
       }
     ]
   }
