@@ -25474,6 +25474,152 @@
         ],
         "note_public": "المواعيد والقاعة من أجندة هيئة المعارض والمؤتمرات المصرية الرسمية. الموقع الرسمي للمعرض لسه بيعرض نسخة مايو 2026.",
         "note_public_en": "Dates and hall come from the official Egyptian exhibitions and conferences authority calendar. The exhibition's own website still shows the May 2026 edition."
+      },
+      {
+        "slug": "bauma-saudi-arabia-2027",
+        "name": "باوما السعودية 2027",
+        "name_en": "bauma Saudi Arabia 2027",
+        "kind": "g",
+        "group": "g-gulf",
+        "type": "trade",
+        "dates": "19 – 21 أكتوبر 2027",
+        "dates_en": "19 – 21 October 2027",
+        "date_status": "confirmed",
+        "venue": "مركز الرياض فرونت للمعارض والمؤتمرات، الرياض، السعودية",
+        "venue_en": "Riyadh Front Exhibition & Conference Center, Riyadh, Saudi Arabia",
+        "org": "ميسي ميونخ (Messe München) بالشراكة مع dmg events",
+        "org_en": "Messe München in partnership with dmg events",
+        "org_url": "https://www.bauma-saudiarabia.com/",
+        "source_label": "الموقع الرسمي للمعرض",
+        "source_label_en": "Official exhibition website",
+        "source_url": "https://www.bauma-saudiarabia.com/",
+        "last_verified": "2027-01-02",
+        "note": "الموقع الرسمي بيعرض المواعيد «October 19 - 21, 2027» والمكان «Riyadh Front Exhibition & Conference Center» في أكتر من موضع، والمعرض جزء من شبكة bauma اللي بتضم ميونخ وشنغهاي والهند والبرازيل. أرقام 500 عارض من 40 دولة و20 ألف زائر هي أرقام الموقع الرسمي نفسه.",
+        "about": "المعرض الدولي لمعدات وآلات البناء ومواد البناء والمركبات ومعدات التشييد، بتنظمه ميسي ميونخ (Messe München) بالشراكة مع dmg events في الرياض من 19 لـ21 أكتوبر 2027 في مركز الرياض فرونت للمعارض والمؤتمرات. المعرض جزء من شبكة bauma اللي بتضم معرض باوما في ميونخ ونسخ شنغهاي والهند والبرازيل، والموقع الرسمي بيستهدف 500 عارض من 40 دولة و20 ألف زائر، وبيستند على خط المشروعات السعودي اللي بيتعدى 1.7 تريليون دولار ضمن رؤية 2030. dmg events بتنظم كمان Big 5 Construct Saudi وADIPEC وBig 5 Global وINDEX Exhibition وSaudi Food Show.",
+        "about_en": "The international trade fair for construction machinery, building material machines, construction vehicles and construction equipment, organised by Messe München in partnership with dmg events in Riyadh from 19 to 21 October 2027 at the Riyadh Front Exhibition & Conference Center. The show is part of the bauma network, which includes bauma in Munich and the Shanghai, India and Brazil editions; the official site targets 500 exhibitors from 40 countries and 20,000 visitors, tied to Saudi Arabia's project pipeline of more than USD 1.7 trillion under Vision 2030. dmg events also organises Big 5 Construct Saudi, ADIPEC, Big 5 Global, INDEX Exhibition and the Saudi Food Show.",
+        "image": "",
+        "video": "",
+        "tags": [
+          "معرض تجاري",
+          "معدات بناء",
+          "الرياض",
+          "السعودية"
+        ],
+        "tags_en": [
+          "Trade exhibition",
+          "Construction equipment",
+          "Riyadh",
+          "Saudi Arabia"
+        ],
+        "extra_facts": [
+          [
+            "القطاع",
+            "معدات وآلات البناء والتشييد"
+          ],
+          [
+            "المكان",
+            "مركز الرياض فرونت للمعارض والمؤتمرات"
+          ],
+          [
+            "الشبكة",
+            "ضمن شبكة bauma: ميونخ · شنغهاي · الهند · البرازيل"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Sector",
+            "Construction and building machinery"
+          ],
+          [
+            "Venue",
+            "Riyadh Front Exhibition & Conference Center"
+          ],
+          [
+            "Network",
+            "Part of the bauma network: Munich, Shanghai, India, Brazil"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "الموقع الرسمي للمعرض (المواعيد والمكان)",
+            "url": "https://www.bauma-saudiarabia.com/",
+            "label_en": "Official exhibition website (dates and venue)"
+          }
+        ],
+        "note_public": "المواعيد والمكان من الموقع الرسمي للمنظم: 19–21 أكتوبر 2027 في مركز الرياض فرونت للمعارض والمؤتمرات.",
+        "note_public_en": "Dates and venue are from the organiser's official site: 19–21 October 2027 at the Riyadh Front Exhibition & Conference Center."
+      },
+      {
+        "slug": "riseup-summit-2027",
+        "name": "قمة رايز أب 2027",
+        "name_en": "RiseUp Summit 2027",
+        "kind": "x",
+        "group": "g-tech",
+        "type": "conf",
+        "dates": "8 – 10 أبريل 2027",
+        "dates_en": "8 – 10 April 2027",
+        "date_status": "confirmed",
+        "venue": "القاهرة (المكان النهائي لم يُعلن بعد)",
+        "venue_en": "Cairo (final venue not announced yet)",
+        "org": "رايز أب (RiseUp)",
+        "org_en": "RiseUp",
+        "org_url": "https://riseupsummit.com/",
+        "source_label": "الموقع الرسمي للقمة",
+        "source_label_en": "Official summit website",
+        "source_url": "https://riseupsummit.com/",
+        "last_verified": "2027-01-02",
+        "note": "الصفحة الرئيسية بتقول «8–10 April 2027» و«Where: TBD»، وصفحة الأسئلة الشائعة بتأكد «8th, 9th, and 10th of April 2027, and location to be announced!». المكان لسه مش معلن، فمكتوب القاهرة من غير قاعة.",
+        "about": "قمة ريادة الأعمال والابتكار اللي بتنظمها رايز أب في القاهرة، ودورتها الخامسة عشرة من 8 لـ10 أبريل 2027. القمة بتجمع رواد الأعمال والشركات الناشئة والمستثمرين وقيادات الشركات والجهات الحكومية، وبرنامجها 3 أيام فيها جلسات وورش عمل ومعرض للشركات الناشئة وفرص تواصل. المكان النهائي لسه ما اتعلنش، والموقع الرسمي بيقول إنه هيتعلن قريب. أول نسخة اتعملت سنة 2013 في جرين كامبس بالقاهرة بـ2000 حاضر، والنسخة اللي فاتت سنة 2026 كانت الرابعة عشرة.",
+        "about_en": "The entrepreneurship and innovation summit organised by RiseUp in Cairo, in its 15th edition from 8 to 10 April 2027. The summit brings together entrepreneurs, startups, investors, corporate leaders and government bodies, with a three-day programme of talks, workshops, a startup showcase and networking. The final venue has not been announced; the official site says it will be announced soon. The first edition ran in 2013 at the GrEEK Campus in Cairo with 2,000 attendees, and the previous edition in 2026 was the 14th.",
+        "image": "",
+        "video": "",
+        "tags": [
+          "مؤتمر",
+          "ريادة أعمال",
+          "القاهرة"
+        ],
+        "tags_en": [
+          "Conference",
+          "Entrepreneurship",
+          "Cairo"
+        ],
+        "extra_facts": [
+          [
+            "الدورة",
+            "الخامسة عشرة"
+          ],
+          [
+            "المكان",
+            "القاهرة — القاعة لسه مش معلنة"
+          ],
+          [
+            "البرنامج",
+            "3 أيام: جلسات وورش ومعرض شركات ناشئة"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Edition",
+            "15th"
+          ],
+          [
+            "Venue",
+            "Cairo, hall not announced yet"
+          ],
+          [
+            "Programme",
+            "Three days: talks, workshops and a startup showcase"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "الموقع الرسمي للقمة (المواعيد)",
+            "url": "https://riseupsummit.com/",
+            "label_en": "Official summit website (dates)"
+          }
+        ],
+        "note_public": "المواعيد من الموقع الرسمي للقمة: 8–10 أبريل 2027. المكان النهائي لسه ما اتعلنش.",
+        "note_public_en": "Dates are from the summit's official site: 8–10 April 2027. The final venue has not been announced yet."
       }
     ]
   }
