@@ -25703,7 +25703,7 @@
       },
       {
         "slug": "neopediacare-conference-2027",
-        "name": "مؤتمر نيو بيديكير 2027 (NPC 2027)",
+        "name": "مؤتمر نيو بيديكير 2027",
         "name_en": "NeoPediaCare (NPC 2027)",
         "kind": "x",
         "group": "g-health",
@@ -25728,7 +25728,8 @@
         "tags": [
           "مؤتمر طبي",
           "حديثي الولادة وطب الأطفال",
-          "بنها"
+          "بنها",
+          "NPC 2027"
         ],
         "tags_en": [
           "Medical conference",
