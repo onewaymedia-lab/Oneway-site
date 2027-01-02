@@ -26081,6 +26081,86 @@
         ],
         "note_public": "التاريخ والقاعات من الموقع الرسمي للمعرض. بيقام في نفس الأيام والقاعات مع Paper Middle East وTissue Middle East.",
         "note_public_en": "Dates and halls come from the official exhibition website. It runs on the same days and in the same halls as Paper Middle East and Tissue Middle East."
+      },
+      {
+        "slug": "mansoura-pediatric-neurology-2027",
+        "name": "المؤتمر الثالث لطب أعصاب الأطفال — المنصورة 2027",
+        "name_en": "3rd Mansoura Pediatric Neurology Conference",
+        "kind": "x",
+        "group": "g-health",
+        "type": "conf",
+        "dates": "18 – 20 نوفمبر 2027",
+        "dates_en": "18 – 20 November 2027",
+        "date_status": "confirmed",
+        "venue": "فندق شتيجنبرجر، رأس البر، دمياط",
+        "venue_en": "Steigenberger Hotel, Ras El Bar, Damietta",
+        "org": "CCG لتنظيم المؤتمرات",
+        "org_en": "CCG (Conference and Congress Group)",
+        "org_url": "https://ccg-eg.org/",
+        "source_label": "الصفحة الرسمية للمؤتمر على موقع CCG",
+        "source_label_en": "Official conference page on CCG",
+        "source_url": "https://ccg-eg.org/events/mpnc3/",
+        "last_verified": "2027-01-02",
+        "note": "الصفحة الرسمية: 18–20 نوفمبر 2027 في فندق شتيجنبرجر برأس البر، والبرنامج العلمي لسه بيتجهز (WIP).",
+        "about": "المؤتمر الثالث لطب أعصاب الأطفال، وبيتقام من 18 لـ20 نوفمبر 2027 في فندق شتيجنبرجر برأس البر. المؤتمر بيتناول تشخيص وعلاج أمراض الأعصاب عند الأطفال — زي الصرع والشلل الدماغي وأمراض العضلات والأعصاب الطرفية والتأخر النمائي — وبيجمع أطباء أعصاب الأطفال وأطباء الأطفال والباحثين من جامعات مصرية. بيتنظم عن طريق CCG لتنظيم المؤتمرات، والبرنامج العلمي لسه بيتجهز حسب الصفحة الرسمية.",
+        "about_en": "The third paediatric neurology conference, held from 18 to 20 November 2027 at the Steigenberger Hotel in Ras El Bar. It covers the diagnosis and treatment of neurological conditions in children, including epilepsy, cerebral palsy, neuromuscular disorders and developmental delay, bringing paediatric neurologists, paediatricians and researchers from Egyptian universities together. It is organised through CCG, and the official page lists the scientific programme as still in preparation.",
+        "image": "",
+        "video": "",
+        "tags": [
+          "مؤتمر طبي",
+          "طب أعصاب الأطفال",
+          "رأس البر"
+        ],
+        "tags_en": [
+          "Medical conference",
+          "Paediatric neurology",
+          "Ras El Bar"
+        ],
+        "extra_facts": [
+          [
+            "التخصص",
+            "طب أعصاب الأطفال"
+          ],
+          [
+            "الدورة",
+            "الثالثة"
+          ],
+          [
+            "المدة",
+            "3 أيام"
+          ],
+          [
+            "البرنامج العلمي",
+            "لسه بيتجهز حسب الصفحة الرسمية"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Specialty",
+            "Paediatric neurology"
+          ],
+          [
+            "Edition",
+            "3rd"
+          ],
+          [
+            "Duration",
+            "Three days"
+          ],
+          [
+            "Programme",
+            "Still in preparation per the official page"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "موقع CCG لتنظيم المؤتمرات",
+            "url": "https://ccg-eg.org/",
+            "label_en": "CCG conferences website"
+          }
+        ],
+        "note_public": "التاريخ والمكان من الصفحة الرسمية للمؤتمر. البرنامج العلمي لسه بيتجهز.",
+        "note_public_en": "Dates and venue are from the official conference page. The scientific programme is still being prepared."
       }
     ]
   }
