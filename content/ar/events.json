@@ -25845,6 +25845,150 @@
         ],
         "note_public": "التاريخ والمكان من الصفحة الرسمية للمؤتمر. البرنامج العلمي لسه بيتجهز.",
         "note_public_en": "Dates and venue are from the official congress page. The scientific programme is still being prepared."
+      },
+      {
+        "slug": "pedia-mansoura-conference-2027",
+        "name": "مؤتمر بيديا المنصورة السادس 2027",
+        "name_en": "6th Pedia Mansoura Conference",
+        "kind": "x",
+        "group": "g-health",
+        "type": "conf",
+        "dates": "22 يوليو 2027",
+        "dates_en": "22 July 2027",
+        "date_status": "confirmed",
+        "venue": "مركز حوار للمؤتمرات، المنصورة",
+        "venue_en": "Hawar Conference Center, Mansoura",
+        "org": "CCG لتنظيم المؤتمرات",
+        "org_en": "CCG (Conference and Congress Group)",
+        "org_url": "https://ccg-eg.org/",
+        "source_label": "الصفحة الرسمية للمؤتمر على موقع CCG",
+        "source_label_en": "Official conference page on CCG",
+        "source_url": "https://ccg-eg.org/events/6msh/",
+        "last_verified": "2027-01-02",
+        "note": "الصفحة الرسمية: 22 يوليو 2027 في مركز حوار للمؤتمرات بالمنصورة، والبرنامج العلمي لسه بيتجهز (WIP).",
+        "about": "مؤتمر طب أطفال بيستضيفه قسم طب الأطفال بجامعة المنصورة، ودورته السادسة. بيتقام يوم 22 يوليو 2027 في مركز حوار للمؤتمرات بالمنصورة، وبيجمع أطباء الأطفال والباحثين وطلبة الدراسات العليا في التخصص لمناقشة أحدث الممارسات والتوصيات. المؤتمر منظم من CCG لتنظيم المؤتمرات، والبرنامج العلمي لسه بيتجهز حسب الصفحة الرسمية.",
+        "about_en": "A paediatrics conference hosted by the Mansoura paediatrics department, now in its sixth edition. It runs on 22 July 2027 at the Hawar Conference Center in Mansoura, bringing paediatricians, researchers and postgraduate students together on current practice and recommendations. The conference is organised by CCG, and the official page lists the scientific programme as still in preparation.",
+        "image": "",
+        "video": "",
+        "tags": [
+          "مؤتمر طبي",
+          "طب الأطفال",
+          "المنصورة"
+        ],
+        "tags_en": [
+          "Medical conference",
+          "Paediatrics",
+          "Mansoura"
+        ],
+        "extra_facts": [
+          [
+            "التخصص",
+            "طب الأطفال"
+          ],
+          [
+            "الدورة",
+            "السادسة"
+          ],
+          [
+            "البرنامج العلمي",
+            "لسه بيتجهز حسب الصفحة الرسمية"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Specialty",
+            "Paediatrics"
+          ],
+          [
+            "Edition",
+            "6th"
+          ],
+          [
+            "Programme",
+            "Still in preparation per the official page"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "موقع CCG لتنظيم المؤتمرات",
+            "url": "https://ccg-eg.org/",
+            "label_en": "CCG conferences website"
+          }
+        ],
+        "note_public": "التاريخ والمكان من الصفحة الرسمية للمؤتمر. البرنامج العلمي لسه بيتجهز.",
+        "note_public_en": "Date and venue are from the official conference page. The scientific programme is still being prepared."
+      },
+      {
+        "slug": "beheira-pedia-forum-2027",
+        "name": "منتدى البحيرة لطب الأطفال 2027",
+        "name_en": "El-Beheira Pedia Forum 2027",
+        "kind": "x",
+        "group": "g-health",
+        "type": "conf",
+        "dates": "22 – 24 يوليو 2027",
+        "dates_en": "22 – 24 July 2027",
+        "date_status": "confirmed",
+        "venue": "فندق توليب، الإسكندرية",
+        "venue_en": "Tolip Hotel, Alexandria",
+        "org": "CCG لتنظيم المؤتمرات",
+        "org_en": "CCG (Conference and Congress Group)",
+        "org_url": "https://ccg-eg.org/",
+        "source_label": "الصفحة الرسمية للمنتدى على موقع CCG",
+        "source_label_en": "Official forum page on CCG",
+        "source_url": "https://ccg-eg.org/events/bpf2027/",
+        "last_verified": "2027-01-02",
+        "note": "الصفحة الرسمية: 22–24 يوليو 2027 في فندق توليب بالإسكندرية (قائمة CCG كانت بتقول 22 يوليو فقط). البرنامج العلمي لسه بيتجهز.",
+        "about": "منتدى طب أطفال بيتقام سنويًا في محافظة البحيرة، ونسخة 2027 بتتقام من 22 لـ24 يوليو في فندق توليب بالإسكندرية. المنتدى بيجمع أطباء الأطفال في المحافظة والمنطقة مع أساتذة من جامعات مصرية لمناقشة الحالات والتوصيات الحديثة، وبيتنظم عن طريق CCG لتنظيم المؤتمرات. البرنامج العلمي لسه بيتجهز حسب الصفحة الرسمية.",
+        "about_en": "An annual paediatrics forum for Beheira governorate; the 2027 edition runs from 22 to 24 July at the Tolip Hotel in Alexandria. It brings paediatricians from the governorate and the region together with professors from Egyptian universities to discuss cases and current recommendations, and is organised through CCG. The official page lists the scientific programme as still in preparation.",
+        "image": "",
+        "video": "",
+        "tags": [
+          "مؤتمر طبي",
+          "طب الأطفال",
+          "الإسكندرية"
+        ],
+        "tags_en": [
+          "Medical conference",
+          "Paediatrics",
+          "Alexandria"
+        ],
+        "extra_facts": [
+          [
+            "التخصص",
+            "طب الأطفال"
+          ],
+          [
+            "المدة",
+            "3 أيام"
+          ],
+          [
+            "البرنامج العلمي",
+            "لسه بيتجهز حسب الصفحة الرسمية"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Specialty",
+            "Paediatrics"
+          ],
+          [
+            "Duration",
+            "Three days"
+          ],
+          [
+            "Programme",
+            "Still in preparation per the official page"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "موقع CCG لتنظيم المؤتمرات",
+            "url": "https://ccg-eg.org/",
+            "label_en": "CCG conferences website"
+          }
+        ],
+        "note_public": "التاريخ والمكان من الصفحة الرسمية للمنتدى (22–24 يوليو 2027). البرنامج العلمي لسه بيتجهز.",
+        "note_public_en": "Dates and venue are from the official forum page (22–24 July 2027). The scientific programme is still being prepared."
       }
     ]
   }
