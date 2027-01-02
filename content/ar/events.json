@@ -25620,6 +25620,86 @@
         ],
         "note_public": "المواعيد من الموقع الرسمي للقمة: 8–10 أبريل 2027. المكان النهائي لسه ما اتعلنش.",
         "note_public_en": "Dates are from the summit's official site: 8–10 April 2027. The final venue has not been announced yet."
+      },
+      {
+        "slug": "cairo-inter-leather-2027",
+        "name": "معرض كايرو إنتر ليذر 2027 (الدورة 22)",
+        "name_en": "Cairo Inter Leather 2027",
+        "kind": "x",
+        "group": "g-food",
+        "type": "trade",
+        "dates": "23 – 25 سبتمبر 2027",
+        "dates_en": "23 – 25 September 2027",
+        "date_status": "confirmed",
+        "venue": "لم يُعلن المكان رسميًا بعد — آخر نسخة كانت في مركز القاهرة الدولي للمؤتمرات (CICC)، مدينة نصر",
+        "venue_en": "Venue not announced yet (the last edition was held at the Cairo International Convention Center, CICC, Nasr City)",
+        "org": "Pyramids Group",
+        "org_en": "Pyramids Group",
+        "org_url": "https://pyramidsfair.com/",
+        "source_label": "تقويم المعارض الرسمي للمنظم (Pyramids Group)",
+        "source_label_en": "The organiser's official fair calendar (Pyramids Group)",
+        "source_url": "https://pyramidsfair.com/fair-calendar",
+        "last_verified": "2027-01-02",
+        "note": "التاريخ من تقويم المنظم الرسمي: 22nd CAIRO INTER LEATHER، 23–25 سبتمبر 2027. موقع المعرض cairointerleather.com لسه بيعرض نسخة 4–6 ديسمبر 2026 (الدورة 21) ومذكرش 2027. المكان لسه ما اتعلنش.",
+        "about": "المعرض الدولي للجلود والأحذية ومستلزماتها في القاهرة، ودورته 22. بيجمع مصنعين ومصدّرين وموردي خامات الجلود والمعدات مع مشترين وتجار جملة ومتخصصين من مصر وبره، والمنظم بيقول إنه المعرض المتخصص الوحيد في مصر اللي بيغطي كل صناعات الجلود. الدورة 22 معروضة في تقويم المنظم الرسمي من 23 لـ25 سبتمبر 2027، والمكان لسه ما اتعلنش رسميًا. آخر نسخة اتعملت من 4 لـ6 ديسمبر 2026 في مركز القاهرة الدولي للمؤتمرات بمدينة نصر، والمنظم بيقول إن الدورة اللي قبلها شارك فيها 250 عارض وزارها 26 ألف زائر.",
+        "about_en": "The Cairo international exhibition for leather, footwear and their supplies, now in its 22nd edition. It brings manufacturers, exporters and suppliers of leather materials and machinery together with buyers, wholesalers and specialists from Egypt and abroad, and the organiser describes it as the only exhibition in Egypt covering every leather industry. The 22nd edition is listed in the organiser's official calendar for 23 to 25 September 2027, with the venue not announced yet. The last edition ran from 4 to 6 December 2026 at the Cairo International Convention Center in Nasr City, and the organiser cites 250 participants and 26,000 visitors for the edition before it.",
+        "image": "",
+        "video": "",
+        "tags": [
+          "معرض تجاري",
+          "جلود وأحذية",
+          "القاهرة"
+        ],
+        "tags_en": [
+          "Trade exhibition",
+          "Leather and footwear",
+          "Cairo"
+        ],
+        "extra_facts": [
+          [
+            "القطاع",
+            "جلود وأحذية وخامات ومعدات"
+          ],
+          [
+            "الجمهور",
+            "مصنعون ومصدّرون ومشترون وتجار جملة"
+          ],
+          [
+            "آخر نسخة",
+            "4 – 6 ديسمبر 2026 في CICC"
+          ],
+          [
+            "الدورة",
+            "22"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Sector",
+            "Leather, footwear, materials and machinery"
+          ],
+          [
+            "Audience",
+            "Manufacturers, exporters, buyers and wholesalers"
+          ],
+          [
+            "Last edition",
+            "4 – 6 December 2026 at CICC"
+          ],
+          [
+            "Edition",
+            "22nd"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "الموقع الرسمي للمعرض",
+            "url": "https://cairointerleather.com/",
+            "label_en": "Official exhibition website"
+          }
+        ],
+        "note_public": "الميعاد من تقويم المنظم الرسمي (23–25 سبتمبر 2027). الموقع الرسمي للمعرض لسه بيعرض نسخة ديسمبر 2026، والمكان لسه ما اتعلنش.",
+        "note_public_en": "The date comes from the organiser's official calendar (23–25 September 2027). The exhibition's own website still shows the December 2026 edition, and the venue has not been announced yet."
       }
     ]
   }
