@@ -1505,6 +1505,8 @@ const REDIRECTS = [
   ['/en/events/handling-expo-2026/', '/en/events/handling-expo/'],
   ['/events/metals-steel-egypt-2027/', '/events/metal-steel-egypt-2027/'],
   ['/en/events/metals-steel-egypt-2027/', '/en/events/metal-steel-egypt-2027/'],
+  ['/events/print2pack-2027/', '/events/print-2-pack/'],
+  ['/en/events/print2pack-2027/', '/en/events/print-2-pack/'],
   ['/events/aea-2026/', '/events/aea-arab-eye-academy-2026/'],
   ['/en/events/aea-2026/', '/en/events/aea-arab-eye-academy-2026/'],
 ];
