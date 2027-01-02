@@ -25989,6 +25989,98 @@
         ],
         "note_public": "التاريخ والمكان من الصفحة الرسمية للمنتدى (22–24 يوليو 2027). البرنامج العلمي لسه بيتجهز.",
         "note_public_en": "Dates and venue are from the official forum page (22–24 July 2027). The scientific programme is still being prepared."
+      },
+      {
+        "slug": "print2pack-2027",
+        "name": "معرض الطباعة والتغليف والبلاستيك (Print2Pack) 2027",
+        "name_en": "Print2Pack 2027",
+        "kind": "x",
+        "group": "g-industry",
+        "type": "trade",
+        "dates": "11 – 13 سبتمبر 2027",
+        "dates_en": "11 – 13 September 2027",
+        "date_status": "confirmed",
+        "venue": "مركز مصر للمعارض الدولية (EIEC)، القاعات 1 و2 و3، القاهرة الجديدة",
+        "venue_en": "Egypt International Exhibition Center (EIEC), Halls 1, 2 and 3, New Cairo",
+        "org": "نايل فيرز (Nile Fairs)",
+        "org_en": "Nile Fairs",
+        "org_url": "https://print2packexpo.com/",
+        "source_label": "الموقع الرسمي للمعرض",
+        "source_label_en": "Official exhibition website",
+        "source_url": "https://print2packexpo.com/",
+        "last_verified": "2027-01-02",
+        "note": "الموقع الرسمي: 11–13 سبتمبر 2027، EIEC القاعات 1-2-3، الدورة 19. بيقام مع معرضي Paper Middle East وTissue Middle East في نفس القاعات ونفس الأيام.",
+        "about": "المعرض الدولي التاسع عشر للطباعة والتغليف وصناعات البلاستيك في مصر، وبيتقام من 11 لـ13 سبتمبر 2027 في القاعات 1 و2 و3 بمركز مصر للمعارض الدولية (EIEC) بالقاهرة الجديدة، وبتنظمه نايل فيرز. المعرض بيغطي ماكينات الطباعة الرقمية والأوفست والتغليف المرن والكرتون والتغليف البلاستيكي وخامات التغليف وحلول التعبئة والتغليف وخطوط الإنتاج ومعدات ما بعد الطباعة، وبيجمع مصنّعي ومستوردي الماكينات مع مصانع التغليف والطباعة والشركات اللي بتدور على حلول تعبئة، ومعاه في نفس الأيام ونفس القاعات معرضا Paper Middle East وTissue Middle East. المنظم بيقول إن الدورة بتقام على 25 ألف متر مربع بمشاركة عارضين من أكتر من 30 دولة.",
+        "about_en": "The 19th international exhibition for printing, packaging and the plastics industries in Egypt, held from 11 to 13 September 2027 in Halls 1, 2 and 3 of the Egypt International Exhibition Center (EIEC) in New Cairo and organised by Nile Fairs. It covers digital and offset printing machinery, flexible and carton packaging, plastic packaging, packaging materials, filling and packing solutions, production lines and post-press equipment, bringing machinery manufacturers and importers together with printing and packaging factories and companies looking for packing solutions. It runs in the same halls and on the same days as Paper Middle East and Tissue Middle East. The organiser cites 25,000 square metres and exhibitors from more than 30 countries.",
+        "image": "",
+        "video": "",
+        "tags": [
+          "معرض تجاري",
+          "طباعة وتغليف",
+          "القاهرة"
+        ],
+        "tags_en": [
+          "Trade exhibition",
+          "Printing and packaging",
+          "Cairo"
+        ],
+        "extra_facts": [
+          [
+            "القطاع",
+            "طباعة وتغليف وبلاستيك"
+          ],
+          [
+            "الدورة",
+            "19"
+          ],
+          [
+            "معرض مشترك: Paper Middle East",
+            {
+              "text": "11–13 سبتمبر 2027 — نفس القاعات",
+              "url": "/events/paper-me-egypt-2027/"
+            }
+          ],
+          [
+            "معرض مشترك: Tissue Middle East",
+            {
+              "text": "11–13 سبتمبر 2027 — نفس القاعات",
+              "url": "/events/tissue-me-2027/"
+            }
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Sector",
+            "Printing, packaging and plastics"
+          ],
+          [
+            "Edition",
+            "19th"
+          ],
+          [
+            "Co-located: Paper Middle East",
+            {
+              "text": "11–13 September 2027, same halls",
+              "url": "/en/events/paper-me-egypt-2027/"
+            }
+          ],
+          [
+            "Co-located: Tissue Middle East",
+            {
+              "text": "11–13 September 2027, same halls",
+              "url": "/en/events/tissue-me-2027/"
+            }
+          ]
+        ],
+        "sources": [
+          {
+            "label": "نايل فيرز — منظم المعرض",
+            "url": "https://print2packexpo.com/contact-us/",
+            "label_en": "Nile Fairs, the organiser"
+          }
+        ],
+        "note_public": "التاريخ والقاعات من الموقع الرسمي للمعرض. بيقام في نفس الأيام والقاعات مع Paper Middle East وTissue Middle East.",
+        "note_public_en": "Dates and halls come from the official exhibition website. It runs on the same days and in the same halls as Paper Middle East and Tissue Middle East."
       }
     ]
   }

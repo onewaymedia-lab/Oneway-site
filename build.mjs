@@ -261,6 +261,8 @@ const TAGPAIR = {}; // a path in either language -> { ar: path, en: path }
 const pathIn = (l, p) => (TAGPAIR[p] ? TAGPAIR[p][l] : p);
 // event pages: optional extra facts (i.extra_facts / i.extra_facts_en), a value may be {text,url} for a link
 const factVal = (v, esc) => {
+  // a leading slash is one of our own pages: link it in place, with no nofollow and no new tab
+  if (v && typeof v === 'object' && /^\//.test(String(v.url || ''))) return `<a href="${esc(v.url)}">${esc(v.text)}</a>`;
   if (v && typeof v === 'object') return `<a href="${esc(v.url)}" rel="nofollow noopener noreferrer" target="_blank">${esc(v.text)}</a>`;
   const t = String(v == null ? '' : v);
   return /^[+]?[\d][\d\s()+-]{5,}$/.test(t.trim()) ? `<span dir="ltr">${esc(t)}</span>` : esc(t);
