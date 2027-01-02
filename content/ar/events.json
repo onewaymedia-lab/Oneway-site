@@ -25700,6 +25700,150 @@
         ],
         "note_public": "الميعاد من تقويم المنظم الرسمي (23–25 سبتمبر 2027). الموقع الرسمي للمعرض لسه بيعرض نسخة ديسمبر 2026، والمكان لسه ما اتعلنش.",
         "note_public_en": "The date comes from the organiser's official calendar (23–25 September 2027). The exhibition's own website still shows the December 2026 edition, and the venue has not been announced yet."
+      },
+      {
+        "slug": "neopediacare-conference-2027",
+        "name": "مؤتمر نيو بيديكير 2027 (NPC 2027)",
+        "name_en": "NeoPediaCare (NPC 2027)",
+        "kind": "x",
+        "group": "g-health",
+        "type": "conf",
+        "dates": "18 مارس 2027",
+        "dates_en": "18 March 2027",
+        "date_status": "confirmed",
+        "venue": "نادي ضباط الشرطة ببنها، بنها",
+        "venue_en": "Benha Police Officer Club, Benha",
+        "org": "CCG لتنظيم المؤتمرات",
+        "org_en": "CCG (Conference and Congress Group)",
+        "org_url": "https://ccg-eg.org/",
+        "source_label": "الصفحة الرسمية للمؤتمر على موقع CCG",
+        "source_label_en": "Official conference page on CCG",
+        "source_url": "https://ccg-eg.org/events/npc2027/",
+        "last_verified": "2027-01-02",
+        "note": "الصفحة الرسمية بتقول التاريخ 18 مارس 2027 والمكان نادي ضباط الشرطة ببنها، والبرنامج العلمي لسه بيتجهز (WIP).",
+        "about": "مؤتمر طبي متخصص في حديثي الولادة وطب الأطفال، وبيتقام يوم 18 مارس 2027 في نادي ضباط الشرطة ببنها. المؤتمر منظم من CCG لتنظيم المؤتمرات، وصفحته الرسمية منشورة على موقعهم بالتاريخ والمكان. بيجمع أطباء الأطفال وحديثي الولادة والباحثين في التخصص، والبرنامج العلمي لسه بيتجهز حسب الصفحة الرسمية، فالتفاصيل هتتحدث أول ما تعلن.",
+        "about_en": "A medical conference focused on neonatology and paediatrics, held on 18 March 2027 at the Benha Police Officer Club in Benha. The conference is organised by CCG and its official page carries the date and venue. It brings together paediatricians, neonatologists and researchers in the specialty; the official page lists the scientific programme as still in preparation, so details will be updated once announced.",
+        "image": "",
+        "video": "",
+        "tags": [
+          "مؤتمر طبي",
+          "حديثي الولادة وطب الأطفال",
+          "بنها"
+        ],
+        "tags_en": [
+          "Medical conference",
+          "Neonatology and paediatrics",
+          "Benha"
+        ],
+        "extra_facts": [
+          [
+            "التخصص",
+            "حديثي الولادة وطب الأطفال"
+          ],
+          [
+            "المدة",
+            "يوم واحد"
+          ],
+          [
+            "البرنامج العلمي",
+            "لسه بيتجهز حسب الصفحة الرسمية"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Specialty",
+            "Neonatology and paediatrics"
+          ],
+          [
+            "Duration",
+            "One day"
+          ],
+          [
+            "Programme",
+            "Still in preparation per the official page"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "موقع CCG لتنظيم المؤتمرات",
+            "url": "https://ccg-eg.org/",
+            "label_en": "CCG conferences website"
+          }
+        ],
+        "note_public": "التاريخ والمكان من الصفحة الرسمية للمؤتمر. البرنامج العلمي لسه بيتجهز.",
+        "note_public_en": "Date and venue are from the official conference page. The scientific programme is still being prepared."
+      },
+      {
+        "slug": "arab-academy-pediatrics-congress-2027",
+        "name": "المؤتمر الرابع لأكاديمية طب الأطفال العربية (ArAPs 2027)",
+        "name_en": "4th Arab Academy of Pediatrics (ArAPs) Congress",
+        "kind": "x",
+        "group": "g-health",
+        "type": "conf",
+        "dates": "17 – 18 يونيو 2027",
+        "dates_en": "17 – 18 June 2027",
+        "date_status": "confirmed",
+        "venue": "فندق إنتركونتيننتال القاهرة سمراميس، القاهرة",
+        "venue_en": "InterContinental Cairo Semiramis, Cairo",
+        "org": "أكاديمية طب الأطفال العربية",
+        "org_en": "Arab Academy of Pediatrics",
+        "org_url": "https://ccg-eg.org/",
+        "source_label": "الصفحة الرسمية للمؤتمر على موقع CCG",
+        "source_label_en": "Official congress page on CCG",
+        "source_url": "https://ccg-eg.org/events/araps4/",
+        "last_verified": "2027-01-02",
+        "note": "الصفحة الرسمية: 17–18 يونيو 2027 في إنتركونتيننتال القاهرة سمراميس، والبرنامج العلمي لسه بيتجهز (WIP).",
+        "about": "المؤتمر الرابع لأكاديمية طب الأطفال العربية، وبيتقام يومي 17 و18 يونيو 2027 في فندق إنتركونتيننتال القاهرة سمراميس بالقاهرة. المؤتمر بيجمع أطباء الأطفال والباحثين من مصر والدول العربية لمناقشة أحدث ما في التخصص، وصفحته الرسمية منشورة على موقع CCG بالتاريخ والمكان، والبرنامج العلمي لسه بيتجهز.",
+        "about_en": "The fourth congress of the Arab Academy of Pediatrics, held on 17 and 18 June 2027 at the InterContinental Cairo Semiramis in Cairo. The congress brings paediatricians and researchers from Egypt and Arab countries together on the latest in the specialty; its official page on the CCG site carries the dates and venue, with the scientific programme still in preparation.",
+        "image": "",
+        "video": "",
+        "tags": [
+          "مؤتمر طبي",
+          "طب الأطفال",
+          "القاهرة"
+        ],
+        "tags_en": [
+          "Medical conference",
+          "Paediatrics",
+          "Cairo"
+        ],
+        "extra_facts": [
+          [
+            "التخصص",
+            "طب الأطفال"
+          ],
+          [
+            "الدورة",
+            "الرابعة"
+          ],
+          [
+            "البرنامج العلمي",
+            "لسه بيتجهز حسب الصفحة الرسمية"
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Specialty",
+            "Paediatrics"
+          ],
+          [
+            "Edition",
+            "4th"
+          ],
+          [
+            "Programme",
+            "Still in preparation per the official page"
+          ]
+        ],
+        "sources": [
+          {
+            "label": "موقع CCG لتنظيم المؤتمرات",
+            "url": "https://ccg-eg.org/",
+            "label_en": "CCG conferences website"
+          }
+        ],
+        "note_public": "التاريخ والمكان من الصفحة الرسمية للمؤتمر. البرنامج العلمي لسه بيتجهز.",
+        "note_public_en": "Dates and venue are from the official congress page. The scientific programme is still being prepared."
       }
     ]
   }
