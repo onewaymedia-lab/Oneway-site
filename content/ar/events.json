@@ -26161,6 +26161,190 @@
         ],
         "note_public": "التاريخ والمكان من الصفحة الرسمية للمؤتمر: 18–20 نوفمبر 2027 في فندق شتيجنبرجر برأس البر. البرنامج العلمي لسه بيتجهز.",
         "note_public_en": "Dates and venue are from the official conference page. The scientific programme is still being prepared."
+      },
+      {
+        "slug": "paper-me-saudi-2027",
+        "name": "معرض الشرق الأوسط للورق والكرتون والتغليف — السعودية 2027 (PAPER ME)",
+        "name_en": "PAPER ME Saudi Arabia 2027",
+        "kind": "g",
+        "group": "g-gulf",
+        "type": "trade",
+        "dates": "14 – 16 ديسمبر 2027",
+        "dates_en": "14 – 16 December 2027",
+        "date_status": "confirmed",
+        "venue": "مركز الرياض الدولي للمؤتمرات والمعارض، الرياض",
+        "venue_en": "Riyadh International Conference & Exhibition Center, Riyadh",
+        "org": "نايل تريد فيرز (Nile Trade Fairs)",
+        "org_en": "Nile Trade Fairs",
+        "org_url": "https://www.nilefairs.com/",
+        "source_label": "الموقع الرسمي للمنظم",
+        "source_label_en": "Organiser's official website",
+        "source_url": "https://www.nilefairs.com/",
+        "last_verified": "2027-01-02",
+        "note": "الموقع الرسمي للمنظم: PAPER ME Saudi Arabia، 14–16 ديسمبر 2027، مركز الرياض الدولي للمؤتمرات والمعارض. أول دورة للمعرض في السعودية؛ نسخة مصر بتتقام في سبتمبر 2027 في EIEC.",
+        "about": "النسخة السعودية من معرض الشرق الأوسط للورق والكرتون والمناديل والتغليف، وبتتقام من 14 لـ16 ديسمبر 2027 في مركز الرياض الدولي للمؤتمرات والمعارض بالرياض، وبتنظمها نايل تريد فيرز. المعرض بيغطي ورق الطباعة والكتابة والكرتون المموج والمناديل الصحية ومواد التغليف وماكينات التحويل، وبيتقام جنب معرض Print 2 Pack السعودية في نفس الأيام ونفس المكان. دي أول دورة للمعرض في السعودية، ونسخته المصرية بتتقام في القاهرة في سبتمبر 2027.",
+        "about_en": "The Saudi edition of the Middle East exhibition for paper, board, tissue and packaging, held from 14 to 16 December 2027 at the Riyadh International Conference & Exhibition Center and organised by Nile Trade Fairs. It covers printing and writing paper, corrugated board, hygienic tissue, packaging materials and converting machinery, and runs alongside Print 2 Pack Saudi Arabia in the same venue on the same days. This is the first Saudi edition; the Egyptian edition runs in Cairo in September 2027.",
+        "image": "",
+        "video": "",
+        "tags": [
+          "السعودية",
+          "الرياض",
+          "ورق وتغليف"
+        ],
+        "tags_en": [
+          "Saudi Arabia",
+          "Riyadh",
+          "Paper and packaging"
+        ],
+        "extra_facts": [
+          [
+            "القطاع",
+            "ورق وكرتون ومناديل وتغليف"
+          ],
+          [
+            "الدورة",
+            "الأولى في السعودية"
+          ],
+          [
+            "معرض مشترك: Print 2 Pack Saudi Arabia",
+            {
+              "text": "14–16 ديسمبر 2027 — نفس المكان",
+              "url": "/events/print-2-pack-saudi-2027/"
+            }
+          ],
+          [
+            "نسخة مصر",
+            {
+              "text": "11–13 سبتمبر 2027 في القاهرة",
+              "url": "/events/paper-me-egypt-2027/"
+            }
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Sector",
+            "Paper, board, tissue and packaging"
+          ],
+          [
+            "Edition",
+            "First in Saudi Arabia"
+          ],
+          [
+            "Co-located: Print 2 Pack Saudi Arabia",
+            {
+              "text": "14–16 December 2027, same venue",
+              "url": "/en/events/print-2-pack-saudi-2027/"
+            }
+          ],
+          [
+            "Egypt edition",
+            {
+              "text": "11–13 September 2027 in Cairo",
+              "url": "/en/events/paper-me-egypt-2027/"
+            }
+          ]
+        ],
+        "sources": [
+          {
+            "label": "نايل تريد فيرز — المنظم",
+            "url": "https://www.nilefairs.com/",
+            "label_en": "Nile Trade Fairs, the organiser"
+          }
+        ],
+        "note_public": "التاريخ والمكان من الموقع الرسمي للمنظم. دي أول دورة للمعرض في السعودية.",
+        "note_public_en": "Date and venue come from the organiser's official website. This is the first Saudi edition."
+      },
+      {
+        "slug": "print-2-pack-saudi-2027",
+        "name": "معرض برنت تو باك السعودية 2027 (Print 2 Pack Saudi Arabia)",
+        "name_en": "Print 2 Pack Saudi Arabia 2027",
+        "kind": "g",
+        "group": "g-gulf",
+        "type": "trade",
+        "dates": "14 – 16 ديسمبر 2027",
+        "dates_en": "14 – 16 December 2027",
+        "date_status": "confirmed",
+        "venue": "مركز الرياض الدولي للمؤتمرات والمعارض، الرياض",
+        "venue_en": "Riyadh International Conference & Exhibition Center, Riyadh",
+        "org": "نايل تريد فيرز (Nile Trade Fairs)",
+        "org_en": "Nile Trade Fairs",
+        "org_url": "https://www.nilefairs.com/",
+        "source_label": "الموقع الرسمي للمنظم",
+        "source_label_en": "Organiser's official website",
+        "source_url": "https://www.nilefairs.com/",
+        "last_verified": "2027-01-02",
+        "note": "الموقع الرسمي للمنظم: Print 2 Pack Saudi Arabia، 14–16 ديسمبر 2027، مركز الرياض الدولي للمؤتمرات والمعارض. أول دورة في السعودية؛ نسخة مصر في سبتمبر 2027 في EIEC.",
+        "about": "النسخة السعودية من معرض الطباعة والتغليف وصناعات البلاستيك، وبتتقام من 14 لـ16 ديسمبر 2027 في مركز الرياض الدولي للمؤتمرات والمعارض بالرياض، وبتنظمها نايل تريد فيرز. المعرض بيغطي ماكينات الطباعة الرقمية والأوفست والتغليف المرن والكرتون وخامات التغليف وخطوط التعبئة ومعدات ما بعد الطباعة، وبيتقام جنب معرض PAPER ME السعودية في نفس الأيام ونفس المكان. دي أول دورة للمعرض في السعودية، ونسخته المصرية بتتقام في القاهرة في سبتمبر 2027.",
+        "about_en": "The Saudi edition of the printing, packaging and plastics exhibition, held from 14 to 16 December 2027 at the Riyadh International Conference & Exhibition Center and organised by Nile Trade Fairs. It covers digital and offset printing machinery, flexible and carton packaging, packaging materials, filling lines and post-press equipment, and runs alongside PAPER ME Saudi Arabia in the same venue on the same days. This is the first Saudi edition; the Egyptian edition runs in Cairo in September 2027.",
+        "image": "",
+        "video": "",
+        "tags": [
+          "السعودية",
+          "الرياض",
+          "طباعة وتغليف"
+        ],
+        "tags_en": [
+          "Saudi Arabia",
+          "Riyadh",
+          "Printing and packaging"
+        ],
+        "extra_facts": [
+          [
+            "القطاع",
+            "طباعة وتغليف وبلاستيك"
+          ],
+          [
+            "الدورة",
+            "الأولى في السعودية"
+          ],
+          [
+            "معرض مشترك: PAPER ME Saudi Arabia",
+            {
+              "text": "14–16 ديسمبر 2027 — نفس المكان",
+              "url": "/events/paper-me-saudi-2027/"
+            }
+          ],
+          [
+            "نسخة مصر",
+            {
+              "text": "11–13 سبتمبر 2027 في القاهرة",
+              "url": "/events/print-2-pack/"
+            }
+          ]
+        ],
+        "extra_facts_en": [
+          [
+            "Sector",
+            "Printing, packaging and plastics"
+          ],
+          [
+            "Edition",
+            "First in Saudi Arabia"
+          ],
+          [
+            "Co-located: PAPER ME Saudi Arabia",
+            {
+              "text": "14–16 December 2027, same venue",
+              "url": "/en/events/paper-me-saudi-2027/"
+            }
+          ],
+          [
+            "Egypt edition",
+            {
+              "text": "11–13 September 2027 in Cairo",
+              "url": "/en/events/print-2-pack/"
+            }
+          ]
+        ],
+        "sources": [
+          {
+            "label": "نايل تريد فيرز — المنظم",
+            "url": "https://www.nilefairs.com/",
+            "label_en": "Nile Trade Fairs, the organiser"
+          }
+        ],
+        "note_public": "التاريخ والمكان من الموقع الرسمي للمنظم. دي أول دورة للمعرض في السعودية.",
+        "note_public_en": "Date and venue come from the organiser's official website. This is the first Saudi edition."
       }
     ]
   }
